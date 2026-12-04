@@ -180,6 +180,16 @@ ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': 
 ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY, is_weekly=True) == 'weekly', '周一 → 触发')
 ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY, force=True) == 'force', 'force → 触发')
 
+print('【八b】置顶项合并（官方日程不参与淘汰）')
+pin = [{'type': 'countdown', 'name': '距下次FOMC决策', 'dates': ['2026-12-09'], 'note': '{date} 公布'}]
+llm = [{'type': 'asset', 'name': '美元指数', 'asset': 'DXY'}]
+m1 = pc.merge_pinned(pin, llm)
+ok(m1[0]['name'] == '距下次FOMC决策' and len(m1) == 2, '置顶项固定排第一')
+m2 = pc.merge_pinned(pin, [{'type': 'countdown', 'name': '距下次FOMC决策', 'dates': ['2027-01-27']}])
+ok(len(m2) == 1 and m2[0]['dates'] == ['2026-12-09'], '同名置顶项优先，LLM 同项被去重')
+ok(len(pc.merge_pinned(pin, [{'type': 'asset', 'name': '指标%d' % i, 'asset': 'DXY'} for i in range(9)])) == 6, '总计不超过 6 项')
+ok(pc.merge_pinned([], llm)[0]['name'] == '美元指数', '无置顶时原样返回')
+
 print('【九】日期格式展开')
 ok(all(f in pc.date_forms('2026-12-09') for f in ('2026-12-09', '12月9日', '12-09')), 'date_forms 覆盖 ISO/中文/短横线')
 ok(pc.date_forms('bad') == [], '非法日期返回空')

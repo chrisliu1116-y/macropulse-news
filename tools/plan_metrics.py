@@ -222,13 +222,16 @@ def main():
                 continue
         items = plan_core.validate_items(resp.get('items'), cands, cfg.get('plan_assets') or [],
                                          plain, today, card.get('metrics_plan'))
-        print('[%s] 校验后 %d 项 | channel=%s' % (cid, len(items), ch))
-        if not items:
+        pinned = cfg.get('pinned_metrics') or []
+        merged = plan_core.merge_pinned(pinned, items)
+        print('[%s] 校验 %d 项 + 置顶 %d 项 → 合计 %d 项 | channel=%s' % (
+            cid, len(items), len(pinned), len(merged), ch))
+        if not merged:
             print('[%s] 全部不合规，保留旧方案（不写空方案）' % cid)
             continue
         card['metrics_plan'] = {'plan_at': bj_now().strftime('%Y-%m-%d %H:%M'),
                                 'plan_status': str(card.get('status') or ''),
-                                'items': items, 'model_channel': ch}
+                                'items': merged, 'model_channel': ch}
         touched += 1
 
     if a.dry_run or a.no_llm or not touched:

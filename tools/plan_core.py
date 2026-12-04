@@ -267,6 +267,25 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
     return ''
 
 
+def merge_pinned(pinned, items, max_items=MAX_ITEMS):
+    """固定置顶项（官方日程）优先，不参与 LLM 淘汰；再拼 LLM 项，按 name 去重，总计 <= max_items。"""
+    out, names = [], set()
+    for it in (pinned or []):
+        if isinstance(it, dict) and _s(it.get('name')):
+            n = _s(it.get('name'))
+            if n in names:
+                continue
+            out.append(dict(it)); names.add(n)
+    for it in (items or []):
+        if len(out) >= max_items:
+            break
+        n = _s((it or {}).get('name'))
+        if not n or n in names:
+            continue
+        out.append(it); names.add(n)
+    return out[:max_items]
+
+
 def extract_json(text):
     """从模型输出里取第一个合法 JSON 对象（剥 think 标签与代码围栏，括号配对解析）。"""
     import json as _json
