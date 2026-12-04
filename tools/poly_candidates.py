@@ -69,6 +69,9 @@ def normalize(ev, q):
                             'closed': bool(m.get('closed')),
                             'volume': _dec(m.get('volume')) or 0,
                             'liquidity': _dec(m.get('liquidity')) or 0,
+                            # v667 稳定身份：前端优先按 id/slug 认盘口（标题含 ? 等元字符）
+                            'id': m.get('id') or '',
+                            'slug': m.get('slug') or '',
                             'outcomes': outs})
     days = None
     ed = ev.get('endDate') or ''

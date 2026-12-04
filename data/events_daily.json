@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 02:21",
+  "generated": "2026-12-05 02:41",
   "cards": {
     "iran": {
       "status": "海峡触雷冲突升级",
@@ -36,7 +36,9 @@
               "event": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
               "market": "US x Iran Effective Ceasefire by December 31?",
               "outcome": "Yes",
-              "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
+              "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+              "market_id": "6831497",
+              "market_slug": "us-x-iran-effective-ceasefire-by-december-31-20261108"
             }
           },
           {
@@ -48,7 +50,9 @@
               "event": "US-Iran Hormuz Agreement by...?",
               "market": "US-Iran Hormuz Agreement by December 31, 2027?",
               "outcome": "Yes",
-              "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575"
+              "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
+              "market_id": "7394133",
+              "market_slug": "us-iran-hormuz-agreement-by-december-31-2027"
             }
           },
           {
@@ -128,7 +132,9 @@
               "event": "Fed Decision in December?",
               "market": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
               "outcome": "Yes",
-              "slug": "fed-decision-in-december-20260729232808632"
+              "slug": "fed-decision-in-december-20260729232808632",
+              "market_id": "3215008",
+              "market_slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636"
             }
           },
           {
@@ -140,7 +146,9 @@
               "event": "Fed Decision in January?",
               "market": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
               "outcome": "Yes",
-              "slug": "fed-decision-in-january-20260729233815502"
+              "slug": "fed-decision-in-january-20260729233815502",
+              "market_id": "3215013",
+              "market_slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
             }
           },
           {
@@ -205,7 +213,9 @@
               "event": "Next Russia-Ukraine senior diplomatic meeting by...?",
               "market": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
               "outcome": "Yes",
-              "slug": "next-russia-ukraine-senior-diplomatic-meeting-byptptpt"
+              "slug": "next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
+              "market_id": "6992295",
+              "market_slug": "next-russia-ukraine-senior-diplomatic-meeting-by-december-31-2026"
             }
           },
           {
@@ -217,7 +227,9 @@
               "event": "Russia x Ukraine ceasefire agreement by...?",
               "market": "Russia x Ukraine ceasefire agreement by December 31, 2027?",
               "outcome": "Yes",
-              "slug": "russia-x-ukraine-ceasefire-agreement-by"
+              "slug": "russia-x-ukraine-ceasefire-agreement-by",
+              "market_id": "4338140",
+              "market_slug": "russia-x-ukraine-ceasefire-agreement-by-december-31-2027"
             }
           },
           {

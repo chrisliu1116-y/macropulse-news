@@ -257,11 +257,19 @@ def main():
         items = plan_core.validate_items(resp.get('items'), cands, cfg.get('plan_assets') or [],
                                          plain, today, card.get('metrics_plan'))
         pinned = cfg.get('pinned_metrics') or []
-        merged = plan_core.merge_pinned(pinned, items)
-        print('[%s] 校验 %d 项 + 置顶 %d 项 → 合计 %d 项 | channel=%s' % (
-            cid, len(items), len(pinned), len(merged), ch))
+        # v667【周更差量复用】同一合约/同名指标沿用上一版，只接受新增/变更/删除。
+        # 用户口径：上周写进去的 Polymarket 这周又抓到同一个就复用，别整批换一遍。
+        _prev_items = (card.get('metrics_plan') or {}).get('items') or []
+        _reused = plan_core.reuse_plan(_prev_items, items, cands)
+        merged = plan_core.merge_pinned(pinned, _reused)
+        print('[%s] 校验 %d 项 + 复用 %d 项 + 置顶 %d 项 → 合计 %d 项 | channel=%s' % (
+            cid, len(items), len(_reused), len(pinned), len(merged), ch))
         if not merged:
             print('[%s] 全部不合规，保留旧方案（不写空方案）' % cid)
+            continue
+        if _prev_items and merged == _prev_items:
+            # 内容与上一版完全一致 → 不写盘、不 bump generated，避免无意义 CDN 刷新与图表跳变
+            print('[%s] 方案无变化（复用上一版），跳过写盘' % cid)
             continue
         card['metrics_plan'] = {'plan_at': bj_now().strftime('%Y-%m-%d %H:%M'),
                                 'plan_status': str(card.get('status') or ''),

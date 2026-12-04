@@ -98,6 +98,10 @@ def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
                 rows.append({'event': ev.get('event'), 'slug': ev.get('slug'),
                              'q': ev.get('q') or (keywords[0] if keywords else ''),
                              'market': m.get('question'), 'outcome': o['name'],
+                             # v667【稳定身份】标题会变、含正则元字符；id/slug 不会。
+                             # 前端优先按 market_id → market_slug 认盘口，从根上避免
+                             # 「2027? 的 ? 让 7 可选 → 选到 2026」这类年份错配。
+                             'market_id': m.get('id'), 'market_slug': m.get('slug'),
                              'p': round(p, 4), 'end_date': ev.get('end_date'),
                              'days_left': days, 'vol24h': ev.get('vol24h') or 0})
         rows.sort(key=lambda r: -r['p'])
@@ -173,10 +177,16 @@ def validate_items(items, cands, asset_wl, corpus, today, prev_plan=None):
                 continue                                  # 编造的编号 → 丢
             if c.get('days_left') is not None and c['days_left'] < 2:
                 continue                                  # 用户意见 4：即将结算硬拦截
+            _pred = {'q': c.get('q'), 'event': c.get('event'),
+                     'market': c.get('market'), 'outcome': c.get('outcome'),
+                     'slug': c.get('slug')}
+            # v667：带上稳定身份，前端优先按 id/slug 认盘口（标题只作最后兜底）
+            if c.get('market_id'):
+                _pred['market_id'] = c.get('market_id')
+            if c.get('market_slug'):
+                _pred['market_slug'] = c.get('market_slug')
             out.append({'type': 'pred', 'name': name, 'note': note,
-                        'pred': {'q': c.get('q'), 'event': c.get('event'),
-                                 'market': c.get('market'), 'outcome': c.get('outcome'),
-                                 'slug': c.get('slug')}})
+                        'pred': {k: v for k, v in _pred.items() if v}})
 
         elif t == 'asset':
             a = _s(it.get('asset'))
@@ -303,6 +313,71 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
     if not has_pred and cands:
         return 'pred-missing'
     return ''
+
+
+def _pred_key(it):
+    p = (it or {}).get('pred') or {}
+    return '|'.join([_s(p.get('market_slug')), _s(p.get('slug')),
+                     _s(p.get('market')), _s(p.get('outcome'))])
+
+
+def reuse_plan(prev_items, new_items, cands=None, max_items=MAX_ITEMS):
+    """v667【周更差量复用】用户口径：上周写进去的 Polymarket 这周又抓到同一个，就复用，
+    只有新增/删除/数值变了才改。原因不是省额度，而是**稳定性**：
+    模型每次选词都可能不同，若每周整批替换，用户看到的图表会莫名跳变（甚至换成年份/
+    方向不同的合约），而且 pred 里重新解析一遍就可能再次踩中标题匹配的坑。
+    规则：
+      · pred：同一合约（market_slug / slug / market+outcome）→ 沿用上一版对象；
+        上一版有、这次没出现，且合约仍在候选清单里 → 保留（模型漏提不等于要删）。
+        合约已不在候选清单（结算/下架）→ 不保留，交给重规划换新。
+      · asset / countdown / since：同名沿用上一版。
+      · fact：同名且数值未变 → 沿用（保留 asof 语义）；数值变了才更新。
+    """
+    prev = [x for x in (prev_items or []) if isinstance(x, dict)]
+    live_slugs = set(_s(c.get('market_slug')) for c in (cands or []) if isinstance(c, dict))
+    idx_pred, idx_name = {}, {}
+    for it in prev:
+        if it.get('type') == 'pred':
+            idx_pred[_pred_key(it)] = it
+        else:
+            idx_name[(it.get('type'), _s(it.get('name')))] = it
+    out, seen = [], set()
+    for it in (new_items or []):
+        t = it.get('type')
+        if t == 'pred':
+            k = _pred_key(it)
+            old = idx_pred.get(k)
+            if old:
+                out.append(old)
+                seen.add(('pred', k))
+                continue
+        else:
+            k2 = (t, _s(it.get('name')))
+            old = idx_name.get(k2)
+            if old:
+                if t == 'fact' and _s(old.get('value')) != _s(it.get('value')):
+                    out.append(it)          # 数值变了 → 用新值
+                else:
+                    out.append(old)         # 同名同值 → 复用上一版（含 asof/ttl）
+                seen.add(k2)
+                continue
+        out.append(it)
+    for it in prev:                          # 补回模型这次漏提、但仍然有效的项
+        t = it.get('type')
+        if t == 'pred':
+            k = _pred_key(it)
+            if ('pred', k) in seen:
+                continue
+            if live_slugs:
+                p = it.get('pred') or {}
+                if _s(p.get('market_slug')) not in live_slugs and _s(p.get('slug')) not in live_slugs:
+                    continue                 # 合约已结算/下架 → 不强留
+            out.append(it)
+        else:
+            k2 = (t, _s(it.get('name')))
+            if k2 not in seen:
+                out.append(it)
+    return out[:max_items]
 
 
 def merge_pinned(pinned, items, max_items=MAX_ITEMS):

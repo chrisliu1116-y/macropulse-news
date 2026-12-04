@@ -109,6 +109,54 @@ SYS = """你是金融终端的事件情报编辑。请结合【昨日卡片状�
    - 没有新进展时沿用昨日角标用词，不要为了显得有变化而换词。
    - 示例：复谈未敲定 → "复谈停滞" + warn；协议签署 → "协议落地" + live；峰会闭幕 → "会议闭幕" + watch；数据待公布 → "等待决议" + watch。"""
 
+def _approved_card(card):
+    """审批信号：APP 点「加入」→ POST /__card-confirm → radar_publish 写 confirmed_at；
+    旧迁移路径可能只留 _radar_pending=false。任一成立即视为已审批。"""
+    if not isinstance(card, dict):
+        return False
+    return bool(card.get('confirmed_at')) or (card.get('_radar_pending') is False)
+
+
+def _scope_from_card(cid, card):
+    """v667【审批即转正】把审批通过的新卡折算成与 SCOPES 等价的 scope。
+    用户口径：新卡审批后就是常规卡，常规卡走什么链路它就走进什么链路——
+    不另开第二、第三条链路。所以这里只是「补齐常规卡所需的字段」，
+    之后每日三次文案/角标、每周一次指标规划，全部复用同一套代码。
+    字段优先取卡片自带（event_incubator 建卡时已写入），缺项才用通用默认值。
+    """
+    def _s(x):
+        return str(x or '').strip()
+
+    scope = card.get('scope') if isinstance(card.get('scope'), dict) else {}
+    core = _s(card.get('core_subject') or scope.get('core_subject'))
+    title = _s(card.get('title') or core or cid)
+    if not core:
+        core = title
+    sf = [_s(x) for x in (card.get('stage_focus') or scope.get('stage_focus') or []) if _s(x)][:6]
+    if not sf:
+        sf = ['最新进展与结果', '关键表态或动作', '协议或成果落地', '排期与时间点变化']
+    ex = [_s(x) for x in (card.get('exclude_noise') or scope.get('exclude_noise') or []) if _s(x)][:6]
+    if not ex:
+        ex = ['泛市场评论', '个股新闻', '无新动作的旧闻复述']
+    return {
+        'title': title,
+        'icon': _s(card.get('icon')) or '📌',
+        'core_subject': core,
+        'stage_focus': sf,
+        'exclude_noise': ex,
+        'baseline_status': _s(card.get('status')) or '跟踪中',
+        # —— 以下与常规卡同一套规划字段（plan_config / plan_metrics 直接复用）——
+        'poly_keywords': [x for x in (card.get('poly_keywords') or []) if isinstance(x, str)][:4],
+        'plan_enabled': True,
+        'plan_assets': [x for x in (card.get('assets') or []) if isinstance(x, str)][:8],
+        'plan_news_keys': [x for x in (card.get('newsKeys') or card.get('match_keywords') or []) if isinstance(x, str)],
+        'plan_news_must': [],
+        'plan_news_excl': [],
+        'pinned_metrics': [],
+        '_from_auto': True,
+    }
+
+
 def build_user_prompt(card, facts_text, odds_text, yesterday):
     sc = SCOPES[card]
     # 不再把 odds 传给 LLM——小字不写数字，赔率交给前端实时块；
@@ -164,6 +212,9 @@ def _norm_badge(out, prev, baseline):
         s = _clean_badge(baseline)
     out['status'] = s or '跟踪中'
     cls = str(out.get('status_cls') or '').strip().lower()
+    if cls not in ('live', 'warn', 'watch'):
+        # v667：缺失时先沿用上一轮颜色档（"没有新进展就不要换"），再退 watch
+        cls = str((prev or {}).get('status_cls') or '').strip().lower()
     out['status_cls'] = cls if cls in ('live', 'warn', 'watch') else 'watch'
     return out
 
@@ -180,6 +231,8 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
     _prev = prev_card if isinstance(prev_card, dict) else None
     fallback = {
         'status': (_prev or {}).get('status') or sc['baseline_status'],
+        # v667：fallback 也要沿用上一轮颜色档，否则每次 LLM 全挂都会把 live/warn 抹成 watch
+        'status_cls': (_prev or {}).get('status_cls') or '',
         'progress_line': (_prev or {}).get('progress_line') or '当前态势：等待今日数据',
         'summary': (_prev or {}).get('summary') or sc['core_subject'],
         'facts': (_prev or {}).get('facts') or [],
@@ -349,10 +402,8 @@ def main():
     a = ap.parse_args()
 
     # v564【单卡模式】校验卡 id 必须在 SCOPES 内，防注入任意串
+    # v667：校验挪到「审批新卡并入 SCOPES」之后，否则 APP 上给新卡点「更新」会被拒
     single = (getattr(a, 'card', '') or '').strip().lower()
-    if single and single not in SCOPES:
-        print('unknown card: %s (可用: %s)' % (single, ','.join(SCOPES)))
-        sys.exit(2)
 
     news_map = {}
     if os.path.exists(a.news):
@@ -371,6 +422,25 @@ def main():
         try: locks = json.load(open(lock_path, encoding='utf-8')) or {}
         except Exception: locks = {}
 
+    # v667【审批即转正】审批通过的 auto_ 卡直接并入 SCOPES，从此与常规卡同链路：
+    # 每日三班同一套文案/角标演进，每周一+触发同一套指标规划。
+    # 未审批的 auto_ 卡不并入 → 既不更新文案，也不出指标（就是"待审"状态）。
+    _promoted = []
+    _pcards_all = prev.get('cards') if isinstance(prev.get('cards'), dict) else {}
+    for _cid, _c in _pcards_all.items():
+        if _cid in SCOPES or not isinstance(_c, dict):
+            continue
+        if _c.get('archived') or _c.get('dormant') or not _approved_card(_c):
+            continue
+        SCOPES[_cid] = _scope_from_card(_cid, _c)
+        _promoted.append(_cid)
+    if _promoted:
+        print('[promote] 审批通过的新卡并入常规链路: %s' % ','.join(_promoted))
+
+    if single and single not in SCOPES:
+        print('unknown card: %s (可用: %s)' % (single, ','.join(SCOPES)))
+        sys.exit(2)
+
     odds_default = {
         'iran': 'Polymarket：解除封锁37% / 通行正常8.5%',
         'fed': 'Polymarket：12月加息25bp约97%；CME 96.8%；美债10Y约4.3%',
@@ -380,14 +450,14 @@ def main():
     }
     result = {'generated': bj_now_str(), 'cards': {},
               'model_channels': model_status()}
-    if single:
-        # v564【单卡模式以 prev 为基底】输出整棵覆盖 events_daily.json，
-        # 若只写目标卡会把其余卡清空——必须先复制 prev 全部卡再只 evolve 目标。
-        for _k, _v in (prev.get('cards') or {}).items():
-            result['cards'][_k] = dict(_v) if isinstance(_v, dict) else _v
-        cards_iter = [single]
-    else:
-        cards_iter = list(SCOPES)
+    # v667【始终以 prev 为基底】原实现只在单卡模式继承 prev，全量模式每班重建
+    # cards 字典 → evolve 不产出的字段全被抹掉：title/icon/newsKeys/poly_keywords/
+    # confirmed_at，以及**metrics_plan**。后者尤其致命：plan_metrics 在 evolve 之后
+    # 才写入，若这里不继承，每班都会判成 'no-plan' 而重复规划（一天烧三次额度，
+    # 也违背"周更+触发"的设计）。单卡模式同样需要（否则其余卡被清空）。
+    for _k, _v in ((prev.get('cards') or {}) if isinstance(prev.get('cards'), dict) else {}).items():
+        result['cards'][_k] = dict(_v) if isinstance(_v, dict) else _v
+    cards_iter = [single] if single else list(SCOPES)
     for _ci, cid in enumerate(cards_iter):
         # v506【归档卡不更新】已归档/休眠的卡保留昨日内容,不再调LLM(省额度+防复活)
         # v569 修取值bug:prev 的卡在 prev['cards'][cid],此前 prev.get(cid) 从顶层
@@ -421,7 +491,7 @@ def main():
             yesterday = _pv2.get('summary', '')
         if not yesterday:
             yesterday = SCOPES[cid]['core_subject']
-        out = evolve(cid, news_map.get(cid, []), odds_default[cid], yesterday, not a.no_llm,
+        out = evolve(cid, news_map.get(cid, []), odds_default.get(cid, ''), yesterday, not a.no_llm,
                      prev_card=_pv2)
         # 持久锁最后一道闸:覆盖所有路径(LLM成功/fallback),不受prev波动影响
         lk = locks.get(cid) or {}
@@ -429,7 +499,10 @@ def main():
             out['archived'] = True
         if lk.get('dormant'):
             out['dormant'] = True
-        result['cards'][cid] = out
+        # v667 合并而不覆盖：out 只含 evolve 产出的内容字段，其余必须继承上一轮
+        _base = dict(_pv2) if isinstance(_pv2, dict) else {}
+        _base.update(out)
+        result['cards'][cid] = _base
         print('[%s] channel=%s status=%s len=%s first=%s' % (
             cid, out.get('model_channel'), out.get('status'),
             out.get('_summary_len'), out.get('_first_sent_len')))

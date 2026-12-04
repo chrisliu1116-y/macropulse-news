@@ -220,6 +220,30 @@ ok(len(m2) == 1 and m2[0]['dates'] == ['2026-12-09'], '同名置顶项优先，L
 ok(len(pc.merge_pinned(pin, [{'type': 'asset', 'name': '指标%d' % i, 'asset': 'DXY'} for i in range(9)])) == 6, '总计不超过 6 项')
 ok(pc.merge_pinned([], llm)[0]['name'] == '美元指数', '无置顶时原样返回')
 
+print('【八c】周更差量复用（重叠部分不动，只改新增/变更）')
+_pv = [
+    {'type': 'pred', 'name': '12月加息25bp概率', 'pred': {'q': 'fed', 'event': 'F', 'slug': 'e1',
+        'market': 'by December 31, 2027?', 'outcome': 'Yes', 'market_id': 'm1', 'market_slug': 'ms1'}},
+    {'type': 'asset', 'name': '美元指数', 'asset': 'DXY'},
+    {'type': 'fact', 'name': '11月非农', 'value': -0.6, 'unit': '万人', 'asof': '2026-12-04', 'ttl_days': 30},
+]
+_new = [
+    # 同一合约（market_slug 相同），模型这次换了叫法/id 重新解析过 → 应整条沿用上一版
+    {'type': 'pred', 'name': '12月加息概率', 'pred': {'q': 'fed', 'event': 'F', 'slug': 'e1',
+        'market': 'by December 31, 2027?', 'outcome': 'Yes', 'market_id': 'm9', 'market_slug': 'ms1'}},
+    {'type': 'asset', 'name': '美元指数', 'asset': 'DXY'},
+    {'type': 'fact', 'name': '11月非农', 'value': -0.6, 'unit': '万人', 'asof': '2026-12-31', 'ttl_days': 30},
+    {'type': 'asset', 'name': '现货黄金', 'asset': 'GOLD'},
+]
+_r = pc.reuse_plan(_pv, _new, [{'market_slug': 'ms1'}])
+ok(len(_r) == 4, '复用后 3 旧 + 1 新 = 4 项')
+ok(_r[0] is _pv[0], '同一合约 → 整条沿用上一版（保住 market_id/命名）')
+ok(_r[2] is _pv[2], 'fact 数值未变 → 沿用（asof 不被刷成新的）')
+ok(_r[3]['name'] == '现货黄金', '新增项正常加入')
+ok(pc.reuse_plan([], _new, []) == _new, '无上一版 → 原样返回')
+_gone = pc.reuse_plan(_pv, [], [{'market_slug': 'other'}])
+ok(all(x.get('type') != 'pred' for x in _gone), '合约已下架且本次未出现 → 不强留')
+
 print('【九】日期格式展开')
 ok(all(f in pc.date_forms('2026-12-09') for f in ('2026-12-09', '12月9日', '12-09')), 'date_forms 覆盖 ISO/中文/短横线')
 ok(pc.date_forms('bad') == [], '非法日期返回空')
