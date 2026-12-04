@@ -89,7 +89,10 @@ def plan_for(cid, card=None):
     own = card.get('newsKeys') or card.get('match_keywords') or []
     return {
         'title': card.get('title') or card.get('short') or cid,
-        'poly_keywords': [],
+        'poly_keywords': [y for y in dict.fromkeys(
+            __import__('re').sub(r'\s+', ' ', __import__('re').sub(r'[^a-z0-9 ]+', '', str(x).lower())).strip()
+            for x in (card.get('poly_keywords') or []) if isinstance(x, str))
+            if y and 2 <= len(y) <= 40][:4],
         'plan_enabled': True,
         'plan_assets': [x for x in (card.get('assets') or []) if isinstance(x, str)],
         'plan_news_keys': [str(x) for x in own if x],

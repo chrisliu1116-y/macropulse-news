@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 01:20",
+  "generated": "2026-12-05 02:02",
   "cards": {
     "iran": {
       "status": "海峡触雷冲突升级",
@@ -22,7 +22,68 @@
       "_lead_truncated": false,
       "summary": "霍尔木兹海峡因三艘油轮触雷爆炸导致局势急剧恶化，巴基斯坦总理拟介入美伊谈判进行斡旋。伊朗伊斯兰革命卫队海军证实，三艘油轮在海峡触雷并引发火灾，航行安全风险升至极点。与此同时，伊朗通过举办经济合作组织峰会并展示击落的美以无人机残骸，向外界传递外交实力与军事威慑信号。巴基斯坦外交部表示，其总理将与伊朗总统就美伊谈判展开讨论，试图在军事对抗升级之际寻求外交转圜空间。",
       "_summary_len": 181,
-      "_first_sent_len": 41
+      "_first_sent_len": 41,
+      "metrics_plan": {
+        "plan_at": "2026-12-05 01:59",
+        "plan_status": "海峡触雷冲突升级",
+        "items": [
+          {
+            "type": "pred",
+            "name": "12月31日前美伊达成停火概率",
+            "note": "巴基斯坦总理拟介入斡旋",
+            "pred": {
+              "q": "iran",
+              "event": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+              "market": "US x Iran Effective Ceasefire by December 31?",
+              "outcome": "Yes",
+              "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
+            }
+          },
+          {
+            "type": "pred",
+            "name": "12月15日前海峡航运恢复正常概率",
+            "note": "受油轮触雷及安全风险影响",
+            "pred": {
+              "q": "hormuz",
+              "event": "Strait of Hormuz traffic returns to normal by December 31?",
+              "market": "Strait of Hormuz traffic returns to normal by December 15?",
+              "outcome": "Yes",
+              "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31"
+            }
+          },
+          {
+            "type": "asset",
+            "name": "WTI原油连续合约",
+            "note": "海峡局势直接影响能源供应",
+            "asset": "WTI"
+          },
+          {
+            "type": "asset",
+            "name": "布伦特原油连续合约",
+            "note": "全球基准油价实时波动",
+            "asset": "BRENT"
+          },
+          {
+            "type": "fact",
+            "name": "海峡触雷受损油轮总数",
+            "value": 3.0,
+            "unit": "艘",
+            "max": 10.0,
+            "src_quote": "三艘油轮在霍尔木兹海峡触雷",
+            "asof": "2026-12-04",
+            "ttl_days": 30,
+            "note": "截至 12-04 · 伊朗海军证实三艘油轮触雷"
+          },
+          {
+            "type": "since",
+            "name": "海峡触雷冲突升级天数",
+            "date": "2026-12-04",
+            "max": 30,
+            "note": "自油轮触雷引发局势恶化起"
+          }
+        ],
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
+      }
     },
     "fed": {
       "status": "加息验证期",
@@ -130,7 +191,66 @@
       "_lead_truncated": false,
       "summary": "俄乌谈判进程持续僵持，欧盟表态已准备好参与谈判，但阿布扎比进程实质复谈仍未敲定。欧盟发言人称欧洲与乌克兰均已做好谈判准备，并指责俄方正在升级袭击。目前双方仍受困于此前的人道交换分歧，俄方提交的1175名战俘名单中仅117人获准，加之美方高层对俄方和谈诚意持公开质疑态度，导致下轮会谈排期及安保条款协商实质性停滞，各方尚未就复谈达成共识。",
       "_summary_len": 168,
-      "_first_sent_len": 39
+      "_first_sent_len": 39,
+      "metrics_plan": {
+        "plan_at": "2026-12-05 02:02",
+        "plan_status": "僵持且待重启",
+        "items": [
+          {
+            "type": "pred",
+            "name": "2026年底前举行高层外交会谈概率",
+            "note": "阿布扎比进程复谈排期停滞",
+            "pred": {
+              "q": "russia ukraine",
+              "event": "Next Russia-Ukraine senior diplomatic meeting by...?",
+              "market": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+              "outcome": "Yes",
+              "slug": "next-russia-ukraine-senior-diplomatic-meeting-byptptpt"
+            }
+          },
+          {
+            "type": "pred",
+            "name": "2027年底前达成停火协议概率",
+            "note": "市场对长期和平协议的预期",
+            "pred": {
+              "q": "ukraine",
+              "event": "Russia x Ukraine ceasefire agreement by...?",
+              "market": "Russia x Ukraine ceasefire agreement by December 31, 2027?",
+              "outcome": "Yes",
+              "slug": "russia-x-ukraine-ceasefire-agreement-by"
+            }
+          },
+          {
+            "type": "asset",
+            "name": "欧元/美元汇率",
+            "note": "乌央行计划转向欧元参考",
+            "asset": "EURUSD"
+          },
+          {
+            "type": "fact",
+            "name": "俄方战俘名单获准人数",
+            "value": 117.0,
+            "unit": "人",
+            "max": 1175.0,
+            "src_quote": "俄方提交的1175名战俘名单中仅117人获准",
+            "asof": "2026-12-04",
+            "ttl_days": 30,
+            "note": "截至 12-04 · 人道交换分歧导致复谈僵持"
+          },
+          {
+            "type": "fact",
+            "name": "俄油井钻探量受打击降幅",
+            "value": 8.0,
+            "unit": "%",
+            "max": 100.0,
+            "src_quote": "远程打击已迫使俄罗斯将钻探量减少8%",
+            "asof": "2026-12-04",
+            "ttl_days": 14,
+            "note": "截至 12-04 · 乌外长称远程打击初显成效"
+          }
+        ],
+        "model_channel": "injected"
+      }
     },
     "apec": {
       "status": "达成深圳展望",

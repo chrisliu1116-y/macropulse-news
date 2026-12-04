@@ -110,6 +110,28 @@ def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
     return out
 
 
+def _num_consistent(value, unit, quote):
+    """数值必须与引用原文里的数字一致（防 18亿 被写成 1.8亿 这类单位错位）。
+    规则：value 直接命中原文某个数字即通过；unit 为 % 时额外允许 ×100 / ÷100；
+    引文里没有任何数字（如「达成协议」）则不校验。"""
+    nums = []
+    for x in re.findall(r'\d+(?:\.\d+)?', str(quote or '').replace(',', '')):
+        try:
+            nums.append(float(x))
+        except ValueError:
+            pass
+    if not nums:
+        return True
+    cand = [float(value)]
+    if '%' in str(unit or ''):
+        cand += [float(value) * 100, float(value) / 100]
+    for c in cand:
+        for n in nums:
+            if abs(n - c) < 1e-6:
+                return True
+    return False
+
+
 def validate_items(items, cands, asset_wl, corpus, today, prev_plan=None):
     """逐项校验，任何一项不合规就丢那一项；全丢光返回 []（前端回落 events.js）。"""
     prev_items = (prev_plan or {}).get('items') or []
@@ -163,6 +185,8 @@ def validate_items(items, cands, asset_wl, corpus, today, prev_plan=None):
                 v = float(it.get('value'))
             except (TypeError, ValueError):
                 continue
+            if not _num_consistent(v, it.get('unit'), q):
+                continue                              # 数值与原文不一致 → 丢（防单位错位）
             asof = _s(it.get('asof')) or _s(today)
             if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', asof) or asof > _s(today):
                 continue
@@ -254,6 +278,7 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
             sl = ((it.get('pred') or {}).get('slug'))
             if sl and sl not in slugs:
                 return 'contract-gone'
+
     for it in items:
         if isinstance(it, dict) and it.get('type') == 'fact':
             asof = _s(it.get('asof'))
@@ -264,6 +289,10 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
                 ttl = 14
             if asof and _days_between(asof, _s(today)) > ttl:
                 return 'fact-expired'
+    # v664：有候选可用但一条 pred 都没有（上次漏选/被丢弃）→ 重规划补回（放在最后，优先级最低）
+    has_pred = any(isinstance(x, dict) and x.get('type') == 'pred' for x in items)
+    if not has_pred and cands:
+        return 'pred-missing'
     return ''
 
 
@@ -284,6 +313,51 @@ def merge_pinned(pinned, items, max_items=MAX_ITEMS):
             continue
         out.append(it); names.add(n)
     return out[:max_items]
+
+
+def salvage_items(text):
+    """从被截断的 JSON 里抢救「完整对象」：逐个扫描 items 数组中的 {...}，
+    能独立解析的保留，尾部残缺的丢弃（绝不猜测/补全内容）。"""
+    import json as _json
+    t = str(text or '')
+    t = re.sub(r'\u003cthink\u003e[\s\S]*?\u003c/think\u003e', '', t, flags=re.I)
+    t = t.replace('```json', '').replace('```JSON', '').replace('```', '')
+    i = t.find('"items"')
+    if i < 0:
+        return []
+    a = t.find('[', i)
+    if a < 0:
+        return []
+    out, depth, start, in_str, esc = [], 0, None, False, False
+    for idx in range(a + 1, len(t)):
+        ch = t[idx]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == '\\':
+                esc = True
+            elif ch == '"':
+                in_str = False
+            continue
+        if ch == '"':
+            in_str = True
+        elif ch == '{':
+            if depth == 0:
+                start = idx
+            depth += 1
+        elif ch == '}':
+            depth -= 1
+            if depth == 0 and start is not None:
+                try:
+                    obj = _json.loads(t[start:idx + 1])
+                    if isinstance(obj, dict):
+                        out.append(obj)
+                except Exception:
+                    pass
+                start = None
+        elif ch == ']' and depth == 0:
+            break
+    return out
 
 
 def extract_json(text):

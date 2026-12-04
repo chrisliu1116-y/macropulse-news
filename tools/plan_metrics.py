@@ -150,6 +150,11 @@ def call_llm(prompt):
     except Exception:
         pass
     obj = plan_core.extract_json(text)
+    if (not obj or not isinstance(obj.get('items'), list)):
+        _sv = plan_core.salvage_items(text)
+        if _sv:
+            print('[plan] JSON 被截断，抢救出 %d 条完整项（丢弃尾部残缺）' % len(_sv))
+            return {'items': _sv}, ch + '(salvaged)'
     if not obj or not isinstance(obj.get('items'), list):
         try:
             text2, ch2 = _chat_heavy_once(
@@ -216,6 +221,11 @@ def main():
     touched = 0
     for cid, card in cards.items():
         if only and cid not in only:
+            continue
+        # v664【只规划已审批的卡】新卡由 event_incubator 建为 auto_ 并进 APP 待审队列；
+        # 未审批的不烧 LLM、不出方案（approved 信号 = confirmed_at 或 _radar_pending=false）。
+        if str(cid).startswith('auto_') and not (card.get('confirmed_at') or card.get('_radar_pending') is False):
+            print('[%s] SKIP 未审批新卡（等 APP 批准后再纳入日常规划）' % cid)
             continue
         cfg = plan_for(cid, card)
         if not cfg.get('plan_enabled'):

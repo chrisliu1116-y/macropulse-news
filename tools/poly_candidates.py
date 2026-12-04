@@ -118,6 +118,8 @@ def build(only_cards=None, limit_per_card=12, events_path='data/events_daily.jso
         card = cloud.get(cid) or {}
         if card.get('archived') or card.get('dormant'):
             continue
+        if str(cid).startswith('auto_') and not (card.get('confirmed_at') or card.get('_radar_pending') is False):
+            continue   # 未审批新卡：不查 Gamma（省请求，也不给未审卡出方案）
         cfg = plan_for(cid, card)
         if not cfg.get('plan_enabled'):
             continue

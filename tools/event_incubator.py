@@ -76,10 +76,12 @@ INCUBATOR_SYS = """你是事件追踪编辑。判断一组快讯是否构成一�
   "rest": "后续句展开，与lead拼成80~200字简介；只用输入事实，绝不编造",
   "tickers": ["布伦特原油BRENT","黄金GOLD","美债10Y US10Y"] 或 [],
   "newsKeys": ["高区分度关键词1","关键词2","关键词3"],
+  "poly_keywords": ["english kw 1","kw 2"],
   "reason": "判定理由≤30字"
 }
 · tickers：只从这些代码里选最多3个：BRENT/WTI/GOLD/SILVER/US10Y/US2Y/DXY/USDCNH/HS300/HSI/SPX/NDX/NVDA/AAPL/TSLA/BTC；没有直接关联的填 []，绝不编造代码。
 · newsKeys：3~5个用于匹配后续快讯的关键词，必须是该事件主题的高区分度词。
+· poly_keywords：2~4 个**英文**检索词（小写、2~3 个单词），用于之后在 Polymarket 搜索该事件的活跃合约（如 "fed decision"/"hormuz"/"ukraine ceasefire"）。纯国内、无海外盘口的事件填 []，不要硬凑。
 【严格·is_new_event 只在全部满足时才为 true】
   1) 这些快讯确实在说同一个**有明确事件主体和持续进展**的重大事件；
   2) 与"现有活跃卡主题"明显不同——若属于现有事件(如原油涨跌↔美伊/霍尔木兹卡、利率↔美联储卡)，必须 is_new_event=false，那是现有卡的进展；
@@ -212,6 +214,12 @@ def try_incubate(candidates, existing_themes, verbose=True):
         'polymarket': {'title': poly.get('title'), 'volume': poly.get('volume'),
                        'slug': poly.get('slug'), 'matched_at': time.strftime('%Y-%m-%d %H:%M')},
         'newsKeys': [str(x) for x in d.get('newsKeys', [])[:6]],
+        # v664【新卡接 Polymarket】建卡模型顺手给 2~4 个英文检索词，供 plan_config.plan_for 使用；
+        # 纯国内事件应为 []；这里做确定性清洗，非英文/超长一律丢弃（防脏词进 Gamma 查询）。
+        'poly_keywords': [y for y in dict.fromkeys(
+            re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]+', '', str(x).lower())).strip()
+            for x in (d.get('poly_keywords') or []))
+            if y and 2 <= len(y) <= 40][:4],
         'newsExcl': [str(x) for x in d.get('exclude_noise', [])[:4]],
         'trigger_news': [{'title': n.get('title', ''), 'level': n.get('level', '?'),
                           'idx': n.get('idx')} for n in candidates[:5]],

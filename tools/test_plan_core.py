@@ -82,10 +82,23 @@ r = pc.validate_items([{'type': 'fact', 'name': '未来数据', 'value': 1,
                       CANDS, AWL, CORPUS, TODAY)
 ok(r == [], 'asof 晚于今天 → 丢弃')
 
-r = pc.validate_items([{'type': 'fact', 'name': '超长ttl', 'value': 1,
+r = pc.validate_items([{'type': 'fact', 'name': '超长ttl', 'value': 22,
                         'src_quote': '美国11月非农新增就业22万人', 'asof': '2026-12-01', 'ttl_days': 999}],
                       CANDS, AWL, CORPUS, TODAY)
 ok(len(r) == 1 and r[0]['ttl_days'] == 60, 'ttl_days 夹到上限 60')
+
+r = pc.validate_items([{'type': 'fact', 'name': '援乌金额', 'value': 1.8, 'unit': '亿欧元',
+                        'src_quote': '欧盟委员会表示向乌克兰拨付近18亿欧元', 'asof': '2026-12-04'}],
+                      CANDS, AWL, CORPUS + '欧盟委员会表示向乌克兰拨付近18亿欧元', TODAY)
+ok(r == [], '18亿 写成 1.8亿 → 数值一致性守卫丢弃')
+r = pc.validate_items([{'type': 'fact', 'name': '援乌金额', 'value': 18, 'unit': '亿欧元',
+                        'src_quote': '欧盟委员会表示向乌克兰拨付近18亿欧元', 'asof': '2026-12-04'}],
+                      CANDS, AWL, CORPUS + '欧盟委员会表示向乌克兰拨付近18亿欧元', TODAY)
+ok(len(r) == 1, '18亿 写 18 → 保留')
+r = pc.validate_items([{'type': 'fact', 'name': '战俘获准', 'value': 117, 'unit': '人',
+                        'src_quote': '俄方提交的1175名战俘名单中仅117人获准', 'asof': '2026-12-04'}],
+                      CANDS, AWL, CORPUS + '俄方提交的1175名战俘名单中仅117人获准', TODAY)
+ok(len(r) == 1, '117 在 1175 中不被误伤')
 
 print('【四】countdown（中文日期，用户意见 1）')
 r = pc.validate_items([{'type': 'countdown', 'name': '距下次决议', 'dates': ['2026-12-09']}], CANDS, AWL, CORPUS, TODAY)
@@ -179,6 +192,10 @@ ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': 
     {'type': 'pred', 'pred': {'slug': 'gone-slug'}}]}}, CANDS, TODAY) == 'contract-gone', '合约消失 → 触发')
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
     {'type': 'fact', 'asof': '2026-11-01', 'ttl_days': 7}]}}, CANDS, TODAY) == 'fact-expired', '事实过期 → 触发')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'asset', 'name': 'DXY'}]}}, CANDS, TODAY) == 'pred-missing', '有候选但无 pred → 触发补规划')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'asset', 'name': 'DXY'}]}}, [], TODAY) == '', '无候选且无 pred → 不触发（避免空转）')
 ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY, is_weekly=True) == 'weekly', '周一 → 触发')
 ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY, force=True) == 'force', 'force → 触发')
 
