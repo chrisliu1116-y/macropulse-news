@@ -48,7 +48,7 @@ def date_in_corpus(iso, corpus):
 
 
 def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
-                      max_per_card=12, min_days=2):
+                      max_per_card=12, min_days=2, min_market_vol=500):
     """Gamma 事件 → 候选清单（cand_id 就是给 LLM 选的编号）。
 
     选法（关键）：每个子市场优先取**肯定面（Yes）**的概率，代表「该事件发生」；
@@ -77,6 +77,15 @@ def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
                 outs.append({'name': str(o.get('name') or ''), 'price': p})
             if not outs:
                 continue
+            # v665【空盘口剔除】新建未交易的盘口 prices 恒为 0.5/0.5、volume=0、liquidity=0，
+            # 当成真实概率会显示「50.0%」误导（2026-12-05 用户实录霍尔木兹 12-15 盘口）。
+            if ('volume' in m) or ('liquidity' in m):   # 源没给成交量时不做空盘口判断（未知不拦）
+                try:
+                    _mv = float(m.get('volume') or 0) + float(m.get('liquidity') or 0)
+                except (TypeError, ValueError):
+                    _mv = 0.0
+                if _mv < min_market_vol:
+                    continue
             yes = [o for o in outs if o['name'].strip().lower() == 'yes']
             if yes:
                 cands = yes[:1]                      # 二元市场：只取「发生」的概率

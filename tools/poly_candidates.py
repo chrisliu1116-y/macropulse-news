@@ -67,6 +67,8 @@ def normalize(ev, q):
         if outs:
             markets.append({'question': m.get('question') or '',
                             'closed': bool(m.get('closed')),
+                            'volume': _dec(m.get('volume')) or 0,
+                            'liquidity': _dec(m.get('liquidity')) or 0,
                             'outcomes': outs})
     days = None
     ed = ev.get('endDate') or ''

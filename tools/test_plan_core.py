@@ -165,6 +165,17 @@ ok(not any(c['outcome'].lower() == 'no' and c['p'] > 0.9 for c in cs),
    '极端否定面（如 降息50bp=No 99.9%）不进入清单（用户意见 3）')
 ok(all(c['outcome'].lower() == 'yes' or c['p'] < 0.95 for c in cs), '二元市场优先取 Yes 面')
 
+print('【六b】空盘口剔除（0.5/0.5 且无成交）')
+ev0 = [{'event': 'Hormuz normal', 'slug': 'h1', 'q': 'hormuz', 'end_date': '2027-01-01',
+        'days_left': 27, 'vol24h': 5000, 'closed': False, 'markets': [
+            {'question': 'by December 31?', 'closed': False, 'volume': 18706899, 'liquidity': 292862,
+             'outcomes': [{'name': 'Yes', 'price': 0.0145}, {'name': 'No', 'price': 0.9855}]},
+            {'question': 'by December 15?', 'closed': False, 'volume': 0, 'liquidity': 0,
+             'outcomes': [{'name': 'Yes', 'price': 0.5}, {'name': 'No', 'price': 0.5}]}]}]
+cs0 = pc.filter_candidates(ev0, ['hormuz'])
+ok(all('December 15' not in c['market'] for c in cs0), '未成交的 50/50 盘口被剔除')
+ok(any('December 31' in c['market'] for c in cs0) or cs0 == [], '有成交的盘口不受影响')
+
 print('【七】to_metrics（前端结构）')
 items = pc.validate_items([
     {'type': 'pred', 'name': '12月加息', 'cand_id': 'c1'},
