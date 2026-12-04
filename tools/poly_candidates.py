@@ -19,7 +19,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from plan_config import CARD_PLAN  # noqa: E402
+from plan_config import CARD_PLAN, plan_for  # noqa: E402
 import plan_core  # noqa: E402
 
 GAMMA = 'https://gamma-api.polymarket.com'
@@ -95,17 +95,31 @@ def fetch_search(kw):
     return [normalize(e, kw) for e in evs]
 
 
-def build(only_cards=None, limit_per_card=12):
+def build(only_cards=None, limit_per_card=12, events_path='data/events_daily.json'):
     out = {'at': datetime.now(timezone.utc).astimezone().strftime('%Y-%m-%d %H:%M'),
            'cards': {}, 'errors': {}}
+    # 云端实际存在的卡（含 event_incubator 新建的 auto_ 卡）一起覆盖
+    cloud = {}
+    try:
+        with open(events_path, encoding='utf-8') as f:
+            cloud = (json.load(f) or {}).get('cards') or {}
+    except Exception:
+        cloud = {}
     try:
         pool = fetch_pool()
     except Exception as e:
         pool = []
         out['errors']['pool'] = str(e)[:160]
 
-    for cid, cfg in CARD_PLAN.items():
+    all_ids = list(dict.fromkeys(list(CARD_PLAN) + list(cloud)))
+    for cid in all_ids:
         if only_cards and cid not in only_cards:
+            continue
+        card = cloud.get(cid) or {}
+        if card.get('archived') or card.get('dormant'):
+            continue
+        cfg = plan_for(cid, card)
+        if not cfg.get('plan_enabled'):
             continue
         kws = cfg.get('poly_keywords') or []
         evs, seen = [], set()

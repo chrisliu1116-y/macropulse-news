@@ -19,7 +19,7 @@ CARD_PLAN = {
     'iran': {
         'title': '美伊冲突 · 霍尔木兹海峡',
         'poly_keywords': ['iran', 'hormuz', 'strait of hormuz'],
-        'plan_enabled': False,
+        'plan_enabled': True,
         'plan_assets': ['BRENT', 'WTI', 'GOLD'],
         'plan_news_keys': ['伊朗', '霍尔木兹', '美伊', '胡塞', '中东', '原油', '油轮'],
         'plan_news_must': ['伊朗', '美伊', '霍尔木兹', '海峡', '胡塞', '油轮', '德黑兰', '革命卫队'],
@@ -44,7 +44,7 @@ CARD_PLAN = {
     'ukraine': {
         'title': '俄乌会谈',
         'poly_keywords': ['ukraine', 'russia ukraine', 'peace deal'],
-        'plan_enabled': False,
+        'plan_enabled': True,
         'plan_assets': ['BRENT', 'GOLD', 'EURUSD'],
         'plan_news_keys': ['俄乌', '乌克兰', '俄罗斯', '和谈', '停火', '阿布扎比', '威特科夫',
                            '俄美乌', '乌美俄', '三方会谈', '战俘', '库什纳', '梅金斯基', '乌梅罗夫',
@@ -73,3 +73,27 @@ CARD_PLAN = {
         'plan_news_excl': ['GPU发布', '显卡', '财报'],
     },
 }
+
+
+def plan_for(cid, card=None):
+    """取该卡的规划配置；**未在 CARD_PLAN 里出现过的新卡**（含 event_incubator 建的 auto_ 卡）
+    按 card 自带字段动态兜底，默认纳入规划，保证"新卡也走同一套程序"：
+      · title / assets / newsKeys(match_keywords) 直接取自云端卡；
+      · poly_keywords 为空 → 本轮不会产出 pred（需人工补英文检索词才能接 Polymarket）；
+      · pinned_metrics 为空。
+    """
+    cfg = CARD_PLAN.get(cid)
+    if cfg:
+        return dict(cfg)
+    card = card or {}
+    own = card.get('newsKeys') or card.get('match_keywords') or []
+    return {
+        'title': card.get('title') or card.get('short') or cid,
+        'poly_keywords': [],
+        'plan_enabled': True,
+        'plan_assets': [x for x in (card.get('assets') or []) if isinstance(x, str)],
+        'plan_news_keys': [str(x) for x in own if x],
+        'plan_news_must': [],
+        'plan_news_excl': [],
+        'pinned_metrics': [],
+    }

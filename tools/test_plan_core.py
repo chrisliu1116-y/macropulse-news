@@ -115,8 +115,10 @@ ok(len(pc.validate_items([{'type': 'since', 'name': '本卡跟踪', 'date': '202
    'since 正常')
 ok(pc.validate_items([{'type': 'since', 'name': '本卡跟踪', 'date': '2027-01-01'}], CANDS, AWL, CORPUS, TODAY) == [],
    'since 未来日期 → 丢弃')
-ok(pc.validate_items([{'type': 'asset', 'name': '这是一个超过十二个字的指标名称', 'asset': 'US10Y'}],
-                     CANDS, AWL, CORPUS, TODAY) == [], 'name 超 12 字 → 丢弃')
+ok(pc.validate_items([{'type': 'asset', 'name': '这是一个超过十八个字长度的指标名称真的超长', 'asset': 'US10Y'}],
+                     CANDS, AWL, CORPUS, TODAY) == [], 'name 超 18 字 → 丢弃')
+ok(len(pc.validate_items([{'type': 'asset', 'name': '2027年底前停火协议达成概率', 'asset': 'US10Y'}],
+                         CANDS, AWL, CORPUS, TODAY)) == 1, '17 字带日期前缀的名称 → 保留')
 many = [{'type': 'asset', 'name': '指标%d' % i, 'asset': 'US10Y'} for i in range(9)]
 ok(len(pc.validate_items(many, CANDS, AWL, CORPUS, TODAY)) == 6, '超过 6 项 → 截断到 6')
 

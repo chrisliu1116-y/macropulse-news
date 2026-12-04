@@ -23,7 +23,7 @@ import time
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from plan_config import CARD_PLAN  # noqa: E402
+from plan_config import CARD_PLAN, plan_for  # noqa: E402
 import plan_core  # noqa: E402
 from plan_prompts import SYS_PLAN, RETRY_PLAN  # noqa: E402
 
@@ -143,7 +143,7 @@ def call_llm(prompt):
     from llm_pool import chat_heavy, _chat_heavy_once
     msgs = [{'role': 'system', 'content': SYS_PLAN}, {'role': 'user', 'content': prompt}]
     # v662：深度思考会吃掉 max_tokens，1500 容易把 JSON 截断 → 提到 2500
-    text, ch = chat_heavy(msgs, max_tokens=6000, timeout=120, temperature=0.1,
+    text, ch = chat_heavy(msgs, max_tokens=8000, timeout=150, temperature=0.1,
                           allow_zhipu=False, groq_fallback=True, retry_total=180)
     try:
         open(os.path.join(os.environ.get('TEMP', '/tmp'), 'plan_raw.txt'), 'w', encoding='utf-8').write(str(text or ''))
@@ -155,7 +155,7 @@ def call_llm(prompt):
             text2, ch2 = _chat_heavy_once(
                 [{'role': 'system', 'content': SYS_PLAN},
                  {'role': 'user', 'content': RETRY_PLAN.format(original_user_prompt=prompt)}],
-                max_tokens=6000, timeout=120, temperature=0.1, allow_zhipu=False, groq_fallback=True)
+                max_tokens=8000, timeout=150, temperature=0.1, allow_zhipu=False, groq_fallback=True)
             obj2 = plan_core.extract_json(text2)
             if obj2 and isinstance(obj2.get('items'), list):
                 return obj2, ch2 + '(retry)'
@@ -217,7 +217,7 @@ def main():
     for cid, card in cards.items():
         if only and cid not in only:
             continue
-        cfg = CARD_PLAN.get(cid) or {}
+        cfg = plan_for(cid, card)
         if not cfg.get('plan_enabled'):
             continue
         if card.get('archived') or card.get('dormant'):

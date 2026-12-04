@@ -132,7 +132,7 @@ def validate_items(items, cands, asset_wl, corpus, today, prev_plan=None):
             continue
         t = _s(it.get('type'))
         name = _s(it.get('name'))
-        if t not in TYPES or not (2 <= len(name) <= 12):
+        if t not in TYPES or not (2 <= len(name) <= 18):
             continue
         note = _s(it.get('note'))[:30]
 
