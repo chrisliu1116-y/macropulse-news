@@ -176,13 +176,19 @@ def fetch_polymarket():
     url = (GAMMA + '?closed=false&order=volume24hr&ascending=false'
            '&limit=30&select=id,title,slug,volume24hr,endDate,markets,closed')
     d = get_json(url, headers=GAMMA_UA)
-    out = []
+    out, below = [], []
     for e in (d if isinstance(d, list) else []):
         try:
             v = float(e.get('volume24hr') or 0)
         except (TypeError, ValueError):
             v = 0.0
         if v < VOL_THRESHOLD:
+            # v668【差一点清单】记录"体量差一点到门槛"的盘口（≥半门槛才记，避免噪声），
+            # 周报里能直接说"只差 $X / 差 1.3 倍"，而不是一句"没筛出来"。
+            if v >= VOL_THRESHOLD * 0.5:
+                below.append({'title': e.get('title', ''), 'slug': e.get('slug', ''),
+                              'vol24h': round(v), 'endDate': e.get('endDate', ''),
+                              'gap_usd': round(VOL_THRESHOLD - v)})
             continue
         # 远期盘口标记（不硬过滤）：endDate 距今超半年 → distant=true，
         # 交智谱复核「是否有近期实质催化」；避免误杀 huang(2028-01 endDate 但持续有新闻)。
@@ -198,7 +204,8 @@ def fetch_polymarket():
         out.append({'id': e.get('id'), 'title': e.get('title', ''), 'slug': e.get('slug', ''),
                     'vol24h': round(v), 'endDate': ed, 'days_left': days_left, 'distant': distant,
                     'n_markets': len(e.get('markets') or [])})
-    return out
+    below.sort(key=lambda x: -x['vol24h'])
+    return out, below[:10]
 
 
 def fetch_cf_items(hours=48):
@@ -300,8 +307,9 @@ def main():
 
     report = {'generated': bjnow(), 'mode': 'SHADOW(不写生产)', 'vol_threshold': VOL_THRESHOLD}
     print('[radar] 拉 Polymarket Top30 ...', flush=True)
+    below = []
     try:
-        poly = fetch_polymarket()
+        poly, below = fetch_polymarket()
     except Exception as e:
         report['error'] = 'Gamma失败:' + type(e).__name__ + ':' + str(e)[:120]
         poly = []
@@ -320,10 +328,14 @@ def main():
     existing_cards = load_existing_cards()
     print('[radar] 双池已有卡', len(existing_cards), '张', flush=True)
 
-    candidates = []
+    candidates, wl_rejected = [], []
     for e in poly:
         cat = whitelist(e['title'])
         if not cat:
+            # v668：白名单没命中的高成交盘口也记下来（标题+体量），周报里让用户看到
+            # "这些大事件因为品类词不在白名单被丢掉"，而不是永远只有一句 0 个候选。
+            wl_rejected.append({'title': e['title'], 'vol24h': e['vol24h'],
+                                'days_left': e.get('days_left'), 'slug': e.get('slug', '')})
             continue
         cv = cross_validate(e['title'], cf_items, cat)
         rec = dict(e, category=cat, cf=cv)
@@ -338,6 +350,14 @@ def main():
     candidates.sort(key=lambda x: -x['vol24h'])
     report['candidates'] = candidates
     report['existing_cards'] = [{'id': c['id'], 'title': c.get('title', '')} for c in existing_cards]
+    # v668【可观测】把"差一点"的两类也落盘，供周报归因
+    report['below_threshold'] = below
+    report['whitelist_rejected'] = sorted(wl_rejected, key=lambda x: -x['vol24h'])[:12]
+    report['llm_channels'] = {}
+    for c in candidates:
+        ch = (c.get('llm') or {}).get('channel')
+        if ch:
+            report['llm_channels'][ch] = report['llm_channels'].get(ch, 0) + 1
     # 拆分「已有卡跳过」和「真正净新增」——方便观察新卡净产出率
     genuine_new = [c for c in candidates
                    if not c['existing'] and c['cf']['pass'] and c.get('llm', {}).get('keep') is True]

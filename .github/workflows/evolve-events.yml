@@ -241,6 +241,37 @@ jobs:
             echo "已提交 events_daily.json"
           fi
 
+      - name: 新卡周报 + 提交雷达产物（零 LLM）
+        # v668：用户要求每周能看清"LLM 到底有没有在筛新卡、筛到哪些、没筛出来的原因、
+        # 谁差一点"。这里把雷达产物落库（此前 _radar_shadow.json 从未提交 → 完全不可观测），
+        # 并追加一条紧凑快照到 data/radar_history.json，聚合出 docs/reports/新卡周报-YYYY-Www.md。
+        if: inputs.mode != 'dry' && inputs.card == ''
+        run: |
+          set -euo pipefail
+          python3 tools/newcard_weekly_report.py || echo "::warning::周报生成失败"
+          git config user.name "evolve-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/_radar_shadow.json data/radar_history.json docs/reports 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "雷达产物/周报无变化，跳过提交"
+          else
+            git -c user.name="evolve-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              rebase origin main || {
+                echo "::warning::rebase冲突，改用ours策略重试"
+                git rebase --abort 2>/dev/null || true
+                git -c user.name="evolve-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+                  rebase -X ours origin main || true
+              }
+            git -c user.name="evolve-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "data: 雷达产物 + 新卡周报 $(TZ=Asia/Shanghai date +%Y-%m-%d\ %H:%M)"
+            git push origin HEAD:main || {
+              echo "::warning::push失败，拉取后重试一次"
+              git -c user.name="evolve-bot" pull --rebase origin main || true
+              git push origin HEAD:main
+            }
+            echo "已提交雷达产物与周报"
+          fi
+
       - name: 刷新 CDN
         if: inputs.mode != 'dry'
         run: |
