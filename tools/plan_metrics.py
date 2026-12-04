@@ -142,20 +142,27 @@ def call_llm(prompt):
     """惰性导入 llm_pool：离线测试（--from-json/--no-llm）不需要 key 与网络。"""
     from llm_pool import chat_heavy, _chat_heavy_once
     msgs = [{'role': 'system', 'content': SYS_PLAN}, {'role': 'user', 'content': prompt}]
-    text, ch = chat_heavy(msgs, max_tokens=1500, timeout=60, temperature=0.1,
+    # v662：深度思考会吃掉 max_tokens，1500 容易把 JSON 截断 → 提到 2500
+    text, ch = chat_heavy(msgs, max_tokens=6000, timeout=120, temperature=0.1,
                           allow_zhipu=False, groq_fallback=True, retry_total=180)
+    try:
+        open(os.path.join(os.environ.get('TEMP', '/tmp'), 'plan_raw.txt'), 'w', encoding='utf-8').write(str(text or ''))
+    except Exception:
+        pass
     obj = plan_core.extract_json(text)
     if not obj or not isinstance(obj.get('items'), list):
         try:
             text2, ch2 = _chat_heavy_once(
                 [{'role': 'system', 'content': SYS_PLAN},
                  {'role': 'user', 'content': RETRY_PLAN.format(original_user_prompt=prompt)}],
-                max_tokens=1500, timeout=60, temperature=0.1, allow_zhipu=False, groq_fallback=True)
+                max_tokens=6000, timeout=120, temperature=0.1, allow_zhipu=False, groq_fallback=True)
             obj2 = plan_core.extract_json(text2)
             if obj2 and isinstance(obj2.get('items'), list):
                 return obj2, ch2 + '(retry)'
         except Exception:
             pass
+        _t = str(text or '')
+        print('[plan] 解析失败：len=%d 头部=%r 尾部=%r' % (len(_t), _t[:120], _t[-160:]))
         return None, ch + '(parse-failed)'
     return obj, ch
 

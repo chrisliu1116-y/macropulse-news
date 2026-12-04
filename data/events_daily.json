@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 01:08",
+  "generated": "2026-12-05 01:20",
   "cards": {
     "iran": {
       "status": "海峡触雷冲突升级",
@@ -46,13 +46,22 @@
       "_summary_len": 98,
       "_first_sent_len": 24,
       "metrics_plan": {
-        "plan_at": "2026-12-05 00:57",
-        "plan_status": "加息预期升温",
+        "plan_at": "2026-12-05 01:20",
+        "plan_status": "加息验证期",
         "items": [
           {
+            "type": "countdown",
+            "name": "距下次FOMC决策",
+            "dates": [
+              "2026-12-09",
+              "2027-01-27"
+            ],
+            "note": "{date} 02:00 北京时间公布 · 官方日历"
+          },
+          {
             "type": "pred",
-            "name": "12月加息可能性",
-            "note": "市场预期12月加息概率高",
+            "name": "12月加息25bp概率",
+            "note": "市场预期12月加息基本锁定",
             "pred": {
               "q": "fed decision in december?",
               "event": "Fed Decision in December?",
@@ -62,30 +71,42 @@
             }
           },
           {
+            "type": "pred",
+            "name": "1月加息25bp概率",
+            "note": "非农数据后明年加息预期降温",
+            "pred": {
+              "q": "fed decision in january?",
+              "event": "Fed Decision in January?",
+              "market": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+              "outcome": "Yes",
+              "slug": "fed-decision-in-january-20260729233815502"
+            }
+          },
+          {
             "type": "asset",
             "name": "美元指数",
-            "note": "实时美元指数走势",
+            "note": "非农数据疲软致美指转跌",
             "asset": "DXY"
           },
           {
             "type": "asset",
-            "name": "黄金价格",
-            "note": "实时黄金行情",
+            "name": "现货黄金",
+            "note": "加息预期回落支撑金价反弹",
             "asset": "GOLD"
           },
           {
             "type": "fact",
-            "name": "11月非农变动",
+            "name": "11月非农就业变动",
             "value": -0.6,
             "unit": "万人",
-            "max": 10.0,
+            "max": 21.0,
             "src_quote": "美国11月非农就业人口变动 -0.6万人，预期 9万人，前值 16.5万人",
             "asof": "2026-12-04",
-            "ttl_days": 30,
-            "note": "截至 12-04 · 非农就业人数下降"
+            "ttl_days": 14,
+            "note": "截至 12-04 · 就业人数意外出现负增长"
           }
         ],
-        "model_channel": "groq/openai/gpt-oss-120b(heavy-fallback)"
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       }
     },
     "ukraine": {
