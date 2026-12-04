@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 02:02",
+  "generated": "2026-12-05 02:21",
   "cards": {
     "iran": {
       "status": "海峡触雷冲突升级",
@@ -24,7 +24,7 @@
       "_summary_len": 181,
       "_first_sent_len": 41,
       "metrics_plan": {
-        "plan_at": "2026-12-05 01:59",
+        "plan_at": "2026-12-05 02:21",
         "plan_status": "海峡触雷冲突升级",
         "items": [
           {
@@ -41,14 +41,14 @@
           },
           {
             "type": "pred",
-            "name": "12月15日前海峡航运恢复正常概率",
-            "note": "受油轮触雷及安全风险影响",
+            "name": "2027年底前美伊达成海峡协议概率",
+            "note": "长期外交解决路径预期",
             "pred": {
-              "q": "hormuz",
-              "event": "Strait of Hormuz traffic returns to normal by December 31?",
-              "market": "Strait of Hormuz traffic returns to normal by December 15?",
+              "q": "strait of hormuz",
+              "event": "US-Iran Hormuz Agreement by...?",
+              "market": "US-Iran Hormuz Agreement by December 31, 2027?",
               "outcome": "Yes",
-              "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31"
+              "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575"
             }
           },
           {
@@ -65,7 +65,7 @@
           },
           {
             "type": "fact",
-            "name": "海峡触雷受损油轮总数",
+            "name": "海峡触雷受损油轮数",
             "value": 3.0,
             "unit": "艘",
             "max": 10.0,
