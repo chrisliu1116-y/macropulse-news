@@ -1,0 +1,287 @@
+# -*- coding: utf-8 -*-
+"""Part B 纯逻辑层（无网络 / 无 LLM / 无文件 IO），供单测直接 import。
+
+包含五件事：
+  1. 中文日期多格式匹配（用户意见 1：中文快讯不会写 2026-12-09）
+  2. 候选过滤（互斥盘口每事件最多 2 个、<5% 边缘选项剔除、即将结算剔除）
+  3. 指标校验（pred 只认 cand_id、fact 必须原文引用、countdown 日期必须在原文/上一轮出现）
+  4. 转前端 metrics 结构（前端渲染层零改动）
+  5. 触发判定（周一 / 角标变化 / 合约消失 / fact 过期 / 无方案）
+"""
+
+import re
+
+TYPES = ('pred', 'asset', 'fact', 'countdown', 'since')
+MAX_ITEMS = 6
+DEFAULT_COLORS = {'pred': '#8ce99a', 'asset': '#63e6be', 'fact': '#91a7ff',
+                  'countdown': '#ffd43b', 'since': '#b197fc'}
+
+
+def _s(v):
+    return str(v if v is not None else '').strip()
+
+
+def _days_between(d1, d2):
+    """两个 ISO 日期相差天数（d2 - d1），解析失败返回 0。"""
+    try:
+        a = [int(x) for x in d1.split('-')]
+        b = [int(x) for x in d2.split('-')]
+        import datetime
+        return (datetime.date(*b) - datetime.date(*a)).days
+    except Exception:
+        return 0
+
+
+def date_forms(iso):
+    """把 ISO 日期展开成中文快讯常见写法，任一命中即视为原文出现过。"""
+    m = re.fullmatch(r'(\d{4})-(\d{2})-(\d{2})', _s(iso))
+    if not m:
+        return []
+    y, mo, d = m.group(1), int(m.group(2)), int(m.group(3))
+    return ['%s-%02d-%02d' % (y, mo, d), '%s/%d/%d' % (y, mo, d), '%s/%02d/%02d' % (y, mo, d),
+            '%d月%d日' % (mo, d), '%02d月%02d日' % (mo, d),
+            '%d-%d' % (mo, d), '%02d-%02d' % (mo, d), '%d/%d' % (mo, d)]
+
+
+def date_in_corpus(iso, corpus):
+    return any(f and f in (corpus or '') for f in date_forms(iso))
+
+
+def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
+                      max_per_card=12, min_days=2):
+    """Gamma 事件 → 候选清单（cand_id 就是给 LLM 选的编号）。
+
+    选法（关键）：每个子市场优先取**肯定面（Yes）**的概率，代表「该事件发生」；
+    非二元市场（候选人/比分等）则取概率最高的 1~2 个选项。
+    这样不会出现「降息50bp = No 99.9%」这种毫无信息量的极端否定面
+    （用户意见 3：互斥盘口不占坑、边缘选项不占位置）。
+    """
+    kwl = [k.lower() for k in (keywords or []) if k]
+    picked = []
+    for ev in (events or []):
+        if not isinstance(ev, dict) or ev.get('closed'):
+            continue
+        days = ev.get('days_left')
+        if days is not None and days < min_days:
+            continue
+        rows = []
+        for m in (ev.get('markets') or []):
+            if m.get('closed'):
+                continue
+            outs = []
+            for o in (m.get('outcomes') or []):
+                try:
+                    p = float(o.get('price'))
+                except (TypeError, ValueError):
+                    continue
+                outs.append({'name': str(o.get('name') or ''), 'price': p})
+            if not outs:
+                continue
+            yes = [o for o in outs if o['name'].strip().lower() == 'yes']
+            if yes:
+                cands = yes[:1]                      # 二元市场：只取「发生」的概率
+            else:
+                cands = sorted(outs, key=lambda o: -o['price'])[:2]
+            for o in cands:
+                p = o['price']
+                if p < min_p or p > max_p:           # 边缘/几近确定 → 不占位置
+                    continue
+                rows.append({'event': ev.get('event'), 'slug': ev.get('slug'),
+                             'q': ev.get('q') or (keywords[0] if keywords else ''),
+                             'market': m.get('question'), 'outcome': o['name'],
+                             'p': round(p, 4), 'end_date': ev.get('end_date'),
+                             'days_left': days, 'vol24h': ev.get('vol24h') or 0})
+        rows.sort(key=lambda r: -r['p'])
+        picked.extend(rows[:max_per_event])
+
+    def score(r):
+        t = (r.get('event') or '').lower()
+        q = (r.get('market') or '').lower()
+        return sum(2 for k in kwl if k in t) + sum(1 for k in kwl if k in q)
+
+    # 只保留与该卡关键词真正相关的行：否则高成交池里的比特币/大选等会白占位置
+    picked = [r for r in picked if score(r) > 0]
+    picked.sort(key=lambda r: (-score(r), -(r.get('vol24h') or 0), -r['p']))
+    out = []
+    for i, r in enumerate(picked[:max_per_card], 1):
+        r = dict(r)
+        r['cand_id'] = 'c%d' % i
+        out.append(r)
+    return out
+
+
+def validate_items(items, cands, asset_wl, corpus, today, prev_plan=None):
+    """逐项校验，任何一项不合规就丢那一项；全丢光返回 []（前端回落 events.js）。"""
+    prev_items = (prev_plan or {}).get('items') or []
+    prev_facts = [_s(i.get('src_quote')) for i in prev_items
+                  if isinstance(i, dict) and i.get('type') == 'fact' and i.get('src_quote')]
+    prev_dates = set()
+    for i in prev_items:
+        if isinstance(i, dict) and i.get('type') == 'countdown':
+            for d in (i.get('dates') or []):
+                if _s(d) >= _s(today):
+                    prev_dates.add(_s(d))
+    cmap = {}
+    for c in (cands or []):
+        if isinstance(c, dict) and c.get('cand_id'):
+            cmap[c['cand_id']] = c
+    awl = set(asset_wl or [])
+    out = []
+    for it in (items or [])[:MAX_ITEMS]:
+        if not isinstance(it, dict):
+            continue
+        t = _s(it.get('type'))
+        name = _s(it.get('name'))
+        if t not in TYPES or not (2 <= len(name) <= 12):
+            continue
+        note = _s(it.get('note'))[:30]
+
+        if t == 'pred':
+            c = cmap.get(_s(it.get('cand_id')))
+            if not c:
+                continue                                  # 编造的编号 → 丢
+            if c.get('days_left') is not None and c['days_left'] < 2:
+                continue                                  # 用户意见 4：即将结算硬拦截
+            out.append({'type': 'pred', 'name': name, 'note': note,
+                        'pred': {'q': c.get('q'), 'event': c.get('event'),
+                                 'market': c.get('market'), 'outcome': c.get('outcome'),
+                                 'slug': c.get('slug')}})
+
+        elif t == 'asset':
+            a = _s(it.get('asset'))
+            if a not in awl:
+                continue
+            out.append({'type': 'asset', 'name': name, 'note': note, 'asset': a})
+
+        elif t == 'fact':
+            q = _s(it.get('src_quote'))
+            if len(q) < 6:
+                continue
+            if not (q in (corpus or '') or q in prev_facts):
+                continue                                  # 原文找不到且不是上一轮沿用 → 丢
+            try:
+                v = float(it.get('value'))
+            except (TypeError, ValueError):
+                continue
+            asof = _s(it.get('asof')) or _s(today)
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', asof) or asof > _s(today):
+                continue
+            try:
+                ttl = int(it.get('ttl_days') or 14)
+            except (TypeError, ValueError):
+                ttl = 14
+            ttl = max(3, min(60, ttl))
+            mx = it.get('max')
+            try:
+                mx = float(mx) if mx is not None else None
+            except (TypeError, ValueError):
+                mx = None
+            out.append({'type': 'fact', 'name': name, 'value': v,
+                        'unit': _s(it.get('unit'))[:4], 'max': mx,
+                        'src_quote': q, 'asof': asof, 'ttl_days': ttl,
+                        'note': '截至 %s · %s' % (asof[5:], note) if note else '截至 %s' % asof[5:]})
+
+        elif t == 'countdown':
+            ds = []
+            for d in (it.get('dates') or []):
+                d = _s(d)
+                if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', d) or d < _s(today):
+                    continue
+                if date_in_corpus(d, corpus) or d in prev_dates:
+                    ds.append(d)
+            if not ds:
+                continue
+            out.append({'type': 'countdown', 'name': name, 'dates': sorted(set(ds)), 'note': note})
+
+        elif t == 'since':
+            d = _s(it.get('date'))
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', d) or d > _s(today):
+                continue
+            try:
+                mx = int(it.get('max') or 60)
+            except (TypeError, ValueError):
+                mx = 60
+            out.append({'type': 'since', 'name': name, 'date': d, 'max': mx, 'note': note})
+    return out
+
+
+def to_metrics(items, color_map=None):
+    """校验后的 items → 前端 events.js 的 metrics 结构（渲染层零改动）。"""
+    out = []
+    for it in (items or []):
+        t = it.get('type')
+        name = it.get('name')
+        note = it.get('note') or ''
+        col = (color_map or {}).get(name) or DEFAULT_COLORS.get(t, '#91a7ff')
+        if t == 'pred':
+            out.append({'name': name, 'value': 0, 'unit': '%', 'note': note,
+                        'color': col, 'pred': it.get('pred')})
+        elif t == 'asset':
+            out.append({'name': name, 'value': 0, 'note': note,
+                        'color': col, 'asset': it.get('asset')})
+        elif t == 'fact':
+            m = {'name': name, 'value': it.get('value'), 'unit': it.get('unit') or '',
+                 'note': note, 'color': col, 'asof': it.get('asof'),
+                 'ttl_days': it.get('ttl_days', 14)}
+            if it.get('max') is not None:
+                m['max'] = it['max']
+            out.append(m)
+        elif t == 'countdown':
+            out.append({'name': name, 'value': 0, 'unit': '天', 'note': note, 'color': col,
+                        'auto': {'type': 'daysUntil', 'date': it.get('dates'), 'note': note}})
+        elif t == 'since':
+            out.append({'name': name, 'value': 0, 'unit': '天', 'note': note, 'color': col,
+                        'max': it.get('max') or 60,
+                        'auto': {'type': 'daysSince', 'date': it.get('date')}})
+    return out
+
+
+def plan_needed(card, cands, today, is_weekly=False, force=False):
+    """返回触发原因字符串；空串表示本轮不规划（零 LLM）。"""
+    if force:
+        return 'force'
+    if is_weekly:
+        return 'weekly'
+    mp = (card or {}).get('metrics_plan') or {}
+    items = mp.get('items') or []
+    if not items:
+        return 'no-plan'
+    if _s(card.get('status')) != _s(mp.get('plan_status')):
+        return 'status-changed'
+    slugs = set(c.get('slug') for c in (cands or []) if isinstance(c, dict))
+    for it in items:
+        if isinstance(it, dict) and it.get('type') == 'pred':
+            sl = ((it.get('pred') or {}).get('slug'))
+            if sl and sl not in slugs:
+                return 'contract-gone'
+    for it in items:
+        if isinstance(it, dict) and it.get('type') == 'fact':
+            asof = _s(it.get('asof'))
+            ttl = it.get('ttl_days') or 14
+            try:
+                ttl = int(ttl)
+            except (TypeError, ValueError):
+                ttl = 14
+            if asof and _days_between(asof, _s(today)) > ttl:
+                return 'fact-expired'
+    return ''
+
+
+def extract_json(text):
+    """从模型输出里取第一个合法 JSON 对象（剥 think 标签与代码围栏，括号配对解析）。"""
+    import json as _json
+    if not text:
+        return None
+    t = str(text)
+    t = re.sub(r'<think>[\s\S]*?</think>', '', t, flags=re.I)
+    t = re.sub(r'<think>[\s\S]*$', '', t, flags=re.I)
+    t = t.replace('```json', '').replace('```JSON', '').replace('```', '')
+    dec = _json.JSONDecoder()
+    for m in re.finditer(r'\{', t):
+        try:
+            obj, _ = dec.raw_decode(t[m.start():])
+            if isinstance(obj, dict):
+                return obj
+        except Exception:
+            continue
+    return None

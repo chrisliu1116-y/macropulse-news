@@ -1,0 +1,244 @@
+# -*- coding: utf-8 -*-
+"""事件卡「关键指标」LLM 规划（Part B）。
+
+流程（每卡）：
+  1. 触发判定 plan_core.plan_needed：无方案 / 周一 / 角标变化 / 合约消失 / 事实过期 / force
+  2. 组装原文库：今日新闻映射 + 72h 滚动池（按卡关键词） + 昨日卡文字 + 上一轮未过期 fact.src_quote
+  3. 读候选清单 poly_candidates.json（LLM 只能选 cand_id）
+  4. 调 LLM（重型链，禁智谱）→ extract_json → plan_core.validate_items 逐项校验
+  5. 写回 events_daily.json 的 card.metrics_plan（不写 events.js，前端数据驱动）
+  6. 全项被丢弃时不覆盖旧方案（避免每班空跑烧额度）
+
+用法：
+  python tools/plan_metrics.py --no-llm                 # 只看触发原因，不调 LLM 不写盘
+  python tools/plan_metrics.py --dry-run                # 调 LLM 但不写盘
+  python tools/plan_metrics.py --from-json resp.json    # 用预先保存的模型输出走完整校验/写回（离线自测）
+  python tools/plan_metrics.py --cards fed --force      # 只规划 fed 并强制触发
+"""
+import argparse
+import json
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from plan_config import CARD_PLAN  # noqa: E402
+import plan_core  # noqa: E402
+from plan_prompts import SYS_PLAN, RETRY_PLAN  # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+POOL_HOURS = 72
+
+
+def bj_now():
+    return datetime.now(timezone(timedelta(hours=8)))
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding='utf-8') as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def pool_titles(pool, cfg, now_ms):
+    """72h 滚动池 → 该卡相关标题（keys 任一命中、must 再命中其一、excl 一票否决）。"""
+    keys = [k for k in (cfg.get('plan_news_keys') or []) if k]
+    must = [k for k in (cfg.get('plan_news_must') or []) if k]
+    excl = [k for k in (cfg.get('plan_news_excl') or []) if k]
+    since = now_ms - POOL_HOURS * 3600 * 1000
+    out = []
+    for it in ((pool or {}).get('items') or []):
+        title = str(it.get('title') or '').strip()
+        if not title:
+            continue
+        ts = it.get('ts') or 0
+        if ts and ts < since:
+            continue
+        if excl and any(k in title for k in excl):
+            continue
+        if keys and not any(k in title for k in keys):
+            continue
+        if must and not any(k in title for k in must):
+            continue
+        if title not in out:
+            out.append(title)
+    return out[:40]
+
+
+def build_corpus(card_id, news_map, pool, prev_card, today, now_ms):
+    """返回 (展示用带编号文本, 校验用纯文本)。"""
+    lines, plain = [], []
+    cfg = CARD_PLAN.get(card_id, {})
+    for t in (news_map.get(card_id) or [])[:30]:
+        t = str(t).strip()
+        if t:
+            lines.append('- ' + t)
+            plain.append(t)
+    for t in pool_titles(pool, cfg, now_ms):
+        if t not in plain:
+            lines.append('- ' + t)
+            plain.append(t)
+    pc = prev_card or {}
+    for k in ('summary', 'lead', 'rest', 'progress_line'):
+        v = str(pc.get(k) or '').strip()
+        if v:
+            lines.append('- ' + v)
+            plain.append(v)
+    for f in (pc.get('facts') or []):
+        v = str(f).strip()
+        if v:
+            lines.append('- ' + v)
+            plain.append(v)
+    # 上一轮未过期的 fact 原文：避免 LLM 沿用旧指标时被校验器误杀（用户意见 2）
+    for it in (((pc.get('metrics_plan') or {}).get('items')) or []):
+        if not isinstance(it, dict) or it.get('type') != 'fact':
+            continue
+        q = str(it.get('src_quote') or '').strip()
+        asof = str(it.get('asof') or '')
+        ttl = it.get('ttl_days') or 14
+        try:
+            ttl = int(ttl)
+        except (TypeError, ValueError):
+            ttl = 14
+        if not q or q in plain:
+            continue
+        try:
+            fresh = (datetime.strptime(today, '%Y-%m-%d') - datetime.strptime(asof, '%Y-%m-%d')).days <= ttl
+        except Exception:
+            fresh = False
+        if fresh:
+            lines.append('- ' + q)
+            plain.append(q)
+    return '\n'.join(lines) or '（无）', '\n'.join(plain)
+
+
+def candidates_text(cands):
+    if not cands:
+        return '（当前无可用合约）'
+    return '\n'.join('- cand_id=%s | %s | %s | %s | 剩 %s 天 | p=%.2f' % (
+        c.get('cand_id'), c.get('event'), c.get('market'), c.get('outcome'),
+        c.get('days_left'), c.get('p') or 0) for c in cands)
+
+
+def yesterday_items(prev_card):
+    items = (((prev_card or {}).get('metrics_plan') or {}).get('items')) or []
+    if not items:
+        return '（无，本轮为首次规划）'
+    return '\n'.join('- ' + json.dumps(it, ensure_ascii=False) for it in items)
+
+
+def build_user_prompt(tpl, today, title, status, prev_card, corpus_text, cands, assets):
+    return tpl.format(today=today, title=title, status=status or '跟踪中',
+                      yesterday_summary=str((prev_card or {}).get('summary') or '（无）'),
+                      yesterday_items=yesterday_items(prev_card),
+                      corpus=corpus_text, candidates=candidates_text(cands),
+                      asset_list=', '.join(assets) if assets else '（无）')
+
+
+def call_llm(prompt):
+    """惰性导入 llm_pool：离线测试（--from-json/--no-llm）不需要 key 与网络。"""
+    from llm_pool import chat_heavy, _chat_heavy_once
+    msgs = [{'role': 'system', 'content': SYS_PLAN}, {'role': 'user', 'content': prompt}]
+    text, ch = chat_heavy(msgs, max_tokens=1500, timeout=60, temperature=0.1,
+                          allow_zhipu=False, groq_fallback=True, retry_total=180)
+    obj = plan_core.extract_json(text)
+    if not obj or not isinstance(obj.get('items'), list):
+        try:
+            text2, ch2 = _chat_heavy_once(
+                [{'role': 'system', 'content': SYS_PLAN},
+                 {'role': 'user', 'content': RETRY_PLAN.format(original_user_prompt=prompt)}],
+                max_tokens=1500, timeout=60, temperature=0.1, allow_zhipu=False, groq_fallback=True)
+            obj2 = plan_core.extract_json(text2)
+            if obj2 and isinstance(obj2.get('items'), list):
+                return obj2, ch2 + '(retry)'
+        except Exception:
+            pass
+        return None, ch + '(parse-failed)'
+    return obj, ch
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--events', default='data/events_daily.json')
+    ap.add_argument('--news', default='data/events_news_today.json')
+    ap.add_argument('--pool', default='data/news_merged.json')
+    ap.add_argument('--cands', default='data/poly_candidates.json')
+    ap.add_argument('--out', default='')
+    ap.add_argument('--template', default=os.path.join(HERE, 'plan_user_template.txt'))
+    ap.add_argument('--cards', default='')
+    ap.add_argument('--today', default='')
+    ap.add_argument('--force', action='store_true')
+    ap.add_argument('--no-llm', action='store_true')
+    ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--from-json', default='', help='离线：{card_id:{"items":[...]}}，替代 LLM')
+    a = ap.parse_args()
+
+    today = a.today or bj_now().strftime('%Y-%m-%d')
+    is_weekly = (a.today and datetime.strptime(a.today, '%Y-%m-%d').weekday() == 0) or \
+                (not a.today and bj_now().weekday() == 0)
+    ev = load_json(a.events, {})
+    news_map = load_json(a.news, {})
+    pool = load_json(a.pool, {})
+    cands_all = (load_json(a.cands, {}) or {}).get('cards') or {}
+    injected = load_json(a.from_json, {}) if a.from_json else {}
+    tpl = open(a.template, encoding='utf-8').read()
+    now_ms = int(time.time() * 1000)
+
+    only = [x.strip() for x in a.cards.split(',') if x.strip()] or None
+    cards = ev.get('cards') or {}
+    touched = 0
+    for cid, card in cards.items():
+        if only and cid not in only:
+            continue
+        cfg = CARD_PLAN.get(cid) or {}
+        if not cfg.get('plan_enabled'):
+            continue
+        if card.get('archived') or card.get('dormant'):
+            print('[%s] SKIP archived/dormant' % cid)
+            continue
+        cands = cands_all.get(cid) or []
+        why = plan_core.plan_needed(card, cands, today, is_weekly=is_weekly, force=a.force)
+        if not why:
+            print('[%s] 不触发（方案完整）' % cid)
+            continue
+        corpus_text, plain = build_corpus(cid, news_map, pool, card, today, now_ms)
+        prompt = build_user_prompt(tpl, today, cfg.get('title') or card.get('title') or cid,
+                                   card.get('status'), card, corpus_text, cands,
+                                   cfg.get('plan_assets') or [])
+        print('[%s] 触发原因=%s | 语料 %d 字 | 候选 %d 条' % (cid, why, len(plain), len(cands)))
+        if a.no_llm:
+            continue
+        if a.from_json:
+            resp = injected.get(cid) or {}
+            ch = 'injected'
+        else:
+            resp, ch = call_llm(prompt)
+            time.sleep(60)                       # 卡间间隔，防 Gemini 429（与主流程一致）
+            if not resp:
+                print('[%s] LLM 未产出可用 JSON（%s），保留旧方案' % (cid, ch))
+                continue
+        items = plan_core.validate_items(resp.get('items'), cands, cfg.get('plan_assets') or [],
+                                         plain, today, card.get('metrics_plan'))
+        print('[%s] 校验后 %d 项 | channel=%s' % (cid, len(items), ch))
+        if not items:
+            print('[%s] 全部不合规，保留旧方案（不写空方案）' % cid)
+            continue
+        card['metrics_plan'] = {'plan_at': bj_now().strftime('%Y-%m-%d %H:%M'),
+                                'plan_status': str(card.get('status') or ''),
+                                'items': items, 'model_channel': ch}
+        touched += 1
+
+    if a.dry_run or a.no_llm or not touched:
+        print('未写盘（dry-run/no-llm/无改动）')
+        return
+    out = a.out or a.events
+    with open(out, 'w', encoding='utf-8') as f:
+        json.dump(ev, f, ensure_ascii=False, indent=2)
+    print('已写 %s | 更新 %d 张卡' % (out, touched))
+
+
+if __name__ == '__main__':
+    main()

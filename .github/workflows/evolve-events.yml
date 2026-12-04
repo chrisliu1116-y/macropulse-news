@@ -106,6 +106,24 @@ jobs:
             --prev data/events_daily.json \
             --out data/events_daily.json
 
+      - name: 指标规划（Part B·周一/触发；PLAN_ENABLED 未开则整步跳过=零 LLM）
+        # 默认关闭：GHA 仓库 Variables 里没有 PLAN_ENABLED 时此步不执行，绝不偷偷花额度。
+        # 授权实战时再设 PLAN_ENABLED=1。单卡手动更新（inputs.card 非空）不规划。
+        if: inputs.card == '' && inputs.mode != 'dry' && vars.PLAN_ENABLED == '1'
+        env:
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY || secrets.GEMINI_API_KEYS }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS || secrets.GEMINI_KEY }}
+          GROQ_KEY: ${{ secrets.GROQ_KEY || secrets.GROQ_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ_KEY }}
+        run: |
+          python3 tools/poly_candidates.py --out data/poly_candidates.json
+          python3 tools/plan_metrics.py \
+            --events data/events_daily.json \
+            --news data/events_news_today.json \
+            --pool data/news_merged.json \
+            --cands data/poly_candidates.json \
+            --out data/events_daily.json
+
       - name: 自动建卡 + 双轨归档（自治）
         if: inputs.card == ''    # v564:单卡手动更新跳过建卡(省额度、不引入新卡)
         env:
@@ -182,6 +200,14 @@ jobs:
               first=s.split('。')[0]
               assert len(first)<=48, '%s 首句超45字铁律 %d'%(cid,len(first))
               assert c.get('status'), '%s 无气泡'%cid
+              # v660 指标方案护栏：条数/类型/静态事实必须有原文引用
+              _mp = c.get('metrics_plan') or {}
+              _its = _mp.get('items') or []
+              assert len(_its) <= 6, '%s 指标超6项' % cid
+              for _it in _its:
+                  assert _it.get('type') in ('pred','asset','fact','countdown','since'), '%s 指标类型非法' % cid
+                  if _it.get('type') == 'fact':
+                      assert _it.get('src_quote'), '%s 静态指标缺原文引用' % cid
               # v660 角标 2~6 字：只约束按新规则产出的卡(带 status_cls)；旧卡/单卡模式沿用的其它卡不拦
               if c.get('status_cls'):
                   assert 2 <= len(str(c.get('status',''))) <= 6, '%s 角标需2~6字: %s' % (cid, c.get('status'))

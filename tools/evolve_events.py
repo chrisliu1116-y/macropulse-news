@@ -29,13 +29,6 @@ SCOPES = {
         'stage_focus': ['封锁/通航状态变化', '双方提案与回应', '斡旋方动作', '油轮安全事件', '核议题进展'],
         'exclude_noise': ['泛中东局势评论', '油价技术面分析', '其他地区冲突', '无新动作的旧闻复述'],
         'baseline_status': '僵持中',
-        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
-        'poly_keywords': ['iran', 'hormuz', 'strait of hormuz'],
-        'plan_enabled': False,
-        'plan_assets': ['BRENT', 'WTI', 'GOLD'],
-        'plan_news_keys': ['伊朗', '霍尔木兹', '美伊', '胡塞', '中东', '原油', '油轮'],
-        'plan_news_must': ['伊朗', '美伊', '霍尔木兹', '海峡', '胡塞', '油轮', '德黑兰', '革命卫队'],
-        'plan_news_excl': [],
     },
     'fed': {
         'title': '美联储政策路径', 'icon': '🏛️',
@@ -43,13 +36,6 @@ SCOPES = {
         'stage_focus': ['利率决议/纪要/点阵图', 'FOMC 日程', '主席及票委表态', 'CME/Polymarket 概率变化', '关键经济数据'],
         'exclude_noise': ['欧央行/日银等其他央行', '泛市场评论', '股票个股新闻', '与利率无关的美股/科技新闻'],
         'baseline_status': '跟踪中',
-        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
-        'poly_keywords': ['fed decision', 'interest rate', 'fomc'],
-        'plan_enabled': True,
-        'plan_assets': ['US10Y', 'DXY', 'SPX', 'GOLD'],
-        'plan_news_keys': ['美联储', '鲍威尔', 'FOMC', 'JOLTS', '非农', '美债', '美元指数'],
-        'plan_news_must': ['美联储', '鲍威尔', 'FOMC', '联储', '美元指数', '美债', '非农', 'JOLTS'],
-        'plan_news_excl': ['欧洲央行', '欧元区', 'ECB', '日本央行', '日银', '英国央行', '英央行'],
     },
     'ukraine': {
         'title': '俄乌会谈', 'icon': '🕊️',
@@ -57,13 +43,6 @@ SCOPES = {
         'stage_focus': ['会谈场次与成果', '战俘/人道交换协议', '下轮会谈排期与地点', '参与方变化(欧洲上桌)', '核心分歧变化'],
         'exclude_noise': ['前线零星互袭无谈判关联', '各国立场表态无行动', '领导人其他行程', '市场评论'],
         'baseline_status': '跟踪中',
-        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
-        'poly_keywords': ['ukraine', 'russia ukraine', 'peace deal'],
-        'plan_enabled': False,
-        'plan_assets': ['BRENT', 'GOLD', 'EURUSD'],
-        'plan_news_keys': ['俄乌', '乌克兰', '俄罗斯', '和谈', '停火', '阿布扎比', '威特科夫', '俄美乌', '乌美俄', '三方会谈', '战俘', '库什纳', '梅金斯基', '乌梅罗夫', '拉夫罗夫', '泽连斯基', '瑟比加', '安全保障机制'],
-        'plan_news_must': ['俄乌', '乌克兰', '俄罗斯', '和谈', '停火', '阿布扎比', '威特科夫', '俄美乌', '乌美俄', '三方会谈', '战俘', '库什纳', '梅金斯基', '乌梅罗夫', '拉夫罗夫', '泽连斯基', '瑟比加', '安全保障机制'],
-        'plan_news_excl': [],
     },
     'apec': {
         'title': 'APEC 领导人会议', 'icon': '🌐',
@@ -71,13 +50,6 @@ SCOPES = {
         'stage_focus': ['领导人抵离与会晤安排', '中俄美元首会晤等重大多边互动', '宣言/自贸区等成果文件', '经贸数智合作落地', '下届东道主交接'],
         'exclude_noise': ['泛APEC历史科普', '地方文旅/安保花絮', '与本次会议无关的双边旧闻', '无实质动作的官员泛论'],
         'baseline_status': '进行中',
-        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
-        'poly_keywords': ['apec'],
-        'plan_enabled': False,
-        'plan_assets': ['HS300', 'HSI', 'USDCNH'],
-        'plan_news_keys': ['APEC', '亚太经合', '领导人会议', '深圳', '普京', '特朗普', '自贸区'],
-        'plan_news_must': ['APEC', '亚太经合', '领导人会议', '中俄美', '自贸区', '深圳'],
-        'plan_news_excl': ['APEC历史', '文旅', '安保管制'],
     },
     'huang': {
         'title': '黄仁勋事件跟踪', 'icon': '🧑‍💼',
@@ -91,15 +63,16 @@ SCOPES = {
                        'Vera Rubin', 'GPU', '调仓', 'Palantir', 'SpaceX', '特朗普.*买入', '买入.*英伟达', '盘前跌幅', '股价转跌',
                        '市值累计蒸发', '股价转跌', '财报', 'Vera', '一文穿透'],
         'baseline_status': '跟踪中',
-        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
-        'poly_keywords': ['nvidia', 'jensen huang'],
-        'plan_enabled': False,
-        'plan_assets': ['NVDA', 'SOX'],
-        'plan_news_keys': ['黄仁勋', '英伟达', 'NVIDIA', 'Jensen', 'CEO接任'],
-        'plan_news_must': ['黄仁勋', '英伟达', 'NVIDIA', 'CEO接任'],
-        'plan_news_excl': ['GPU发布', '显卡', '财报'],
     },
 }
+
+# v660【单一配置源】指标规划参数统一放 tools/plan_config.py：
+#   poly_keywords / plan_enabled / plan_assets / plan_news_keys|must|excl
+# 这样 poly_candidates.py / plan_metrics.py 不必 import 本文件（避免连带 llm_pool）。
+from plan_config import CARD_PLAN as _CARD_PLAN
+for _cid, _cfg in _CARD_PLAN.items():
+    if _cid in SCOPES:
+        SCOPES[_cid].update({k: v for k, v in _cfg.items() if k != 'title'})
 
 # 摘要长度现行口径（用户 2026-11-24 拍板：80~200 字，首句仍≤45字）
 SUMMARY_MIN = 80

@@ -1,0 +1,19 @@
+当前日期：{today}（YYYY-MM-DD，所有时效判断以此为准）
+
+【卡片】
+标题：{title}
+当前角标：{status}
+昨日摘要：{yesterday_summary}
+昨日指标方案（上一轮规划结果，仍有效的项优先沿用）：
+{yesterday_items}
+
+【原文库】（fact 的 src_quote 与 countdown 的日期必须逐字出自这里）
+{corpus}
+
+【候选清单】（pred 的 cand_id 只能取自这里；本块为空表示当前没有可用合约）
+{candidates}
+
+【行情品种白名单】（asset 只能取自这里）
+{asset_list}
+
+请按系统提示词的 JSON 格式输出，最多 6 项。

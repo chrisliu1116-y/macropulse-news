@@ -1,0 +1,189 @@
+# -*- coding: utf-8 -*-
+"""plan_core 单测：无网络、无 LLM、无文件依赖。跑法：python tools/test_plan_core.py"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import plan_core as pc  # noqa: E402
+
+P = F = 0
+
+
+def ok(cond, name):
+    global P, F
+    if cond:
+        P += 1
+        print('  ok   ' + name)
+    else:
+        F += 1
+        print('  FAIL ' + name)
+
+
+TODAY = '2026-12-05'
+CORPUS = ('今日新闻：美联储12月加息25个基点的概率为96.8%；'
+          '美国11月非农新增就业22万人；'
+          'FOMC 将于 2026-12-09 公布决议；'
+          '另有消息称 12月9日 召开议息会议；'
+          '市场关注 12-09 的决议与 01-27 的会议。')
+CANDS = [
+    {'cand_id': 'c1', 'event': 'Fed Decision in December', 'market': 'increase rates by 25',
+     'outcome': 'Yes', 'slug': 'fed-dec-1', 'q': 'fed decision', 'p': 0.97, 'days_left': 5, 'vol24h': 900},
+    {'cand_id': 'c2', 'event': 'Fed Decision in January', 'market': 'no change',
+     'outcome': 'Yes', 'slug': 'fed-jan-2', 'q': 'fed decision', 'p': 0.4, 'days_left': 40, 'vol24h': 300},
+]
+AWL = ['US10Y', 'DXY', 'SPX']
+
+print('【一】pred')
+it = [{'type': 'pred', 'name': '12月加息概率', 'cand_id': 'c1', 'note': '合约'}]
+r = pc.validate_items(it, CANDS, AWL, CORPUS, TODAY)
+ok(len(r) == 1 and r[0]['pred']['slug'] == 'fed-dec-1', '正常 pred 展开为 pred 对象')
+
+r = pc.validate_items([{'type': 'pred', 'name': '瞎编', 'cand_id': 'c9'}], CANDS, AWL, CORPUS, TODAY)
+ok(r == [], 'cand_id 不在清单 → 丢弃')
+
+r = pc.validate_items([{'type': 'pred', 'name': '自己写合约', 'event': 'X', 'market': 'Y', 'outcome': 'Yes'}],
+                      CANDS, AWL, CORPUS, TODAY)
+ok(r == [], '绕过 cand_id 自写合约名 → 丢弃')
+
+near = [dict(CANDS[0], days_left=1)]
+r = pc.validate_items([{'type': 'pred', 'name': '即将结算', 'cand_id': 'c1'}], near, AWL, CORPUS, TODAY)
+ok(r == [], 'days_left=1 → 硬拦截（用户意见 4）')
+
+near2 = [dict(CANDS[0], days_left=2)]
+r = pc.validate_items([{'type': 'pred', 'name': '两天后结算', 'cand_id': 'c1'}], near2, AWL, CORPUS, TODAY)
+ok(len(r) == 1, 'days_left=2 → 保留（边界）')
+
+print('【二】asset')
+ok(len(pc.validate_items([{'type': 'asset', 'name': '美债10Y', 'asset': 'US10Y'}], CANDS, AWL, CORPUS, TODAY)) == 1,
+   '白名单内 asset 保留')
+ok(pc.validate_items([{'type': 'asset', 'name': '纳指', 'asset': 'QQQ'}], CANDS, AWL, CORPUS, TODAY) == [],
+   '白名单外 asset 丢弃')
+
+print('【三】fact（原文引用 / 沿用 / 时效）')
+r = pc.validate_items([{'type': 'fact', 'name': '11月非农', 'value': 22, 'unit': '万人', 'max': 30,
+                        'src_quote': '美国11月非农新增就业22万人', 'asof': '2026-12-04', 'ttl_days': 14}],
+                      CANDS, AWL, CORPUS, TODAY)
+ok(len(r) == 1 and r[0]['ttl_days'] == 14 and r[0]['note'].startswith('截至 12-04'), '原文可查 → 保留并规范 note')
+
+r = pc.validate_items([{'type': 'fact', 'name': '编造数据', 'value': 9.9,
+                        'src_quote': '美国10月CPI同比上涨9.9%', 'asof': '2026-12-01'}],
+                      CANDS, AWL, CORPUS, TODAY)
+ok(r == [], '原文查不到 → 丢弃（防编造）')
+
+prev_plan = {'items': [{'type': 'fact', 'name': '旧非农', 'value': 22, 'src_quote': '美国11月非农新增就业22万人',
+                        'asof': '2026-12-04', 'ttl_days': 14}]}
+r = pc.validate_items([{'type': 'fact', 'name': '旧非农', 'value': 22, 'unit': '万人',
+                        'src_quote': '美国11月非农新增就业22万人', 'asof': '2026-12-04'}],
+                      CANDS, AWL, '空语料', TODAY, prev_plan)
+ok(len(r) == 1, '原文不在今日语料、但来自上一轮未过期方案 → 保留（用户意见 2）')
+
+r = pc.validate_items([{'type': 'fact', 'name': '未来数据', 'value': 1,
+                        'src_quote': '美国11月非农新增就业22万人', 'asof': '2026-12-20'}],
+                      CANDS, AWL, CORPUS, TODAY)
+ok(r == [], 'asof 晚于今天 → 丢弃')
+
+r = pc.validate_items([{'type': 'fact', 'name': '超长ttl', 'value': 1,
+                        'src_quote': '美国11月非农新增就业22万人', 'asof': '2026-12-01', 'ttl_days': 999}],
+                      CANDS, AWL, CORPUS, TODAY)
+ok(len(r) == 1 and r[0]['ttl_days'] == 60, 'ttl_days 夹到上限 60')
+
+print('【四】countdown（中文日期，用户意见 1）')
+r = pc.validate_items([{'type': 'countdown', 'name': '距下次决议', 'dates': ['2026-12-09']}], CANDS, AWL, CORPUS, TODAY)
+ok(len(r) == 1, '日期以 ISO 形式出现在原文 → 保留')
+
+r = pc.validate_items([{'type': 'countdown', 'name': '距下次决议', 'dates': ['2026-12-09']}],
+                      CANDS, AWL, 'FOMC 将于 12月9日 公布决议', TODAY)
+ok(len(r) == 1, '原文只写「12月9日」也能通过（中文日期修复）')
+
+r = pc.validate_items([{'type': 'countdown', 'name': '距下次决议', 'dates': ['2026-12-09']}],
+                      CANDS, AWL, '决议时间 12-09 公布', TODAY)
+ok(len(r) == 1, '原文只写「12-09」也能通过')
+
+r = pc.validate_items([{'type': 'countdown', 'name': '距下次决议', 'dates': ['2027-03-15']}], CANDS, AWL, CORPUS, TODAY)
+ok(r == [], '日期既不在原文也不在上一轮 → 丢弃')
+
+prev_cd = {'items': [{'type': 'countdown', 'name': '距下次决议', 'dates': ['2027-01-27']}]}
+r = pc.validate_items([{'type': 'countdown', 'name': '距下次决议', 'dates': ['2027-01-27']}],
+                      CANDS, AWL, '无关语料', TODAY, prev_cd)
+ok(len(r) == 1, '上一轮未过期日期允许沿用（防周一误杀）')
+
+r = pc.validate_items([{'type': 'countdown', 'name': '过期日期', 'dates': ['2026-01-01']}], CANDS, AWL, CORPUS, TODAY)
+ok(r == [], '已过去的日期 → 丢弃')
+
+print('【五】since / 长度 / 条数')
+ok(len(pc.validate_items([{'type': 'since', 'name': '本卡跟踪', 'date': '2026-11-03'}], CANDS, AWL, CORPUS, TODAY)) == 1,
+   'since 正常')
+ok(pc.validate_items([{'type': 'since', 'name': '本卡跟踪', 'date': '2027-01-01'}], CANDS, AWL, CORPUS, TODAY) == [],
+   'since 未来日期 → 丢弃')
+ok(pc.validate_items([{'type': 'asset', 'name': '这是一个超过十二个字的指标名称', 'asset': 'US10Y'}],
+                     CANDS, AWL, CORPUS, TODAY) == [], 'name 超 12 字 → 丢弃')
+many = [{'type': 'asset', 'name': '指标%d' % i, 'asset': 'US10Y'} for i in range(9)]
+ok(len(pc.validate_items(many, CANDS, AWL, CORPUS, TODAY)) == 6, '超过 6 项 → 截断到 6')
+
+print('【六】候选过滤（互斥盘口 / <5% / 即将结算）')
+evs = [{'event': 'Fed Decision in December', 'slug': 's1', 'q': 'fed decision', 'end_date': '2026-12-10',
+        'days_left': 5, 'vol24h': 1000, 'closed': False, 'markets': [
+            {'question': 'increase 25bp', 'closed': False,
+             'outcomes': [{'name': 'Yes', 'price': 0.97}, {'name': 'No', 'price': 0.03}]},
+            {'question': 'no change', 'closed': False,
+             'outcomes': [{'name': 'Yes', 'price': 0.02}, {'name': 'No', 'price': 0.98}]},
+            {'question': 'decrease 25bp', 'closed': False,
+             'outcomes': [{'name': 'Yes', 'price': 0.005}, {'name': 'No', 'price': 0.995}]}]},
+       {'event': 'Fed Decision in January', 'slug': 's2', 'q': 'fed decision', 'end_date': '2027-01-28',
+        'days_left': 54, 'vol24h': 500, 'closed': False, 'markets': [
+            {'question': 'increase 25bp', 'closed': False,
+             'outcomes': [{'name': 'Yes', 'price': 0.55}, {'name': 'No', 'price': 0.45}]}]},
+       {'event': 'Fed Decision soon', 'slug': 's3', 'q': 'fed decision', 'end_date': '2026-12-06',
+        'days_left': 1, 'vol24h': 9999, 'closed': False, 'markets': [
+            {'question': 'increase', 'closed': False,
+             'outcomes': [{'name': 'Yes', 'price': 0.9}]}]}]
+cs = pc.filter_candidates(evs, ['fed decision'])
+ok(all(c['days_left'] >= 2 for c in cs), '即将结算(days_left=1)的整个事件被剔除')
+ok(all(c['p'] >= 0.05 for c in cs), '<5% 的边缘选项被剔除')
+per_ev = {}
+for c in cs:
+    per_ev[c['event']] = per_ev.get(c['event'], 0) + 1
+ok(all(v <= 2 for v in per_ev.values()), '同一事件最多 2 个方向（互斥盘口不占坑）')
+ok(len(cs) <= 12 and all(c['cand_id'].startswith('c') for c in cs), '每卡最多 12 条且编号规范')
+ok(cs[0]['event'].startswith('Fed Decision'), '按关键词相关性排序')
+ok(not any(c['outcome'].lower() == 'no' and c['p'] > 0.9 for c in cs),
+   '极端否定面（如 降息50bp=No 99.9%）不进入清单（用户意见 3）')
+ok(all(c['outcome'].lower() == 'yes' or c['p'] < 0.95 for c in cs), '二元市场优先取 Yes 面')
+
+print('【七】to_metrics（前端结构）')
+items = pc.validate_items([
+    {'type': 'pred', 'name': '12月加息', 'cand_id': 'c1'},
+    {'type': 'asset', 'name': '美债10Y', 'asset': 'US10Y'},
+    {'type': 'fact', 'name': '11月非农', 'value': 22, 'unit': '万人', 'max': 30,
+     'src_quote': '美国11月非农新增就业22万人', 'asof': '2026-12-04'},
+    {'type': 'countdown', 'name': '距下次决议', 'dates': ['2026-12-09']},
+    {'type': 'since', 'name': '本卡跟踪', 'date': '2026-11-03'},
+], CANDS, AWL, CORPUS, TODAY)
+ms = pc.to_metrics(items)
+ok(len(ms) == 5, '五类都转出')
+ok(ms[0].get('pred') and ms[0]['unit'] == '%', 'pred → pred 字段 + %')
+ok(ms[1].get('asset') == 'US10Y', 'asset → asset 字段')
+ok(ms[2].get('asof') == '2026-12-04' and ms[2].get('ttl_days') == 14, 'fact → asof/ttl_days（供前端过期淡化）')
+ok(ms[3]['auto']['type'] == 'daysUntil' and isinstance(ms[3]['auto']['date'], list), 'countdown → auto.daysUntil(数组)')
+ok(ms[4]['auto']['type'] == 'daysSince', 'since → auto.daysSince')
+
+print('【八】触发判定')
+ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY) == 'no-plan', '无方案 → 触发')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}]}}, CANDS, TODAY) == '', '方案完整且合约在 → 不触发')
+ok(pc.plan_needed({'status': 'y', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}]}}, CANDS, TODAY) == 'status-changed', '角标变化 → 触发')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'pred', 'pred': {'slug': 'gone-slug'}}]}}, CANDS, TODAY) == 'contract-gone', '合约消失 → 触发')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'fact', 'asof': '2026-11-01', 'ttl_days': 7}]}}, CANDS, TODAY) == 'fact-expired', '事实过期 → 触发')
+ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY, is_weekly=True) == 'weekly', '周一 → 触发')
+ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY, force=True) == 'force', 'force → 触发')
+
+print('【九】日期格式展开')
+ok(all(f in pc.date_forms('2026-12-09') for f in ('2026-12-09', '12月9日', '12-09')), 'date_forms 覆盖 ISO/中文/短横线')
+ok(pc.date_forms('bad') == [], '非法日期返回空')
+
+print('')
+print(('全部通过：%d/%d' % (P, P + F)) if F == 0 else ('失败 %d 项，通过 %d 项' % (F, P)))
+sys.exit(0 if F == 0 else 1)
