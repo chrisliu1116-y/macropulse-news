@@ -181,12 +181,29 @@ def main():
     ap.add_argument('--no-llm', action='store_true')
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--from-json', default='', help='离线：{card_id:{"items":[...]}}，替代 LLM')
+    ap.add_argument('--allow-stale', action='store_true',
+                    help='允许基于过期数据写盘（默认拒绝，防把旧档整文件覆盖推上云）')
     a = ap.parse_args()
 
     today = a.today or bj_now().strftime('%Y-%m-%d')
     is_weekly = (a.today and datetime.strptime(a.today, '%Y-%m-%d').weekday() == 0) or \
                 (not a.today and bj_now().weekday() == 0)
     ev = load_json(a.events, {})
+    # v663【防整档回退】2026-12-05 事故：本地 11-23 旧档加字段后整文件 push，
+    # 把云端 12-04 21:49 的内容（含 apec/huang archived=true）一并回滚。
+    # 这里做硬闸：events 的 generated 超过 72h 就拒绝写盘（GHA 每次 checkout 都是最新，不受影响）。
+    try:
+        from datetime import datetime as _dt
+        _g = str(ev.get('generated') or '')
+        _age = (_dt.strptime(today, '%Y-%m-%d') - _dt.strptime(_g[:10], '%Y-%m-%d')).days if len(_g) >= 10 else 999
+        if _age > 3 and not a.allow_stale:
+            print('[guard] events_daily.json generated=%s（%d 天前），疑似陈旧本地档；'
+                  '拒绝写盘。先取云端最新版，或显式加 --allow-stale。' % (_g, _age))
+            raise SystemExit(3)
+    except SystemExit:
+        raise
+    except Exception:
+        pass
     news_map = load_json(a.news, {})
     pool = load_json(a.pool, {})
     cands_all = (load_json(a.cands, {}) or {}).get('cards') or {}
