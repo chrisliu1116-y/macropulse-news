@@ -279,14 +279,31 @@ def to_metrics(items, color_map=None):
     return out
 
 
+def _iso_week(s):
+    """'YYYY-MM-DD HH:MM' → (ISO年, 周序)；解析失败返回 None。"""
+    m = re.match(r'(\d{4})-(\d{2})-(\d{2})', _s(s))
+    if not m:
+        return None
+    import datetime as _dt
+    try:
+        y, w, _ = _dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isocalendar()
+        return (y, w)
+    except Exception:
+        return None
+
+
 def plan_needed(card, cands, today, is_weekly=False, force=False):
     """返回触发原因字符串；空串表示本轮不规划（零 LLM）。"""
     if force:
         return 'force'
-    if is_weekly:
-        return 'weekly'
     mp = (card or {}).get('metrics_plan') or {}
     items = mp.get('items') or []
+    if is_weekly:
+        # v667b【每周只跑一次】原实现 is_weekly 直接 return 'weekly'，周一三班
+        # （07:35/15:30/20:50）会各规划一次 = 一天 3 倍额度。改为按 ISO 周判重：
+        # 本周已有 plan_at → 不因"周一"再触发；其它触发条件（角标变化/合约消失/过期）照常。
+        if not items or _iso_week(mp.get('plan_at')) != _iso_week(_s(today)):
+            return 'weekly'
     if not items:
         return 'no-plan'
     if _s(card.get('status')) != _s(mp.get('plan_status')):
@@ -322,61 +339,45 @@ def _pred_key(it):
 
 
 def reuse_plan(prev_items, new_items, cands=None, max_items=MAX_ITEMS):
-    """v667【周更差量复用】用户口径：上周写进去的 Polymarket 这周又抓到同一个，就复用，
-    只有新增/删除/数值变了才改。原因不是省额度，而是**稳定性**：
-    模型每次选词都可能不同，若每周整批替换，用户看到的图表会莫名跳变（甚至换成年份/
-    方向不同的合约），而且 pred 里重新解析一遍就可能再次踩中标题匹配的坑。
-    规则：
-      · pred：同一合约（market_slug / slug / market+outcome）→ 沿用上一版对象；
-        上一版有、这次没出现，且合约仍在候选清单里 → 保留（模型漏提不等于要删）。
-        合约已不在候选清单（结算/下架）→ 不保留，交给重规划换新。
-      · asset / countdown / since：同名沿用上一版。
-      · fact：同名且数值未变 → 沿用（保留 asof 语义）；数值变了才更新。
+    """v667b【差量生效】同键沿用、新键新增、旧键缺席即删除。
+
+    用户口径（2026-12-05）：「重叠的部分就不需要去改……如果有新加入的或者要删掉的，
+    再去做变更就好了」。所以这里**不做"补回"**——上一版有、这次没有 = 用户/模型要删的，
+    就该删（典型：过时的 9月JOLTS 不要因为模型这次没提就被强留下来）。
+
+    唯一例外：本次一个合格项都没有（LLM 全挂 / 全被校验丢弃）→ 返回上一版，
+    绝不用空方案覆盖（否则一次失败就把图表清空）。
+
+    复用键：
+      · pred：market_slug / slug / market+outcome —— 同一合约整条沿用
+        （保住 market_id、保住命名，避免模型每周换叫法/换年份导致图表跳变）
+      · 其它：type + name —— 同名沿用；fact 数值变了才用新值
     """
     prev = [x for x in (prev_items or []) if isinstance(x, dict)]
-    live_slugs = set(_s(c.get('market_slug')) for c in (cands or []) if isinstance(c, dict))
+    new = [x for x in (new_items or []) if isinstance(x, dict)]
+    if not new:
+        return prev[:max_items]
     idx_pred, idx_name = {}, {}
     for it in prev:
         if it.get('type') == 'pred':
             idx_pred[_pred_key(it)] = it
         else:
             idx_name[(it.get('type'), _s(it.get('name')))] = it
-    out, seen = [], set()
-    for it in (new_items or []):
+    out = []
+    for it in new:
         t = it.get('type')
         if t == 'pred':
-            k = _pred_key(it)
-            old = idx_pred.get(k)
-            if old:
-                out.append(old)
-                seen.add(('pred', k))
-                continue
+            old = idx_pred.get(_pred_key(it))
+            out.append(old if old else it)            # 同合约沿用；新合约才新增
+            continue
+        k2 = (t, _s(it.get('name')))
+        old = idx_name.get(k2)
+        if not old:
+            out.append(it)                            # 新指标
+        elif t == 'fact' and _s(old.get('value')) != _s(it.get('value')):
+            out.append(it)                            # 数值变了 → 更新
         else:
-            k2 = (t, _s(it.get('name')))
-            old = idx_name.get(k2)
-            if old:
-                if t == 'fact' and _s(old.get('value')) != _s(it.get('value')):
-                    out.append(it)          # 数值变了 → 用新值
-                else:
-                    out.append(old)         # 同名同值 → 复用上一版（含 asof/ttl）
-                seen.add(k2)
-                continue
-        out.append(it)
-    for it in prev:                          # 补回模型这次漏提、但仍然有效的项
-        t = it.get('type')
-        if t == 'pred':
-            k = _pred_key(it)
-            if ('pred', k) in seen:
-                continue
-            if live_slugs:
-                p = it.get('pred') or {}
-                if _s(p.get('market_slug')) not in live_slugs and _s(p.get('slug')) not in live_slugs:
-                    continue                 # 合约已结算/下架 → 不强留
-            out.append(it)
-        else:
-            k2 = (t, _s(it.get('name')))
-            if k2 not in seen:
-                out.append(it)
+            out.append(old)                           # 同名同值 → 沿用
     return out[:max_items]
 
 

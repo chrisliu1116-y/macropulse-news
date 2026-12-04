@@ -205,6 +205,12 @@ ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': 
     {'type': 'fact', 'asof': '2026-11-01', 'ttl_days': 7}]}}, CANDS, TODAY) == 'fact-expired', '事实过期 → 触发')
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
     {'type': 'asset', 'name': 'DXY'}]}}, CANDS, TODAY) == 'pred-missing', '有候选但无 pred → 触发补规划')
+wm = {'status': 'x', 'metrics_plan': {'plan_at': '2026-11-25 07:40', 'plan_status': 'x',
+      'items': [{'type': 'asset', 'name': 'DXY'}]}}
+ok(pc.plan_needed(wm, [], '2026-12-01', is_weekly=True) == 'weekly', '跨周 → 周一触发')
+wm2 = {'status': 'x', 'metrics_plan': {'plan_at': '2026-12-01 07:40', 'plan_status': 'x',
+       'items': [{'type': 'asset', 'name': 'DXY'}]}}
+ok(pc.plan_needed(wm2, [], '2026-12-02', is_weekly=True) == '', '本周已规划 → 周二不重复触发')
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
     {'type': 'asset', 'name': 'DXY'}]}}, [], TODAY) == '', '无候选且无 pred → 不触发（避免空转）')
 ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY, is_weekly=True) == 'weekly', '周一 → 触发')
@@ -241,8 +247,9 @@ ok(_r[0] is _pv[0], '同一合约 → 整条沿用上一版（保住 market_id/�
 ok(_r[2] is _pv[2], 'fact 数值未变 → 沿用（asof 不被刷成新的）')
 ok(_r[3]['name'] == '现货黄金', '新增项正常加入')
 ok(pc.reuse_plan([], _new, []) == _new, '无上一版 → 原样返回')
-_gone = pc.reuse_plan(_pv, [], [{'market_slug': 'other'}])
-ok(all(x.get('type') != 'pred' for x in _gone), '合约已下架且本次未出现 → 不强留')
+ok(pc.reuse_plan(_pv, [], []) == _pv, '本次 0 项（LLM 全挂）→ 保留上一版，不写空')
+_del = pc.reuse_plan(_pv, [{'type': 'asset', 'name': '美元指数', 'asset': 'DXY'}], [])
+ok(len(_del) == 1 and _del[0]['name'] == '美元指数', '本次未出现的项 → 删除（差量生效）')
 
 print('【九】日期格式展开')
 ok(all(f in pc.date_forms('2026-12-09') for f in ('2026-12-09', '12月9日', '12-09')), 'date_forms 覆盖 ISO/中文/短横线')
