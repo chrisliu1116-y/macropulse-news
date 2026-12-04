@@ -29,6 +29,13 @@ SCOPES = {
         'stage_focus': ['封锁/通航状态变化', '双方提案与回应', '斡旋方动作', '油轮安全事件', '核议题进展'],
         'exclude_noise': ['泛中东局势评论', '油价技术面分析', '其他地区冲突', '无新动作的旧闻复述'],
         'baseline_status': '僵持中',
+        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
+        'poly_keywords': ['iran', 'hormuz', 'strait of hormuz'],
+        'plan_enabled': False,
+        'plan_assets': ['BRENT', 'WTI', 'GOLD'],
+        'plan_news_keys': ['伊朗', '霍尔木兹', '美伊', '胡塞', '中东', '原油', '油轮'],
+        'plan_news_must': ['伊朗', '美伊', '霍尔木兹', '海峡', '胡塞', '油轮', '德黑兰', '革命卫队'],
+        'plan_news_excl': [],
     },
     'fed': {
         'title': '美联储政策路径', 'icon': '🏛️',
@@ -36,6 +43,13 @@ SCOPES = {
         'stage_focus': ['利率决议/纪要/点阵图', 'FOMC 日程', '主席及票委表态', 'CME/Polymarket 概率变化', '关键经济数据'],
         'exclude_noise': ['欧央行/日银等其他央行', '泛市场评论', '股票个股新闻', '与利率无关的美股/科技新闻'],
         'baseline_status': '跟踪中',
+        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
+        'poly_keywords': ['fed decision', 'interest rate', 'fomc'],
+        'plan_enabled': True,
+        'plan_assets': ['US10Y', 'DXY', 'SPX', 'GOLD'],
+        'plan_news_keys': ['美联储', '鲍威尔', 'FOMC', 'JOLTS', '非农', '美债', '美元指数'],
+        'plan_news_must': ['美联储', '鲍威尔', 'FOMC', '联储', '美元指数', '美债', '非农', 'JOLTS'],
+        'plan_news_excl': ['欧洲央行', '欧元区', 'ECB', '日本央行', '日银', '英国央行', '英央行'],
     },
     'ukraine': {
         'title': '俄乌会谈', 'icon': '🕊️',
@@ -43,6 +57,13 @@ SCOPES = {
         'stage_focus': ['会谈场次与成果', '战俘/人道交换协议', '下轮会谈排期与地点', '参与方变化(欧洲上桌)', '核心分歧变化'],
         'exclude_noise': ['前线零星互袭无谈判关联', '各国立场表态无行动', '领导人其他行程', '市场评论'],
         'baseline_status': '跟踪中',
+        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
+        'poly_keywords': ['ukraine', 'russia ukraine', 'peace deal'],
+        'plan_enabled': False,
+        'plan_assets': ['BRENT', 'GOLD', 'EURUSD'],
+        'plan_news_keys': ['俄乌', '乌克兰', '俄罗斯', '和谈', '停火', '阿布扎比', '威特科夫', '俄美乌', '乌美俄', '三方会谈', '战俘', '库什纳', '梅金斯基', '乌梅罗夫', '拉夫罗夫', '泽连斯基', '瑟比加', '安全保障机制'],
+        'plan_news_must': ['俄乌', '乌克兰', '俄罗斯', '和谈', '停火', '阿布扎比', '威特科夫', '俄美乌', '乌美俄', '三方会谈', '战俘', '库什纳', '梅金斯基', '乌梅罗夫', '拉夫罗夫', '泽连斯基', '瑟比加', '安全保障机制'],
+        'plan_news_excl': [],
     },
     'apec': {
         'title': 'APEC 领导人会议', 'icon': '🌐',
@@ -50,6 +71,13 @@ SCOPES = {
         'stage_focus': ['领导人抵离与会晤安排', '中俄美元首会晤等重大多边互动', '宣言/自贸区等成果文件', '经贸数智合作落地', '下届东道主交接'],
         'exclude_noise': ['泛APEC历史科普', '地方文旅/安保花絮', '与本次会议无关的双边旧闻', '无实质动作的官员泛论'],
         'baseline_status': '进行中',
+        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
+        'poly_keywords': ['apec'],
+        'plan_enabled': False,
+        'plan_assets': ['HS300', 'HSI', 'USDCNH'],
+        'plan_news_keys': ['APEC', '亚太经合', '领导人会议', '深圳', '普京', '特朗普', '自贸区'],
+        'plan_news_must': ['APEC', '亚太经合', '领导人会议', '中俄美', '自贸区', '深圳'],
+        'plan_news_excl': ['APEC历史', '文旅', '安保管制'],
     },
     'huang': {
         'title': '黄仁勋事件跟踪', 'icon': '🧑‍💼',
@@ -63,6 +91,13 @@ SCOPES = {
                        'Vera Rubin', 'GPU', '调仓', 'Palantir', 'SpaceX', '特朗普.*买入', '买入.*英伟达', '盘前跌幅', '股价转跌',
                        '市值累计蒸发', '股价转跌', '财报', 'Vera', '一文穿透'],
         'baseline_status': '跟踪中',
+        # v660 指标规划配置: events.js 不在本仓库, 品种白名单/新闻关键词必须放这里(取自 events.js 各卡真实值)
+        'poly_keywords': ['nvidia', 'jensen huang'],
+        'plan_enabled': False,
+        'plan_assets': ['NVDA', 'SOX'],
+        'plan_news_keys': ['黄仁勋', '英伟达', 'NVIDIA', 'Jensen', 'CEO接任'],
+        'plan_news_must': ['黄仁勋', '英伟达', 'NVIDIA', 'CEO接任'],
+        'plan_news_excl': ['GPU发布', '显卡', '财报'],
     },
 }
 
@@ -75,7 +110,8 @@ GHA_FIRST_MAX = 48
 SYS = """你是金融终端的事件情报编辑。请结合【昨日卡片状态】与【今日关联新闻（按时间倒序）】，按 Scope Schema（core_subject 核心主体 / stage_focus 阶段焦点 / exclude_noise 排除噪音），将事件提纯为以下严格 JSON（不要 markdown 代码块，不要额外解释）：
 
 {
-  "status": "4~6字阶段气泡，直指当前真实阶段",
+  "status": "2~6字阶段角标，直指事件当前真实阶段（会原样显示在卡片右上角）",
+  "status_cls": "live / warn / watch 三选一",
   "progress_line": "当前态势：阶段定性 + 最新核心动作",
   "lead": "首句≤45字：当前阶段定性 + 最新最核心的实质结果",
   "rest": "后续句：展开分歧卡点、关键表态或细节，与 lead 拼成完整简介",
@@ -92,7 +128,13 @@ SYS = """你是金融终端的事件情报编辑。请结合【昨日卡片状�
    - 事件本身的事实数字（如筹资金额、协议项数、关键日期）必须严格按原文保留，严禁跨新闻串台或编造。
 4. 排版与时态：
    - 倒金字塔结构：lead 必须≤45字且包含最新核心动作；lead+rest 拼成的全文控制在 80~200 字（有重大进展写足细节，无新进展也要交代现状与关键看点，不得压缩成一句话），用中文句号连成一段，禁用 ①②③ 或列表符号；
-   - 严格以输入的"当前日期"为准，区分"将举行/进行中/已闭幕"，绝不把未来或进行中的事写成已完成；仅当事件彻底落幕（闭幕/签署/合约终局）时 archived=true。"""
+   - 严格以输入的"当前日期"为准，区分"将举行/进行中/已闭幕"，绝不把未来或进行中的事写成已完成；仅当事件彻底落幕（闭幕/签署/合约终局）时 archived=true。
+5. 角标规则（status 与 status_cls）：
+   - status 必须是 2~6 个汉字，不含数字、标点、空格；写"事件现在处于什么阶段"，不写动作长句、不写主语。
+   - status_cls 三选一：live=正在推进/升级/进行中；warn=僵持/受阻/遇挫/风险升温；watch=平稳跟踪/等待观察/已结束。
+   - status 必须与 lead 的阶段定性一致。摘要写"僵持、停滞、未达成"，角标就绝不能写"达成、落地、结束"。
+   - 没有新进展时沿用昨日角标用词，不要为了显得有变化而换词。
+   - 示例：复谈未敲定 → "复谈停滞" + warn；协议签署 → "协议落地" + live；峰会闭幕 → "会议闭幕" + watch；数据待公布 → "等待决议" + watch。"""
 
 def build_user_prompt(card, facts_text, odds_text, yesterday):
     sc = SCOPES[card]
@@ -135,6 +177,23 @@ def extract_json(text):
     return None
 
 
+def _clean_badge(s):
+    """v660 只留汉字/字母：数字、标点、空格、圈码一律剔除后再判长度。"""
+    return re.sub(r'[^\u4e00-\u9fffA-Za-z]', '', str(s or ''))
+
+def _norm_badge(out, prev, baseline):
+    """v660 角标硬校验：status 2~6 字；非法依次回落 上一轮角标 → SCOPES baseline。
+    status_cls 只认前端已有的三档 live/warn/watch（app.css 只有 .ev-st.live/.warn/.watch）。"""
+    s = _clean_badge(out.get('status'))
+    if not (2 <= len(s) <= 6):
+        s = _clean_badge((prev or {}).get('status'))
+    if not (2 <= len(s) <= 6):
+        s = _clean_badge(baseline)
+    out['status'] = s or '跟踪中'
+    cls = str(out.get('status_cls') or '').strip().lower()
+    out['status_cls'] = cls if cls in ('live', 'warn', 'watch') else 'watch'
+    return out
+
 def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
     sc = SCOPES[card]
     # v503 输入层确定性去噪:命中的新闻不喂给LLM(防模型提及或编造后续)
@@ -161,6 +220,7 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
         # 保留上一轮 true updated；老数据没有该字段则留空，前端回落全局 generated。
         'updated': (_prev or {}).get('updated') or '',
     }
+    fallback = _norm_badge(fallback, _prev, sc['baseline_status'])
     if not do_llm:
         return fallback
     try:
@@ -293,6 +353,7 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
                 out['archived'] = True
             if _prev.get('dormant'):
                 out['dormant'] = True
+        out = _norm_badge(out, _prev, sc['baseline_status'])
         return out
     except AllModelsFailed as e:
         fallback['model_channel'] = 'local-rule(all-llm-failed)'

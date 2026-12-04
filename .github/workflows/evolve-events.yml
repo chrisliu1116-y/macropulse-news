@@ -182,6 +182,9 @@ jobs:
               first=s.split('。')[0]
               assert len(first)<=48, '%s 首句超45字铁律 %d'%(cid,len(first))
               assert c.get('status'), '%s 无气泡'%cid
+              # v660 角标 2~6 字：只约束按新规则产出的卡(带 status_cls)；旧卡/单卡模式沿用的其它卡不拦
+              if c.get('status_cls'):
+                  assert 2 <= len(str(c.get('status',''))) <= 6, '%s 角标需2~6字: %s' % (cid, c.get('status'))
           assert len(cards)<=6, '活跃卡超上限6张'
           print('护栏通过: %d张卡(含归档/休眠状态)'%len(cards))
           PY
