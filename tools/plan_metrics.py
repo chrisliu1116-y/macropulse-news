@@ -235,6 +235,9 @@ def main():
         print('未写盘（dry-run/no-llm/无改动）')
         return
     out = a.out or a.events
+    # v661【必须 bump generated】前端 applyCardData 以顶层 generated 做追新闸门
+    # （gen <= 已加载值 直接 return），不 bump 则新方案永远不生效。
+    ev['generated'] = bj_now().strftime('%Y-%m-%d %H:%M')
     with open(out, 'w', encoding='utf-8') as f:
         json.dump(ev, f, ensure_ascii=False, indent=2)
     print('已写 %s | 更新 %d 张卡' % (out, touched))
