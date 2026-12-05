@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 07:43",
+  "generated": "2026-12-05 14:19",
   "cards": {
     "iran": {
       "status": "外交斡旋",
@@ -114,7 +114,7 @@
       "_summary_len": 175,
       "_first_sent_len": 40,
       "metrics_plan": {
-        "plan_at": "2026-12-05 07:41",
+        "plan_at": "2026-12-05 14:19",
         "plan_status": "政策博弈",
         "items": [
           {
@@ -167,7 +167,8 @@
             "asset": "GOLD"
           }
         ],
-        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(salvaged)"
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
+        "items_unchanged": true
       },
       "status_cls": "live"
     },
