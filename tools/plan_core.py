@@ -293,28 +293,55 @@ def _iso_week(s):
 
 
 def plan_needed(card, cands, today, is_weekly=False, force=False):
-    """返回触发原因字符串；空串表示本轮不规划（零 LLM）。"""
+    """返回触发原因字符串；空串表示本轮不规划（零 LLM）。
+
+    v678【只保留 4 条硬触发】用户 2026-12-05 拍板：
+      文案一天三班，LLM 偶尔换个近义词（"升温"→"强化"）就改角标；
+      若把角标变化当触发条件，指标会被迫按天重规划，违背"低频更新"初衷。
+      因此**删掉 status-changed**，也删掉 pred-missing（同上，属于可自愈的小缺）。
+      自动触发只剩：
+        1. 周一早班（每周一次，ISO 周判重）
+        2. Polymarket 合约下架 / 剩余 <=1 天
+        3. 静态事实过期
+        4. 首次无方案
+      force=True 是手动显式入口（APP 更新按钮 / --force），不算自动触发，保留。
+    """
     if force:
         return 'force'
     mp = (card or {}).get('metrics_plan') or {}
     items = mp.get('items') or []
+
+    # ① 周一早班：每周只跑一次（本周已有 plan_at 就不再因"周一"重复触发）
     if is_weekly:
-        # v667b【每周只跑一次】原实现 is_weekly 直接 return 'weekly'，周一三班
-        # （07:35/15:30/20:50）会各规划一次 = 一天 3 倍额度。改为按 ISO 周判重：
-        # 本周已有 plan_at → 不因"周一"再触发；其它触发条件（角标变化/合约消失/过期）照常。
         if not items or _iso_week(mp.get('plan_at')) != _iso_week(_s(today)):
             return 'weekly'
+
+    # ④ 首次无方案（放在合约/事实之前：连方案都没有就没得检查）
     if not items:
         return 'no-plan'
-    if _s(card.get('status')) != _s(mp.get('plan_status')):
-        return 'status-changed'
-    slugs = set(c.get('slug') for c in (cands or []) if isinstance(c, dict))
+
+    # ② 合约下架 或 剩余 <=1 天
+    cmap = {}
+    for c in (cands or []):
+        if isinstance(c, dict) and c.get('slug'):
+            cmap[c['slug']] = c
     for it in items:
         if isinstance(it, dict) and it.get('type') == 'pred':
             sl = ((it.get('pred') or {}).get('slug'))
-            if sl and sl not in slugs:
+            if not sl:
+                continue
+            c = cmap.get(sl)
+            if c is None:                       # 下架 / 已结算 / 不再在候选清单
                 return 'contract-gone'
+            dl = c.get('days_left')
+            if dl is not None:
+                try:
+                    if int(dl) <= 1:            # 剩余 <=1 天，即将结算
+                        return 'contract-gone'
+                except (TypeError, ValueError):
+                    pass
 
+    # ③ 静态事实过期
     for it in items:
         if isinstance(it, dict) and it.get('type') == 'fact':
             asof = _s(it.get('asof'))
@@ -325,10 +352,7 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
                 ttl = 14
             if asof and _days_between(asof, _s(today)) > ttl:
                 return 'fact-expired'
-    # v664：有候选可用但一条 pred 都没有（上次漏选/被丢弃）→ 重规划补回（放在最后，优先级最低）
-    has_pred = any(isinstance(x, dict) and x.get('type') == 'pred' for x in items)
-    if not has_pred and cands:
-        return 'pred-missing'
+
     return ''
 
 

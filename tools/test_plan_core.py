@@ -198,13 +198,21 @@ ok(pc.plan_needed({'status': 'x'}, CANDS, TODAY) == 'no-plan', '无方案 → �
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
     {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}]}}, CANDS, TODAY) == '', '方案完整且合约在 → 不触发')
 ok(pc.plan_needed({'status': 'y', 'metrics_plan': {'plan_status': 'x', 'items': [
-    {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}]}}, CANDS, TODAY) == 'status-changed', '角标变化 → 触发')
+    {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}]}}, CANDS, TODAY) == '', '角标变化 → 不触发（v678：文案近义词不许扰动指标）')
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
     {'type': 'pred', 'pred': {'slug': 'gone-slug'}}]}}, CANDS, TODAY) == 'contract-gone', '合约消失 → 触发')
+_soon = [dict(c, slug='fed-dec-1', days_left=1) for c in CANDS if c.get('slug') == 'fed-dec-1'] or [
+    {'slug': 'fed-dec-1', 'days_left': 1}]
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}]}}, _soon, TODAY) == 'contract-gone', '合约剩余<=1天 → 触发')
+_2days = [dict(c, slug='fed-dec-1', days_left=2) for c in CANDS if c.get('slug') == 'fed-dec-1'] or [
+    {'slug': 'fed-dec-1', 'days_left': 2}]
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}]}}, _2days, TODAY) == '', '合约剩余2天 → 不触发')
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
     {'type': 'fact', 'asof': '2026-11-01', 'ttl_days': 7}]}}, CANDS, TODAY) == 'fact-expired', '事实过期 → 触发')
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
-    {'type': 'asset', 'name': 'DXY'}]}}, CANDS, TODAY) == 'pred-missing', '有候选但无 pred → 触发补规划')
+    {'type': 'asset', 'name': 'DXY'}]}}, CANDS, TODAY) == '', '有候选但无 pred → 不触发（v678：不自动补，等周一）')
 wm = {'status': 'x', 'metrics_plan': {'plan_at': '2026-11-25 07:40', 'plan_status': 'x',
       'items': [{'type': 'asset', 'name': 'DXY'}]}}
 ok(pc.plan_needed(wm, [], '2026-12-01', is_weekly=True) == 'weekly', '跨周 → 周一触发')
