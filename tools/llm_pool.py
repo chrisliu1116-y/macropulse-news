@@ -288,7 +288,21 @@ def _gemini_heavy(model, thinking_cfg, temperature=None):
         raise RuntimeError('all %d gemini keys failed: %s' % (len(keys), type(last).__name__ if last else 'none'))
     return call
 
-def _chat_heavy_once(messages, max_tokens=2000, timeout=100, verbose=True, temperature=None, allow_zhipu=True, zhipu_first=False, groq_fallback=False):
+def chat_groq_heavy(messages, max_tokens=2000, timeout=100, verbose=True, temperature=None):
+    """v680：截断兜底专用——**只调 Groq 重型通道一次**，不经 Gemini、不退智谱。
+    供 plan_metrics 在 extract_json 失败时重跑拿完整 JSON；失败抛异常由调用方回退 salvage。"""
+    if not (os.environ.get('GROQ_KEY') or os.environ.get('GROQ_API_KEY')):
+        raise RuntimeError('no GROQ_KEY (截断兜底无法重跑)')
+    if isinstance(messages, str):
+        messages = [{'role': 'user', 'content': messages}]
+    t = time.time()
+    text, ch = _groq('openai/gpt-oss-120b', heavy=True)(messages, max_tokens, timeout)
+    if verbose:
+        print('[llm-groq-retry] %s ok %.1fs (截断兜底)' % (ch, time.time() - t))
+    return text, ch + '(groq-retry)'
+
+
+def _chat_heavy_once(messages, max_tokens=2000, timeout=100, verbose=True, temperature=None, allow_zhipu=True, zhipu_first=False, groq_fallback=False, thinking_cfg=None):
     """【内部单轮】深度思考 + 重型主力有序降级 + 兜底。
     返回 (text, channel)；全挂抛 AllModelsFailed（调用方回退本地规则）。
     · 探测可用模型名单（GET /v1beta/models），不可用别名不写死在首位。
@@ -335,7 +349,9 @@ def _chat_heavy_once(messages, max_tokens=2000, timeout=100, verbose=True, tempe
                 continue
             t = time.time()
             try:
-                fn = _gemini_heavy(model, tcfg, temperature)
+                # v679：结构化选择题可用 thinking_cfg 覆盖重型链默认的 high，
+                # 避免深度思考把 maxOutputTokens 吃光导致 JSON 截断（事件卡文案不传，仍是 high）
+                fn = _gemini_heavy(model, thinking_cfg if thinking_cfg is not None else tcfg, temperature)
                 text, ch = fn(messages, max_tokens, timeout)
                 if verbose: print('[llm-heavy] %s ok %.1fs (deep thinking, %s)' % (ch, time.time() - t, why))
                 return text, ch + '(deep-' + why + ')'
@@ -380,7 +396,7 @@ HEAVY_RETRY_BACKOFFS = (120, 300, 600, 900, 1200)   # 秒
 HEAVY_RETRY_TOTAL = 3600                             # 累计等待上限60分钟
 
 def chat_heavy(messages, max_tokens=2000, timeout=100, verbose=True, temperature=None,
-               allow_zhipu=True, retry_total=None, zhipu_first=False, groq_fallback=False):
+               allow_zhipu=True, retry_total=None, zhipu_first=False, groq_fallback=False, thinking_cfg=None):
     """事件卡片专用重型思考调用(带阶梯退避重试)。
     双通道全失败时按 2/5/10/15/20 分钟退避重试,累计等待≤60分钟;
     一旦智谱 glm-z1-flash 或 Gemini 思考模型恢复立即返回。绝不降级 glm-4-flash/flash-lite。
@@ -401,7 +417,7 @@ def chat_heavy(messages, max_tokens=2000, timeout=100, verbose=True, temperature
             time.sleep(backoff)
             waited += backoff
         try:
-            return _chat_heavy_once(messages, max_tokens=max_tokens, timeout=timeout, verbose=verbose, temperature=temperature, allow_zhipu=allow_zhipu, zhipu_first=zhipu_first, groq_fallback=groq_fallback)
+            return _chat_heavy_once(messages, max_tokens=max_tokens, timeout=timeout, verbose=verbose, temperature=temperature, allow_zhipu=allow_zhipu, zhipu_first=zhipu_first, thinking_cfg=thinking_cfg, groq_fallback=groq_fallback)
         except AllModelsFailed as e:
             last_err = str(e)
             if verbose: print('[llm-heavy-retry] 本轮双通道全失败: %s' % last_err[:120])
