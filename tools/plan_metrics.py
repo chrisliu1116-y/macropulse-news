@@ -138,38 +138,59 @@ def build_user_prompt(tpl, today, title, status, prev_card, corpus_text, cands, 
                       asset_list=', '.join(assets) if assets else '（无）')
 
 
+# v680：指标规划是结构化选择题，不需要事件卡文案那种深度思考。
+# Gemini 3.x 支持 thinkingLevel=low；只在这里传，事件卡文案调用不传（维持 high）。
+PLAN_THINKING_CFG = {'thinkingLevel': 'low'}
+
+
+def _groq_complete_retry(prompt):
+    """截断兜底：只走 Groq 重型通道重跑一次，必须拿到**完整** JSON 才算成功。
+    不经 Gemini（避免同一截断原因重演），不降级轻量模型；失败返回 None 由调用方抢救。"""
+    from llm_pool import chat_groq_heavy
+    try:
+        text, ch = chat_groq_heavy(
+            [{'role': 'system', 'content': SYS_PLAN},
+             # RETRY_PLAN 内含示例 JSON 的花括号，不能用 .format（会 KeyError:"items"）
+             {'role': 'user', 'content': RETRY_PLAN.replace('{original_user_prompt}', prompt)}],
+            max_tokens=12000, timeout=180, temperature=0.1)
+        obj = plan_core.extract_json(text)
+        if obj and isinstance(obj.get('items'), list):
+            return obj, ch
+        print('[plan] Groq 重跑也未产出完整 JSON，回退抢救原输出')
+    except Exception as e:
+        print('[plan] Groq 重跑失败（%s），回退抢救原输出' % type(e).__name__)
+    return None, ''
+
+
 def call_llm(prompt):
     """惰性导入 llm_pool：离线测试（--from-json/--no-llm）不需要 key 与网络。"""
-    from llm_pool import chat_heavy, _chat_heavy_once
+    from llm_pool import chat_heavy
     msgs = [{'role': 'system', 'content': SYS_PLAN}, {'role': 'user', 'content': prompt}]
-    # v662：深度思考会吃掉 max_tokens，1500 容易把 JSON 截断 → 提到 2500
+    # v662：深度思考会吃掉输出额度，曾把 1500 提到 12000；v680 不再靠继续加额度硬抗
+    # v680：改为把 Gemini 思考预算压到 low，
+    #       且一旦解析失败立刻让 Groq 重型通道重跑（见 _groq_complete_retry）。
     text, ch = chat_heavy(msgs, max_tokens=12000, timeout=180, temperature=0.1,
-                          allow_zhipu=False, groq_fallback=True, retry_total=180)
+                          allow_zhipu=False, groq_fallback=True, retry_total=180,
+                          thinking_cfg=PLAN_THINKING_CFG)
     try:
         open(os.path.join(os.environ.get('TEMP', '/tmp'), 'plan_raw.txt'), 'w', encoding='utf-8').write(str(text or ''))
     except Exception:
         pass
     obj = plan_core.extract_json(text)
-    if (not obj or not isinstance(obj.get('items'), list)):
-        _sv = plan_core.salvage_items(text)
-        if _sv:
-            print('[plan] JSON 被截断，抢救出 %d 条完整项（丢弃尾部残缺）' % len(_sv))
-            return {'items': _sv}, ch + '(salvaged)'
-    if not obj or not isinstance(obj.get('items'), list):
-        try:
-            text2, ch2 = _chat_heavy_once(
-                [{'role': 'system', 'content': SYS_PLAN},
-                 {'role': 'user', 'content': RETRY_PLAN.format(original_user_prompt=prompt)}],
-                max_tokens=12000, timeout=180, temperature=0.1, allow_zhipu=False, groq_fallback=True)
-            obj2 = plan_core.extract_json(text2)
-            if obj2 and isinstance(obj2.get('items'), list):
-                return obj2, ch2 + '(retry)'
-        except Exception:
-            pass
-        _t = str(text or '')
-        print('[plan] 解析失败：len=%d 头部=%r 尾部=%r' % (len(_t), _t[:120], _t[-160:]))
-        return None, ch + '(parse-failed)'
-    return obj, ch
+    if obj and isinstance(obj.get('items'), list):
+        return obj, ch
+
+    # 解析失败/截断：先抢救计数，再无条件让 Groq 重跑一次拿完整 JSON。
+    _sv = plan_core.salvage_items(text)
+    print('[plan] JSON 解析失败（抢救 %d 条完整项），触发 Groq 重型重跑' % len(_sv))
+    gobj, gch = _groq_complete_retry(prompt)
+    if gobj:
+        return gobj, ch + '+' + gch + '(groq-retry-complete)'
+    if _sv:
+        return {'items': _sv}, ch + '(salvaged)'
+    _t = str(text or '')
+    print('[plan] 解析失败且无可用抢救项：len=%d 头部=%r 尾部=%r' % (len(_t), _t[:120], _t[-160:]))
+    return None, ch + '(parse-failed)'
 
 
 def main():
