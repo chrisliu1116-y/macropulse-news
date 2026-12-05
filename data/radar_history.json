@@ -604,5 +604,215 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-06 07:38:45",
+  "week": "2026-W49",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 19,
+   "after_whitelist": 5,
+   "after_cf": 1,
+   "distant_flagged": 1,
+   "llm_keep": 1,
+   "existing_skipped": 4,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1913,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 347537,
+    "endDate": "2026-12-31T20:29:00Z",
+    "gap_usd": 52463
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 343614,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 56386
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 338020,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 61980
+   },
+   {
+    "title": "Grizzlies vs. Trail Blazers",
+    "slug": "nba-mem-por-2026-12-05",
+    "vol24h": 333168,
+    "endDate": "2026-12-06T03:00:00Z",
+    "gap_usd": 66832
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "slug": "pgl-major-singapore-2026-winner-1793811600000",
+    "vol24h": 319943,
+    "endDate": "2026-12-15T04:59:00Z",
+    "gap_usd": 80057
+   },
+   {
+    "title": "NK Slaven Belupo vs. HNK Hajduk Split",
+    "slug": "hr1-sla-haj-2026-12-05",
+    "vol24h": 314933,
+    "endDate": "2026-12-05T17:00:00Z",
+    "gap_usd": 85067
+   },
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026",
+    "vol24h": 309154,
+    "endDate": "2026-12-08T17:00:00Z",
+    "gap_usd": 90846
+   },
+   {
+    "title": "SC Braga vs. FC Arouca - More Markets",
+    "slug": "por-scb-aro-2026-12-05-more-markets",
+    "vol24h": 307407,
+    "endDate": "2026-12-05T20:30:00Z",
+    "gap_usd": 92593
+   },
+   {
+    "title": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "slug": "cs2-nip-lgc-2026-12-06",
+    "vol24h": 274921,
+    "endDate": "2026-12-06T12:00:00Z",
+    "gap_usd": 125079
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 244378,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 155622
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 7747745,
+    "days_left": 391,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
+    "vol24h": 3470220,
+    "days_left": 0,
+    "slug": "dota2-pari-1win-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 3378741,
+    "days_left": 26,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Texas vs. Georgia",
+    "vol24h": 2813545,
+    "days_left": -1,
+    "slug": "cfb-tx-ga-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 5?",
+    "vol24h": 1106926,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-5-2026"
+   },
+   {
+    "title": "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
+    "vol24h": 959882,
+    "days_left": 0,
+    "slug": "dota2-gl-frogli-2026-12-05"
+   },
+   {
+    "title": "Indiana vs. UCLA",
+    "vol24h": 913655,
+    "days_left": 0,
+    "slug": "cfb-ind-ucla-2026-12-05"
+   },
+   {
+    "title": "Dota 2: Yellow Submarine vs CyberHero (BO3) - DreamLeague Group Stage",
+    "vol24h": 838400,
+    "days_left": 0,
+    "slug": "dota2-yes-ch1-2026-12-05"
+   },
+   {
+    "title": "Counter-Strike: BIG vs SAW (BO3) - ROG Journey Playoffs",
+    "vol24h": 787637,
+    "days_left": 0,
+    "slug": "cs2-big5-saw2-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 745315,
+    "days_left": 26,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit November 30-December 6?",
+    "vol24h": 735436,
+    "days_left": 1,
+    "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026"
+   },
+   {
+    "title": "Celtics vs. Pistons",
+    "vol24h": 571337,
+    "days_left": -1,
+    "slug": "nba-bos-det-2026-12-05"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1175837,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "vol24h": 477721,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 429345,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 404617,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 4336746,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "vol24h": 477721,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 429345,
+    "matched": "iran:israel"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 404617,
+    "matched": "huang:huang"
+   }
+  ],
+  "llm_reject": []
  }
 ]
