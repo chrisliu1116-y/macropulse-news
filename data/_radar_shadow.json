@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-05 15:33:40",
+  "generated": "2026-12-05 20:53:51",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2281,
-    "generated": "2026-12-05 07:30:54"
+    "n_48h": 2094,
+    "generated": "2026-12-05 12:50:47"
   },
   "candidates": [
     {
       "id": "770450",
       "title": "Fed Decision in December?",
       "slug": "fed-decision-in-december-20260729232808632",
-      "vol24h": 10475831,
+      "vol24h": 10218953,
       "endDate": "2026-12-10T04:59:00Z",
       "days_left": 4,
       "distant": false,
@@ -46,14 +46,14 @@
       "matched_card": "fed:fed",
       "llm": {
         "keep": true,
-        "reason": "美联储12月利率决议，核心宏观央行决策"
+        "reason": "央行近期利率决议"
       }
     },
     {
       "id": "79987",
       "title": "Next French Presidential Election",
       "slug": "next-french-presidential-election",
-      "vol24h": 1073824,
+      "vol24h": 1155454,
       "endDate": "2027-04-19T03:59:00Z",
       "days_left": 134,
       "distant": false,
@@ -74,7 +74,7 @@
       "id": "30829",
       "title": "Democratic Presidential Nominee 2028",
       "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 629874,
+      "vol24h": 570420,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 703,
       "distant": true,
@@ -95,7 +95,7 @@
       "id": "1448088",
       "title": "Jensen Huang out as NVIDIA CEO again by...?",
       "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-      "vol24h": 610072,
+      "vol24h": 541930,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 391,
       "distant": true,
@@ -109,9 +109,9 @@
           "Huang",
           "NVIDIA",
           "again",
-          "huang",
+          "jensen",
           "nvidia",
-          "jensen"
+          "huang"
         ],
         "hits": []
       },
@@ -119,53 +119,36 @@
       "matched_card": "huang:huang"
     },
     {
-      "id": "770451",
-      "title": "Fed Decision in January?",
-      "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 556816,
-      "endDate": "2027-01-28T04:59:00Z",
-      "days_left": 53,
+      "id": "1337182",
+      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "vol24h": 479978,
+      "endDate": "2026-12-31T20:29:00Z",
+      "days_left": 26,
       "distant": false,
       "n_markets": 5,
-      "category": "macro_central",
+      "category": "geo_energy",
       "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中2条(需>=2)",
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
         "entities": [
-          "January",
-          "fed"
+          "Iran",
+          "Effective",
+          "begins",
+          "week",
+          "pause",
+          "iran"
         ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "CME FedWatch：美联储12月加息预期仍为100% 但50个基点概率明显回落",
-            "ts": 1796394330000,
-            "matched": [
-              "fed"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "特朗普非农前夕再催美联储降息 炮轰FED患有“通胀焦虑”",
-            "ts": 1796343439000,
-            "matched": [
-              "fed"
-            ]
-          }
-        ]
+        "hits": []
       },
       "existing": true,
-      "matched_card": "fed:fed",
-      "llm": {
-        "keep": true,
-        "reason": "美联储利率决策属核心宏观事件"
-      }
+      "matched_card": "iran:iran"
     },
     {
       "id": "1034268",
       "title": "Another Fed rate hike in 2026?",
       "slug": "another-fed-rate-hike-in-2026",
-      "vol24h": 455776,
+      "vol24h": 452779,
       "endDate": "2026-12-10T04:59:00Z",
       "days_left": 4,
       "distant": false,
@@ -201,60 +184,9 @@
       "existing": true,
       "matched_card": "fed:fed",
       "llm": {
-        "keep": false,
-        "reason": "2026年加息属远期且无实质催化"
+        "keep": true,
+        "reason": "美联储政策即时催化"
       }
-    },
-    {
-      "id": "1337182",
-      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-      "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-      "vol24h": 440063,
-      "endDate": "2026-12-31T20:29:00Z",
-      "days_left": 26,
-      "distant": false,
-      "n_markets": 5,
-      "category": "geo_energy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Iran",
-          "Effective",
-          "begins",
-          "week",
-          "pause",
-          "iran"
-        ],
-        "hits": []
-      },
-      "existing": true,
-      "matched_card": "iran:iran"
-    },
-    {
-      "id": "81557",
-      "title": "Prime Minister of Israel after the next election?",
-      "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-      "vol24h": 433210,
-      "endDate": "2026-10-28T03:59:00Z",
-      "days_left": -39,
-      "distant": false,
-      "n_markets": 28,
-      "category": "geo_energy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Prime",
-          "Minister",
-          "Israel",
-          "after",
-          "israel"
-        ],
-        "hits": []
-      },
-      "existing": true,
-      "matched_card": "iran:israel"
     }
   ],
   "existing_cards": [
@@ -281,141 +213,138 @@
   ],
   "below_threshold": [
     {
-      "title": "Elon Musk # tweets December 3 - December 5, 2026?",
-      "slug": "elon-musk-of-tweets-december-3-december-5-2026",
-      "vol24h": 395132,
-      "endDate": "2026-12-05T17:00:00Z",
-      "gap_usd": 4868
-    },
-    {
       "title": "What price will Ethereum hit in December?",
       "slug": "what-price-will-ethereum-hit-in-december-2026",
-      "vol24h": 380125,
+      "vol24h": 398262,
       "endDate": "2027-01-01T05:00:00Z",
-      "gap_usd": 19875
-    },
-    {
-      "title": "What price will Ethereum hit in 2026?",
-      "slug": "what-price-will-ethereum-hit-before-2027",
-      "vol24h": 375169,
-      "endDate": "2027-01-01T05:00:00Z",
-      "gap_usd": 24831
-    },
-    {
-      "title": "Israel x Iran ceasefire continues through...?",
-      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-      "vol24h": 350769,
-      "endDate": "2026-12-31T20:29:00Z",
-      "gap_usd": 49231
+      "gap_usd": 1738
     },
     {
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 307945,
+      "vol24h": 384660,
       "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 92055
+      "gap_usd": 15340
     },
     {
-      "title": "Elon Musk # tweets December 1 - December 8, 2026?",
-      "slug": "elon-musk-of-tweets-december-1-december-8-2026",
-      "vol24h": 302215,
-      "endDate": "2026-12-08T17:00:00Z",
-      "gap_usd": 97785
+      "title": "UEFA Europa League: League Phase Winner",
+      "slug": "uefa-europa-league-league-phase-winner",
+      "vol24h": 363694,
+      "endDate": "2027-02-28T23:59:00Z",
+      "gap_usd": 36306
+    },
+    {
+      "title": "Israel x Iran ceasefire continues through...?",
+      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "vol24h": 352927,
+      "endDate": "2026-12-31T20:29:00Z",
+      "gap_usd": 47073
+    },
+    {
+      "title": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+      "slug": "dota2-playti-xtreme-2026-12-05",
+      "vol24h": 348138,
+      "endDate": "2026-12-05T17:00:00Z",
+      "gap_usd": 51862
     },
     {
       "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
       "slug": "ufc-yar-ian1-2026-12-05",
-      "vol24h": 298880,
+      "vol24h": 329962,
       "endDate": "2026-12-06T04:59:59.999Z",
-      "gap_usd": 101120
+      "gap_usd": 70038
     },
     {
-      "title": "Next Prime Minister of Serbia?",
-      "slug": "next-prime-minister-of-serbia-20260629223938642",
-      "vol24h": 277215,
-      "endDate": "2028-07-01T03:59:00Z",
-      "gap_usd": 122785
-    },
-    {
-      "title": "Will the Iranian regime fall before 2027?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "vol24h": 275612,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 124388
-    },
-    {
-      "title": "PGL Major Singapore 2026: Winner",
-      "slug": "pgl-major-singapore-2026-winner-1793811600000",
-      "vol24h": 263047,
-      "endDate": "2026-12-15T04:59:00Z",
-      "gap_usd": 136953
+      "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+      "slug": "elon-musk-of-tweets-december-1-december-8-2026",
+      "vol24h": 328692,
+      "endDate": "2026-12-08T17:00:00Z",
+      "gap_usd": 71308
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 4213089,
-      "days_left": 26,
-      "slug": "what-price-will-bitcoin-hit-before-2027"
-    },
-    {
-      "title": "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
-      "vol24h": 2493295,
-      "days_left": 0,
-      "slug": "cs2-nemi1-lgc-2026-12-05"
-    },
-    {
-      "title": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
-      "vol24h": 1557621,
-      "days_left": 0,
-      "slug": "cs2-nip-vit-2026-12-05"
-    },
-    {
-      "title": "What price will Bitcoin hit November 30-December 6?",
-      "vol24h": 1250520,
-      "days_left": 1,
-      "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026"
-    },
-    {
-      "title": "What price will Bitcoin hit in December?",
-      "vol24h": 865561,
-      "days_left": 26,
-      "slug": "what-price-will-bitcoin-hit-in-december-2026"
-    },
-    {
-      "title": "Will Satoshi move any Bitcoin by...?",
-      "vol24h": 508650,
-      "days_left": 391,
-      "slug": "will-satoshi-move-any-bitcoin-in-2026"
-    },
-    {
       "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
-      "vol24h": 498713,
+      "vol24h": 5216087,
       "days_left": 0,
       "slug": "cs2-one6-mouz-2026-12-05"
     },
     {
+      "title": "What price will Bitcoin hit in 2026?",
+      "vol24h": 4464003,
+      "days_left": 26,
+      "slug": "what-price-will-bitcoin-hit-before-2027"
+    },
+    {
+      "title": "Will Satoshi move any Bitcoin by...?",
+      "vol24h": 3414763,
+      "days_left": 391,
+      "slug": "will-satoshi-move-any-bitcoin-in-2026"
+    },
+    {
+      "title": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+      "vol24h": 2631173,
+      "days_left": 0,
+      "slug": "cs2-aur1-fal2-2026-12-05"
+    },
+    {
+      "title": "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
+      "vol24h": 2510383,
+      "days_left": 0,
+      "slug": "cs2-g2-ts7-2026-12-05"
+    },
+    {
+      "title": "What price will Bitcoin hit November 30-December 6?",
+      "vol24h": 1314889,
+      "days_left": 1,
+      "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026"
+    },
+    {
+      "title": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
+      "vol24h": 952595,
+      "days_left": 0,
+      "slug": "dota2-og-aur1-2026-12-05"
+    },
+    {
+      "title": "What price will Bitcoin hit in December?",
+      "vol24h": 867760,
+      "days_left": 26,
+      "slug": "what-price-will-bitcoin-hit-in-december-2026"
+    },
+    {
+      "title": "Chelsea FC vs. Liverpool FC",
+      "vol24h": 792238,
+      "days_left": -1,
+      "slug": "epl-che-liv-2026-12-05"
+    },
+    {
+      "title": "What price will Bitcoin hit on December 5?",
+      "vol24h": 603337,
+      "days_left": 0,
+      "slug": "what-price-will-bitcoin-hit-on-december-5-2026"
+    },
+    {
       "title": "Bitcoin above ___ on December 5?",
-      "vol24h": 464794,
+      "vol24h": 520508,
       "days_left": 0,
       "slug": "bitcoin-above-on-december-5-2026"
     },
     {
-      "title": "NBA: 2027 Champion",
-      "vol24h": 423969,
-      "days_left": 207,
-      "slug": "nba-2027-champion"
+      "title": "Dota 2: RISE vs HULIGANI (BO3) - DreamLeague Group Stage",
+      "vol24h": 485063,
+      "days_left": 0,
+      "slug": "dota2-rise1-huliga-2026-12-05"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 17,
-    "after_whitelist": 8,
-    "after_cf": 3,
+    "poly_ge_threshold": 23,
+    "after_whitelist": 6,
+    "after_cf": 2,
     "distant_flagged": 2,
     "llm_keep": 2,
-    "existing_skipped": 6,
+    "existing_skipped": 4,
     "genuine_new": 0
   }
 }

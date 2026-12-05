@@ -415,5 +415,194 @@
     "channel": ""
    }
   ]
+ },
+ {
+  "at": "2026-12-05 20:53:51",
+  "week": "2026-W49",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 23,
+   "after_whitelist": 6,
+   "after_cf": 2,
+   "distant_flagged": 2,
+   "llm_keep": 2,
+   "existing_skipped": 4,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2094,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "What price will Ethereum hit in December?",
+    "slug": "what-price-will-ethereum-hit-in-december-2026",
+    "vol24h": 398262,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 1738
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 384660,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 15340
+   },
+   {
+    "title": "UEFA Europa League: League Phase Winner",
+    "slug": "uefa-europa-league-league-phase-winner",
+    "vol24h": 363694,
+    "endDate": "2027-02-28T23:59:00Z",
+    "gap_usd": 36306
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 352927,
+    "endDate": "2026-12-31T20:29:00Z",
+    "gap_usd": 47073
+   },
+   {
+    "title": "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "slug": "dota2-playti-xtreme-2026-12-05",
+    "vol24h": 348138,
+    "endDate": "2026-12-05T17:00:00Z",
+    "gap_usd": 51862
+   },
+   {
+    "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+    "slug": "ufc-yar-ian1-2026-12-05",
+    "vol24h": 329962,
+    "endDate": "2026-12-06T04:59:59.999Z",
+    "gap_usd": 70038
+   },
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026",
+    "vol24h": 328692,
+    "endDate": "2026-12-08T17:00:00Z",
+    "gap_usd": 71308
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 5216087,
+    "days_left": 0,
+    "slug": "cs2-one6-mouz-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 4464003,
+    "days_left": 26,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 3414763,
+    "days_left": 391,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 2631173,
+    "days_left": 0,
+    "slug": "cs2-aur1-fal2-2026-12-05"
+   },
+   {
+    "title": "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 2510383,
+    "days_left": 0,
+    "slug": "cs2-g2-ts7-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit November 30-December 6?",
+    "vol24h": 1314889,
+    "days_left": 1,
+    "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026"
+   },
+   {
+    "title": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
+    "vol24h": 952595,
+    "days_left": 0,
+    "slug": "dota2-og-aur1-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 867760,
+    "days_left": 26,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Chelsea FC vs. Liverpool FC",
+    "vol24h": 792238,
+    "days_left": -1,
+    "slug": "epl-che-liv-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 5?",
+    "vol24h": 603337,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-5-2026"
+   },
+   {
+    "title": "Bitcoin above ___ on December 5?",
+    "vol24h": 520508,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-5-2026"
+   },
+   {
+    "title": "Dota 2: RISE vs HULIGANI (BO3) - DreamLeague Group Stage",
+    "vol24h": 485063,
+    "days_left": 0,
+    "slug": "dota2-rise1-huliga-2026-12-05"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1155454,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 570420,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 541930,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "vol24h": 479978,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 10218953,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 541930,
+    "matched": "huang:huang"
+   },
+   {
+    "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "vol24h": 479978,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Another Fed rate hike in 2026?",
+    "vol24h": 452779,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
