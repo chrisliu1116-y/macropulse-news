@@ -201,5 +201,219 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-05 15:33:40",
+  "week": "2026-W49",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 17,
+   "after_whitelist": 8,
+   "after_cf": 3,
+   "distant_flagged": 2,
+   "llm_keep": 2,
+   "existing_skipped": 6,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2281,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Elon Musk # tweets December 3 - December 5, 2026?",
+    "slug": "elon-musk-of-tweets-december-3-december-5-2026",
+    "vol24h": 395132,
+    "endDate": "2026-12-05T17:00:00Z",
+    "gap_usd": 4868
+   },
+   {
+    "title": "What price will Ethereum hit in December?",
+    "slug": "what-price-will-ethereum-hit-in-december-2026",
+    "vol24h": 380125,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 19875
+   },
+   {
+    "title": "What price will Ethereum hit in 2026?",
+    "slug": "what-price-will-ethereum-hit-before-2027",
+    "vol24h": 375169,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 24831
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 350769,
+    "endDate": "2026-12-31T20:29:00Z",
+    "gap_usd": 49231
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 307945,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 92055
+   },
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026",
+    "vol24h": 302215,
+    "endDate": "2026-12-08T17:00:00Z",
+    "gap_usd": 97785
+   },
+   {
+    "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+    "slug": "ufc-yar-ian1-2026-12-05",
+    "vol24h": 298880,
+    "endDate": "2026-12-06T04:59:59.999Z",
+    "gap_usd": 101120
+   },
+   {
+    "title": "Next Prime Minister of Serbia?",
+    "slug": "next-prime-minister-of-serbia-20260629223938642",
+    "vol24h": 277215,
+    "endDate": "2028-07-01T03:59:00Z",
+    "gap_usd": 122785
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 275612,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 124388
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "slug": "pgl-major-singapore-2026-winner-1793811600000",
+    "vol24h": 263047,
+    "endDate": "2026-12-15T04:59:00Z",
+    "gap_usd": 136953
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 4213089,
+    "days_left": 26,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 2493295,
+    "days_left": 0,
+    "slug": "cs2-nemi1-lgc-2026-12-05"
+   },
+   {
+    "title": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 1557621,
+    "days_left": 0,
+    "slug": "cs2-nip-vit-2026-12-05"
+   },
+   {
+    "title": "What price will Bitcoin hit November 30-December 6?",
+    "vol24h": 1250520,
+    "days_left": 1,
+    "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 865561,
+    "days_left": 26,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 508650,
+    "days_left": 391,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 498713,
+    "days_left": 0,
+    "slug": "cs2-one6-mouz-2026-12-05"
+   },
+   {
+    "title": "Bitcoin above ___ on December 5?",
+    "vol24h": 464794,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-5-2026"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 423969,
+    "days_left": 207,
+    "slug": "nba-2027-champion"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1073824,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 629874,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 610072,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "vol24h": 440063,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 433210,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 10475831,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 610072,
+    "matched": "huang:huang"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 556816,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Another Fed rate hike in 2026?",
+    "vol24h": 455776,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "vol24h": 440063,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 433210,
+    "matched": "iran:israel"
+   }
+  ],
+  "llm_reject": [
+   {
+    "title": "Another Fed rate hike in 2026?",
+    "vol24h": 455776,
+    "reason": "2026年加息属远期且无实质催化",
+    "channel": ""
+   }
+  ]
  }
 ]
