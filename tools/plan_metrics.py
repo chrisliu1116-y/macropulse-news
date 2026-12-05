@@ -143,7 +143,7 @@ def call_llm(prompt):
     from llm_pool import chat_heavy, _chat_heavy_once
     msgs = [{'role': 'system', 'content': SYS_PLAN}, {'role': 'user', 'content': prompt}]
     # v662：深度思考会吃掉 max_tokens，1500 容易把 JSON 截断 → 提到 2500
-    text, ch = chat_heavy(msgs, max_tokens=8000, timeout=150, temperature=0.1,
+    text, ch = chat_heavy(msgs, max_tokens=12000, timeout=180, temperature=0.1,
                           allow_zhipu=False, groq_fallback=True, retry_total=180)
     try:
         open(os.path.join(os.environ.get('TEMP', '/tmp'), 'plan_raw.txt'), 'w', encoding='utf-8').write(str(text or ''))
@@ -160,7 +160,7 @@ def call_llm(prompt):
             text2, ch2 = _chat_heavy_once(
                 [{'role': 'system', 'content': SYS_PLAN},
                  {'role': 'user', 'content': RETRY_PLAN.format(original_user_prompt=prompt)}],
-                max_tokens=8000, timeout=150, temperature=0.1, allow_zhipu=False, groq_fallback=True)
+                max_tokens=12000, timeout=180, temperature=0.1, allow_zhipu=False, groq_fallback=True)
             obj2 = plan_core.extract_json(text2)
             if obj2 and isinstance(obj2.get('items'), list):
                 return obj2, ch2 + '(retry)'
@@ -268,8 +268,18 @@ def main():
             print('[%s] 全部不合规，保留旧方案（不写空方案）' % cid)
             continue
         if _prev_items and merged == _prev_items:
-            # 内容与上一版完全一致 → 不写盘、不 bump generated，避免无意义 CDN 刷新与图表跳变
-            print('[%s] 方案无变化（复用上一版），跳过写盘' % cid)
+            # v677【方案未变化也要刷新"检查戳"】items 保持不动（差量、不闪图），
+            # 但 plan_at / plan_status / model_channel 必须更新 —— 否则前端会一直显示
+            # 旧通道（ukraine 就卡在凌晨离线补录的 injected 标记上），用户无法判断机制有没有跑。
+            # LLM 已经花了，这里不写等于白花；且这些字段变化不会改变图表内容。
+            _old_mp = card.get('metrics_plan') or {}
+            card['metrics_plan'] = {'plan_at': bj_now().strftime('%Y-%m-%d %H:%M'),
+                                    'plan_status': str(card.get('status') or ''),
+                                    'items': _old_mp.get('items') or merged,
+                                    'model_channel': ch,
+                                    'items_unchanged': True}
+            print('[%s] 方案无变化，仅刷新检查戳（%s）' % (cid, ch))
+            touched += 1
             continue
         card['metrics_plan'] = {'plan_at': bj_now().strftime('%Y-%m-%d %H:%M'),
                                 'plan_status': str(card.get('status') or ''),
