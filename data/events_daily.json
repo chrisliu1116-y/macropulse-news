@@ -1,32 +1,31 @@
 {
-  "generated": "2026-12-06 20:54",
+  "generated": "2026-12-07 07:42",
   "cards": {
     "iran": {
-      "status": "对峙僵持",
-      "progress_line": "当前态势：封锁对峙持续，美伊就海峡通航权展开舆论与军事博弈",
-      "lead": "霍尔木兹海峡维持封锁对峙，美方称已护送四千艘商船通行，伊方则通报海峡东部有油轮起火。",
-      "rest": "伊朗军队地面部队目前已进入高度戒备状态。美海军代理部长表示“史诗之怒”行动已保障19亿桶石油通过，但印太司令部承认相关行动消耗了部队战备能力。外交方面，伊朗外长在多哈与土耳其外长会晤，试图通过斡旋打破僵局，但目前海峡关闭现状未有实质改变。",
+      "status": "条件博弈",
+      "progress_line": "当前态势：外交博弈升级，伊方提出有条件开放海峡。",
+      "lead": "伊朗外长表态若美方满足要求将立即开放霍尔木兹海峡，目前海峡仍维持封锁对峙。",
+      "rest": "伊方强调从未离开谈判桌，正通过外交渠道释放复谈信号。与此同时，伊朗伊斯兰革命卫队再次捕获一架美制无人机，显示海峡周边的军事摩擦并未平息，通航现状暂未发生实质改变。",
       "facts": [
-        "伊朗称一艘油轮在霍尔木兹海峡以东区域起火",
-        "美国代理海军部长称“史诗之怒”行动已保护4000艘商船及19亿桶石油顺利通行",
-        "伊朗军队地面部队司令宣布边境保持高度戒备状态",
-        "伊朗外长与土耳其外长在多哈论坛期间就局势进行会晤"
+        "伊朗外长表示，若美国满足伊方要求，霍尔木兹海峡将立即开放",
+        "伊朗伊斯兰革命卫队宣布再次捕获一架美制MQM-170无人机",
+        "伊方重申从未离开谈判桌，此前已在多哈与土耳其方面进行斡旋接触"
       ],
       "noisy_dropped": [
-        "也门政府军：对17个胡塞武装目标进行了军事行动",
-        "以色列警方逮捕了6名涉嫌为伊朗从事间谍活动的公民",
-        "伊朗农业部公布白砂糖新价格"
+        "以色列政坛变天在即！埃森科特宣布已成功组阁",
+        "也门胡塞武装称袭击沙特利雅得地标性建筑",
+        "WTI原油开盘微涨，现报83.17美元/桶"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-06 20:51",
+      "updated": "2026-12-07 07:35",
       "_lead_truncated": false,
-      "summary": "霍尔木兹海峡维持封锁对峙，美方称已护送四千艘商船通行，伊方则通报海峡东部有油轮起火。伊朗军队地面部队目前已进入高度戒备状态。美海军代理部长表示“史诗之怒”行动已保障19亿桶石油通过，但印太司令部承认相关行动消耗了部队战备能力。外交方面，伊朗外长在多哈与土耳其外长会晤，试图通过斡旋打破僵局，但目前海峡关闭现状未有实质改变。",
-      "_summary_len": 161,
-      "_first_sent_len": 41,
+      "summary": "伊朗外长表态若美方满足要求将立即开放霍尔木兹海峡，目前海峡仍维持封锁对峙。伊方强调从未离开谈判桌，正通过外交渠道释放复谈信号。与此同时，伊朗伊斯兰革命卫队再次捕获一架美制无人机，显示海峡周边的军事摩擦并未平息，通航现状暂未发生实质改变。",
+      "_summary_len": 118,
+      "_first_sent_len": 36,
       "metrics_plan": {
-        "plan_at": "2026-12-06 20:54",
-        "plan_status": "对峙僵持",
+        "plan_at": "2026-12-07 07:40",
+        "plan_status": "条件博弈",
         "items": [
           {
             "type": "pred",
@@ -40,20 +39,6 @@
               "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
               "market_id": "6831497",
               "market_slug": "us-x-iran-effective-ceasefire-by-december-31-20261108"
-            }
-          },
-          {
-            "type": "pred",
-            "name": "12月7日前美伊维持停火概率",
-            "note": "当前停火协议执行情况监测",
-            "pred": {
-              "q": "iran",
-              "event": "US-Iran effective ceasefire continues through...?",
-              "market": "US x Iran effective ceasefire continues through December 7, 2026?",
-              "outcome": "Yes",
-              "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-              "market_id": "7489691",
-              "market_slug": "us-x-iran-effective-ceasefire-continues-through-december-7-20261130"
             }
           },
           {
@@ -89,33 +74,33 @@
         ],
         "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       },
-      "status_cls": "warn"
+      "status_cls": "live"
     },
     "fed": {
-      "status": "加息预期升温",
-      "progress_line": "当前态势：加息预期强化，机构普遍预测12月将加息25个基点。",
-      "lead": "市场普遍预期美联储下周将加息25个基点，尽管非农数据爆冷但难逆紧缩趋势。",
-      "rest": "华泰证券等机构预测美联储将执行年内最后一次加息，并可能在明年延续紧缩路径。目前焦点已转向下周公布的美国CPI数据，该数据将作为决议前的最后关键参考。白宫方面的降息施压与美联储潜在的加息意图依然维持对垒态势，下周超级央行周将定调年终政策走向。",
+      "status": "决议前夕",
+      "progress_line": "决议前夕：市场维持加息25BP高预期，特朗普密集施压要求降息",
+      "lead": "12月决议进入倒计时，市场维持加息25个基点的高预期，特朗普密集发声敦促大幅降息。",
+      "rest": "目前12月加息25个基点的概率升至96.6%。特朗普连续表态指责高利率导致房地产市场停滞并加重债务负担，要求美联储迅速行动。本周市场将迎来超级央行周，12月利率决议及美国CPI数据将成为定调年终政策走向的关键。",
       "facts": [
-        "华泰证券等机构发布前瞻，预计12月FOMC会议将加息25bp",
-        "市场分析指出，尽管非农就业数据大幅不及预期，但美联储下周加息的概率依然较高",
-        "下周将迎来超级央行周，美国CPI数据将成为决定利率走向的最后核心指标"
+        "市场定价显示美联储12月加息25个基点的概率已达96.6%",
+        "特朗普多次公开抨击美联储，要求其为偿还债务和挽救房地产市场而大幅降息",
+        "本周将迎来美联储年内收官决议及美国CPI数据公布"
       ],
       "noisy_dropped": [
-        "日本央行拟年内第三次加息，利率将升至1.5%",
-        "印度财政部长：认为加息不会影响经济增长",
-        "非农爆冷美股意外暴跌 年末行情还有戏吗？"
+        "对冲基金一年来首次看空澳元，AI交易担忧与降息预期加剧汇率压力",
+        "港股本周要闻前瞻｜恒生科技指数成份股扩容生效",
+        "欧洲央行Moulin表示，12月加息“可能有必要”"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-06 20:52",
+      "updated": "2026-12-07 07:37",
       "_lead_truncated": false,
-      "summary": "市场普遍预期美联储下周将加息25个基点，尽管非农数据爆冷但难逆紧缩趋势。华泰证券等机构预测美联储将执行年内最后一次加息，并可能在明年延续紧缩路径。目前焦点已转向下周公布的美国CPI数据，该数据将作为决议前的最后关键参考。白宫方面的降息施压与美联储潜在的加息意图依然维持对垒态势，下周超级央行周将定调年终政策走向。",
-      "_summary_len": 156,
-      "_first_sent_len": 35,
+      "summary": "12月决议进入倒计时，市场维持加息25个基点的高预期，特朗普密集发声敦促大幅降息。目前12月加息25个基点的概率升至96.6%。特朗普连续表态指责高利率导致房地产市场停滞并加重债务负担，要求美联储迅速行动。本周市场将迎来超级央行周，12月利率决议及美国CPI数据将成为定调年终政策走向的关键。",
+      "_summary_len": 146,
+      "_first_sent_len": 40,
       "metrics_plan": {
-        "plan_at": "2026-12-05 14:19",
-        "plan_status": "政策博弈",
+        "plan_at": "2026-12-07 07:41",
+        "plan_status": "决议前夕",
         "items": [
           {
             "type": "countdown",
@@ -165,53 +150,49 @@
             "name": "现货黄金",
             "note": "加息预期回落支撑金价反弹",
             "asset": "GOLD"
+          },
+          {
+            "type": "fact",
+            "name": "美联储隔夜逆回购规模",
+            "value": 5.04,
+            "unit": "亿美元",
+            "max": 10.0,
+            "src_quote": "美联储隔夜逆回购协议（RRP）使用规模为5.04亿美元",
+            "asof": "2026-12-04",
+            "ttl_days": 14,
+            "note": "截至 12-04 · 流动性回收规模较前日下降"
           }
         ],
-        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-        "items_unchanged": true
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       },
       "status_cls": "live"
     },
     "ukraine": {
-      "status": "谈判陷入僵局",
-      "progress_line": "当前态势：谈判陷入僵局。泽连斯基建议美方改变施压战术，阿布扎比下轮排期仍未敲定。",
-      "lead": "俄乌谈判进程持续陷入僵局，泽连斯基呼吁美方改变战术以推动俄方重回谈判桌。",
-      "rest": "针对未获邀参加G20峰会一事，泽连斯基质疑美方为确保普京出席而将其排除在外。目前阿布扎比框架下的下轮会谈排期仍未敲定，战俘交换及安保条款等核心分歧依旧存在，俄方此前关于邀请欧方参与的提议尚无实质进展。",
+      "status": "谈判僵持",
+      "progress_line": "当前态势：谈判陷入僵局，泽连斯基赴英寻求外交支持并敦促美方调整策略。",
+      "lead": "俄乌谈判进程持续僵持，泽连斯基已抵达英国参加克里米亚平台会议，并再次敦促美方改变策略。",
+      "rest": "泽连斯基强调需通过严厉制裁和增加防空供应来应对俄方袭击。目前阿布扎比框架下的下轮会谈排期仍未敲定，关于战俘交换及安保条款的核心分歧依旧存在，此前俄方提出的邀请欧方参与谈判的建议尚无实质进展。",
       "facts": [
-        "泽连斯基建议特朗普政府通过改变战术来推动普京进行谈判，并称形式可由美方决定。",
-        "乌方确认未获邀参加G20峰会，并认为美方此举是为避免俄方因乌方出席而拒绝参会。",
-        "阿布扎比框架下的下轮会谈排期及战俘交换等核心议程仍未取得突破。"
+        "泽连斯基抵达英国参加克里米亚平台第五次议会峰会，并与英方官员就加强防空进行会谈。",
+        "泽连斯基公开呼吁美国改变结束冲突的策略，主张通过更严厉制裁和增加军事供应施压俄方。",
+        "阿布扎比框架下的下轮会谈排期、战俘交换及安保条款等核心分歧在今日均无实质性突破。"
       ],
       "noisy_dropped": [
-        "梅德韦杰夫再次当选统一俄罗斯党主席",
-        "俄罗斯贝加尔湖水域发生6.0级地震",
-        "泽连斯基称上月俄军损失超6万人及能源设施遭袭"
+        "英国皇家空军将面向乌克兰飞行员开展直升机飞行相关培训",
+        "俄罗斯国防部：使用无人机打击了为乌克兰军方运营的船只",
+        "国际货币基金组织与乌克兰就第二轮和第三轮扩展基金机制（EFF）审查达成协议"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-06 20:53",
+      "updated": "2026-12-07 07:38",
       "_lead_truncated": false,
-      "summary": "俄乌谈判进程持续陷入僵局，泽连斯基呼吁美方改变战术以推动俄方重回谈判桌。针对未获邀参加G20峰会一事，泽连斯基质疑美方为确保普京出席而将其排除在外。目前阿布扎比框架下的下轮会谈排期仍未敲定，战俘交换及安保条款等核心分歧依旧存在，俄方此前关于邀请欧方参与的提议尚无实质进展。",
-      "_summary_len": 136,
-      "_first_sent_len": 35,
+      "summary": "俄乌谈判进程持续僵持，泽连斯基已抵达英国参加克里米亚平台会议，并再次敦促美方改变策略。泽连斯基强调需通过严厉制裁和增加防空供应来应对俄方袭击。目前阿布扎比框架下的下轮会谈排期仍未敲定，关于战俘交换及安保条款的核心分歧依旧存在，此前俄方提出的邀请欧方参与谈判的建议尚无实质进展。",
+      "_summary_len": 138,
+      "_first_sent_len": 42,
       "metrics_plan": {
-        "plan_at": "2026-12-05 02:02",
-        "plan_status": "僵持且待重启",
+        "plan_at": "2026-12-07 07:42",
+        "plan_status": "谈判僵持",
         "items": [
-          {
-            "type": "pred",
-            "name": "2026年底前举行高层外交会谈概率",
-            "note": "阿布扎比进程复谈排期停滞",
-            "pred": {
-              "q": "russia ukraine",
-              "event": "Next Russia-Ukraine senior diplomatic meeting by...?",
-              "market": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
-              "outcome": "Yes",
-              "slug": "next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
-              "market_id": "6992295",
-              "market_slug": "next-russia-ukraine-senior-diplomatic-meeting-by-december-31-2026"
-            }
-          },
           {
             "type": "pred",
             "name": "2027年底前达成停火协议概率",
@@ -253,9 +234,16 @@
             "asof": "2026-12-04",
             "ttl_days": 14,
             "note": "截至 12-04 · 乌外长称远程打击初显成效"
+          },
+          {
+            "type": "since",
+            "name": "俄乌冲突持续天数",
+            "date": "2022-02-24",
+            "max": 2000,
+            "note": "自2022年2月冲突爆发起计"
           }
         ],
-        "model_channel": "injected"
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       },
       "status_cls": "warn"
     },
@@ -284,6 +272,26 @@
       "archived_at": "2026-11-23",
       "archived_by": "manual",
       "_auto_archived": true
+    },
+    "apec": {
+      "status": "跟踪观察",
+      "status_cls": "watch",
+      "progress_line": "当前态势：主线暂无权威进展，市场静待核心成果文件发布",
+      "lead": "2026年APEC领导人非正式会议主线暂无权威进展。",
+      "rest": "目前市场正密切关注会议期间关于亚太自贸区（FTAAP）路径图的实质性突破，以及中、美、俄等主要经济体元首的潜在多边互动。后续需重点跟踪《领导人宣言》的发布及数字经济、绿色增长等核心议题的落地情况，以及下届东道主的交接安排。",
+      "facts": [
+        "主线暂无权威进展。"
+      ],
+      "noisy_dropped": [],
+      "archived": true,
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
+      "updated": "2026-12-07 07:39",
+      "_lead_truncated": false,
+      "summary": "2026年APEC领导人非正式会议主线暂无权威进展。目前市场正密切关注会议期间关于亚太自贸区（FTAAP）路径图的实质性突破，以及中、美、俄等主要经济体元首的潜在多边互动。后续需重点跟踪《领导人宣言》的发布及数字经济、绿色增长等核心议题的落地情况，以及下届东道主的交接安排。",
+      "_summary_len": 137,
+      "_first_sent_len": 25,
+      "_auto_archived": true,
+      "archived_at": "2026-12-06"
     }
   },
   "model_channels": [
@@ -308,81 +316,72 @@
       "configured": true
     }
   ],
-  "archive": {
-    "apec": {
-      "status": "达成深圳展望",
-      "progress_line": "成果文件发布：会议达成《深圳展望》核心成果，中方领导人密集会见多国首脑",
-      "lead": "会议达成《深圳展望》核心成果，习近平密集会见泰、新、澳、印尼等多国领导人。",
-      "rest": "王毅表示《深圳展望》是本次中国年最重要成果。会议同步发布《亚太经合组织互联互通蓝图》，旨在深化区域经贸与数智合作。目前多边会晤持续进行，重点聚焦双边经贸关系与区域互联互通。",
-      "facts": [
-        "王毅宣布会议达成《深圳展望》，定性为APEC中国年最重要成果",
-        "习近平分别会见泰国总理阿努廷、新加坡总理黄循财、澳大利亚总理阿尔巴尼斯及印尼总统普拉博沃",
-        "《亚太经合组织互联互通蓝图》正式发布"
-      ],
-      "noisy_dropped": [
-        "亚太经合组织新世代青年企业家峰会在港举行",
-        "财联社11月20日电，芝加哥联储主席古尔斯比称，关税对通胀的影响现在应已消退。"
-      ],
-      "archived": true,
-      "model_channel": "skip-archived",
-      "_lead_truncated": false,
-      "summary": "会议达成《深圳展望》核心成果，习近平密集会见泰、新、澳、印尼等多国领导人。王毅表示《深圳展望》是本次中国年最重要成果。会议同步发布《亚太经合组织互联互通蓝图》，旨在深化区域经贸与数智合作。目前多边会晤持续进行，重点聚焦双边经贸关系与区域互联互通。",
-      "_summary_len": 123,
-      "_first_sent_len": 36,
-      "_auto_archived": true,
-      "archived_at": "2026-11-22"
-    }
-  },
+  "archive": {},
   "incubator_log": [
     {
       "date": "2026-12-06",
-      "theme": "俄乌",
-      "n_candidates": 12,
+      "theme": "伊朗/中东",
+      "n_candidates": 36,
       "decision": "rejected",
-      "reason": "内容完全属于现有卡“谈判陷入僵局”的延续。",
-      "channel": "groq/qwen3.8-27b"
+      "reason": "无Polymarket活跃合约(严格模式拒绝建卡)",
+      "channel": "groq/qwen3.8-27b(no-poly-contract)"
     },
     {
       "date": "2026-12-06",
       "theme": "美联储/利率",
-      "n_candidates": 6,
+      "n_candidates": 14,
       "decision": "rejected",
-      "reason": "部分属美联储卡进展，部分为宏观预告，非独立新事件",
+      "reason": "属于现有美联储决议卡的最新进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-06",
+      "theme": "贵金属",
+      "n_candidates": 11,
+      "decision": "rejected",
+      "reason": "纯行情波动播报，无明确事件驱动主体",
       "channel": "groq/qwen3.8-27b"
     },
     {
       "date": "2026-12-06",
       "theme": "科技股",
-      "n_candidates": 9,
+      "n_candidates": 12,
       "decision": "rejected",
       "reason": "命中已归档卡主题关键词(英伟达)：归档即终态，禁止同题复活"
-    },
-    {
-      "date": "2026-12-06",
-      "theme": "伊朗/中东",
-      "n_candidates": 48,
-      "decision": "rejected",
-      "reason": "属于现有霍尔木兹/中东对峙卡的进展",
-      "channel": "groq/qwen3.8-27b"
     },
     {
       "date": "2026-12-06",
       "theme": "原油/能源",
       "n_candidates": 3,
       "decision": "rejected",
-      "reason": "属于伊朗能源政策及产能更新，且与现有中东地缘对峙卡片内容不同，但暂不构成重大地缘突发事件，归类为现有能源格局相关进展。",
+      "reason": "属现有伊朗地缘/能源博弈卡的后续政策进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-06",
+      "theme": "英伟达/黄仁勋",
+      "n_candidates": 5,
+      "decision": "rejected",
+      "reason": "命中已归档卡主题关键词(黄仁勋,英伟达)：归档即终态，禁止同题复活"
+    },
+    {
+      "date": "2026-12-06",
+      "theme": "俄乌",
+      "n_candidates": 9,
+      "decision": "rejected",
+      "reason": "属于现有活跃卡片“谈判僵持”的延续进展，不符合新建卡条件。",
       "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
   "archive_policy_log": [
     {
-      "action": "clean",
+      "action": "archive",
       "card": "apec",
-      "reason": "归档超14天"
+      "reason": "终局完结"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-06 20:54",
+    "generated": "2026-12-07 07:42",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
