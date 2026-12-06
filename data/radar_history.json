@@ -814,5 +814,205 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-06 20:54:39",
+  "week": "2026-W49",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 17,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 0,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1441,
+  "existing_cards": 4,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026",
+    "vol24h": 370624,
+    "endDate": "2026-12-08T17:00:00Z",
+    "gap_usd": 29376
+   },
+   {
+    "title": "What price will Bitcoin hit on December 6?",
+    "slug": "what-price-will-bitcoin-hit-on-december-6-2026",
+    "vol24h": 351371,
+    "endDate": "2026-12-07T05:00:00Z",
+    "gap_usd": 48629
+   },
+   {
+    "title": "SC Heerenveen vs. SC Cambuur-Leeuwarden - More Markets",
+    "slug": "ere-her1-cam-2026-12-06-more-markets",
+    "vol24h": 339039,
+    "endDate": "2026-12-06T11:15:00Z",
+    "gap_usd": 60961
+   },
+   {
+    "title": "What price will Ethereum hit in 2026?",
+    "slug": "what-price-will-ethereum-hit-before-2027",
+    "vol24h": 330326,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 69674
+   },
+   {
+    "title": "ADO Den Haag vs. SBV Excelsior",
+    "slug": "ere-ado-exc-2026-12-06",
+    "vol24h": 329102,
+    "endDate": "2026-12-06T15:45:00Z",
+    "gap_usd": 70898
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 317693,
+    "endDate": "2026-12-31T20:29:00Z",
+    "gap_usd": 82307
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "slug": "pgl-major-singapore-2026-winner-1793811600000",
+    "vol24h": 310880,
+    "endDate": "2026-12-15T04:59:00Z",
+    "gap_usd": 89120
+   },
+   {
+    "title": "Jaguars vs. Bears",
+    "slug": "nfl-jax-chi-2026-12-06",
+    "vol24h": 272546,
+    "endDate": "2026-12-06T18:00:00Z",
+    "gap_usd": 127454
+   },
+   {
+    "title": "Chargers vs. Buccaneers",
+    "slug": "nfl-lac-tb-2026-12-06",
+    "vol24h": 250692,
+    "endDate": "2026-12-06T18:00:00Z",
+    "gap_usd": 149308
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 240141,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 159859
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 9044415,
+    "days_left": 390,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 4816183,
+    "days_left": 0,
+    "slug": "cs2-navi-aur1-2026-12-06"
+   },
+   {
+    "title": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
+    "vol24h": 4536923,
+    "days_left": 0,
+    "slug": "cs2-mouz-ts7-2026-12-06"
+   },
+   {
+    "title": "Athletic Club vs. Real Madrid CF",
+    "vol24h": 2128433,
+    "days_left": 0,
+    "slug": "lal-bil-rea-2026-12-06"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 2024360,
+    "days_left": 25,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
+    "vol24h": 1472518,
+    "days_left": 0,
+    "slug": "dota2-playti-nem-2026-12-06"
+   },
+   {
+    "title": "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
+    "vol24h": 1166451,
+    "days_left": 0,
+    "slug": "dota2-liquid-ty-2026-12-06"
+   },
+   {
+    "title": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
+    "vol24h": 1138334,
+    "days_left": 0,
+    "slug": "dota2-navi-xtreme-2026-12-06"
+   },
+   {
+    "title": "CA Osasuna vs. Elche CF",
+    "vol24h": 1093524,
+    "days_left": 0,
+    "slug": "lal-osa-elc-2026-12-06"
+   },
+   {
+    "title": "What price will Bitcoin hit November 30-December 6?",
+    "vol24h": 763419,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026"
+   },
+   {
+    "title": "Will the US confirm that aliens exist by...?",
+    "vol24h": 541935,
+    "days_left": 25,
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 535026,
+    "days_left": 25,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 2231602,
+    "reason": "CF48h具体实体命中1条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 709987,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 688762,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Clarity Act (H.R.3633) signed into law in 2026?",
+    "vol24h": 406626,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 2231602,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 688762,
+    "matched": "iran:israel"
+   }
+  ],
+  "llm_reject": []
  }
 ]
