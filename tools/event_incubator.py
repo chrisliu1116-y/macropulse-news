@@ -284,6 +284,27 @@ def apply_archive_policy(events, verbose=True):
                 pass
     return logs
 
+def archived_keywords(events):
+    """已归档卡的主题关键词集合（供「归档即终态」硬拦截）。
+
+    【v668 · 2026-12-08 归档卡复活事故修复】
+    原实现只扫 events['cards'] 里 archived=true 的卡。但 apply_archive_policy 的
+    「归档超 14 天」策略会把这类卡**从 cards 移入 events['archive'](dict)**，
+    移出后它就从关键词清单里消失 → 硬拦截失效 → incubator 从快讯重建同主题卡
+    （huang：archived_at=2026-11-23，12-07 满 14 天被清出，20:55 被重建成
+    archived=false，用户实锤"归档的卡又写回了，已发生多次"）。
+    现在 cards + archive 双源合并，任何归档形态都能拦住同题复活。
+    """
+    out = []
+    sources = [c for c in (events.get('cards') or {}).values() if isinstance(c, dict) and c.get('archived')]
+    sources += [c for c in (events.get('archive') or {}).values() if isinstance(c, dict)]
+    for c in sources:
+        out += [str(x).lower() for x in (c.get('newsKeys') or []) if str(x).strip()]
+        for k in ('title', 'status', 'summary', 'lead'):
+            out += [w.lower() for w in re.split(r'[/\s,，。]+', str(c.get(k, '') or '')) if len(w) >= 3]
+    return set(w for w in out if len(w) >= 3)
+
+
 def heat(c):
     """热度分：有效事实数 + 非休眠 + 非归档"""
     return len(c.get('facts') or []) + (0 if c.get('dormant') else 1) + (0 if c.get('archived') else 1)
@@ -353,14 +374,7 @@ def main():
         if bits: existing_themes.append(' / '.join(bits))
     # 已归档卡的主题关键词硬清单：任一主题桶关键词命中归档卡的 newsKeys/summary，
     # 该主题组直接跳过建卡（用户归档=终态，绝不允许同题复活）。
-    archived_kw = []
-    for c in events.get('cards', {}).values():
-        if not c.get('archived'):
-            continue
-        archived_kw += [str(x).lower() for x in (c.get('newsKeys') or []) if str(x).strip()]
-        for k in ('title', 'status', 'summary'):
-            archived_kw += [w.lower() for w in re.split(r'[/\s,，。]+', str(c.get(k, '') or '')) if len(w) >= 3]
-    archived_kw = set(w for w in archived_kw if len(w) >= 3)
+    archived_kw = archived_keywords(events)
 
     # 按主题聚类：只有同主题≥min_high条才进建卡判断（防零散新闻拼凑误建卡）
     groups = cluster_candidates(candidates)

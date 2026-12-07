@@ -4,5 +4,11 @@
   "dormant": false,
   "locked_at": "2026-11-20 19:32",
   "reason": "APEC峰会已闭幕,终态归档,禁止复活"
+ },
+ "huang": {
+  "archived": true,
+  "dormant": false,
+  "locked_at": "2026-12-08 01:30",
+  "reason": "用户 2026-11-23 手动归档；12-08 复活事故修复后补锁"
  }
 }

@@ -450,6 +450,17 @@ def main():
     }
     result = {'generated': bj_now_str(), 'cards': {},
               'model_channels': model_status()}
+    # 【v668 归档卡复活根治 · 2026-12-08】写盘前必须继承 prev 的**非 cards 顶层字段**。
+    # 事故链（用户 12-08 01:20 实锤，已发生多次）：huang 卡 archived_at=2026-11-23，
+    # incubator 的「归档超 14 天」策略把它从 cards 移入 archive(dict)；下一班本脚本
+    # 以 prev 为基底重建 result，但只继承了 cards —— archive/archive_policy_log/
+    # incubator_log/radar_publish 全被丢弃，写盘即清空 archive。archive 一空，
+    # incubator 的「归档主题硬拦截」就查不到该卡关键词（它只扫 cards），于是从快讯
+    # 重新建同主题新卡，archived=false → **归档卡复活**。
+    # 与 v667「始终以 prev 为基底」同源，那次只补了 cards，此处补齐其余顶层字段。
+    for _pk in ('archive', 'archive_policy_log', 'incubator_log', 'radar_publish'):
+        if _pk in prev:
+            result[_pk] = prev[_pk]
     # v667【始终以 prev 为基底】原实现只在单卡模式继承 prev，全量模式每班重建
     # cards 字典 → evolve 不产出的字段全被抹掉：title/icon/newsKeys/poly_keywords/
     # confirmed_at，以及**metrics_plan**。后者尤其致命：plan_metrics 在 evolve 之后

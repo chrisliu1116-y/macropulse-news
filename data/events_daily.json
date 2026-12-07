@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 20:55",
+  "generated": "2026-12-08 01:30",
   "cards": {
     "iran": {
       "status": "封锁僵持",
@@ -266,22 +266,29 @@
       "archived_at": "2026-12-06"
     },
     "huang": {
-      "status": "等待进展",
-      "status_cls": "watch",
-      "progress_line": "当前态势：主线暂无权威进展，持续关注调查后续及管理层动向",
-      "lead": "目前关于黄仁勋相关调查及英伟达 CEO 接任安排主线暂无权威进展。",
-      "rest": "市场正持续关注相关调查的后续结论、黄仁勋本人的最新动向以及英伟达董事会对管理层调整的官方声明。目前核心管理层与董事会尚未发布进一步的人事变动或调查反馈，事件仍处于关键观察期，需警惕后续可能出现的管理层变动风险。",
+      "status": "黄仁勋正式复职",
+      "progress_line": "当前态势：管理层回归。英伟达董事会一致同意恢复黄仁勋CEO职务，特朗普证实政府无违法证据并公开背书。",
+      "lead": "英伟达董事会一致同意恢复黄仁勋CEO职务，特朗普证实政府未发现其违法证据并公开支持其复职。",
+      "rest": "黄仁勋表示荣幸回归并已准备投入工作。公司强调重新委任无安全风险，Harvey C. Jones 留任董事会主席，内部调查将持续直至结束。",
       "facts": [
-        "主线暂无权威进展"
+        "英伟达董事会一致同意恢复黄仁勋总裁兼首席执行官职务",
+        "特朗普表示美国司法部长已证实政府没有证据表明黄仁勋从事任何非法行为，并评价复职决定正确且恰当",
+        "黄仁勋回应称很荣幸重返英伟达，并表示迫不及待地想回去工作",
+        "公司宣布 Harvey C. Jones 将继续担任董事会主席，内部调查将继续进行直至结束"
       ],
-      "noisy_dropped": [],
-      "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-07 20:55",
+      "noisy_dropped": [
+        "英伟达美股盘前涨幅扩大至30%",
+        "黄仁勋重返英伟达后，交易员加大英国央行和欧洲央行加息押注",
+        "美国信用违约风险在黄仁勋复职后进一步缓解"
+      ],
+      "archived": true,
+      "model_channel": "skip-archived",
       "_lead_truncated": false,
-      "summary": "目前关于黄仁勋相关调查及英伟达 CEO 接任安排主线暂无权威进展。市场正持续关注相关调查的后续结论、黄仁勋本人的最新动向以及英伟达董事会对管理层调整的官方声明。目前核心管理层与董事会尚未发布进一步的人事变动或调查反馈，事件仍处于关键观察期，需警惕后续可能出现的管理层变动风险。",
-      "_summary_len": 138,
-      "_first_sent_len": 32
+      "summary": "英伟达董事会一致同意恢复黄仁勋CEO职务，特朗普证实政府未发现其违法证据并公开支持其复职。黄仁勋表示荣幸回归并已准备投入工作。公司强调重新委任无安全风险，Harvey C. Jones 留任董事会主席，内部调查将持续直至结束。",
+      "_summary_len": 113,
+      "_first_sent_len": 44,
+      "archived_at": "2026-11-23",
+      "archived_by": "manual"
     }
   },
   "model_channels": [
@@ -365,7 +372,13 @@
       "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
-  "archive_policy_log": [],
+  "archive_policy_log": [
+    {
+      "action": "restore",
+      "card": "huang",
+      "reason": "12-08 修复归档卡复活：evolve 丢 archive 字段 + incubator 只扫 cards，已双重修复"
+    }
+  ],
   "radar_publish": {
     "generated": "2026-12-07 20:55",
     "skeleton_added": 0,
