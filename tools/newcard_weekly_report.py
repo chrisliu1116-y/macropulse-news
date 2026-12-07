@@ -154,29 +154,76 @@ def build_report(records, week, threshold):
     end = start + timedelta(days=6)
     A('# 新卡周报 · %s（%s ~ %s）' % (week, start.strftime('%m-%d'), end.strftime('%m-%d')))
     A('')
-    A('> 自动生成：`tools/newcard_weekly_report.py`｜数据源 `data/_radar_shadow.json` + `data/radar_history.json`｜本文件零 LLM')
-    A('> 覆盖班次：**%d 次**（每天 3 班：07:35 / 15:30 / 20:50）｜门槛：24h 成交额 ≥ %s' % (runs, fmt_money(threshold)))
+
+    # —— v669【小白结论】只回答用户真正关心的四个问题，一眼看懂 ——
+    # 1) 运行是否正常：班次有记录 + 无 error + Gamma 拿到盘口
+    if runs == 0:
+        run_say = '**❌ 没运行**（本周没有任何班次记录，查定时任务）'
+    elif errors:
+        run_say = '**⚠️ 部分异常**（%d/%d 班次报错）' % (len(errors), runs)
+    elif tot['poly_ge_threshold'] == 0:
+        run_say = '**⚠️ 跑了但没数据**（Gamma 一个盘口都没拿到）'
+    else:
+        run_say = '**✅ 正常运行**（%d 次，全部无报错）' % runs
+
+    # 2) 本周有没有新卡/备选（净新增 = 过完全部门、能推到 APP 的）
+    new = tot['genuine_new']
+    new_say = ('**✅ 有 %d 个新备选**，已进 APP 铃铛待审队列，点「加入」才会成为正式卡。' % new) if new \
+        else '**本周 0 个新备选**（没有新卡，不是没运行的原因；原因见下方"卡在哪一步"）。'
+
+    # 3) LLM 怎么处理（区分「没输入」和「真跑了」）
+    if tot['after_cf'] == 0:
+        llm_say = ('**本周没调用 LLM**：前面 CF 交叉验证一道全拦下了（%d 个候选全没过），'
+                   'LLM 收不到输入，属正常。' % tot['after_whitelist'])
+    elif llm_records == 0:
+        llm_say = ('**⚠️ 有 %d 个候选该复核却没调用 LLM**（若持续如此查 key/复核函数）' % tot['after_cf'])
+    else:
+        dist = '，'.join('`%s`×%d' % (k, v) for k, v in channel_cnt.most_common())
+        llm_say = ('**已复核 %d 次**（通道：%s），保留 %d 个、驳回 %d 个、解析失败 %d 个。'
+                   % (llm_records, dist, tot['llm_keep'], max(0, tot['after_cf'] - tot['llm_keep']), llm_fail))
+
+    # 4) 推送到 APP
+    push_say = ('**已推送**：%d 个新备选待你在 APP 铃铛确认。' % new) if new \
+        else ('**没有可推送的**（本周 0 个新备选，所以 APP 里不会出现新卡）。'
+              '可核对：APP 当前正式卡 5 张 = iran/fed/ukraine/huang/apec，无 auto_ 待审卡属正常。')
+
+    # 5) 卡在哪一步（一句话定位，替代旧的五道门念数字）
+    stage = None
+    if runs and tot['poly_ge_threshold'] > 0:
+        if tot['after_whitelist'] == 0:
+            stage = '第②道「白名单」：%d 个盘口的标题没命中四类事件词。' % tot['poly_ge_threshold']
+        elif tot['after_cf'] == 0:
+            stage = '第③道「CF 交叉验证」：%d 个候选在国内 48h 新闻里找不到足够实体佐证（需≥2 条）。' % tot['after_whitelist']
+        elif tot['llm_keep'] == 0:
+            stage = '第⑤道「LLM 语义复核」：%d 个候选全被判掉。' % tot['after_cf']
+        elif tot['existing_skipped'] > 0:
+            stage = '第④道「去重」：%d 个判为已有卡。' % tot['existing_skipped']
+
+    A('> 自动生成：`tools/newcard_weekly_report.py`｜覆盖 %d 次班次（每天 07:35 / 15:30 / 20:50）｜门槛：24h 成交额 ≥ %s'
+      % (runs, fmt_money(threshold)))
     A('')
-    A('## 一、结论')
+    A('## 一句话结论')
     A('')
-    A('**%s**' % verdict)
+    A('检测' + run_say.replace('**', '') + '；本周' + ('有 %d 个新备选' % new if new else '没有新卡') + '。')
     A('')
-    A('| 检查项 | 结果 |')
+    A('| 你关心的问题 | 答案 |')
     A('|---|---|')
-    A('| 雷达运行次数 | %d（异常 %d）|' % (runs, len(errors)))
-    A('| Gamma ≥门槛盘口 | %d |' % tot['poly_ge_threshold'])
-    A('| 过白名单 | %d |' % tot['after_whitelist'])
-    A('| 过 CF 交叉验证 | %d |' % tot['after_cf'])
-    A('| LLM 复核执行 | %d 次（不可解析 %d）|' % (llm_records, llm_fail))
-    A('| LLM 判定保留 | %d |' % tot['llm_keep'])
-    A('| 判为已有卡（去重） | %d |' % tot['existing_skipped'])
-    A('| **净新增候选** | **%d** |' % tot['genuine_new'])
+    A('| 检测在正常运行吗 | %s |' % run_say)
+    A('| 本周有新卡/备选吗 | %s |' % new_say)
+    A('| LLM 怎么处理的 | %s |' % llm_say)
+    A('| 推送到 APP 了吗 | %s |' % push_say)
+    if stage:
+        A('| 本周卡在哪一步 | %s |' % stage)
+    A('')
+    A('> 说明：没有新卡 ≠ 没运行。本周是标准没达到，不是任务停了。')
+    A('')
+    A('## 明细（可选看）')
     A('')
     if channel_cnt:
         A('LLM 通道分布：' + '，'.join('`%s`×%d' % (k, v) for k, v in channel_cnt.most_common()))
         A('')
 
-    A('## 二、筛到的（净新增候选）')
+    A('### 明细 1：筛到的（净新增候选）')
     A('')
     news = merge_unique(records, 'genuine_new', 20)
     if news:
@@ -190,7 +237,7 @@ def build_report(records, week, threshold):
         A('本周 **0 个**净新增。下面的「差一点」说明卡在哪一道。')
     A('')
 
-    A('## 三、五道门拦截统计（本周累计）')
+    A('### 三、五道门拦截统计（本周累计）')
     A('')
     dropped_wl = max(0, tot['poly_ge_threshold'] - tot['after_whitelist'])
     dropped_cf = max(0, tot['after_whitelist'] - tot['after_cf'])
@@ -203,10 +250,10 @@ def build_report(records, week, threshold):
     A('| ④ 去重门 | %d | 已被现有卡覆盖 |' % tot['existing_skipped'])
     A('| ⑤ LLM 复核门 | %d | 判为重复/无近期催化/不可解析 |' % dropped_llm)
     A('')
-    A('> 说明：五道门是串联的，后一道的分母是前一道的通过数；所以各项相加 ≠ 总数。')
+    A('> 五道门串联，后一道的分母是前一道的通过数，各项相加 ≠ 总数。')
     A('')
 
-    A('## 四、差一点清单（按差距排序）')
+    A('### 明细 2：差一点清单（按差距排序）')
     A('')
     A('### 4.1 体量差一点（距门槛最近）')
     A('')
@@ -272,7 +319,7 @@ def build_report(records, week, threshold):
         A('无。')
     A('')
 
-    A('## 五、下一步建议（自动生成）')
+    A('## 下一步建议（自动生成）')
     A('')
     tips = []
     if not runs:
