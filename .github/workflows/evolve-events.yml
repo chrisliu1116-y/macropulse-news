@@ -218,10 +218,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # v465：滚动池已由上面「立即持久化补抓池」步骤(if:always)独立提交，
           # 这里只管事件卡，避免护栏assert失败时拖累滚动池落库。
-          if [ -z "$(git status --porcelain -- data/events_daily.json)" ]; then
-            echo "事件卡无变化，跳过提交"
+          # v668【锁文件必须提交】原判定/提交只覆盖 events_daily.json。但
+          # evolve_events.py 的「锁自愈」会往 data/event_locks.json 写新归档卡的锁，
+          # 不提交就丢 → 下轮锁缺失 → 归档卡失去最后一道防复活闸（huang 复活事故同源）。
+          if [ -z "$(git status --porcelain -- data/events_daily.json data/event_locks.json)" ]; then
+            echo "事件卡/锁无变化，跳过提交"
           else
-            git add data/events_daily.json
+            git add data/events_daily.json data/event_locks.json
             # v501修复: 先rebase再commit(原顺序commit后pull因unstaged改动冲突);
             # 只暂存目标文件避免把build_news_map导出的json一起带进来。
             git -c user.name="evolve-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
