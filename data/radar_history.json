@@ -1196,5 +1196,197 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-07 15:34:09",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 14,
+   "after_whitelist": 5,
+   "after_cf": 0,
+   "distant_flagged": 1,
+   "llm_keep": 0,
+   "existing_skipped": 3,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1356,
+  "existing_cards": 4,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "ADO Den Haag vs. SBV Excelsior",
+    "slug": "ere-ado-exc-2026-12-06",
+    "vol24h": 386731,
+    "endDate": "2026-12-06T15:45:00Z",
+    "gap_usd": 13269
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 302628,
+    "endDate": "2026-12-31T20:29:00Z",
+    "gap_usd": 97372
+   },
+   {
+    "title": "TIME Person of the Year 2026: Which theme?",
+    "slug": "time-person-of-the-year-2026-which-theme",
+    "vol24h": 299397,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 100603
+   },
+   {
+    "title": "Pro Football: 2027 Champion",
+    "slug": "pro-football-2027-champion-20260729185915366",
+    "vol24h": 296838,
+    "endDate": "2027-04-01T03:59:00Z",
+    "gap_usd": 103162
+   },
+   {
+    "title": "Bitcoin above ___ on December 7?",
+    "slug": "bitcoin-above-on-december-7-2026",
+    "vol24h": 289029,
+    "endDate": "2026-12-07T17:00:00Z",
+    "gap_usd": 110971
+   },
+   {
+    "title": "Nonthaburi 3: Karan Singh vs Moerani Bouzige",
+    "slug": "atp-sing-bouzige-2026-12-07",
+    "vol24h": 280615,
+    "endDate": "2026-12-15T03:00:00Z",
+    "gap_usd": 119385
+   },
+   {
+    "title": "TIME Person of the Year 2026",
+    "slug": "time-person-of-the-year-2026",
+    "vol24h": 271398,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 128602
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 258667,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 141333
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 253188,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 146812
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 251053,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 148947
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 2310604,
+    "days_left": 389,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Lakers vs. Thunder",
+    "vol24h": 2012427,
+    "days_left": -1,
+    "slug": "nba-lal-okc-2026-12-06"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 1647600,
+    "days_left": 24,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Eagles vs. Cardinals",
+    "vol24h": 1569491,
+    "days_left": -1,
+    "slug": "nfl-phi-ari-2026-12-06"
+   },
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "vol24h": 530015,
+    "days_left": 1,
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 504258,
+    "days_left": 24,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 5 - December 7, 2026?",
+    "vol24h": 450991,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-5-december-7-2026"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 436297,
+    "days_left": 7,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   },
+   {
+    "title": "CD Guadalajara vs. CF Monterrey",
+    "vol24h": 421874,
+    "days_left": -1,
+    "slug": "mex-gua-mon1-2026-12-06"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 4390596,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1528691,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1340913,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 1206305,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Clarity Act (H.R.3633) signed into law in 2026?",
+    "vol24h": 456643,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 4390596,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1340913,
+    "matched": "iran:israel"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 1206305,
+    "matched": "ukraine:russia"
+   }
+  ],
+  "llm_reject": []
  }
 ]
