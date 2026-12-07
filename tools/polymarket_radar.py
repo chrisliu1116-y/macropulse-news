@@ -294,7 +294,14 @@ def zhipu_review(ev_title, cat, cf_summary, days_left=None):
         )
         text, ch = chat([{'role': 'user', 'content': prompt}], max_tokens=120, timeout=40)
         m = re.search(r'\{[\s\S]*?\}', text)
-        return json.loads(m.group(0)) if m else {'keep': None, 'reason': '解析失败:' + text[:60], 'channel': ch}
+        if m:
+            try:
+                out = json.loads(m.group(0))
+                out['channel'] = ch   # v668修：成功也必须带通道，否则周报 llm_channels 恒0
+                return out
+            except Exception:
+                return {'keep': None, 'reason': '解析失败:' + text[:60], 'channel': ch}
+        return {'keep': None, 'reason': '解析失败:' + text[:60], 'channel': ch}
     except Exception as e:
         return {'keep': None, 'reason': 'LLM复核失败:' + type(e).__name__ + ':' + str(e)[:80]}
 
