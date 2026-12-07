@@ -1388,5 +1388,210 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-07 20:55:48",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 17,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 1,
+   "llm_keep": 0,
+   "existing_skipped": 3,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1539,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "slug": "pgl-major-singapore-2026-winner-1793811600000",
+    "vol24h": 396274,
+    "endDate": "2026-12-15T04:59:00Z",
+    "gap_usd": 3726
+   },
+   {
+    "title": "Bitcoin above ___ on December 7?",
+    "slug": "bitcoin-above-on-december-7-2026",
+    "vol24h": 377676,
+    "endDate": "2026-12-07T17:00:00Z",
+    "gap_usd": 22324
+   },
+   {
+    "title": "What price will Bitcoin hit on December 7?",
+    "slug": "what-price-will-bitcoin-hit-on-december-7-2026",
+    "vol24h": 359004,
+    "endDate": "2026-12-08T05:00:00Z",
+    "gap_usd": 40996
+   },
+   {
+    "title": "TIME Person of the Year 2026: Which theme?",
+    "slug": "time-person-of-the-year-2026-which-theme",
+    "vol24h": 345722,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 54278
+   },
+   {
+    "title": "Trnava 2: Nikolai Barsukov vs Dominik Recek",
+    "slug": "atp-barsuko-recek-2026-12-07",
+    "vol24h": 339124,
+    "endDate": "2026-12-14T09:00:00Z",
+    "gap_usd": 60876
+   },
+   {
+    "title": "Next Party Secretary of Shanghai?",
+    "slug": "next-party-secretary-of-shanghai",
+    "vol24h": 328051,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 71949
+   },
+   {
+    "title": "TIME Person of the Year 2026",
+    "slug": "time-person-of-the-year-2026",
+    "vol24h": 315488,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 84512
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 303652,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 96348
+   },
+   {
+    "title": "Pro Football: 2027 Champion",
+    "slug": "pro-football-2027-champion-20260729185915366",
+    "vol24h": 301619,
+    "endDate": "2027-04-01T03:59:00Z",
+    "gap_usd": 98381
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 295931,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 104069
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 1692737,
+    "days_left": 24,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Eagles vs. Cardinals",
+    "vol24h": 1530670,
+    "days_left": -1,
+    "slug": "nfl-phi-ari-2026-12-06"
+   },
+   {
+    "title": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Group Stage",
+    "vol24h": 1514500,
+    "days_left": 0,
+    "slug": "dota2-navi-liquid-2026-12-07"
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 1289059,
+    "days_left": 389,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Group Stage",
+    "vol24h": 1134889,
+    "days_left": 0,
+    "slug": "dota2-ty-1win-2026-12-07"
+   },
+   {
+    "title": "Dota 2: PlayTime vs DO KONCA (BO3) - DreamLeague Group Stage",
+    "vol24h": 752692,
+    "days_left": 0,
+    "slug": "dota2-playti-konca-2026-12-07"
+   },
+   {
+    "title": "Nonthaburi 3: Markus Malaszszak vs Yasutaka Uchiyama",
+    "vol24h": 683438,
+    "days_left": 7,
+    "slug": "atp-malaszs-uchiyam-2026-12-07"
+   },
+   {
+    "title": "M25 Islamabad: Artem Bogomolov vs Makar Elesin",
+    "vol24h": 648654,
+    "days_left": 6,
+    "slug": "itf-bogomo1-elesin1-2026-12-07"
+   },
+   {
+    "title": "Nonthaburi 3: Thijs Boogaard vs Maximus Jones",
+    "vol24h": 579669,
+    "days_left": 7,
+    "slug": "atp-boogaar-jon-2026-12-07"
+   },
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "vol24h": 538954,
+    "days_left": 1,
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 520114,
+    "days_left": 24,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Dota 2: RISE vs Team Lynx (BO3) - DreamLeague Group Stage",
+    "vol24h": 518128,
+    "days_left": 0,
+    "slug": "dota2-rise1-lynx-2026-12-07"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 6101594,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1977865,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 1311297,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1104474,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 6101594,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 1311297,
+    "matched": "ukraine:russia"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1104474,
+    "matched": "iran:israel"
+   }
+  ],
+  "llm_reject": []
  }
 ]
