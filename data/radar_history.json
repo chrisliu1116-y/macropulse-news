@@ -1593,5 +1593,215 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-08 07:39:35",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 18,
+   "after_whitelist": 5,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 3,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1709,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "vol24h": 390113,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 9887
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "slug": "what-price-will-bitcoin-hit-in-december-2026",
+    "vol24h": 380507,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 19493
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+    "vol24h": 371111,
+    "endDate": "2026-10-28T03:59:00Z",
+    "gap_usd": 28889
+   },
+   {
+    "title": "Tesla and SpaceX merger officially announced by...?",
+    "slug": "tesla-and-spacex-merger-officially-announced-by-june-30",
+    "vol24h": 360288,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 39712
+   },
+   {
+    "title": "Hornets vs. Raptors",
+    "slug": "nba-cha-tor-2026-12-07",
+    "vol24h": 354679,
+    "endDate": "2026-12-08T00:30:00Z",
+    "gap_usd": 45321
+   },
+   {
+    "title": "Another Fed rate hike in 2026?",
+    "slug": "another-fed-rate-hike-in-2026",
+    "vol24h": 354192,
+    "endDate": "2026-12-10T04:59:00Z",
+    "gap_usd": 45808
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 337216,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 62784
+   },
+   {
+    "title": "H100 average rental price in December 2026?",
+    "slug": "h100-average-rental-price-in-december-2026",
+    "vol24h": 325651,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 74349
+   },
+   {
+    "title": "TIME Person of the Year 2026",
+    "slug": "time-person-of-the-year-2026",
+    "vol24h": 322035,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 77965
+   },
+   {
+    "title": "TIME Person of the Year 2026: Which theme?",
+    "slug": "time-person-of-the-year-2026-which-theme",
+    "vol24h": 303661,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 96339
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+    "vol24h": 2287969,
+    "days_left": 0,
+    "slug": "dota2-pari-lgd-2026-12-07"
+   },
+   {
+    "title": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+    "vol24h": 1631196,
+    "days_left": 0,
+    "slug": "dota2-xtreme-ch1-2026-12-07"
+   },
+   {
+    "title": "Heat vs. Pacers",
+    "vol24h": 1575503,
+    "days_left": 0,
+    "slug": "nba-mia-ind-2026-12-07"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 1415925,
+    "days_left": 24,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Cowboys vs. Seahawks",
+    "vol24h": 980966,
+    "days_left": 0,
+    "slug": "nfl-dal-sea-2026-12-08"
+   },
+   {
+    "title": "Warriors vs. Pelicans",
+    "vol24h": 817628,
+    "days_left": 0,
+    "slug": "nba-gsw-nop-2026-12-07"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 7?",
+    "vol24h": 749148,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-7-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "vol24h": 691908,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026"
+   },
+   {
+    "title": "Nonthaburi 3: Markus Malaszszak vs Yasutaka Uchiyama",
+    "vol24h": 682684,
+    "days_left": 7,
+    "slug": "atp-malaszs-uchiyam-2026-12-07"
+   },
+   {
+    "title": "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
+    "vol24h": 539368,
+    "days_left": 0,
+    "slug": "dota2-huliga-legion1-2026-12-07"
+   },
+   {
+    "title": "Eagles vs. Cardinals",
+    "vol24h": 434204,
+    "days_left": -2,
+    "slug": "nfl-phi-ari-2026-12-06"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 406860,
+    "days_left": 205,
+    "slug": "nba-2027-champion"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 7897033,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1274718,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 477878,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US announces end of Iranian blockade by...?",
+    "vol24h": 430696,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 406474,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 7897033,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 477878,
+    "matched": "ukraine:russia"
+   },
+   {
+    "title": "US announces end of Iranian blockade by...?",
+    "vol24h": 430696,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
