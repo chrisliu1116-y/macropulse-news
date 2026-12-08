@@ -510,6 +510,13 @@ def main():
             out['archived'] = True
         if lk.get('dormant'):
             out['dormant'] = True
+        # 【pinned_active · 2026-12-08】用户手动复活的卡（如 huang：Polymarket 离职概率
+        # 上升而解除归档）必须保持活跃，不能因为 LLM 单轮判定"事件落幕"又被归档回去
+        # —— 否则复活白做，且用户会再遇到"刚复活又归档"的反复。
+        # 该标志只在用户主动归档时由 card-archive.yml 清除（写 archived=true 覆盖）。
+        if lk.get('pinned_active'):
+            out['archived'] = False
+            out['dormant'] = False
         # v667 合并而不覆盖：out 只含 evolve 产出的内容字段，其余必须继承上一轮
         _base = dict(_pv2) if isinstance(_pv2, dict) else {}
         _base.update(out)

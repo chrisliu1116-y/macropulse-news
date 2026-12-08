@@ -109,7 +109,10 @@ jobs:
       - name: 指标规划（Part B·周一/触发；PLAN_ENABLED 未开则整步跳过=零 LLM）
         # 默认关闭：GHA 仓库 Variables 里没有 PLAN_ENABLED 时此步不执行，绝不偷偷花额度。
         # 授权实战时再设 PLAN_ENABLED=1。单卡手动更新（inputs.card 非空）不规划。
-        if: inputs.card == '' && inputs.mode != 'dry' && vars.PLAN_ENABLED == '1'
+        # v670【单卡也规划指标】原条件限定 card==''，导致「复活/手动更新某卡」时
+        # 内容与角标更新了、关键指标却还是旧的。现在单卡模式也跑，且用 --cards/--force
+        # 只强制重规划该卡（其余卡零 LLM 开销）。
+        if: inputs.mode != 'dry' && vars.PLAN_ENABLED == '1'
         env:
           GEMINI_KEY: ${{ secrets.GEMINI_KEY || secrets.GEMINI_API_KEYS }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS || secrets.GEMINI_KEY }}
@@ -117,12 +120,15 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY || secrets.GROQ_KEY }}
         run: |
           python3 tools/poly_candidates.py --out data/poly_candidates.json
+          EXTRA=""
+          if [ -n "${{ inputs.card }}" ]; then EXTRA="--cards ${{ inputs.card }} --force"; fi
+          echo "plan_metrics 参数: [$EXTRA]"
           python3 tools/plan_metrics.py \
             --events data/events_daily.json \
             --news data/events_news_today.json \
             --pool data/news_merged.json \
             --cands data/poly_candidates.json \
-            --out data/events_daily.json
+            --out data/events_daily.json $EXTRA
 
       - name: 自动建卡 + 双轨归档（自治）
         if: inputs.card == ''    # v564:单卡手动更新跳过建卡(省额度、不引入新卡)
