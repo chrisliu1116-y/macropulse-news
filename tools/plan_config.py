@@ -65,8 +65,10 @@ CARD_PLAN = {
     },
     'huang': {
         'title': '黄仁勋事件跟踪',
-        'poly_keywords': ['nvidia', 'jensen huang'],
-        'plan_enabled': False,
+        # 2026-12-08：用户复活该卡（Polymarket 离职概率上升），指标规划同步开启。
+        # 归档期间为省额度曾置 False，复活后必须恢复 True，否则内容更新了指标仍为空。
+        'poly_keywords': ['nvidia', 'jensen huang', 'nvidia ceo'],
+        'plan_enabled': True,
         'plan_assets': ['NVDA', 'SOX'],
         'plan_news_keys': ['黄仁勋', '英伟达', 'NVIDIA', 'Jensen', 'CEO接任'],
         'plan_news_must': ['黄仁勋', '英伟达', 'NVIDIA', 'CEO接任'],
