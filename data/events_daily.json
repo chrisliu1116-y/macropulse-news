@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 20:54",
+  "generated": "2026-12-08 23:18",
   "cards": {
     "iran": {
       "status": "封锁僵持",
@@ -264,15 +264,15 @@
         "黄仁勋重返英伟达后，交易员加大英国央行和欧洲央行加息押注",
         "美国信用违约风险在黄仁勋复职后进一步缓解"
       ],
-      "archived": true,
+      "archived": false,
       "model_channel": "skip-archived",
       "_lead_truncated": false,
       "summary": "英伟达董事会一致同意恢复黄仁勋CEO职务，特朗普证实政府未发现其违法证据并公开支持其复职。黄仁勋表示荣幸回归并已准备投入工作。公司强调重新委任无安全风险，Harvey C. Jones 留任董事会主席，内部调查将持续直至结束。",
       "_summary_len": 113,
       "_first_sent_len": 44,
-      "archived_at": "2026-12-07",
-      "archived_by": "manual",
-      "_auto_archived": true
+      "revived_at": "2026-12-08 23:18",
+      "revived_by": "manual",
+      "revive_reason": "Polymarket 离职概率上升，事件重新活跃"
     }
   },
   "model_channels": [
@@ -298,7 +298,13 @@
     }
   ],
   "archive": {},
-  "archive_policy_log": [],
+  "archive_policy_log": [
+    {
+      "action": "revive",
+      "card": "huang",
+      "reason": "用户手动复活：Polymarket 离职概率上升"
+    }
+  ],
   "incubator_log": [
     {
       "date": "2026-12-07",
