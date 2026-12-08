@@ -411,6 +411,41 @@ def main():
                              'n_candidates': len(cluster), 'decision': 'rejected',
                              'reason': '命中已归档卡主题关键词(%s)：归档即终态，禁止同题复活' % ','.join(_hit_arch[:3])})
                 print('[incubate] 主题[%s]硬拦截：命中归档关键词 %s' % (theme, _hit_arch[:3]))
+                # 【v671 · 2026-12-08 用户要求】不再"静默丢弃"：把命中归档卡的这组
+                # 候选记为「复活候选」，交 APP 让用户确认是否复活（与新建卡确认共用
+                # 同一套待确认队列/弹窗）。仍**不建卡、不调 LLM**（零额度开销），
+                # 只有用户在 APP 点"确认复活"后，card-archive 才真正解归档。
+                try:
+                    _tgt, _score = None, 0
+                    _arch_pool = [(k, v) for k, v in (events.get('cards') or {}).items()
+                                  if isinstance(v, dict) and v.get('archived')]
+                    _arch_pool += [(k, v) for k, v in (events.get('archive') or {}).items()
+                                   if isinstance(v, dict)]
+                    for _cid2, _c2 in _arch_pool:
+                        _kw2 = set(str(x).lower() for x in (_c2.get('newsKeys') or []) if str(x).strip())
+                        for _k2 in ('title', 'status', 'summary', 'lead'):
+                            _kw2 |= set(w.lower() for w in re.split(r'[/\s,，。]+', str(_c2.get(_k2, '') or '')) if len(w) >= 3)
+                        _s = sum(1 for kw in _hit_arch if any(kw.lower() in w or w in kw.lower() for w in _kw2))
+                        if _s > _score:
+                            _tgt, _score = _cid2, _s
+                    if _tgt:
+                        _rc = events.setdefault('revive_candidates', [])
+                        if not isinstance(_rc, list):
+                            _rc = []
+                        _rc = [x for x in _rc if not (isinstance(x, dict) and x.get('card') == _tgt)]
+                        _rc.append({
+                            'card': _tgt,
+                            'theme': theme,
+                            'matched': _hit_arch[:3],
+                            'n_candidates': len(cluster),
+                            'samples': [str((c or {}).get('title') or '')[:60] for c in cluster[:3]],
+                            'date': time.strftime('%Y-%m-%d'),
+                        })
+                        events['revive_candidates'] = _rc[-10:]
+                        print('[incubate] 记为复活候选: %s（主题 %s，%d 条快讯，等 APP 确认）'
+                              % (_tgt, theme, len(cluster)))
+                except Exception as _e:
+                    print('[incubate] 复活候选记录失败: %s' % _e)
                 continue
             # v2【铁律1硬拦截】整组都是纯行情/单点数据 → 连 LLM 都不用调，直接驳回
             neg_titles = [n['title'] for n in cluster if is_pure_market_noise(n['title'])]

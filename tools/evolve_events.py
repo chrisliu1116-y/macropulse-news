@@ -458,7 +458,8 @@ def main():
     # incubator 的「归档主题硬拦截」就查不到该卡关键词（它只扫 cards），于是从快讯
     # 重新建同主题新卡，archived=false → **归档卡复活**。
     # 与 v667「始终以 prev 为基底」同源，那次只补了 cards，此处补齐其余顶层字段。
-    for _pk in ('archive', 'archive_policy_log', 'incubator_log', 'radar_publish'):
+    for _pk in ('archive', 'archive_policy_log', 'incubator_log', 'radar_publish',
+                'revive_candidates'):
         if _pk in prev:
             result[_pk] = prev[_pk]
     # v667【始终以 prev 为基底】原实现只在单卡模式继承 prev，全量模式每班重建

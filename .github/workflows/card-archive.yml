@@ -12,8 +12,13 @@ on:
   workflow_dispatch:
     inputs:
       card:
-        description: '要归档的卡 id（如 ukraine）'
+        description: '要操作的卡 id（如 ukraine / huang）'
         required: true
+        type: string
+      action:
+        description: 'archive=归档（默认） / revive=解除归档（用户确认复活）'
+        required: false
+        default: 'archive'
         type: string
 
 permissions:
@@ -38,22 +43,41 @@ jobs:
       - name: 归档指定卡（无LLM，纯数据操作）
         env:
           CARD: ${{ inputs.card }}
+          ACTION: ${{ inputs.action || 'archive' }}
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import json, os, re, sys, datetime
           card = (os.environ.get('CARD') or '').strip().lower()
+          action = (os.environ.get('ACTION') or 'archive').strip().lower()
           if not re.fullmatch(r'[a-z0-9_]{1,24}', card):
               sys.exit('bad card id: %r' % card)
+          if action not in ('archive', 'revive'):
+              sys.exit('bad action: %r' % action)
           p = 'data/events_daily.json'
           d = json.load(open(p, encoding='utf-8'))
           c = (d.get('cards') or {}).get(card)
+          # 【v671 revive】归档卡可能已被清理进 archive(dict)，复活时要先取回 cards
+          if not c and action == 'revive':
+              _arch = (d.get('archive') or {}).pop(card, None)
+              if isinstance(_arch, dict):
+                  c = _arch
+                  d.setdefault('cards', {})[card] = c
+                  print('从 archive 取回 %s 到 cards' % card)
           if not c:
               print('card %s 不存在于 events_daily.json，跳过（不报错，幂等）' % card)
               sys.exit(0)
           tz8 = datetime.timezone(datetime.timedelta(hours=8))
           now = datetime.datetime.now(tz8).strftime('%Y-%m-%d %H:%M')
-          if not c.get('archived'):
+          if action == 'revive':
+              # 【v671 用户确认复活】解除终态，回到常规更新节奏
+              c['archived'] = False
+              for _k in ('archived_at', 'archived_by', '_auto_archived'):
+                  c.pop(_k, None)
+              c['revived_at'] = now
+              c['revived_by'] = 'manual'
+              print('已复活: %s (%s)' % (card, c.get('title', '')))
+          elif not c.get('archived'):
               c['archived'] = True
               c.pop('dormant', None)
               c['archived_at'] = now[:10]
@@ -69,15 +93,28 @@ jobs:
           except Exception:
               lk = {}
           lk.setdefault(card, {})
-          lk[card]['archived'] = True
-          lk[card]['dormant'] = False
-          lk[card]['locked_at'] = now
-          lk[card]['reason'] = 'APP手动归档(archive按钮)'
+          if action == 'revive':
+              # 复活锁：pinned_active 让 evolve 忽略 LLM 的 archived 判定，保持活跃
+              lk[card]['archived'] = False
+              lk[card]['dormant'] = False
+              lk[card]['pinned_active'] = True
+              lk[card]['locked_at'] = now
+              lk[card]['reason'] = 'APP确认复活（归档卡命中新进展）'
+          else:
+              lk[card]['archived'] = True
+              lk[card]['dormant'] = False
+              lk[card].pop('pinned_active', None)
+              lk[card]['locked_at'] = now
+              lk[card]['reason'] = 'APP手动归档(archive按钮)'
           json.dump(lk, open(lp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
           # v567【关键】归档只改 archived 不动 generated 的话，前端 applyCardData
           # 的幂等（gen<=已加载即跳过）会卡死归档状态落地——2026-11-24 00:38 用户
           # 实测点完归档"无变化"就是这个原因（云端已归档、前端永远看不到）。
           # 各卡正文时间以 c.updated 为准不受影响；这里 bump generated 仅作数据版本号。
+          if action == 'revive':
+              _rc = d.get('revive_candidates')
+              if isinstance(_rc, list):
+                  d['revive_candidates'] = [x for x in _rc if not (isinstance(x, dict) and x.get('card') == card)]
           d['generated'] = now
           json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
           print('generated ->', now)
@@ -94,7 +131,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/events_daily.json data/event_locks.json
           git -c user.name="evolve-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -m "archive: 手动归档卡 ${{ inputs.card }} $(TZ=Asia/Shanghai date +%Y-%m-%d\ %H:%M)"
+            commit -m "${{ inputs.action == 'revive' && 'revive: APP确认复活卡' || 'archive: 手动归档卡' }} ${{ inputs.card }} $(TZ=Asia/Shanghai date +%Y-%m-%d\ %H:%M)"
           git push origin HEAD:main || {
             echo "::warning::push失败，rebase后重试"
             git -c user.name="evolve-bot" pull --rebase origin main || true
