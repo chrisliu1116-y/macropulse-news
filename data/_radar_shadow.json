@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-08 15:35:01",
+  "generated": "2026-12-08 20:54:46",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 1935,
-    "generated": "2026-12-08 07:30:59"
+    "n_48h": 1950,
+    "generated": "2026-12-08 12:50:59"
   },
   "candidates": [
     {
       "id": "770450",
       "title": "Fed Decision in December?",
       "slug": "fed-decision-in-december-20260729232808632",
-      "vol24h": 9490560,
+      "vol24h": 10389967,
       "endDate": "2026-12-10T04:59:00Z",
       "days_left": 1,
       "distant": false,
@@ -32,7 +32,7 @@
       "id": "79987",
       "title": "Next French Presidential Election",
       "slug": "next-french-presidential-election",
-      "vol24h": 1450984,
+      "vol24h": 1095097,
       "endDate": "2027-04-19T03:59:00Z",
       "days_left": 131,
       "distant": false,
@@ -50,10 +50,35 @@
       "matched_card": null
     },
     {
+      "id": "81557",
+      "title": "Prime Minister of Israel after the next election?",
+      "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+      "vol24h": 560684,
+      "endDate": "2026-10-28T03:59:00Z",
+      "days_left": -42,
+      "distant": false,
+      "n_markets": 28,
+      "category": "geo_energy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Prime",
+          "Minister",
+          "Israel",
+          "after",
+          "israel"
+        ],
+        "hits": []
+      },
+      "existing": true,
+      "matched_card": "iran:israel"
+    },
+    {
       "id": "699735",
       "title": "US announces end of Iranian blockade by...?",
       "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-      "vol24h": 432139,
+      "vol24h": 444813,
       "endDate": "2027-04-01T03:59:00Z",
       "days_left": 113,
       "distant": false,
@@ -73,35 +98,10 @@
       "matched_card": "iran:iran"
     },
     {
-      "id": "192962",
-      "title": "Tesla and SpaceX merger officially announced by...?",
-      "slug": "tesla-and-spacex-merger-officially-announced-by-june-30",
-      "vol24h": 421273,
-      "endDate": "2028-01-01T04:59:00Z",
-      "days_left": 388,
-      "distant": true,
-      "n_markets": 7,
-      "category": "tech_major",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Tesla",
-          "SpaceX",
-          "officially",
-          "announced",
-          "tesla"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
       "id": "31875",
       "title": "Republican Presidential Nominee 2028",
       "slug": "republican-presidential-nominee-2028",
-      "vol24h": 403348,
+      "vol24h": 439507,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 700,
       "distant": true,
@@ -117,32 +117,6 @@
       },
       "existing": false,
       "matched_card": null
-    },
-    {
-      "id": "1045598",
-      "title": "Russia military action against EU country by...?",
-      "slug": "russia-military-action-against-eu-country-byptptpt",
-      "vol24h": 401324,
-      "endDate": "2028-01-01T04:59:00Z",
-      "days_left": 388,
-      "distant": true,
-      "n_markets": 3,
-      "category": "geo_energy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Russia",
-          "military",
-          "action",
-          "against",
-          "country",
-          "russia"
-        ],
-        "hits": []
-      },
-      "existing": true,
-      "matched_card": "ukraine:russia"
     }
   ],
   "existing_cards": [
@@ -169,133 +143,139 @@
   ],
   "below_threshold": [
     {
-      "title": "NBA: 2027 Champion",
-      "slug": "nba-2027-champion",
-      "vol24h": 392803,
-      "endDate": "2027-07-01T03:59:00Z",
-      "gap_usd": 7197
+      "title": "Highest grossing movie in 2026?",
+      "slug": "highest-grossing-movie-in-2026",
+      "vol24h": 335864,
+      "endDate": "2027-01-08T04:59:00Z",
+      "gap_usd": 64136
     },
     {
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 388047,
+      "vol24h": 334854,
       "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 11953
+      "gap_usd": 65146
     },
     {
       "title": "Jensen Huang out as NVIDIA CEO again by...?",
       "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-      "vol24h": 363316,
+      "vol24h": 333959,
       "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 36684
-    },
-    {
-      "title": "What price will Bitcoin hit in December?",
-      "slug": "what-price-will-bitcoin-hit-in-december-2026",
-      "vol24h": 318080,
-      "endDate": "2027-01-01T05:00:00Z",
-      "gap_usd": 81920
-    },
-    {
-      "title": "Prime Minister of Israel after the next election?",
-      "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-      "vol24h": 313795,
-      "endDate": "2026-10-28T03:59:00Z",
-      "gap_usd": 86205
-    },
-    {
-      "title": "TIME Person of the Year 2026",
-      "slug": "time-person-of-the-year-2026",
-      "vol24h": 307143,
-      "endDate": "2027-07-01T03:59:00Z",
-      "gap_usd": 92857
+      "gap_usd": 66041
     },
     {
       "title": "H100 average rental price in January 2027?",
       "slug": "h100-average-rental-price-in-january-2027",
-      "vol24h": 282977,
+      "vol24h": 333327,
       "endDate": "2027-02-01T04:59:00Z",
-      "gap_usd": 117023
+      "gap_usd": 66673
     },
     {
-      "title": "Another Fed rate hike in 2026?",
-      "slug": "another-fed-rate-hike-in-2026",
-      "vol24h": 254982,
-      "endDate": "2026-12-10T04:59:00Z",
-      "gap_usd": 145018
+      "title": "TIME Person of the Year 2026",
+      "slug": "time-person-of-the-year-2026",
+      "vol24h": 285786,
+      "endDate": "2027-07-01T03:59:00Z",
+      "gap_usd": 114214
     },
     {
-      "title": "Aston Villa FC vs. Paris Saint-Germain FC",
-      "slug": "ucl-ast-psg-2026-12-08",
-      "vol24h": 236880,
-      "endDate": "2026-12-08T20:00:00Z",
-      "gap_usd": 163120
+      "title": "What price will Bitcoin hit on December 8?",
+      "slug": "what-price-will-bitcoin-hit-on-december-8-2026",
+      "vol24h": 278461,
+      "endDate": "2026-12-09T05:00:00Z",
+      "gap_usd": 121539
     },
     {
-      "title": "TIME Person of the Year 2026: Which theme?",
-      "slug": "time-person-of-the-year-2026-which-theme",
-      "vol24h": 222910,
-      "endDate": "2027-02-01T04:59:00Z",
-      "gap_usd": 177090
+      "title": "Bitcoin above ___ on December 8?",
+      "slug": "bitcoin-above-on-december-8-2026",
+      "vol24h": 270235,
+      "endDate": "2026-12-08T17:00:00Z",
+      "gap_usd": 129765
+    },
+    {
+      "title": "Russia military action against EU country by...?",
+      "slug": "russia-military-action-against-eu-country-byptptpt",
+      "vol24h": 262779,
+      "endDate": "2028-01-01T04:59:00Z",
+      "gap_usd": 137221
+    },
+    {
+      "title": "What price will Bitcoin hit in December?",
+      "slug": "what-price-will-bitcoin-hit-in-december-2026",
+      "vol24h": 237267,
+      "endDate": "2027-01-01T05:00:00Z",
+      "gap_usd": 162733
+    },
+    {
+      "title": "H200 average rental price in December 2026?",
+      "slug": "h200-average-rental-price-in-december-2026",
+      "vol24h": 235553,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 164447
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Hornets vs. Raptors",
-      "vol24h": 2116466,
-      "days_left": -1,
-      "slug": "nba-cha-tor-2026-12-07"
-    },
-    {
-      "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 1049430,
-      "days_left": 23,
-      "slug": "what-price-will-bitcoin-hit-before-2027"
-    },
-    {
       "title": "Elon Musk # tweets December 1 - December 8, 2026?",
-      "vol24h": 1026181,
+      "vol24h": 1043687,
       "days_left": 0,
       "slug": "elon-musk-of-tweets-december-1-december-8-2026"
     },
     {
+      "title": "What price will Bitcoin hit in 2026?",
+      "vol24h": 901565,
+      "days_left": 23,
+      "slug": "what-price-will-bitcoin-hit-before-2027"
+    },
+    {
       "title": "Next General Secretary of the Chinese Communist Party?",
-      "vol24h": 572512,
+      "vol24h": 758318,
       "days_left": 388,
       "slug": "next-general-secretary-of-the-chinese-communist-party"
     },
     {
-      "title": "Will Satoshi move any Bitcoin by...?",
-      "vol24h": 500668,
-      "days_left": 388,
-      "slug": "will-satoshi-move-any-bitcoin-in-2026"
-    },
-    {
       "title": "H100 average rental price in December 2026?",
-      "vol24h": 462706,
+      "vol24h": 530832,
       "days_left": 23,
       "slug": "h100-average-rental-price-in-december-2026"
     },
     {
-      "title": "Nonthaburi 3: Hiroki Moriya vs Florent Bax",
-      "vol24h": 458682,
-      "days_left": 6,
-      "slug": "atp-moriya-bax-2026-12-07"
-    },
-    {
       "title": "What price will Bitcoin hit December 7-13?",
-      "vol24h": 418976,
+      "vol24h": 477317,
       "days_left": 5,
       "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+    },
+    {
+      "title": "Will Satoshi move any Bitcoin by...?",
+      "vol24h": 473946,
+      "days_left": 388,
+      "slug": "will-satoshi-move-any-bitcoin-in-2026"
+    },
+    {
+      "title": "What price will Ethereum hit December 7-13?",
+      "vol24h": 411750,
+      "days_left": 5,
+      "slug": "what-price-will-ethereum-hit-december-7-13-2026"
+    },
+    {
+      "title": "Aston Villa FC vs. Paris Saint-Germain FC",
+      "vol24h": 409696,
+      "days_left": 0,
+      "slug": "ucl-ast-psg-2026-12-08"
+    },
+    {
+      "title": "NBA: 2027 Champion",
+      "vol24h": 403830,
+      "days_left": 204,
+      "slug": "nba-2027-champion"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
     "poly_ge_threshold": 14,
-    "after_whitelist": 6,
+    "after_whitelist": 5,
     "after_cf": 0,
-    "distant_flagged": 3,
+    "distant_flagged": 1,
     "llm_keep": 0,
     "existing_skipped": 3,
     "genuine_new": 0
