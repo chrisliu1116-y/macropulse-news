@@ -405,15 +405,34 @@ def reuse_plan(prev_items, new_items, cands=None, max_items=MAX_ITEMS):
     return out[:max_items]
 
 
+# 【v672 · 2026-12-08 用户拍板指标顺序】
+# 展示规则：**实时行情最前 → 预测市场(Polymarket)次之 → 静态事实 → 倒计时/计时**，
+# 官方置顶项（pinned，如 FOMC 倒计时）恒排第一，不参与排序。
+# 事故：huang 卡 asset/asset/fact/fact/pred，Polymarket 被两条静态事实挤到最末，
+# 用户明确要求"实时数据在前面、Polymarket 别太靠后"，并要求以后指标更新都遵循。
+TYPE_RANK = {'asset': 0, 'pred': 1, 'fact': 2, 'countdown': 3, 'since': 4}
+
+
+def order_items(items):
+    """稳定排序：pinned 恒在前，其余按 TYPE_RANK（同类型保持原相对顺序）。"""
+    items = list(items or [])
+    pinned = [x for x in items if isinstance(x, dict) and x.get('pinned')]
+    rest = [x for x in items if not (isinstance(x, dict) and x.get('pinned'))]
+    rest.sort(key=lambda x: TYPE_RANK.get(str((x or {}).get('type') or ''), 9))
+    return pinned + rest
+
+
 def merge_pinned(pinned, items, max_items=MAX_ITEMS):
-    """固定置顶项（官方日程）优先，不参与 LLM 淘汰；再拼 LLM 项，按 name 去重，总计 <= max_items。"""
+    """固定置顶项（官方日程）优先，不参与 LLM 淘汰；再拼 LLM 项，按 name 去重，总计 <= max_items。
+    v672：pinned 项打 `pinned: True` 标记，供 order_items 恒置顶。"""
     out, names = [], set()
     for it in (pinned or []):
         if isinstance(it, dict) and _s(it.get('name')):
             n = _s(it.get('name'))
             if n in names:
                 continue
-            out.append(dict(it)); names.add(n)
+            _d = dict(it); _d['pinned'] = True
+            out.append(_d); names.add(n)
     for it in (items or []):
         if len(out) >= max_items:
             break
@@ -421,7 +440,7 @@ def merge_pinned(pinned, items, max_items=MAX_ITEMS):
         if not n or n in names:
             continue
         out.append(it); names.add(n)
-    return out[:max_items]
+    return order_items(out[:max_items])
 
 
 def salvage_items(text):
