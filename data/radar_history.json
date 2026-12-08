@@ -1803,5 +1803,196 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-08 15:35:01",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 14,
+   "after_whitelist": 6,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 3,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1935,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 392803,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 7197
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 388047,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 11953
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 363316,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 36684
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "slug": "what-price-will-bitcoin-hit-in-december-2026",
+    "vol24h": 318080,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 81920
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+    "vol24h": 313795,
+    "endDate": "2026-10-28T03:59:00Z",
+    "gap_usd": 86205
+   },
+   {
+    "title": "TIME Person of the Year 2026",
+    "slug": "time-person-of-the-year-2026",
+    "vol24h": 307143,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 92857
+   },
+   {
+    "title": "H100 average rental price in January 2027?",
+    "slug": "h100-average-rental-price-in-january-2027",
+    "vol24h": 282977,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 117023
+   },
+   {
+    "title": "Another Fed rate hike in 2026?",
+    "slug": "another-fed-rate-hike-in-2026",
+    "vol24h": 254982,
+    "endDate": "2026-12-10T04:59:00Z",
+    "gap_usd": 145018
+   },
+   {
+    "title": "Aston Villa FC vs. Paris Saint-Germain FC",
+    "slug": "ucl-ast-psg-2026-12-08",
+    "vol24h": 236880,
+    "endDate": "2026-12-08T20:00:00Z",
+    "gap_usd": 163120
+   },
+   {
+    "title": "TIME Person of the Year 2026: Which theme?",
+    "slug": "time-person-of-the-year-2026-which-theme",
+    "vol24h": 222910,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 177090
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Hornets vs. Raptors",
+    "vol24h": 2116466,
+    "days_left": -1,
+    "slug": "nba-cha-tor-2026-12-07"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 1049430,
+    "days_left": 23,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Elon Musk # tweets December 1 - December 8, 2026?",
+    "vol24h": 1026181,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-1-december-8-2026"
+   },
+   {
+    "title": "Next General Secretary of the Chinese Communist Party?",
+    "vol24h": 572512,
+    "days_left": 388,
+    "slug": "next-general-secretary-of-the-chinese-communist-party"
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 500668,
+    "days_left": 388,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "H100 average rental price in December 2026?",
+    "vol24h": 462706,
+    "days_left": 23,
+    "slug": "h100-average-rental-price-in-december-2026"
+   },
+   {
+    "title": "Nonthaburi 3: Hiroki Moriya vs Florent Bax",
+    "vol24h": 458682,
+    "days_left": 6,
+    "slug": "atp-moriya-bax-2026-12-07"
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "vol24h": 418976,
+    "days_left": 5,
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 9490560,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1450984,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US announces end of Iranian blockade by...?",
+    "vol24h": 432139,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Tesla and SpaceX merger officially announced by...?",
+    "vol24h": 421273,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 403348,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 401324,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in December?",
+    "vol24h": 9490560,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "US announces end of Iranian blockade by...?",
+    "vol24h": 432139,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "vol24h": 401324,
+    "matched": "ukraine:russia"
+   }
+  ],
+  "llm_reject": []
  }
 ]
