@@ -48,7 +48,11 @@ def date_in_corpus(iso, corpus):
 
 
 def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
-                      max_per_card=12, min_days=2, min_market_vol=500):
+                      max_per_card=12, min_days=1, min_market_vol=500):
+    # 【v674 · 2026-12-09 用户口径】min_days 2→1：原先剩 <2 天的合约就剔除，
+    # 导致 FOMC 当天（剩 0.7 天）的 12 月加息合约消失。用户明确「临近决策反而
+    # 有变数，小于一天的时候再拿掉，除非合约本身不存在」——改为剩 >=1 天保留，
+    # <1 天才剔除；closed=true（合约不存在/已结算）仍由下方第一道闸剔除。
     """Gamma 事件 → 候选清单（cand_id 就是给 LLM 选的编号）。
 
     选法（关键）：每个子市场优先取**肯定面（Yes）**的概率，代表「该事件发生」；
