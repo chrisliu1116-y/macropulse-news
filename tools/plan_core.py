@@ -413,11 +413,28 @@ def reuse_plan(prev_items, new_items, cands=None, max_items=MAX_ITEMS):
 TYPE_RANK = {'asset': 0, 'pred': 1, 'fact': 2, 'countdown': 3, 'since': 4}
 
 
+# 【v674 存量方案兜底】pinned 标记是 v672 才写入的，存量 metrics_plan
+# （如 fed 2026-12-08 15:34 那份）没有该字段 → order_items 把官方置顶的
+# 「距下次FOMC决策」当普通 countdown 排到末尾（用户 12-09 截图实测）。
+# 这里按**已知官方置顶项名称**兜底识别（与 plan_config.pinned_metrics 对齐），
+# 不依赖新标记；新增置顶项时同步在此登记即可。
+PINNED_NAMES = ('距下次FOMC决策',)
+
+
+def _is_pinned(x):
+    if not isinstance(x, dict):
+        return False
+    if x.get('pinned'):
+        return True
+    return str(x.get('name') or '') in PINNED_NAMES
+
+
 def order_items(items):
-    """稳定排序：pinned 恒在前，其余按 TYPE_RANK（同类型保持原相对顺序）。"""
+    """稳定排序：pinned 恒在前，其余按 TYPE_RANK（同类型保持原相对顺序）。
+    兼容存量方案：无 pinned 标记时按 PINNED_NAMES 名称兜底。"""
     items = list(items or [])
-    pinned = [x for x in items if isinstance(x, dict) and x.get('pinned')]
-    rest = [x for x in items if not (isinstance(x, dict) and x.get('pinned'))]
+    pinned = [x for x in items if _is_pinned(x)]
+    rest = [x for x in items if not _is_pinned(x)]
     rest.sort(key=lambda x: TYPE_RANK.get(str((x or {}).get('type') or ''), 9))
     return pinned + rest
 
