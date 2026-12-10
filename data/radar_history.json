@@ -3394,5 +3394,174 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-11 07:40:04",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 28,
+   "after_whitelist": 7,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 4,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2374,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 397882,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 2118
+   },
+   {
+    "title": "Knicks vs. Hornets",
+    "slug": "nba-nyk-cha-2026-12-10",
+    "vol24h": 389754,
+    "endDate": "2026-12-11T00:00:00Z",
+    "gap_usd": 10246
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
+    "vol24h": 4348309,
+    "days_left": 0,
+    "slug": "dota2-navi-liquid-2026-12-10"
+   },
+   {
+    "title": "Real Sociedad de Fútbol vs. SC União Torreense",
+    "vol24h": 1241618,
+    "days_left": -1,
+    "slug": "uel-rso-ut-2026-12-10"
+   },
+   {
+    "title": "AC Milan vs. Sunderland AFC",
+    "vol24h": 899500,
+    "days_left": -1,
+    "slug": "uel-mil1-sun-2026-12-10"
+   },
+   {
+    "title": "Cavaliers vs. Heat",
+    "vol24h": 819868,
+    "days_left": 0,
+    "slug": "nba-cle-mia-2026-12-10"
+   },
+   {
+    "title": "Bayer 04 Leverkusen vs. Beşiktaş JK",
+    "vol24h": 704294,
+    "days_left": -1,
+    "slug": "uel-lev-bes-2026-12-10"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 611103,
+    "days_left": 21,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "AFC Bournemouth vs. FC Viktoria Plzeň",
+    "vol24h": 574124,
+    "days_left": -1,
+    "slug": "uel-bou-plz-2026-12-10"
+   },
+   {
+    "title": "Elon Musk # tweets December 4 - December 11, 2026?",
+    "vol24h": 556131,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-4-december-11-2026"
+   },
+   {
+    "title": "Pistons vs. 76ers",
+    "vol24h": 537591,
+    "days_left": 0,
+    "slug": "nba-det-phi-2026-12-10"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 10?",
+    "vol24h": 528609,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-10-2026"
+   },
+   {
+    "title": "Real Sociedad de Fútbol vs. SC União Torreense - More Markets",
+    "vol24h": 522967,
+    "days_left": -1,
+    "slug": "uel-rso-ut-2026-12-10-more-markets"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 520188,
+    "days_left": 4,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 2510936,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1769377,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1684901,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 739800,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 674561,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 575109,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 452896,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 2510936,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1769377,
+    "matched": "iran:israel"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 575109,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 452896,
+    "matched": "huang:huang"
+   }
+  ],
+  "llm_reject": []
  }
 ]
