@@ -434,6 +434,51 @@ def main():
                         _s = sum(1 for kw in _hit_arch if any(kw.lower() in w or w in kw.lower() for w in _kw2))
                         if _s > _score:
                             _tgt, _score = _cid2, _s
+                    # 【v717 Poly 硬门槛】复活=重新建卡的反向终态操作，必须与新建卡
+                    # 同一标准：无 Polymarket 活跃合约不得进待确认队列。
+                    # 用户 12-10 口径：G20/APEC 邀请口水战连盘口都没有，不该触发复活。
+                    if _tgt:
+                        # 【v718 复活判定LLM·与新卡同标准】用户 12-10 拍板：
+                        # 复活必须与新卡一样过 is_new_event 语义判定。
+                        # 关键：传入的"现有卡"只含**活跃卡**(cards 中未归档的)，
+                        # 绝不含归档卡本身——否则同主题必然判 false、永远无法复活。
+                        # 判定问的是"相对活跃卡，这批快讯是否构成值得单独跟踪的新事件"。
+                        _active_themes = []
+                        for _ac in (events.get('cards') or {}).values():
+                            if not isinstance(_ac, dict) or _ac.get('archived'): continue
+                            _bits = []
+                            for _k in ('title', 'status', 'summary'):
+                                _v = str(_ac.get(_k, '') or '').strip()
+                                if _v: _bits.append(_v[:40])
+                            _sc = _ac.get('scope') or {}
+                            if _sc.get('core_subject'): _bits.append(str(_sc['core_subject'])[:40])
+                            if _bits: _active_themes.append(' / '.join(_bits))
+                        _revive_card, _rev_ch, _rev_reason = try_incubate(cluster, _active_themes, verbose=verbose)
+                        if not _revive_card:
+                            ilog.append({'date': time.strftime('%Y-%m-%d'), 'theme': theme,
+                                         'n_candidates': len(cluster), 'decision': 'rejected',
+                                         'reason': '复活判定LLM未通过(%s)' % str(_rev_reason)[:60]})
+                            print('[incubate] 主题[%s]复活候选被判定LLM拒绝: %s' % (theme, str(_rev_reason)[:50]))
+                            _tgt = None
+                    if _tgt:
+                        _poly_ok = False
+                        try:
+                            from polymarket_gate import find_active_contract
+                            # 英文关键词命中率高；归档卡自带 poly_keywords 优先
+                            _evcard = (events.get('cards') or {}).get(_tgt) or (events.get('archive') or {}).get(_tgt) or {}
+                            _pkw = [str(x) for x in (_evcard.get('poly_keywords') or []) if str(x).strip()]
+                            if not _pkw:
+                                _pkw = ['apec summit'] if 'apec' in theme.lower() else \
+                                       (['g20 summit'] if 'g20' in theme.lower() else [str(theme)])
+                            _poly_ok = bool(find_active_contract(_pkw[:4], verbose=verbose))
+                        except Exception as _pe:
+                            if verbose: print('[incubate] 复活Poly门槛异常(%s)→拒绝' % type(_pe).__name__)
+                        if not _poly_ok:
+                            ilog.append({'date': time.strftime('%Y-%m-%d'), 'theme': theme,
+                                         'n_candidates': len(cluster), 'decision': 'rejected',
+                                         'reason': '复活候选无Polymarket活跃合约(与建卡同标准)'})
+                            print('[incubate] 主题[%s]复活候选被Poly门槛拒绝' % theme)
+                            _tgt = None
                     if _tgt:
                         _rc = events.setdefault('revive_candidates', [])
                         if not isinstance(_rc, list):
