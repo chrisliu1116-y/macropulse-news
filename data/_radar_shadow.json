@@ -1,40 +1,19 @@
 {
-  "generated": "2026-12-10 07:40:05",
+  "generated": "2026-12-10 15:34:49",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2436,
-    "generated": "2026-12-09 23:35:41"
+    "n_48h": 2488,
+    "generated": "2026-12-10 07:30:54"
   },
   "candidates": [
-    {
-      "id": "30829",
-      "title": "Democratic Presidential Nominee 2028",
-      "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 1198569,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 699,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Democratic"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
     {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1171452,
+      "vol24h": 1399142,
       "endDate": "2027-01-28T04:59:00Z",
-      "days_left": 49,
+      "days_left": 48,
       "distant": false,
       "n_markets": 5,
       "category": "macro_central",
@@ -54,9 +33,9 @@
       "id": "81557",
       "title": "Prime Minister of Israel after the next election?",
       "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-      "vol24h": 986604,
+      "vol24h": 1184747,
       "endDate": "2026-10-28T03:59:00Z",
-      "days_left": -43,
+      "days_left": -44,
       "distant": false,
       "n_markets": 28,
       "category": "geo_energy",
@@ -76,12 +55,33 @@
       "matched_card": "iran:israel"
     },
     {
+      "id": "30829",
+      "title": "Democratic Presidential Nominee 2028",
+      "slug": "democratic-presidential-nominee-2028",
+      "vol24h": 992102,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 698,
+      "distant": true,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Democratic"
+        ],
+        "hits": []
+      },
+      "existing": false,
+      "matched_card": null
+    },
+    {
       "id": "79987",
       "title": "Next French Presidential Election",
       "slug": "next-french-presidential-election",
-      "vol24h": 859996,
+      "vol24h": 867297,
       "endDate": "2027-04-19T03:59:00Z",
-      "days_left": 130,
+      "days_left": 129,
       "distant": false,
       "n_markets": 128,
       "category": "policy",
@@ -97,12 +97,35 @@
       "matched_card": null
     },
     {
+      "id": "72347",
+      "title": "Will the Iranian regime fall before 2027?",
+      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+      "vol24h": 738058,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 21,
+      "distant": false,
+      "n_markets": 1,
+      "category": "geo_energy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Iranian",
+          "regime",
+          "fall"
+        ],
+        "hits": []
+      },
+      "existing": true,
+      "matched_card": "iran:iran"
+    },
+    {
       "id": "1448088",
       "title": "Jensen Huang out as NVIDIA CEO again by...?",
       "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-      "vol24h": 658833,
+      "vol24h": 708978,
       "endDate": "2028-01-01T04:59:00Z",
-      "days_left": 387,
+      "days_left": 386,
       "distant": true,
       "n_markets": 4,
       "category": "tech_major",
@@ -127,9 +150,9 @@
       "id": "31552",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 655883,
+      "vol24h": 532741,
       "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 699,
+      "days_left": 698,
       "distant": true,
       "n_markets": 128,
       "category": "policy",
@@ -138,50 +161,6 @@
         "reason": "CF48h具体实体命中0条(需>=2)",
         "entities": [
           "Winner"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
-      "id": "72347",
-      "title": "Will the Iranian regime fall before 2027?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "vol24h": 471591,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 22,
-      "distant": false,
-      "n_markets": 1,
-      "category": "geo_energy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Iranian",
-          "regime",
-          "fall"
-        ],
-        "hits": []
-      },
-      "existing": true,
-      "matched_card": "iran:iran"
-    },
-    {
-      "id": "31875",
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 412033,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 699,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Republican"
         ],
         "hits": []
       },
@@ -213,145 +192,151 @@
   ],
   "below_threshold": [
     {
-      "title": "Highest grossing movie in 2026?",
-      "slug": "highest-grossing-movie-in-2026",
-      "vol24h": 390942,
-      "endDate": "2027-01-08T04:59:00Z",
-      "gap_usd": 9058
+      "title": "NBA: 2027 Champion",
+      "slug": "nba-2027-champion",
+      "vol24h": 376918,
+      "endDate": "2027-07-01T03:59:00Z",
+      "gap_usd": 23082
     },
     {
-      "title": "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-      "slug": "cs2-pain-dendel-2026-12-09",
-      "vol24h": 330033,
-      "endDate": "2026-12-10T04:00:00Z",
-      "gap_usd": 69967
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 336259,
+      "endDate": "2028-11-08T04:59:00Z",
+      "gap_usd": 63741
     },
     {
-      "title": "Bitcoin above ___ on December 10?",
-      "slug": "bitcoin-above-on-december-10-2026",
-      "vol24h": 306524,
-      "endDate": "2026-12-10T17:00:00Z",
-      "gap_usd": 93476
+      "title": "Next Prime Minister of Serbia?",
+      "slug": "next-prime-minister-of-serbia-20260629223938642",
+      "vol24h": 324256,
+      "endDate": "2028-07-01T03:59:00Z",
+      "gap_usd": 75744
     },
     {
       "title": "Will the U.S. invade Iran before 2027?",
       "slug": "will-the-us-invade-iran-before-2027",
-      "vol24h": 287373,
+      "vol24h": 322876,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 112627
-    },
-    {
-      "title": "How many Fed rate cuts in 2026?",
-      "slug": "how-many-fed-rate-cuts-in-2026",
-      "vol24h": 283455,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 116545
-    },
-    {
-      "title": "NBA: 2027 Champion",
-      "slug": "nba-2027-champion",
-      "vol24h": 266093,
-      "endDate": "2027-07-01T03:59:00Z",
-      "gap_usd": 133907
-    },
-    {
-      "title": "H100 average rental price in December 2026?",
-      "slug": "h100-average-rental-price-in-december-2026",
-      "vol24h": 256143,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 143857
-    },
-    {
-      "title": "H100 average rental price in January 2027?",
-      "slug": "h100-average-rental-price-in-january-2027",
-      "vol24h": 245861,
-      "endDate": "2027-02-01T04:59:00Z",
-      "gap_usd": 154139
+      "gap_usd": 77124
     },
     {
       "title": "PGL Major Singapore 2026: Winner",
       "slug": "pgl-major-singapore-2026-winner-1793811600000",
-      "vol24h": 238973,
+      "vol24h": 258945,
       "endDate": "2026-12-15T04:59:00Z",
-      "gap_usd": 161027
+      "gap_usd": 141055
     },
     {
-      "title": "Dota 2: MODUS vs Team Synapse (BO3) - EPL Masters Play-In Group A",
-      "slug": "dota2-modus-synaps-2026-12-09",
-      "vol24h": 228993,
-      "endDate": "2026-12-10T01:30:00Z",
-      "gap_usd": 171007
+      "title": "How many Fed rate cuts in 2026?",
+      "slug": "how-many-fed-rate-cuts-in-2026",
+      "vol24h": 251282,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 148718
+    },
+    {
+      "title": "Venezuela leader end of 2026?",
+      "slug": "venezuela-leader-end-of-2026",
+      "vol24h": 248682,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 151318
+    },
+    {
+      "title": "H100 average rental price in January 2027?",
+      "slug": "h100-average-rental-price-in-january-2027",
+      "vol24h": 238683,
+      "endDate": "2027-02-01T04:59:00Z",
+      "gap_usd": 161317
+    },
+    {
+      "title": "Predict.fun FDV above ___ one day after launch?",
+      "slug": "predictfun-fdv-above-one-day-after-launch",
+      "vol24h": 226506,
+      "endDate": "2028-01-01T05:00:00Z",
+      "gap_usd": 173494
+    },
+    {
+      "title": "Fed Decision in March?",
+      "slug": "fed-decision-in-march-2027",
+      "vol24h": 225989,
+      "endDate": "2027-03-18T03:59:00Z",
+      "gap_usd": 174011
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
-      "vol24h": 3107131,
-      "days_left": 0,
-      "slug": "dota2-navi-ts8-2026-12-09"
-    },
-    {
       "title": "TIME Person of the Year 2026",
-      "vol24h": 2421613,
-      "days_left": 203,
+      "vol24h": 3824420,
+      "days_left": 202,
       "slug": "time-person-of-the-year-2026"
     },
     {
-      "title": "What price will Bitcoin hit on December 9?",
-      "vol24h": 946212,
+      "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+      "vol24h": 1036525,
       "days_left": 0,
-      "slug": "what-price-will-bitcoin-hit-on-december-9-2026"
-    },
-    {
-      "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 839736,
-      "days_left": 22,
-      "slug": "what-price-will-bitcoin-hit-before-2027"
+      "slug": "cs2-g2-nip-2026-12-10"
     },
     {
       "title": "TIME Person of the Year 2026: Which theme?",
-      "vol24h": 797480,
-      "days_left": 53,
+      "vol24h": 988718,
+      "days_left": 52,
       "slug": "time-person-of-the-year-2026-which-theme"
     },
     {
+      "title": "What price will Bitcoin hit in 2026?",
+      "vol24h": 826970,
+      "days_left": 21,
+      "slug": "what-price-will-bitcoin-hit-before-2027"
+    },
+    {
       "title": "What price will Bitcoin hit in December?",
-      "vol24h": 770753,
-      "days_left": 22,
+      "vol24h": 746337,
+      "days_left": 21,
       "slug": "what-price-will-bitcoin-hit-in-december-2026"
     },
     {
       "title": "What price will Bitcoin hit December 7-13?",
-      "vol24h": 642804,
-      "days_left": 4,
+      "vol24h": 561344,
+      "days_left": 3,
       "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
     },
     {
       "title": "UEFA Champions League: 2027 Champion",
-      "vol24h": 516033,
-      "days_left": 192,
+      "vol24h": 549043,
+      "days_left": 191,
       "slug": "uefa-champions-league-2027-champion-20260701202025549"
     },
     {
       "title": "Elon Musk # tweets December 4 - December 11, 2026?",
-      "vol24h": 483018,
+      "vol24h": 529623,
       "days_left": 1,
       "slug": "elon-musk-of-tweets-december-4-december-11-2026"
     },
     {
-      "title": "Next Prime Minister of Serbia?",
-      "vol24h": 469572,
-      "days_left": 569,
-      "slug": "next-prime-minister-of-serbia-20260629223938642"
+      "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+      "vol24h": 445685,
+      "days_left": 0,
+      "slug": "cs2-fut-navi-2026-12-10"
+    },
+    {
+      "title": "Bitcoin above ___ on December 10?",
+      "vol24h": 420063,
+      "days_left": 0,
+      "slug": "bitcoin-above-on-december-10-2026"
+    },
+    {
+      "title": "Highest grossing movie in 2026?",
+      "vol24h": 414157,
+      "days_left": 28,
+      "slug": "highest-grossing-movie-in-2026"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
     "poly_ge_threshold": 18,
-    "after_whitelist": 8,
+    "after_whitelist": 7,
     "after_cf": 0,
-    "distant_flagged": 4,
+    "distant_flagged": 3,
     "llm_keep": 0,
     "existing_skipped": 4,
     "genuine_new": 0

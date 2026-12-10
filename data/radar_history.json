@@ -2956,5 +2956,224 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-10 15:34:49",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 18,
+   "after_whitelist": 7,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 4,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2488,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 376918,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 23082
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 336259,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 63741
+   },
+   {
+    "title": "Next Prime Minister of Serbia?",
+    "slug": "next-prime-minister-of-serbia-20260629223938642",
+    "vol24h": 324256,
+    "endDate": "2028-07-01T03:59:00Z",
+    "gap_usd": 75744
+   },
+   {
+    "title": "Will the U.S. invade Iran before 2027?",
+    "slug": "will-the-us-invade-iran-before-2027",
+    "vol24h": 322876,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 77124
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "slug": "pgl-major-singapore-2026-winner-1793811600000",
+    "vol24h": 258945,
+    "endDate": "2026-12-15T04:59:00Z",
+    "gap_usd": 141055
+   },
+   {
+    "title": "How many Fed rate cuts in 2026?",
+    "slug": "how-many-fed-rate-cuts-in-2026",
+    "vol24h": 251282,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 148718
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "slug": "venezuela-leader-end-of-2026",
+    "vol24h": 248682,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 151318
+   },
+   {
+    "title": "H100 average rental price in January 2027?",
+    "slug": "h100-average-rental-price-in-january-2027",
+    "vol24h": 238683,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 161317
+   },
+   {
+    "title": "Predict.fun FDV above ___ one day after launch?",
+    "slug": "predictfun-fdv-above-one-day-after-launch",
+    "vol24h": 226506,
+    "endDate": "2028-01-01T05:00:00Z",
+    "gap_usd": 173494
+   },
+   {
+    "title": "Fed Decision in March?",
+    "slug": "fed-decision-in-march-2027",
+    "vol24h": 225989,
+    "endDate": "2027-03-18T03:59:00Z",
+    "gap_usd": 174011
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "TIME Person of the Year 2026",
+    "vol24h": 3824420,
+    "days_left": 202,
+    "slug": "time-person-of-the-year-2026"
+   },
+   {
+    "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 1036525,
+    "days_left": 0,
+    "slug": "cs2-g2-nip-2026-12-10"
+   },
+   {
+    "title": "TIME Person of the Year 2026: Which theme?",
+    "vol24h": 988718,
+    "days_left": 52,
+    "slug": "time-person-of-the-year-2026-which-theme"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 826970,
+    "days_left": 21,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 746337,
+    "days_left": 21,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "vol24h": 561344,
+    "days_left": 3,
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   {
+    "title": "UEFA Champions League: 2027 Champion",
+    "vol24h": 549043,
+    "days_left": 191,
+    "slug": "uefa-champions-league-2027-champion-20260701202025549"
+   },
+   {
+    "title": "Elon Musk # tweets December 4 - December 11, 2026?",
+    "vol24h": 529623,
+    "days_left": 1,
+    "slug": "elon-musk-of-tweets-december-4-december-11-2026"
+   },
+   {
+    "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 445685,
+    "days_left": 0,
+    "slug": "cs2-fut-navi-2026-12-10"
+   },
+   {
+    "title": "Bitcoin above ___ on December 10?",
+    "vol24h": 420063,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-10-2026"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 414157,
+    "days_left": 28,
+    "slug": "highest-grossing-movie-in-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1399142,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1184747,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 992102,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 867297,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "vol24h": 738058,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 708978,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 532741,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1399142,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Prime Minister of Israel after the next election?",
+    "vol24h": 1184747,
+    "matched": "iran:israel"
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "vol24h": 738058,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "vol24h": 708978,
+    "matched": "huang:huang"
+   }
+  ],
+  "llm_reject": []
  }
 ]
