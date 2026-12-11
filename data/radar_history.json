@@ -3759,5 +3759,205 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-12 07:40:45",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 17,
+   "after_whitelist": 5,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2399,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 379314,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 20686
+   },
+   {
+    "title": "Flames vs. Flyers",
+    "slug": "nhl-cal-phi-2026-12-11",
+    "vol24h": 364580,
+    "endDate": "2026-12-12T00:00:00Z",
+    "gap_usd": 35420
+   },
+   {
+    "title": "Rangers vs. Red Wings",
+    "slug": "nhl-nyr-det-2026-12-11",
+    "vol24h": 354206,
+    "endDate": "2026-12-12T00:00:00Z",
+    "gap_usd": 45794
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "slug": "which-ai-companies-default-before-2028",
+    "vol24h": 331388,
+    "endDate": "2028-01-31T04:59:00Z",
+    "gap_usd": 68612
+   },
+   {
+    "title": "Government shutdown by...?",
+    "slug": "government-shutdown-by",
+    "vol24h": 329823,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 70177
+   },
+   {
+    "title": "UEFA Champions League: 2027 Champion",
+    "slug": "uefa-champions-league-2027-champion-20260701202025549",
+    "vol24h": 305339,
+    "endDate": "2027-06-20T03:59:00Z",
+    "gap_usd": 94661
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 292791,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 107209
+   },
+   {
+    "title": "Elon Musk # tweets December 10 - December 12, 2026?",
+    "slug": "elon-musk-of-tweets-december-10-december-12-2026",
+    "vol24h": 291472,
+    "endDate": "2026-12-12T17:00:00Z",
+    "gap_usd": 108528
+   },
+   {
+    "title": "Will the US confirm that aliens exist by...?",
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+    "vol24h": 288787,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 111213
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
+    "vol24h": 282611,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 117389
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Dota 2: Natus Vincere vs DO KONCA (BO3) - DreamLeague Playoffs",
+    "vol24h": 4193557,
+    "days_left": 0,
+    "slug": "dota2-navi-konca-2026-12-11"
+   },
+   {
+    "title": "Spurs vs. Celtics",
+    "vol24h": 2165250,
+    "days_left": 0,
+    "slug": "nba-sas-bos-2026-12-11"
+   },
+   {
+    "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+    "vol24h": 1947293,
+    "days_left": 0,
+    "slug": "zuffa-fury-joshu-2026-12-11"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 1326077,
+    "days_left": 20,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Predict.fun FDV above ___ one day after launch?",
+    "vol24h": 918714,
+    "days_left": 385,
+    "slug": "predictfun-fdv-above-one-day-after-launch"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 652335,
+    "days_left": 3,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 608196,
+    "days_left": 27,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 11?",
+    "vol24h": 587065,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-11-2026"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 558518,
+    "days_left": 201,
+    "slug": "nba-2027-champion"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 533472,
+    "days_left": 20,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "vol24h": 508014,
+    "days_left": 2,
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   {
+    "title": "Next Gen ATP Finals, Group A: Darwin Blanch vs Joel Schwaerzler",
+    "vol24h": 494086,
+    "days_left": 4,
+    "slug": "atp-blanc-schwaer-2026-12-09"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1484745,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 1000576,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 914362,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 544777,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 463045,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1484745,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
