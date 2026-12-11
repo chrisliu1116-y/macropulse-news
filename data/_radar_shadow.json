@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-11 07:40:04",
+  "generated": "2026-12-11 20:55:07",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2374,
-    "generated": "2026-12-10 23:35:41"
+    "n_48h": 2406,
+    "generated": "2026-12-11 12:50:57"
   },
   "candidates": [
     {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 2510936,
+      "vol24h": 2797626,
       "endDate": "2027-01-28T04:59:00Z",
-      "days_left": 48,
+      "days_left": 47,
       "distant": false,
       "n_markets": 5,
       "category": "macro_central",
@@ -30,37 +30,12 @@
       "matched_card": "fed:fed"
     },
     {
-      "id": "81557",
-      "title": "Prime Minister of Israel after the next election?",
-      "slug": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-      "vol24h": 1769377,
-      "endDate": "2026-10-28T03:59:00Z",
-      "days_left": -44,
-      "distant": false,
-      "n_markets": 28,
-      "category": "geo_energy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Prime",
-          "Minister",
-          "Israel",
-          "after",
-          "israel"
-        ],
-        "hits": []
-      },
-      "existing": true,
-      "matched_card": "iran:israel"
-    },
-    {
       "id": "79987",
       "title": "Next French Presidential Election",
       "slug": "next-french-presidential-election",
-      "vol24h": 1684901,
+      "vol24h": 1479183,
       "endDate": "2027-04-19T03:59:00Z",
-      "days_left": 129,
+      "days_left": 128,
       "distant": false,
       "n_markets": 128,
       "category": "policy",
@@ -76,33 +51,12 @@
       "matched_card": null
     },
     {
-      "id": "30829",
-      "title": "Democratic Presidential Nominee 2028",
-      "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 739800,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 698,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Democratic"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
       "id": "31552",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 674561,
+      "vol24h": 635300,
       "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 698,
+      "days_left": 697,
       "distant": true,
       "n_markets": 128,
       "category": "policy",
@@ -121,9 +75,9 @@
       "id": "711714",
       "title": "Israel x Iran ceasefire continues through...?",
       "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-      "vol24h": 575109,
+      "vol24h": 575629,
       "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 21,
+      "days_left": 20,
       "distant": false,
       "n_markets": 60,
       "category": "geo_energy",
@@ -133,8 +87,8 @@
         "entities": [
           "Israel",
           "Iran",
-          "iran",
-          "israel"
+          "israel",
+          "iran"
         ],
         "hits": []
       },
@@ -142,31 +96,46 @@
       "matched_card": "iran:iran"
     },
     {
-      "id": "1448088",
-      "title": "Jensen Huang out as NVIDIA CEO again by...?",
-      "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
-      "vol24h": 452896,
-      "endDate": "2028-01-01T04:59:00Z",
-      "days_left": 386,
+      "id": "30829",
+      "title": "Democratic Presidential Nominee 2028",
+      "slug": "democratic-presidential-nominee-2028",
+      "vol24h": 560045,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 697,
       "distant": true,
-      "n_markets": 4,
-      "category": "tech_major",
+      "n_markets": 128,
+      "category": "policy",
       "cf": {
         "pass": false,
         "reason": "CF48h具体实体命中0条(需>=2)",
         "entities": [
-          "Jensen",
-          "Huang",
-          "NVIDIA",
-          "again",
-          "nvidia",
-          "huang",
-          "jensen"
+          "Democratic"
         ],
         "hits": []
       },
-      "existing": true,
-      "matched_card": "huang:huang"
+      "existing": false,
+      "matched_card": null
+    },
+    {
+      "id": "31875",
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 428943,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 697,
+      "distant": true,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Republican"
+        ],
+        "hits": []
+      },
+      "existing": false,
+      "matched_card": null
     }
   ],
   "existing_cards": [
@@ -193,103 +162,145 @@
   ],
   "below_threshold": [
     {
-      "title": "Will the Iranian regime fall before 2027?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "vol24h": 397882,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 2118
+      "title": "Jensen Huang out as NVIDIA CEO again by...?",
+      "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+      "vol24h": 399136,
+      "endDate": "2028-01-01T04:59:00Z",
+      "gap_usd": 864
     },
     {
-      "title": "Knicks vs. Hornets",
-      "slug": "nba-nyk-cha-2026-12-10",
-      "vol24h": 389754,
-      "endDate": "2026-12-11T00:00:00Z",
-      "gap_usd": 10246
+      "title": "What price will Bitcoin hit December 7-13?",
+      "slug": "what-price-will-bitcoin-hit-december-7-13-2026",
+      "vol24h": 373201,
+      "endDate": "2026-12-14T05:00:00Z",
+      "gap_usd": 26799
+    },
+    {
+      "title": "UEFA Europa League: League Phase Winner",
+      "slug": "uefa-europa-league-league-phase-winner",
+      "vol24h": 367602,
+      "endDate": "2027-02-28T23:59:00Z",
+      "gap_usd": 32398
+    },
+    {
+      "title": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
+      "slug": "dota2-lynx-modus-2026-12-11",
+      "vol24h": 361154,
+      "endDate": "2026-12-11T16:00:00Z",
+      "gap_usd": 38846
+    },
+    {
+      "title": "Will the US confirm that aliens exist by...?",
+      "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+      "vol24h": 293422,
+      "endDate": "2028-01-01T04:59:00Z",
+      "gap_usd": 106578
+    },
+    {
+      "title": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+      "slug": "spl-qad-fat-2026-12-11",
+      "vol24h": 278043,
+      "endDate": "2026-12-11T11:40:00Z",
+      "gap_usd": 121957
+    },
+    {
+      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+      "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "vol24h": 271958,
+      "endDate": "2026-12-31T20:29:00Z",
+      "gap_usd": 128042
+    },
+    {
+      "title": "What price will Bitcoin hit on December 11?",
+      "slug": "what-price-will-bitcoin-hit-on-december-11-2026",
+      "vol24h": 270238,
+      "endDate": "2026-12-12T05:00:00Z",
+      "gap_usd": 129762
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-      "vol24h": 4348309,
+      "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+      "vol24h": 6915896,
       "days_left": 0,
-      "slug": "dota2-navi-liquid-2026-12-10"
+      "slug": "cs2-one6-vit-2026-12-11"
     },
     {
-      "title": "Real Sociedad de Fútbol vs. SC União Torreense",
-      "vol24h": 1241618,
-      "days_left": -1,
-      "slug": "uel-rso-ut-2026-12-10"
-    },
-    {
-      "title": "AC Milan vs. Sunderland AFC",
-      "vol24h": 899500,
-      "days_left": -1,
-      "slug": "uel-mil1-sun-2026-12-10"
-    },
-    {
-      "title": "Cavaliers vs. Heat",
-      "vol24h": 819868,
+      "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+      "vol24h": 5107141,
       "days_left": 0,
-      "slug": "nba-cle-mia-2026-12-10"
+      "slug": "cs2-furia-ts7-2026-12-11"
     },
     {
-      "title": "Bayer 04 Leverkusen vs. Beşiktaş JK",
-      "vol24h": 704294,
-      "days_left": -1,
-      "slug": "uel-lev-bes-2026-12-10"
+      "title": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+      "vol24h": 1975351,
+      "days_left": 0,
+      "slug": "dota2-konca-xtreme-2026-12-11"
     },
     {
       "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 611103,
-      "days_left": 21,
+      "vol24h": 942673,
+      "days_left": 20,
       "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
-      "title": "AFC Bournemouth vs. FC Viktoria Plzeň",
-      "vol24h": 574124,
-      "days_left": -1,
-      "slug": "uel-bou-plz-2026-12-10"
-    },
-    {
       "title": "Elon Musk # tweets December 4 - December 11, 2026?",
-      "vol24h": 556131,
+      "vol24h": 756301,
       "days_left": 0,
       "slug": "elon-musk-of-tweets-december-4-december-11-2026"
     },
     {
-      "title": "Pistons vs. 76ers",
-      "vol24h": 537591,
+      "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+      "vol24h": 749837,
       "days_left": 0,
-      "slug": "nba-det-phi-2026-12-10"
+      "slug": "zuffa-fury-joshu-2026-12-11"
     },
     {
-      "title": "What price will Bitcoin hit on December 10?",
-      "vol24h": 528609,
-      "days_left": 0,
-      "slug": "what-price-will-bitcoin-hit-on-december-10-2026"
+      "title": "Predict.fun FDV above ___ one day after launch?",
+      "vol24h": 678546,
+      "days_left": 385,
+      "slug": "predictfun-fdv-above-one-day-after-launch"
     },
     {
-      "title": "Real Sociedad de Fútbol vs. SC União Torreense - More Markets",
-      "vol24h": 522967,
-      "days_left": -1,
-      "slug": "uel-rso-ut-2026-12-10-more-markets"
+      "title": "Highest grossing movie in 2026?",
+      "vol24h": 638093,
+      "days_left": 27,
+      "slug": "highest-grossing-movie-in-2026"
     },
     {
       "title": "PGL Major Singapore 2026: Winner",
-      "vol24h": 520188,
-      "days_left": 4,
+      "vol24h": 623201,
+      "days_left": 3,
       "slug": "pgl-major-singapore-2026-winner-1793811600000"
+    },
+    {
+      "title": "UEFA Champions League: 2027 Champion",
+      "vol24h": 620041,
+      "days_left": 190,
+      "slug": "uefa-champions-league-2027-champion-20260701202025549"
+    },
+    {
+      "title": "NBA: 2027 Champion",
+      "vol24h": 523634,
+      "days_left": 201,
+      "slug": "nba-2027-champion"
+    },
+    {
+      "title": "Next General Secretary of the Chinese Communist Party?",
+      "vol24h": 503608,
+      "days_left": 385,
+      "slug": "next-general-secretary-of-the-chinese-communist-party"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 28,
-    "after_whitelist": 7,
+    "poly_ge_threshold": 22,
+    "after_whitelist": 6,
     "after_cf": 0,
     "distant_flagged": 3,
     "llm_keep": 0,
-    "existing_skipped": 4,
+    "existing_skipped": 2,
     "genuine_new": 0
   }
 }

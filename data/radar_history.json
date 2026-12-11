@@ -3563,5 +3563,201 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-11 20:55:07",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 22,
+   "after_whitelist": 6,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2406,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 399136,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 864
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026",
+    "vol24h": 373201,
+    "endDate": "2026-12-14T05:00:00Z",
+    "gap_usd": 26799
+   },
+   {
+    "title": "UEFA Europa League: League Phase Winner",
+    "slug": "uefa-europa-league-league-phase-winner",
+    "vol24h": 367602,
+    "endDate": "2027-02-28T23:59:00Z",
+    "gap_usd": 32398
+   },
+   {
+    "title": "Dota 2: Team Lynx vs MODUS (BO3) - EPL Masters Play-In Group A",
+    "slug": "dota2-lynx-modus-2026-12-11",
+    "vol24h": 361154,
+    "endDate": "2026-12-11T16:00:00Z",
+    "gap_usd": 38846
+   },
+   {
+    "title": "Will the US confirm that aliens exist by...?",
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+    "vol24h": 293422,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 106578
+   },
+   {
+    "title": "Al Qadisiyah Saudi Club vs. Al Fateh Saudi Club",
+    "slug": "spl-qad-fat-2026-12-11",
+    "vol24h": 278043,
+    "endDate": "2026-12-11T11:40:00Z",
+    "gap_usd": 121957
+   },
+   {
+    "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+    "vol24h": 271958,
+    "endDate": "2026-12-31T20:29:00Z",
+    "gap_usd": 128042
+   },
+   {
+    "title": "What price will Bitcoin hit on December 11?",
+    "slug": "what-price-will-bitcoin-hit-on-december-11-2026",
+    "vol24h": 270238,
+    "endDate": "2026-12-12T05:00:00Z",
+    "gap_usd": 129762
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 6915896,
+    "days_left": 0,
+    "slug": "cs2-one6-vit-2026-12-11"
+   },
+   {
+    "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 5107141,
+    "days_left": 0,
+    "slug": "cs2-furia-ts7-2026-12-11"
+   },
+   {
+    "title": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+    "vol24h": 1975351,
+    "days_left": 0,
+    "slug": "dota2-konca-xtreme-2026-12-11"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 942673,
+    "days_left": 20,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Elon Musk # tweets December 4 - December 11, 2026?",
+    "vol24h": 756301,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-4-december-11-2026"
+   },
+   {
+    "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+    "vol24h": 749837,
+    "days_left": 0,
+    "slug": "zuffa-fury-joshu-2026-12-11"
+   },
+   {
+    "title": "Predict.fun FDV above ___ one day after launch?",
+    "vol24h": 678546,
+    "days_left": 385,
+    "slug": "predictfun-fdv-above-one-day-after-launch"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 638093,
+    "days_left": 27,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 623201,
+    "days_left": 3,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   },
+   {
+    "title": "UEFA Champions League: 2027 Champion",
+    "vol24h": 620041,
+    "days_left": 190,
+    "slug": "uefa-champions-league-2027-champion-20260701202025549"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 523634,
+    "days_left": 201,
+    "slug": "nba-2027-champion"
+   },
+   {
+    "title": "Next General Secretary of the Chinese Communist Party?",
+    "vol24h": 503608,
+    "days_left": 385,
+    "slug": "next-general-secretary-of-the-chinese-communist-party"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 2797626,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1479183,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 635300,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 575629,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 560045,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 428943,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 2797626,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 575629,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
