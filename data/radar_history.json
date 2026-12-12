@@ -4139,5 +4139,213 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-12 20:55:45",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 17,
+   "after_whitelist": 7,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 3,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1872,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Bitcoin above ___ on December 12?",
+    "slug": "bitcoin-above-on-december-12-2026",
+    "vol24h": 398249,
+    "endDate": "2026-12-12T17:00:00Z",
+    "gap_usd": 1751
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 360242,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 39758
+   },
+   {
+    "title": "Trnava 2: Ivan Ivanov vs Milos Karol",
+    "slug": "atp-ivanov-karol-2026-12-12",
+    "vol24h": 347836,
+    "endDate": "2026-12-19T09:00:00Z",
+    "gap_usd": 52164
+   },
+   {
+    "title": "Russia x Ukraine Ceasefire by...?",
+    "slug": "russia-x-ukraine-ceasefire-by",
+    "vol24h": 320918,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 79082
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "vol24h": 293352,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 106648
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 275114,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 124886
+   },
+   {
+    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
+    "slug": "elon-musk-of-tweets-december-8-december-15-2026",
+    "vol24h": 273757,
+    "endDate": "2026-12-15T17:00:00Z",
+    "gap_usd": 126243
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "slug": "highest-grossing-movie-in-2026",
+    "vol24h": 263969,
+    "endDate": "2027-01-08T04:59:00Z",
+    "gap_usd": 136031
+   },
+   {
+    "title": "H100 average rental price in January 2027?",
+    "slug": "h100-average-rental-price-in-january-2027",
+    "vol24h": 249389,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 150611
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 242847,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 157153
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 4564456,
+    "days_left": 0,
+    "slug": "cs2-one6-furia-2026-12-12"
+   },
+   {
+    "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 4457463,
+    "days_left": 0,
+    "slug": "cs2-g2-navi-2026-12-12"
+   },
+   {
+    "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+    "vol24h": 1957826,
+    "days_left": 0,
+    "slug": "dota2-1win-ts8-2026-12-12"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 923805,
+    "days_left": 19,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 685867,
+    "days_left": 2,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   },
+   {
+    "title": "Predict.fun FDV above ___ one day after launch?",
+    "vol24h": 657119,
+    "days_left": 384,
+    "slug": "predictfun-fdv-above-one-day-after-launch"
+   },
+   {
+    "title": "Erzurumspor FK vs. Kasımpaşa SK",
+    "vol24h": 506843,
+    "days_left": -1,
+    "slug": "tur-erz-kas-2026-12-12"
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "vol24h": 504887,
+    "days_left": 1,
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 472813,
+    "days_left": 19,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 10 - December 12, 2026?",
+    "vol24h": 434805,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-10-december-12-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 1541123,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 878295,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 698212,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 661111,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "vol24h": 439087,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Government shutdown by...?",
+    "vol24h": 415400,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 410742,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 878295,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "vol24h": 439087,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 410742,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
