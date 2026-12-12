@@ -1,27 +1,27 @@
 {
-  "generated": "2026-12-12 15:34",
+  "generated": "2026-12-12 20:55",
   "cards": {
     "iran": {
-      "status": "僵持对峙",
-      "progress_line": "当前态势：外交博弈。最新核心动作：伊朗表态倾向外交但俘获美军无人机。",
-      "lead": "伊朗表态仍视外交为首选方案，但革命卫队俘获三架美军无人机令局势再度紧绷。",
-      "rest": "针对美方重启谈判的提议，伊朗大使强调外交优先，但同时要求保持防御戒备。目前霍尔木兹海峡封锁现状未改，美军无人机被俘事件加剧了双方在海峡区域的军事对峙风险，外交转机仍面临实质性军事摩擦的干扰。",
+      "status": "航道风险升级",
+      "progress_line": "当前态势：航道受阻，超级油轮在霍尔木兹海峡触雷起火",
+      "lead": "霍尔木兹海峡局势因油轮触雷事件急剧恶化，伊朗革命卫队证实一艘超级油轮在海峡南部爆炸起火。",
+      "rest": "此次事件发生在美伊外交博弈僵持、海峡封锁现状持续的背景下。尽管伊朗此前声称外交为首选，但海峡内的水雷威胁与此前俘获美军无人机的行动，共同推升了该战略水道的航行安全风险与军事对峙强度。",
       "facts": [
-        "伊朗驻外大使表示，在保持防御戒备的同时，德黑兰仍将外交视为首选解决方案。",
-        "伊朗革命卫队宣布在相关海域俘获了3架美军“红龙”无人机。"
+        "伊朗革命卫队证实一艘超级油轮在霍尔木兹海峡南部触雷并引发火灾",
+        "霍尔木兹海峡封锁现状未改，此前伊朗曾俘获三架美军无人机"
       ],
       "noisy_dropped": [
-        "以色列再袭加沙 前巴勒斯坦男篮运动员身亡",
-        "伊朗德黑兰证券市场加权指数首次突破300万点",
-        "塞尔维亚首都贝尔格莱德附近的一家炸药制造厂发生了剧烈爆炸"
+        "伊朗央行数字货币里亚尔将逐步投入运营",
+        "也门新闻部长：胡塞武装在拦截一艘伊朗武器走私船后，袭击了亚丁海岸警卫队",
+        "埃及总统塞西：在艾森科特当选以色列总理后，埃及致力于推动中东实现和平与稳定"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-12 15:31",
+      "updated": "2026-12-12 20:50",
       "_lead_truncated": false,
-      "summary": "伊朗表态仍视外交为首选方案，但革命卫队俘获三架美军无人机令局势再度紧绷。针对美方重启谈判的提议，伊朗大使强调外交优先，但同时要求保持防御戒备。目前霍尔木兹海峡封锁现状未改，美军无人机被俘事件加剧了双方在海峡区域的军事对峙风险，外交转机仍面临实质性军事摩擦的干扰。",
-      "_summary_len": 131,
-      "_first_sent_len": 35,
+      "summary": "霍尔木兹海峡局势因油轮触雷事件急剧恶化，伊朗革命卫队证实一艘超级油轮在海峡南部爆炸起火。此次事件发生在美伊外交博弈僵持、海峡封锁现状持续的背景下。尽管伊朗此前声称外交为首选，但海峡内的水雷威胁与此前俘获美军无人机的行动，共同推升了该战略水道的航行安全风险与军事对峙强度。",
+      "_summary_len": 135,
+      "_first_sent_len": 43,
       "metrics_plan": {
         "plan_at": "2026-12-08 07:39",
         "plan_status": "封锁持续",
@@ -63,28 +63,28 @@
       "dormant": false
     },
     "fed": {
-      "status": "紧缩信号增强",
-      "progress_line": "当前态势：紧缩周期延长，多位理事明确主张至少再加息两到三次。",
-      "lead": "美联储理事密集释放强硬加息信号，强调当前紧缩程度不足以遏制广泛通胀，主张继续加息。",
-      "rest": "理事库克明确表示至少还需加息两到三次，沃勒则建议通过数次加息观察通胀回落情况。美联储“传声筒”指出，经济降温对抑制核心通胀至关重要。目前通胀数据已强化市场对来年持续紧缩的预期，同时美联储宣布重启储备管理购债并公布国库券购买计划以调节流动性。",
+      "status": "紧缩信号密集",
+      "progress_line": "当前态势：紧缩预期强化，多位理事明确加息次数并重启购债调节流动性",
+      "lead": "美联储理事密集释放强硬加息信号，库克主张至少再加息两到三次以遏制广泛通胀。",
+      "rest": "沃勒建议通过数次加息观察通胀回落情况，若不降将采取更多行动。美联储“传声筒”指出经济降温对抑制核心通胀至关重要。此外，美联储重启储备管理购债并公布国库券购买计划以调节流动性，同时理事强调将维持货币政策独立性，不受外部降息要求干扰。",
       "facts": [
-        "理事库克表示通胀范围已变得更加广泛，主张至少还应加息两到三次。",
-        "理事沃勒称美联储可以先进行几次加息观察效果，若通胀不降则需采取更多行动。",
-        "“新美联储通讯社”发文称，经济放缓有助于抑制能源价格向核心通胀传导。",
-        "美联储公布12月至1月国库券购买计划，并时隔四个月重启储备管理购债。"
+        "美联储理事库克表示通胀范围已扩大，主张至少还应加息两到三次",
+        "理事沃勒称可进行几次加息观察效果，若通胀不降将采取更多行动",
+        "美联储重启储备管理购债，并公布12月至1月国库券购买计划",
+        "针对外部政治压力，美联储理事表态将坚持货币政策独立性"
       ],
       "noisy_dropped": [
-        "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”",
+        "随着美联储收紧政策，华尔街的超级印钞机出现裂痕",
         "周五美联储隔夜逆回购协议使用规模为3.76亿美元",
-        "随着美联储收紧政策，华尔街的超级印钞机出现裂痕"
+        "美元创特朗普2024年胜选以来最长连涨周数"
       ],
       "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-12 15:32",
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(heavy-reparse-ok)",
+      "updated": "2026-12-12 20:52",
       "_lead_truncated": false,
-      "summary": "美联储理事密集释放强硬加息信号，强调当前紧缩程度不足以遏制广泛通胀，主张继续加息。理事库克明确表示至少还需加息两到三次，沃勒则建议通过数次加息观察通胀回落情况。美联储“传声筒”指出，经济降温对抑制核心通胀至关重要。目前通胀数据已强化市场对来年持续紧缩的预期，同时美联储宣布重启储备管理购债并公布国库券购买计划以调节流动性。",
-      "_summary_len": 161,
-      "_first_sent_len": 40,
+      "summary": "美联储理事密集释放强硬加息信号，库克主张至少再加息两到三次以遏制广泛通胀。沃勒建议通过数次加息观察通胀回落情况，若不降将采取更多行动。美联储“传声筒”指出经济降温对抑制核心通胀至关重要。此外，美联储重启储备管理购债并公布国库券购买计划以调节流动性，同时理事强调将维持货币政策独立性，不受外部降息要求干扰。",
+      "_summary_len": 152,
+      "_first_sent_len": 36,
       "metrics_plan": {
         "plan_at": "2026-12-08 15:34",
         "plan_status": "决议冲刺",
@@ -153,30 +153,30 @@
       "dormant": false
     },
     "ukraine": {
-      "status": "停火磋商",
-      "progress_line": "当前态势：方案对接。乌美俄三方就节日停火达成初步共识，正进入细节磋商阶段。",
-      "lead": "乌克兰总统泽连斯基明确支持特朗普提出的节日停火方案，俄美乌三方正就具体排期展开细节磋商。",
-      "rest": "普京助理证实俄方已提议在圣诞及新年期间停火，特朗普对此表示支持。目前美乌正通过电话会议对接执行细节，泽连斯基再次邀请特朗普访乌以推动进程。然而，俄方驻德大使重申欧洲尚未提出有效和平倡议，显示多边斡旋仍存在立场分歧。",
+      "status": "停火方案磋商",
+      "progress_line": "方案磋商阶段：乌方与欧盟讨论停火建议，并提议将临时停火转为永久",
+      "lead": "俄美乌三方就节日停火方案进入细节对接阶段，乌方开始与欧盟就该建议展开多边沟通。",
+      "rest": "泽连斯基在与欧洲理事会主席科斯塔会谈时，重点讨论了美国提出的圣诞及新年停火建议。乌方强调对切实停止杀戮的方案持积极态度，并公开呼吁俄罗斯将临时停火延长为永久、无条件的停火。目前，美乌双方正持续通过政策对接讨论执行细节，但俄方此前曾对欧洲斡旋的有效性表示质疑，多边共识仍待达成。",
       "facts": [
-        "泽连斯基与特朗普通话，正式表态支持美方提出的圣诞及新年节日停火方案",
-        "俄罗斯总统助理证实普京已提议两次节日停火，并获得特朗普支持",
-        "俄罗斯驻德大使称欧洲迄今未提出任何有效和平倡议，对法方拟定的巴黎会谈立场冷淡"
+        "泽连斯基与欧洲理事会主席科斯塔讨论了美国提出的圣诞节和新年假期停火建议",
+        "乌克兰方面提议俄罗斯将此次临时停火方案延长为永久、无条件停火",
+        "泽连斯基与特朗普通话，在讨论美方持续援助的同时对接停火方案的政策细节"
       ],
       "noisy_dropped": [
-        "普京回应“去太空”传闻称没有时间",
-        "泽连斯基称俄罗斯向乌克兰发射多枚导弹",
-        "基辅汽车爆炸案嫌疑人身份及离境细节"
+        "俄罗斯诺夫哥罗德州州长称，该州一家工业企业在夜间袭击中受损",
+        "普京：“没人邀请过我去太空，即便有，我也不会答应，我实在没有时间”",
+        "俄罗斯军队使用了Geran无人机进行打击"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-12 15:33",
+      "updated": "2026-12-12 20:53",
       "_lead_truncated": false,
-      "summary": "乌克兰总统泽连斯基明确支持特朗普提出的节日停火方案，俄美乌三方正就具体排期展开细节磋商。普京助理证实俄方已提议在圣诞及新年期间停火，特朗普对此表示支持。目前美乌正通过电话会议对接执行细节，泽连斯基再次邀请特朗普访乌以推动进程。然而，俄方驻德大使重申欧洲尚未提出有效和平倡议，显示多边斡旋仍存在立场分歧。",
-      "_summary_len": 151,
-      "_first_sent_len": 43,
+      "summary": "俄美乌三方就节日停火方案进入细节对接阶段，乌方开始与欧盟就该建议展开多边沟通。泽连斯基在与欧洲理事会主席科斯塔会谈时，重点讨论了美国提出的圣诞及新年停火建议。乌方强调对切实停止杀戮的方案持积极态度，并公开呼吁俄罗斯将临时停火延长为永久、无条件的停火。目前，美乌双方正持续通过政策对接讨论执行细节，但俄方此前曾对欧洲斡旋的有效性表示质疑，多边共识仍待达成。",
+      "_summary_len": 177,
+      "_first_sent_len": 38,
       "metrics_plan": {
-        "plan_at": "2026-12-12 07:40",
-        "plan_status": "磋商停火",
+        "plan_at": "2026-12-12 20:55",
+        "plan_status": "停火方案磋商",
         "items": [
           {
             "type": "asset",
@@ -186,30 +186,30 @@
           },
           {
             "type": "pred",
-            "name": "12月20日前举行外交会谈概率",
-            "note": "近期美乌俄三方密集通话",
+            "name": "12月底前大规模换俘概率",
+            "note": "当前概率已锁定，关注后续进展",
             "pred": {
               "q": "ukraine",
-              "event": "Russia x Ukraine any diplomatic meeting by...?",
-              "market": "Will Russia and Ukraine hold any diplomatic meeting by December 20, 2026?",
+              "event": "Russia x Ukraine major prisoner exchange by...?",
+              "market": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
               "outcome": "Yes",
-              "slug": "russia-x-ukraine-any-diplomatic-meeting-byptptpt-20261111",
-              "market_id": "7745889",
-              "market_slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-20-2026-20261111"
+              "slug": "russia-x-ukraine-major-prisoner-exchange-byptptpt",
+              "market_id": "7003336",
+              "market_slug": "russia-x-ukraine-major-prisoner-exchange-by-december-31-2026"
             }
           },
           {
             "type": "pred",
-            "name": "12月底前举行外交会谈概率",
-            "note": "当前概率已锁定，关注后续进展",
+            "name": "1月中旬前举行高级别外交会谈概率",
+            "note": "美乌俄三方正对接停火细节",
             "pred": {
-              "q": "ukraine",
-              "event": "Russia x Ukraine any diplomatic meeting by...?",
-              "market": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
+              "q": "russia ukraine",
+              "event": "Next Russia-Ukraine senior diplomatic meeting by...?",
+              "market": "Next Russia-Ukraine senior diplomatic meeting by January 15, 2027?",
               "outcome": "Yes",
-              "slug": "russia-x-ukraine-any-diplomatic-meeting-byptptpt-20261111",
-              "market_id": "6991847",
-              "market_slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-31-2026-20261111"
+              "slug": "next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
+              "market_id": "7703284",
+              "market_slug": "next-russia-ukraine-senior-diplomatic-meeting-by-january-15-2027"
             }
           },
           {
@@ -256,31 +256,32 @@
       "archived_at": "2026-12-06"
     },
     "huang": {
-      "status": "监管施压",
-      "progress_line": "当前态势：监管持续施压，英伟达需在12月18日前回应证据保全令。",
-      "lead": "监管压力持续升级，美众议员敦促SEC调查黄仁勋复职，参议院要求公司于12月18日前回应证据保全令。",
-      "rest": "众议员沃特斯对黄仁勋重掌CEO及潜在利益冲突表示担忧，并关注相关持股风险。为应对外部压力及人才流失风险，英伟达已加码员工股权激励，并向新入职员工提供额外股票以稳定核心团队。",
+      "status": "监管加压",
+      "progress_line": "监管升级：美参议员发出证据保全令，英伟达加码股权激励稳团队",
+      "lead": "监管压力进一步升级，美参议员要求英伟达于12月18日前就证据保全令作出回应。",
+      "rest": "此前众议员沃特斯已敦促SEC调查黄仁勋复职一事，并对潜在利益冲突表示担忧。为应对外部压力及人才流失风险，英伟达正通过加码股权激励及向新员工提供额外股票等手段，试图稳定核心团队。",
       "facts": [
-        "美国众议员沃特斯要求SEC调查黄仁勋复职一事，并对相关利益冲突表示担忧",
-        "美国参议员要求英伟达在12月18日前就证据保全令作出正式回应",
-        "英伟达通过加码股权激励和向新员工提供额外股票，应对潜在的人才流失压力"
+        "美国参议员要求英伟达在12月18日前就证据保全令作出回应",
+        "众议员沃特斯要求SEC调查黄仁勋复职一事，并关注特朗普持股相关的利益冲突",
+        "英伟达向新入职员工提供额外股票并加码股权激励，以应对人才流失压力"
       ],
       "noisy_dropped": [
         "投资人查诺斯：任何 AI 企业的估值都不应高于英伟达",
         "投资人查诺斯：英伟达仍是该行业的垄断租金获取者",
+        "NVIDIA boosts equity awards to offset share slump and retain staff",
         "【比尔·盖茨批评特朗普推动黄仁勋复职，称政府干预“非常不寻常”】微软联合创始人比"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "_lead_truncated": true,
-      "summary": "监管压力持续升级，美众议员敦促SEC调查黄仁勋复职…众议员沃特斯对黄仁勋重掌CEO及潜在利。为应对外部压力及人才流失风险，英伟达已加码员工股权激励，并向新入职员工提供额外股票以稳定核心团队。",
-      "_summary_len": 95,
-      "_first_sent_len": 45,
+      "_lead_truncated": false,
+      "summary": "监管压力进一步升级，美参议员要求英伟达于12月18日前就证据保全令作出回应。此前众议员沃特斯已敦促SEC调查黄仁勋复职一事，并对潜在利益冲突表示担忧。为应对外部压力及人才流失风险，英伟达正通过加码股权激励及向新员工提供额外股票等手段，试图稳定核心团队。",
+      "_summary_len": 126,
+      "_first_sent_len": 37,
       "revived_at": "2026-12-08 23:18",
       "revived_by": "manual",
       "revive_reason": "Polymarket 离职概率上升，事件重新活跃",
       "status_cls": "warn",
-      "updated": "2026-12-12 15:34",
+      "updated": "2026-12-12 20:54",
       "dormant": false,
       "metrics_plan": {
         "plan_at": "2026-12-08 23:28",
@@ -1163,10 +1164,58 @@
       "decision": "rejected",
       "reason": "纯贵金属及比特币行情波动与机构观点，无新政策或突发事件驱动",
       "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "伊朗/中东",
+      "n_candidates": 28,
+      "decision": "rejected",
+      "reason": "无Polymarket活跃合约(严格模式拒绝建卡)",
+      "channel": "groq/qwen3.8-27b(no-poly-contract)"
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "俄乌",
+      "n_candidates": 20,
+      "decision": "rejected",
+      "reason": "属于现有'停火方案磋商'卡片的最新进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "科技股",
+      "n_candidates": 18,
+      "decision": "rejected",
+      "reason": "零散科技新闻与纯行情播报，无统一新事件主体",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "原油/能源",
+      "n_candidates": 15,
+      "decision": "rejected",
+      "reason": "属于现有航道风险及地缘溢价回吐的后续行情进展，且包含纯行情下跌播报，不符合独立建卡条件。",
+      "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "美联储/利率",
+      "n_candidates": 40,
+      "decision": "rejected",
+      "reason": "属于现有卡片“紧缩信号密集”的核心进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-12",
+      "theme": "贵金属",
+      "n_candidates": 3,
+      "decision": "rejected",
+      "reason": "属于纯行情波动播报与持仓数据，不构成重大突发事件，不予单独建卡。",
+      "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-12 15:34",
+    "generated": "2026-12-12 20:55",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
