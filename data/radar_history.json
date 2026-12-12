@@ -3959,5 +3959,185 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-12 15:34:56",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 13,
+   "after_whitelist": 6,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2162,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Iran full airspace closure by...?",
+    "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
+    "vol24h": 398653,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 1347
+   },
+   {
+    "title": "Government shutdown by...?",
+    "slug": "government-shutdown-by",
+    "vol24h": 390463,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 9537
+   },
+   {
+    "title": "Elon Musk # tweets December 10 - December 12, 2026?",
+    "slug": "elon-musk-of-tweets-december-10-december-12-2026",
+    "vol24h": 376870,
+    "endDate": "2026-12-12T17:00:00Z",
+    "gap_usd": 23130
+   },
+   {
+    "title": "Cerezo Ōsaka vs. FC Machida Zelvia",
+    "slug": "jap-cer-zel-2026-12-12",
+    "vol24h": 366392,
+    "endDate": "2026-12-12T05:00:00Z",
+    "gap_usd": 33608
+   },
+   {
+    "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+    "slug": "cs2-g2-navi-2026-12-12",
+    "vol24h": 347230,
+    "endDate": "2026-12-12T15:00:00Z",
+    "gap_usd": 52770
+   },
+   {
+    "title": "Bitcoin above ___ on December 12?",
+    "slug": "bitcoin-above-on-december-12-2026",
+    "vol24h": 324112,
+    "endDate": "2026-12-12T17:00:00Z",
+    "gap_usd": 75888
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "slug": "highest-grossing-movie-in-2026",
+    "vol24h": 314106,
+    "endDate": "2027-01-08T04:59:00Z",
+    "gap_usd": 85894
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "slug": "which-ai-companies-default-before-2028",
+    "vol24h": 312448,
+    "endDate": "2028-01-31T04:59:00Z",
+    "gap_usd": 87552
+   },
+   {
+    "title": "Nonthaburi 3: Matthew Dellavedova vs Casey Hoole",
+    "slug": "atp-dellave-hoole-2026-12-11",
+    "vol24h": 301208,
+    "endDate": "2026-12-19T03:00:00Z",
+    "gap_usd": 98792
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 296039,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 103961
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 1174360,
+    "days_left": 19,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Predict.fun FDV above ___ one day after launch?",
+    "vol24h": 974655,
+    "days_left": 384,
+    "slug": "predictfun-fdv-above-one-day-after-launch"
+   },
+   {
+    "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 851007,
+    "days_left": 0,
+    "slug": "cs2-one6-furia-2026-12-12"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 707037,
+    "days_left": 2,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "vol24h": 535479,
+    "days_left": 1,
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 514263,
+    "days_left": 200,
+    "slug": "nba-2027-champion"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 499137,
+    "days_left": 19,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 1496080,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 879428,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 864564,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 738693,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 437541,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 407847,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 879428,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 407847,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
