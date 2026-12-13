@@ -4541,5 +4541,178 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-13 15:35:11",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 14,
+   "after_whitelist": 5,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1514,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Venezuela leader end of 2026?",
+    "slug": "venezuela-leader-end-of-2026",
+    "vol24h": 388558,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 11442
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026",
+    "vol24h": 382752,
+    "endDate": "2026-12-14T05:00:00Z",
+    "gap_usd": 17248
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 331943,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 68057
+   },
+   {
+    "title": "Which math problems will AI labs announce solving in 2026?",
+    "slug": "which-math-problems-will-ai-solve-in-2026",
+    "vol24h": 319452,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 80548
+   },
+   {
+    "title": "Bitcoin above ___ on December 13?",
+    "slug": "bitcoin-above-on-december-13-2026",
+    "vol24h": 316245,
+    "endDate": "2026-12-13T17:00:00Z",
+    "gap_usd": 83755
+   },
+   {
+    "title": "Valorant: Sentinels vs G2 Esports (BO3) - Red Bull Home Ground Playoffs",
+    "slug": "val-sen-g21-2026-12-12",
+    "vol24h": 277267,
+    "endDate": "2026-12-13T09:25:00Z",
+    "gap_usd": 122733
+   },
+   {
+    "title": "H100 average rental price in January 2027?",
+    "slug": "h100-average-rental-price-in-january-2027",
+    "vol24h": 241878,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 158122
+   },
+   {
+    "title": "Strait of Hormuz traffic returns to normal by December 31?",
+    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+    "vol24h": 204661,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 195339
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
+    "vol24h": 4721205,
+    "days_left": 0,
+    "slug": "cs2-g2-one6-2026-12-13"
+   },
+   {
+    "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+    "vol24h": 963387,
+    "days_left": 6,
+    "slug": "atp-villanu-gomez-2026-12-12"
+   },
+   {
+    "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
+    "vol24h": 841274,
+    "days_left": 6,
+    "slug": "atp-pantara-klok-2026-12-13"
+   },
+   {
+    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+    "vol24h": 773701,
+    "days_left": 0,
+    "slug": "cs2-navi-furia-2026-12-13"
+   },
+   {
+    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+    "vol24h": 649654,
+    "days_left": -1,
+    "slug": "ufc-chr52-cha9-2026-12-12"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 607398,
+    "days_left": 18,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 531214,
+    "days_left": 1,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   },
+   {
+    "title": "Nonthaburi 3: Matthew Dellavedova vs Max Purcell",
+    "vol24h": 462917,
+    "days_left": 6,
+    "slug": "atp-dellave-purcell-2026-12-12"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 426350,
+    "days_left": 199,
+    "slug": "nba-2027-champion"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 1318779,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 994810,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 938180,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "vol24h": 538759,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 423829,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 938180,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "vol24h": 538759,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]

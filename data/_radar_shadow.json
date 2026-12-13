@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-13 07:39:37",
+  "generated": "2026-12-13 15:35:11",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 1692,
-    "generated": "2026-12-12 23:35:49"
+    "n_48h": 1514,
+    "generated": "2026-12-13 07:30:56"
   },
   "candidates": [
     {
       "id": "31552",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 1558402,
+      "vol24h": 1318779,
       "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 696,
+      "days_left": 695,
       "distant": true,
       "n_markets": 128,
       "category": "policy",
@@ -32,9 +32,9 @@
       "id": "79987",
       "title": "Next French Presidential Election",
       "slug": "next-french-presidential-election",
-      "vol24h": 904722,
+      "vol24h": 994810,
       "endDate": "2027-04-19T03:59:00Z",
-      "days_left": 127,
+      "days_left": 126,
       "distant": false,
       "n_markets": 128,
       "category": "policy",
@@ -53,9 +53,9 @@
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 887092,
+      "vol24h": 938180,
       "endDate": "2027-01-28T04:59:00Z",
-      "days_left": 46,
+      "days_left": 45,
       "distant": false,
       "n_markets": 5,
       "category": "macro_central",
@@ -75,9 +75,9 @@
       "id": "634802",
       "title": "Iran full airspace closure by...?",
       "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
-      "vol24h": 418384,
+      "vol24h": 538759,
       "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 19,
+      "days_left": 18,
       "distant": false,
       "n_markets": 13,
       "category": "geo_energy",
@@ -95,6 +95,27 @@
       },
       "existing": true,
       "matched_card": "iran:iran"
+    },
+    {
+      "id": "31875",
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 423829,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 695,
+      "distant": true,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Republican"
+        ],
+        "hits": []
+      },
+      "existing": false,
+      "matched_card": null
     }
   ],
   "existing_cards": [
@@ -121,151 +142,125 @@
   ],
   "below_threshold": [
     {
-      "title": "What price will Bitcoin hit December 7-13?",
-      "slug": "what-price-will-bitcoin-hit-december-7-13-2026",
-      "vol24h": 394612,
-      "endDate": "2026-12-14T05:00:00Z",
-      "gap_usd": 5388
+      "title": "Venezuela leader end of 2026?",
+      "slug": "venezuela-leader-end-of-2026",
+      "vol24h": 388558,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 11442
     },
     {
-      "title": "Magic vs. 76ers",
-      "slug": "nba-orl-phi-2026-12-12",
-      "vol24h": 375589,
-      "endDate": "2026-12-13T00:30:00Z",
-      "gap_usd": 24411
+      "title": "What price will Bitcoin hit December 7-13?",
+      "slug": "what-price-will-bitcoin-hit-december-7-13-2026",
+      "vol24h": 382752,
+      "endDate": "2026-12-14T05:00:00Z",
+      "gap_usd": 17248
     },
     {
       "title": "Democratic Presidential Nominee 2028",
       "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 374458,
+      "vol24h": 331943,
       "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 25542
+      "gap_usd": 68057
     },
     {
-      "title": "What price will Bitcoin hit on December 12?",
-      "slug": "what-price-will-bitcoin-hit-on-december-12-2026",
-      "vol24h": 314699,
-      "endDate": "2026-12-13T05:00:00Z",
-      "gap_usd": 85301
+      "title": "Which math problems will AI labs announce solving in 2026?",
+      "slug": "which-math-problems-will-ai-solve-in-2026",
+      "vol24h": 319452,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 80548
     },
     {
-      "title": "Penguins vs. Lightning",
-      "slug": "nhl-pit-tb-2026-12-12",
-      "vol24h": 306418,
-      "endDate": "2026-12-12T20:30:00Z",
-      "gap_usd": 93582
+      "title": "Bitcoin above ___ on December 13?",
+      "slug": "bitcoin-above-on-december-13-2026",
+      "vol24h": 316245,
+      "endDate": "2026-12-13T17:00:00Z",
+      "gap_usd": 83755
     },
     {
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 304627,
-      "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 95373
+      "title": "Valorant: Sentinels vs G2 Esports (BO3) - Red Bull Home Ground Playoffs",
+      "slug": "val-sen-g21-2026-12-12",
+      "vol24h": 277267,
+      "endDate": "2026-12-13T09:25:00Z",
+      "gap_usd": 122733
     },
     {
-      "title": "Timberwolves vs. Suns",
-      "slug": "nba-min-phx-2026-12-12",
-      "vol24h": 265097,
-      "endDate": "2026-12-13T02:00:00Z",
-      "gap_usd": 134903
+      "title": "H100 average rental price in January 2027?",
+      "slug": "h100-average-rental-price-in-january-2027",
+      "vol24h": 241878,
+      "endDate": "2027-02-01T04:59:00Z",
+      "gap_usd": 158122
     },
     {
-      "title": "Government shutdown by...?",
-      "slug": "government-shutdown-by",
-      "vol24h": 260418,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 139582
-    },
-    {
-      "title": "Hawks vs. Trail Blazers",
-      "slug": "nba-atl-por-2026-12-12",
-      "vol24h": 255167,
-      "endDate": "2026-12-13T03:00:00Z",
-      "gap_usd": 144833
-    },
-    {
-      "title": "Will Satoshi move any Bitcoin by...?",
-      "slug": "will-satoshi-move-any-bitcoin-in-2026",
-      "vol24h": 243758,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 156242
+      "title": "Strait of Hormuz traffic returns to normal by December 31?",
+      "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
+      "vol24h": 204661,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 195339
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
-      "vol24h": 3062373,
-      "days_left": 0,
-      "slug": "dota2-konca-1win-2026-12-12"
-    },
-    {
-      "title": "Manchester City FC vs. Chelsea FC",
-      "vol24h": 2144953,
-      "days_left": -1,
-      "slug": "epl-mac-che-2026-12-12"
-    },
-    {
-      "title": "Navy vs. Army",
-      "vol24h": 1790164,
-      "days_left": -1,
-      "slug": "cfb-navy-army-2026-12-12"
-    },
-    {
-      "title": "Bucks vs. Grizzlies",
-      "vol24h": 1630947,
-      "days_left": -1,
-      "slug": "nba-mil-mem-2026-12-12"
-    },
-    {
-      "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-      "vol24h": 966032,
-      "days_left": 6,
-      "slug": "atp-villanu-gomez-2026-12-12"
-    },
-    {
-      "title": "PGL Major Singapore 2026: Winner",
-      "vol24h": 638018,
-      "days_left": 2,
-      "slug": "pgl-major-singapore-2026-winner-1793811600000"
-    },
-    {
-      "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
-      "vol24h": 568764,
-      "days_left": 0,
-      "slug": "cs2-navi-furia-2026-12-13"
-    },
-    {
-      "title": "Warriors vs. Cavaliers",
-      "vol24h": 517101,
-      "days_left": 0,
-      "slug": "nba-gsw-cle-2026-12-12"
-    },
-    {
-      "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 491707,
-      "days_left": 19,
-      "slug": "what-price-will-bitcoin-hit-before-2027"
-    },
-    {
       "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
-      "vol24h": 426359,
+      "vol24h": 4721205,
       "days_left": 0,
       "slug": "cs2-g2-one6-2026-12-13"
     },
     {
-      "title": "Hornets vs. Wizards",
-      "vol24h": 414683,
+      "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+      "vol24h": 963387,
+      "days_left": 6,
+      "slug": "atp-villanu-gomez-2026-12-12"
+    },
+    {
+      "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
+      "vol24h": 841274,
+      "days_left": 6,
+      "slug": "atp-pantara-klok-2026-12-13"
+    },
+    {
+      "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+      "vol24h": 773701,
       "days_left": 0,
-      "slug": "nba-cha-was-2026-12-12"
+      "slug": "cs2-navi-furia-2026-12-13"
+    },
+    {
+      "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+      "vol24h": 649654,
+      "days_left": -1,
+      "slug": "ufc-chr52-cha9-2026-12-12"
+    },
+    {
+      "title": "What price will Bitcoin hit in 2026?",
+      "vol24h": 607398,
+      "days_left": 18,
+      "slug": "what-price-will-bitcoin-hit-before-2027"
+    },
+    {
+      "title": "PGL Major Singapore 2026: Winner",
+      "vol24h": 531214,
+      "days_left": 1,
+      "slug": "pgl-major-singapore-2026-winner-1793811600000"
+    },
+    {
+      "title": "Nonthaburi 3: Matthew Dellavedova vs Max Purcell",
+      "vol24h": 462917,
+      "days_left": 6,
+      "slug": "atp-dellave-purcell-2026-12-12"
+    },
+    {
+      "title": "NBA: 2027 Champion",
+      "vol24h": 426350,
+      "days_left": 199,
+      "slug": "nba-2027-champion"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 15,
-    "after_whitelist": 4,
+    "poly_ge_threshold": 14,
+    "after_whitelist": 5,
     "after_cf": 0,
-    "distant_flagged": 1,
+    "distant_flagged": 2,
     "llm_keep": 0,
     "existing_skipped": 2,
     "genuine_new": 0
