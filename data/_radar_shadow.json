@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-13 15:35:11",
+  "generated": "2026-12-13 20:54:50",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 1514,
-    "generated": "2026-12-13 07:30:56"
+    "n_48h": 1239,
+    "generated": "2026-12-13 12:50:44"
   },
   "candidates": [
     {
       "id": "31552",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 1318779,
+      "vol24h": 1288671,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 695,
       "distant": true,
@@ -32,7 +32,7 @@
       "id": "79987",
       "title": "Next French Presidential Election",
       "slug": "next-french-presidential-election",
-      "vol24h": 994810,
+      "vol24h": 1053505,
       "endDate": "2027-04-19T03:59:00Z",
       "days_left": 126,
       "distant": false,
@@ -53,7 +53,7 @@
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 938180,
+      "vol24h": 980734,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 45,
       "distant": false,
@@ -75,7 +75,7 @@
       "id": "634802",
       "title": "Iran full airspace closure by...?",
       "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
-      "vol24h": 538759,
+      "vol24h": 529074,
       "endDate": "2027-01-01T04:59:00Z",
       "days_left": 18,
       "distant": false,
@@ -100,7 +100,7 @@
       "id": "31875",
       "title": "Republican Presidential Nominee 2028",
       "slug": "republican-presidential-nominee-2028",
-      "vol24h": 423829,
+      "vol24h": 402298,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 695,
       "distant": true,
@@ -142,122 +142,142 @@
   ],
   "below_threshold": [
     {
-      "title": "Venezuela leader end of 2026?",
-      "slug": "venezuela-leader-end-of-2026",
-      "vol24h": 388558,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 11442
-    },
-    {
-      "title": "What price will Bitcoin hit December 7-13?",
-      "slug": "what-price-will-bitcoin-hit-december-7-13-2026",
-      "vol24h": 382752,
-      "endDate": "2026-12-14T05:00:00Z",
-      "gap_usd": 17248
-    },
-    {
-      "title": "Democratic Presidential Nominee 2028",
-      "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 331943,
-      "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 68057
+      "title": "Bitcoin above ___ on December 13?",
+      "slug": "bitcoin-above-on-december-13-2026",
+      "vol24h": 390633,
+      "endDate": "2026-12-13T17:00:00Z",
+      "gap_usd": 9367
     },
     {
       "title": "Which math problems will AI labs announce solving in 2026?",
       "slug": "which-math-problems-will-ai-solve-in-2026",
-      "vol24h": 319452,
+      "vol24h": 373871,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 80548
+      "gap_usd": 26129
     },
     {
-      "title": "Bitcoin above ___ on December 13?",
-      "slug": "bitcoin-above-on-december-13-2026",
-      "vol24h": 316245,
-      "endDate": "2026-12-13T17:00:00Z",
-      "gap_usd": 83755
+      "title": "SS Lazio vs. AS Roma - More Markets",
+      "slug": "sea-laz-rom-2026-12-13-more-markets",
+      "vol24h": 371290,
+      "endDate": "2026-12-13T11:30:00Z",
+      "gap_usd": 28710
     },
     {
-      "title": "Valorant: Sentinels vs G2 Esports (BO3) - Red Bull Home Ground Playoffs",
-      "slug": "val-sen-g21-2026-12-12",
-      "vol24h": 277267,
-      "endDate": "2026-12-13T09:25:00Z",
-      "gap_usd": 122733
+      "title": "SS Lazio vs. AS Roma",
+      "slug": "sea-laz-rom-2026-12-13",
+      "vol24h": 345307,
+      "endDate": "2026-12-13T11:30:00Z",
+      "gap_usd": 54693
     },
     {
-      "title": "H100 average rental price in January 2027?",
-      "slug": "h100-average-rental-price-in-january-2027",
-      "vol24h": 241878,
-      "endDate": "2027-02-01T04:59:00Z",
-      "gap_usd": 158122
+      "title": "Democratic Presidential Nominee 2028",
+      "slug": "democratic-presidential-nominee-2028",
+      "vol24h": 327943,
+      "endDate": "2028-11-08T04:59:00Z",
+      "gap_usd": 72057
     },
     {
-      "title": "Strait of Hormuz traffic returns to normal by December 31?",
-      "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
-      "vol24h": 204661,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 195339
+      "title": "Nonthaburi 4: Volodymyr Iakubenko vs Daniil Sarksian",
+      "slug": "atp-iakuben-sarksia-2026-12-13",
+      "vol24h": 310817,
+      "endDate": "2026-12-20T07:50:00Z",
+      "gap_usd": 89183
+    },
+    {
+      "title": "Kk Cacak 94 vs. OKK Beograd",
+      "slug": "bkkls-kk13-okk-2026-12-12",
+      "vol24h": 264920,
+      "endDate": "2026-12-19T17:00:00Z",
+      "gap_usd": 135080
+    },
+    {
+      "title": "Counter-Strike: VOIT vs WIMOK (BO3) - United21 Group C",
+      "slug": "cs2-voit-wimok-2026-12-13",
+      "vol24h": 234623,
+      "endDate": "2026-12-13T15:00:00Z",
+      "gap_usd": 165377
+    },
+    {
+      "title": "PSV vs. Telstar 1963",
+      "slug": "ere-psv-tel-2026-12-13",
+      "vol24h": 212704,
+      "endDate": "2026-12-13T11:15:00Z",
+      "gap_usd": 187296
+    },
+    {
+      "title": "Elon Musk # tweets December 8 - December 15, 2026?",
+      "slug": "elon-musk-of-tweets-december-8-december-15-2026",
+      "vol24h": 207832,
+      "endDate": "2026-12-15T17:00:00Z",
+      "gap_usd": 192168
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
-      "vol24h": 4721205,
-      "days_left": 0,
-      "slug": "cs2-g2-one6-2026-12-13"
-    },
-    {
-      "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-      "vol24h": 963387,
-      "days_left": 6,
-      "slug": "atp-villanu-gomez-2026-12-12"
-    },
-    {
-      "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
-      "vol24h": 841274,
-      "days_left": 6,
-      "slug": "atp-pantara-klok-2026-12-13"
-    },
-    {
       "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
-      "vol24h": 773701,
+      "vol24h": 14221992,
       "days_left": 0,
       "slug": "cs2-navi-furia-2026-12-13"
     },
     {
+      "title": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
+      "vol24h": 1960637,
+      "days_left": 0,
+      "slug": "dota2-liquid-1win-2026-12-13"
+    },
+    {
+      "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+      "vol24h": 962606,
+      "days_left": 6,
+      "slug": "atp-villanu-gomez-2026-12-12"
+    },
+    {
       "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
-      "vol24h": 649654,
+      "vol24h": 649775,
       "days_left": -1,
       "slug": "ufc-chr52-cha9-2026-12-12"
     },
     {
       "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 607398,
+      "vol24h": 642011,
       "days_left": 18,
       "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
       "title": "PGL Major Singapore 2026: Winner",
-      "vol24h": 531214,
+      "vol24h": 499993,
       "days_left": 1,
       "slug": "pgl-major-singapore-2026-winner-1793811600000"
     },
     {
+      "title": "What price will Bitcoin hit December 7-13?",
+      "vol24h": 463331,
+      "days_left": 0,
+      "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+    },
+    {
       "title": "Nonthaburi 3: Matthew Dellavedova vs Max Purcell",
-      "vol24h": 462917,
+      "vol24h": 461549,
       "days_left": 6,
       "slug": "atp-dellave-purcell-2026-12-12"
     },
     {
       "title": "NBA: 2027 Champion",
-      "vol24h": 426350,
+      "vol24h": 437855,
       "days_left": 199,
       "slug": "nba-2027-champion"
+    },
+    {
+      "title": "Venezuela leader end of 2026?",
+      "vol24h": 418557,
+      "days_left": 18,
+      "slug": "venezuela-leader-end-of-2026"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 14,
+    "poly_ge_threshold": 15,
     "after_whitelist": 5,
     "after_cf": 0,
     "distant_flagged": 2,

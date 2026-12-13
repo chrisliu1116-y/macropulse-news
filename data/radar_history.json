@@ -4714,5 +4714,198 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-13 20:54:50",
+  "week": "2026-W50",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 15,
+   "after_whitelist": 5,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1239,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Bitcoin above ___ on December 13?",
+    "slug": "bitcoin-above-on-december-13-2026",
+    "vol24h": 390633,
+    "endDate": "2026-12-13T17:00:00Z",
+    "gap_usd": 9367
+   },
+   {
+    "title": "Which math problems will AI labs announce solving in 2026?",
+    "slug": "which-math-problems-will-ai-solve-in-2026",
+    "vol24h": 373871,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 26129
+   },
+   {
+    "title": "SS Lazio vs. AS Roma - More Markets",
+    "slug": "sea-laz-rom-2026-12-13-more-markets",
+    "vol24h": 371290,
+    "endDate": "2026-12-13T11:30:00Z",
+    "gap_usd": 28710
+   },
+   {
+    "title": "SS Lazio vs. AS Roma",
+    "slug": "sea-laz-rom-2026-12-13",
+    "vol24h": 345307,
+    "endDate": "2026-12-13T11:30:00Z",
+    "gap_usd": 54693
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 327943,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 72057
+   },
+   {
+    "title": "Nonthaburi 4: Volodymyr Iakubenko vs Daniil Sarksian",
+    "slug": "atp-iakuben-sarksia-2026-12-13",
+    "vol24h": 310817,
+    "endDate": "2026-12-20T07:50:00Z",
+    "gap_usd": 89183
+   },
+   {
+    "title": "Kk Cacak 94 vs. OKK Beograd",
+    "slug": "bkkls-kk13-okk-2026-12-12",
+    "vol24h": 264920,
+    "endDate": "2026-12-19T17:00:00Z",
+    "gap_usd": 135080
+   },
+   {
+    "title": "Counter-Strike: VOIT vs WIMOK (BO3) - United21 Group C",
+    "slug": "cs2-voit-wimok-2026-12-13",
+    "vol24h": 234623,
+    "endDate": "2026-12-13T15:00:00Z",
+    "gap_usd": 165377
+   },
+   {
+    "title": "PSV vs. Telstar 1963",
+    "slug": "ere-psv-tel-2026-12-13",
+    "vol24h": 212704,
+    "endDate": "2026-12-13T11:15:00Z",
+    "gap_usd": 187296
+   },
+   {
+    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
+    "slug": "elon-musk-of-tweets-december-8-december-15-2026",
+    "vol24h": 207832,
+    "endDate": "2026-12-15T17:00:00Z",
+    "gap_usd": 192168
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+    "vol24h": 14221992,
+    "days_left": 0,
+    "slug": "cs2-navi-furia-2026-12-13"
+   },
+   {
+    "title": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
+    "vol24h": 1960637,
+    "days_left": 0,
+    "slug": "dota2-liquid-1win-2026-12-13"
+   },
+   {
+    "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+    "vol24h": 962606,
+    "days_left": 6,
+    "slug": "atp-villanu-gomez-2026-12-12"
+   },
+   {
+    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+    "vol24h": 649775,
+    "days_left": -1,
+    "slug": "ufc-chr52-cha9-2026-12-12"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 642011,
+    "days_left": 18,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "PGL Major Singapore 2026: Winner",
+    "vol24h": 499993,
+    "days_left": 1,
+    "slug": "pgl-major-singapore-2026-winner-1793811600000"
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "vol24h": 463331,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   {
+    "title": "Nonthaburi 3: Matthew Dellavedova vs Max Purcell",
+    "vol24h": 461549,
+    "days_left": 6,
+    "slug": "atp-dellave-purcell-2026-12-12"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 437855,
+    "days_left": 199,
+    "slug": "nba-2027-champion"
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "vol24h": 418557,
+    "days_left": 18,
+    "slug": "venezuela-leader-end-of-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 1288671,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1053505,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 980734,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "vol24h": 529074,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 402298,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 980734,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "vol24h": 529074,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
