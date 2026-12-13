@@ -1,30 +1,31 @@
 {
-  "generated": "2026-12-13 20:54",
+  "generated": "2026-12-14 07:44",
   "cards": {
     "iran": {
       "status": "对峙升级",
-      "progress_line": "当前态势：军事对峙升级，伊方击落美军无人机后双方陷入僵持",
-      "lead": "美伊在霍尔木兹海峡的军事对峙持续升级，伊方击落美军无人机后双方仍处于严重僵持状态。",
-      "rest": "此前海峡因油轮触雷爆炸陷入航行安全危机，伊方警告其领空不再允许美军机进入。目前双方在封锁与通航权博弈上暂无实质性减压迹象，水雷威胁与军事对峙强度维持高位，战略水道的航行安全风险依然严峻。",
+      "progress_line": "军事对峙升级：伊方称击落美军无人机，双方就油轮触雷事件陷入信息博弈。",
+      "lead": "美伊在霍尔木兹海峡的军事对峙再度升级，伊方称击落美军无人机，双方就油轮触雷陷入严重信息博弈。",
+      "rest": "伊朗军队宣布击落一架美军MQ-9无人机，并称海峡内有五艘油轮触雷起火，但美方对此断然否认，称并无商船受损。目前海峡航行安全风险剧增，双方在封锁与反封锁立场上极度僵持。俄罗斯外交部表态愿在相关方请求下充当调解人，但实质性减压谈判尚未开启，战略水道局势依然严峻。",
       "facts": [
-        "伊朗在布什尔以南击落美军MQ-9无人机，并表态称其领空不再是无人机的游乐场",
-        "霍尔木兹海峡因油轮触雷爆炸事件陷入僵持，美伊双方在航道封锁与通航权上持续博弈"
+        "伊朗军队宣布在霍尔木兹海峡附近击落一架美军MQ-9无人机",
+        "伊朗称五艘油轮在海峡触雷起火，美军随后公开否认该说法并称其不实",
+        "俄罗斯外交部副部长阿利莫夫表示莫斯科愿意在解决美伊冲突中充当调解人"
       ],
       "noisy_dropped": [
-        "以色列外长拉皮德：以色列寻求重新开放驻都柏林大使馆",
-        "以色列外长承诺将实施特朗普的加沙和平计划",
-        "伊朗黄金珠宝行业因节庆未能提振需求持续低迷"
+        "WTI原油周一小幅高开，现报77.01美元/桶",
+        "伊朗外长阿拉格齐在非洲之行中抵达尼日尔",
+        "胡塞武装称沙特空袭也门扎马尔省致2死37伤"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-13 20:50",
-      "_lead_truncated": false,
-      "summary": "美伊在霍尔木兹海峡的军事对峙持续升级，伊方击落美军无人机后双方仍处于严重僵持状态。此前海峡因油轮触雷爆炸陷入航行安全危机，伊方警告其领空不再允许美军机进入。目前双方在封锁与通航权博弈上暂无实质性减压迹象，水雷威胁与军事对峙强度维持高位，战略水道的航行安全风险依然严峻。",
-      "_summary_len": 134,
-      "_first_sent_len": 40,
+      "updated": "2026-12-14 07:35",
+      "_lead_truncated": true,
+      "summary": "美伊在霍尔木兹海峡的军事对峙再度升级。目前海峡航行安全风险剧增，双方在封锁与反封锁立场上极度僵持。俄罗斯外交部表态愿在相关方请求下充当调解人，但实质性减压谈判尚未开启，战略水道局势依然严峻。",
+      "_summary_len": 95,
+      "_first_sent_len": 18,
       "metrics_plan": {
-        "plan_at": "2026-12-08 07:39",
-        "plan_status": "封锁持续",
+        "plan_at": "2026-12-14 07:40",
+        "plan_status": "对峙升级",
         "items": [
           {
             "type": "asset",
@@ -37,6 +38,34 @@
             "name": "WTI原油连续合约",
             "note": "海峡局势直接影响能源供应",
             "asset": "WTI"
+          },
+          {
+            "type": "pred",
+            "name": "2027年底前海峡航运恢复正常概率",
+            "note": "Polymarket 实时预测",
+            "pred": {
+              "q": "hormuz",
+              "event": "Strait of Hormuz traffic returns to normal by...?",
+              "market": "Strait of Hormuz traffic returns to normal by December 31, 2027?",
+              "outcome": "Yes",
+              "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
+              "market_id": "7029327",
+              "market_slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31-2027"
+            }
+          },
+          {
+            "type": "pred",
+            "name": "2027年底前美伊达成海峡协议概率",
+            "note": "Polymarket 实时预测",
+            "pred": {
+              "q": "strait of hormuz",
+              "event": "US-Iran Hormuz Agreement by...?",
+              "market": "US-Iran Hormuz Agreement by December 31, 2027?",
+              "outcome": "Yes",
+              "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
+              "market_id": "7394133",
+              "market_slug": "us-iran-hormuz-agreement-by-december-31-2027"
+            }
           },
           {
             "type": "fact",
@@ -63,30 +92,30 @@
       "dormant": false
     },
     "fed": {
-      "status": "鹰派立场",
-      "progress_line": "紧缩预期：美联储官员密集释放鹰派信号，警告通胀反复风险。",
-      "lead": "美联储官员持续释放鹰派信号，巴尔金警告明年首季通胀或反复，市场加息预期维持高位。",
-      "rest": "针对外部降息施压，美联储理事重申货币政策独立性，强调不受行政干预影响。美联储“传声筒”指出，经济放缓有助于抑制能源价格向核心通胀传导。下周市场将重点关注美国PPI数据，以研判通胀走势对12月利率决议的影响。",
+      "status": "鹰派立场延续",
+      "progress_line": "紧缩预期升温：卡什卡利重申抗通胀决心，1月加息概率高企",
+      "lead": "美联储官员卡什卡利重申遏制通胀职责，市场对明年1月加息的预期概率升至82.7%。",
+      "rest": "官员表态显示美联储仍将通胀视为核心挑战，并未因外部压力改变紧缩路径。下周即将公布的美国PPI数据成为研判12月及后续利率决议的关键锚点，市场正密切关注通胀数据是否支撑进一步加息。",
       "facts": [
-        "美联储巴尔金警告2027年第一季度通胀可能出现反复",
-        "美联储理事重申货币政策独立性，表示将无视外部行政干预",
-        "周五美联储隔夜逆回购协议使用规模为3.76亿美元"
+        "卡什卡利重申通胀过高，强调美联储将继续履行遏制通胀的职责",
+        "市场定价显示美联储明年1月加息25个基点的概率已升至82.7%",
+        "下周美国PPI数据将公布，成为市场评估通胀走势及12月政策路径的核心依据"
       ],
       "noisy_dropped": [
-        "下周大事提醒丨G20峰会、英欧日央行料将加息",
-        "密码换代时间表逐步明确",
-        "甲骨文、美光财报考验AI行情"
+        "【风口研报·洞察】GPT-6.3 Astra取得机器人测试96分",
+        "金十整理：英国央行官员近期表态一览",
+        "【风口研报·行业】密码换代时间表逐步明确"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-13 20:52",
+      "updated": "2026-12-14 07:37",
       "_lead_truncated": false,
-      "summary": "美联储官员持续释放鹰派信号，巴尔金警告明年首季通胀或反复，市场加息预期维持高位。针对外部降息施压，美联储理事重申货币政策独立性，强调不受行政干预影响。美联储“传声筒”指出，经济放缓有助于抑制能源价格向核心通胀传导。下周市场将重点关注美国PPI数据，以研判通胀走势对12月利率决议的影响。",
-      "_summary_len": 143,
+      "summary": "美联储官员卡什卡利重申遏制通胀职责，市场对明年1月加息的预期概率升至82.7%。官员表态显示美联储仍将通胀视为核心挑战，并未因外部压力改变紧缩路径。下周即将公布的美国PPI数据成为研判12月及后续利率决议的关键锚点，市场正密切关注通胀数据是否支撑进一步加息。",
+      "_summary_len": 129,
       "_first_sent_len": 39,
       "metrics_plan": {
-        "plan_at": "2026-12-08 15:34",
-        "plan_status": "决议冲刺",
+        "plan_at": "2026-12-14 07:41",
+        "plan_status": "鹰派立场延续",
         "items": [
           {
             "type": "countdown",
@@ -95,7 +124,20 @@
               "2026-12-09",
               "2027-01-27"
             ],
-            "note": "{date} 02:00 北京时间公布 · 官方日历"
+            "note": "{date} 02:00 北京时间公布 · 官方日历",
+            "pinned": true
+          },
+          {
+            "type": "asset",
+            "name": "美元指数",
+            "note": "非农数据疲软致美指转跌",
+            "asset": "DXY"
+          },
+          {
+            "type": "asset",
+            "name": "现货黄金",
+            "note": "加息预期回落支撑金价反弹",
+            "asset": "GOLD"
           },
           {
             "type": "pred",
@@ -112,16 +154,18 @@
             }
           },
           {
-            "type": "asset",
-            "name": "美元指数",
-            "note": "非农数据疲软致美指转跌",
-            "asset": "DXY"
-          },
-          {
-            "type": "asset",
-            "name": "现货黄金",
-            "note": "加息预期回落支撑金价反弹",
-            "asset": "GOLD"
+            "type": "pred",
+            "name": "3月加息25bp概率",
+            "note": "市场定价显示紧缩预期延续",
+            "pred": {
+              "q": "fed decision",
+              "event": "Fed Decision in March?",
+              "market": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+              "outcome": "Yes",
+              "slug": "fed-decision-in-march-2027",
+              "market_id": "6322992",
+              "market_slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting"
+            }
           },
           {
             "type": "fact",
@@ -133,17 +177,6 @@
             "asof": "2026-12-07",
             "ttl_days": 14,
             "note": "截至 12-07 · 流动性回收规模较前日回升"
-          },
-          {
-            "type": "fact",
-            "name": "有效联邦基金利率",
-            "value": 3.89,
-            "unit": "%",
-            "max": 5.5,
-            "src_quote": "12月4日美国有效联邦基金利率为3.89%",
-            "asof": "2026-12-04",
-            "ttl_days": 14,
-            "note": "截至 12-04 · 非农日利率水平保持稳定"
           }
         ],
         "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
@@ -152,29 +185,30 @@
       "dormant": false
     },
     "ukraine": {
-      "status": "美方强力施压",
-      "progress_line": "谈判僵持：特朗普公开施压泽连斯基接受协议，普京确认远程参加G20峰会。",
-      "lead": "特朗普公开指责泽连斯基阻碍和谈进程，并强硬要求乌方必须同意达成协议以止损。",
-      "rest": "特朗普强调俄强乌弱的现实，认为乌方在人员与领土损失下已无退路，美乌分歧由幕后转向公开。克里姆林宫确认普京将以远程方式参加G20会议，此前美方曾视该峰会为推进方案的契机，目前俄方对欧洲斡旋仍持质疑态度。",
+      "status": "和谈受阻",
+      "progress_line": "和谈受阻：特朗普公开施压泽连斯基并确认普京远程参加G20。",
+      "lead": "特朗普强硬要求乌方接受协议以止损，美乌分歧公开化；英欧首脑确认将在G20期间与普京进行视频通话。",
+      "rest": "特朗普强调乌方在人员与领土损失下已无退路，认为泽连斯基正在阻碍冲突结束。克里姆林宫确认普京将远程参加G20会议。英国首相与欧洲理事会主席已表态不会抵制此次视频会谈，显示欧洲正试图介入此前由美俄主导的斡旋进程，各方博弈焦点转向峰会期间的远程对话。",
       "facts": [
-        "特朗普称已告知泽连斯基必须同意达成协议，指责其阻碍结束冲突的努力。",
-        "克里姆林宫确认俄罗斯总统普京将以远程方式参加二十国集团（G20）会议。",
-        "特朗普强调俄罗斯规模远大于乌克兰，且战争对美国影响甚微，施压乌方接受现实。"
+        "特朗普指责泽连斯基阻碍和谈进程，并告知其必须同意达成协议以应对人员与领土损失。",
+        "克里姆林宫确认普京将以远程视频方式参加二十国集团（G20）会议。",
+        "英国首相伯纳姆和欧洲理事会主席科斯塔表态不会抵制G20期间与普京的视频通话。"
       ],
       "noisy_dropped": [
+        "联合国特使呼吁苏丹冲突方尽快达成人道主义停火",
         "普京称“萨尔马特”导弹系统已投入战斗值班",
-        "俄罗斯副外长：欧洲若不改变 俄欧关系无法回到过去"
+        "美国总统特朗普：乌克兰战争对美国影响甚微"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(heavy-reparse-ok)",
-      "updated": "2026-12-13 20:53",
-      "_lead_truncated": false,
-      "summary": "特朗普公开指责泽连斯基阻碍和谈进程，并强硬要求乌方必须同意达成协议以止损。特朗普强调俄强乌弱的现实，认为乌方在人员与领土损失下已无退路，美乌分歧由幕后转向公开。克里姆林宫确认普京将以远程方式参加G20会议，此前美方曾视该峰会为推进方案的契机，目前俄方对欧洲斡旋仍持质疑态度。",
-      "_summary_len": 137,
-      "_first_sent_len": 36,
+      "updated": "2026-12-14 07:38",
+      "_lead_truncated": true,
+      "summary": "特朗普强硬要求乌方接受协议以止损…特朗普强调乌方在人员与领土损失下已无退路。克里姆林宫确认普京将远程参加G20会议。英国首相与欧洲理事会主席已表态不会抵制此次视频会谈，显示欧洲正试图介入此前由美俄主导的斡旋进程，各方博弈焦点转向峰会期间的远程对话。",
+      "_summary_len": 124,
+      "_first_sent_len": 37,
       "metrics_plan": {
-        "plan_at": "2026-12-12 20:55",
-        "plan_status": "停火方案磋商",
+        "plan_at": "2026-12-14 07:43",
+        "plan_status": "和谈受阻",
         "items": [
           {
             "type": "asset",
@@ -198,16 +232,16 @@
           },
           {
             "type": "pred",
-            "name": "1月中旬前举行高级别外交会谈概率",
+            "name": "12月底前举行外交会谈概率",
             "note": "美乌俄三方正对接停火细节",
             "pred": {
-              "q": "russia ukraine",
-              "event": "Next Russia-Ukraine senior diplomatic meeting by...?",
-              "market": "Next Russia-Ukraine senior diplomatic meeting by January 15, 2027?",
+              "q": "ukraine",
+              "event": "Russia x Ukraine any diplomatic meeting by...?",
+              "market": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
               "outcome": "Yes",
-              "slug": "next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
-              "market_id": "7703284",
-              "market_slug": "next-russia-ukraine-senior-diplomatic-meeting-by-january-15-2027"
+              "slug": "russia-x-ukraine-any-diplomatic-meeting-byptptpt-20261111",
+              "market_id": "6991847",
+              "market_slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-31-2026-20261111"
             }
           },
           {
@@ -254,34 +288,34 @@
       "archived_at": "2026-12-06"
     },
     "huang": {
-      "status": "调查推进",
-      "progress_line": "监管方要求12月18日前回应保全令，公司加码股权激励稳团队",
-      "lead": "监管压力持续升级，美国参议员要求英伟达在12月18日前就证据保全令作出回应。",
-      "rest": "针对黄仁勋复职及潜在利益冲突的调查仍在深入。为应对股价波动带来的核心人才流失压力，英伟达正通过加码员工股权激励、向新入职员工提供额外股票等手段，试图在股价波动期稳定核心团队并吸引人才。",
+      "status": "监管调查中",
+      "progress_line": "当前态势：监管压力持续，英伟达须在12月18日前回应证据保全令。",
+      "lead": "监管压力持续升级，英伟达须在12月18日前就证据保全令作出回应。",
+      "rest": "针对黄仁勋复职及潜在利益冲突的调查仍在深入。为应对股价波动带来的核心人才流失压力，英伟达正通过加码员工股权激励、向新入职员工提供额外股票等手段，试图在动荡期稳定核心团队并吸引人才。",
       "facts": [
         "美国参议员要求英伟达在12月18日前就证据保全令作出回应",
-        "英伟达正向新入职员工提供额外股票，并加码现有员工股权激励以应对留才压力"
+        "英伟达正通过加码员工股权激励并向新入职员工提供额外股票以应对留才压力"
       ],
       "noisy_dropped": [
-        "英伟达租赁制预估2028财年减收246亿美元",
         "“木头姐”再卖英伟达",
-        "投资人查诺斯：任何 AI 企业的估值都不应高于英伟达"
+        "投资人查诺斯：任何 AI 企业的估值都不应高于英伟达",
+        "英伟达租赁制预估2028财年减收246亿美元"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
       "_lead_truncated": false,
-      "summary": "监管压力持续升级，美国参议员要求英伟达在12月18日前就证据保全令作出回应。针对黄仁勋复职及潜在利益冲突的调查仍在深入。为应对股价波动带来的核心人才流失压力，英伟达正通过加码员工股权激励、向新入职员工提供额外股票等手段，试图在股价波动期稳定核心团队并吸引人才。",
-      "_summary_len": 130,
-      "_first_sent_len": 37,
+      "summary": "监管压力持续升级，英伟达须在12月18日前就证据保全令作出回应。针对黄仁勋复职及潜在利益冲突的调查仍在深入。为应对股价波动带来的核心人才流失压力，英伟达正通过加码员工股权激励、向新入职员工提供额外股票等手段，试图在动荡期稳定核心团队并吸引人才。",
+      "_summary_len": 122,
+      "_first_sent_len": 31,
       "revived_at": "2026-12-08 23:18",
       "revived_by": "manual",
       "revive_reason": "Polymarket 离职概率上升，事件重新活跃",
-      "status_cls": "warn",
-      "updated": "2026-12-13 20:54",
+      "status_cls": "live",
+      "updated": "2026-12-14 07:39",
       "dormant": false,
       "metrics_plan": {
-        "plan_at": "2026-12-08 23:28",
-        "plan_status": "复职推进",
+        "plan_at": "2026-12-14 07:44",
+        "plan_status": "监管调查中",
         "items": [
           {
             "type": "asset",
@@ -296,28 +330,6 @@
             "asset": "SOX"
           },
           {
-            "type": "fact",
-            "name": "英伟达近四个交易日累计跌幅",
-            "value": 16.5,
-            "unit": "%",
-            "max": 20.0,
-            "src_quote": "此前四个交易日累计下跌16.5%",
-            "asof": "2026-12-08",
-            "ttl_days": 14,
-            "note": "截至 12-08 · 市场对监管及调查的反应"
-          },
-          {
-            "type": "fact",
-            "name": "Argus下调英伟达目标价",
-            "value": 175.0,
-            "unit": "美元",
-            "max": 220.0,
-            "src_quote": "Argus研究将英伟达目标价从220美元下调至175美元",
-            "asof": "2026-12-08",
-            "ttl_days": 14,
-            "note": "截至 12-08 · 机构因不确定性下调预期"
-          },
-          {
             "type": "pred",
             "name": "2027年底前黄仁勋再次离职概率",
             "note": "反映市场对治理长期稳定性的预期",
@@ -330,10 +342,131 @@
               "market_id": "7287079",
               "market_slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2027"
             }
+          },
+          {
+            "type": "pred",
+            "name": "12月31日前股价跌破回归前低点概率",
+            "note": "反映市场对监管压力下股价的预期",
+            "pred": {
+              "q": "nvidia",
+              "event": "NVIDIA below pre-Jensen return closing low ($125.53) by...?",
+              "market": "Will NVIDIA close below its pre-Jensen return closing low by December 31, 2026?",
+              "outcome": "Yes",
+              "slug": "nvidia-below-pre-jensen-return-closing-low-by",
+              "market_id": "7399400",
+              "market_slug": "will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-31-2026"
+            }
+          },
+          {
+            "type": "fact",
+            "name": "英伟达近四个交易日累计跌幅",
+            "value": 16.5,
+            "unit": "%",
+            "max": 20.0,
+            "src_quote": "此前四个交易日累计下跌16.5%",
+            "asof": "2026-12-08",
+            "ttl_days": 14,
+            "note": "截至 12-08 · 市场对监管及调查的反应"
           }
         ],
         "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       }
+    },
+    "auto_g205452": {
+      "id": "auto_g205452",
+      "icon": "🌐",
+      "title": "G20峰会开幕",
+      "cat": "自动发现",
+      "status": "峰会正式开幕",
+      "statusCls": "watch",
+      "scope": {
+        "core_subject": "二十国集团领导人第二十一次峰会在迈阿密举行",
+        "stage_focus": [
+          "峰会开幕",
+          "多边会晤",
+          "经济政策协调",
+          "全球治理"
+        ],
+        "exclude_noise": [
+          "美联储政策",
+          "俄乌局势",
+          "中东对峙",
+          "常规财报"
+        ]
+      },
+      "lead": "二十国集团领导人第二十一次峰会在迈阿密正式开幕，中国国家主席习近平抵达迈阿密出席会议。",
+      "rest": "本周重要事件与数据预告显示，G20峰会成为全球资本市场关注的核心焦点。会议期间多国领导人开展双边会晤，其中Google CEO Pichai会见德国总理Merz。市场正密切关注峰会释放的全球经济政策协调信号。",
+      "summary": "二十国集团领导人第二十一次峰会在迈阿密正式开幕，中国国家主席习近平抵达迈阿密出席会议。本周重要事件与数据预告显示，G20峰会成为全球资本市场关注的核心焦点。会议期间多国领导人开展双边会晤，其中Google CEO Pichai会见德国总理Merz。市场正密切关注峰会释放的全球经济政策协调信号。",
+      "progress_line": "当前态势：峰会正式开幕",
+      "facts": [
+        "本周重要事件与数据预告：G20峰会、欧英日央行决议、社零",
+        "Google CEO Pichai met German Chancellor Merz during the G20",
+        "习近平抵达迈阿密 将出席二十国集团领导人第二十一次峰会",
+        "下周资本市场大事提醒：A股多只重要指数样本股迎来调整；G20峰会开幕；甲骨文、美光将发布财报",
+        "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会"
+      ],
+      "tickers": [],
+      "pred": {
+        "q": "which-ceos-will-be-out-in-2025",
+        "event": "Which CEOs will be gone in 2025?",
+        "market": "Sundar Pichai out as Google CEO in 2025?",
+        "outcome": "Yes"
+      },
+      "polymarket": {
+        "title": "Which CEOs will be gone in 2025?",
+        "volume": 858553.181806,
+        "slug": "which-ceos-will-be-out-in-2025",
+        "matched_at": "2026-12-13 23:44"
+      },
+      "newsKeys": [
+        "G20峰会",
+        "迈阿密",
+        "习近平",
+        "二十国集团"
+      ],
+      "poly_keywords": [
+        "g20 summit"
+      ],
+      "newsExcl": [
+        "美联储政策",
+        "俄乌局势",
+        "中东对峙",
+        "常规财报"
+      ],
+      "trigger_news": [
+        {
+          "title": "本周重要事件与数据预告：G20峰会、欧英日央行决议、社零",
+          "level": "A",
+          "idx": "cf_j10-2026121406082613"
+        },
+        {
+          "title": "Google CEO Pichai met German Chancellor Merz during the G20",
+          "level": "A",
+          "idx": "cf_j10-2026121405364342"
+        },
+        {
+          "title": "习近平抵达迈阿密 将出席二十国集团领导人第二十一次峰会",
+          "level": "A",
+          "idx": "cf_cls-2560762"
+        },
+        {
+          "title": "下周资本市场大事提醒：A股多只重要指数样本股迎来调整；G20峰会开幕；甲骨文、美光将发布财报",
+          "level": "A",
+          "idx": "cf_cls-2560740"
+        },
+        {
+          "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+          "level": "A",
+          "idx": "cf_cls-2560606"
+        }
+      ],
+      "noisy_dropped": [],
+      "archived": false,
+      "dormant": false,
+      "auto_created": true,
+      "created_at": "2026-12-13 23:44",
+      "last_active_date": "2026-12-13",
+      "model_channel": "gemini/gemini-flash-lite-latest"
     }
   },
   "model_channels": [
@@ -1336,10 +1469,66 @@
       "decision": "rejected",
       "reason": "快讯主题分散，非同一事件，属零散新闻。",
       "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "贵金属",
+      "n_candidates": 6,
+      "decision": "rejected",
+      "reason": "主要为金价播报及已有美联储卡延续，非新事件",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "俄乌",
+      "n_candidates": 9,
+      "decision": "rejected",
+      "reason": "现有卡涵盖俄乌战局与特朗普施压，未直接关联G20峰会本身。",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "科技股",
+      "n_candidates": 11,
+      "decision": "rejected",
+      "reason": "属现有AI监管/市场主题下的资本动向，无独立重大事件主体",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "原油/能源",
+      "n_candidates": 15,
+      "decision": "rejected",
+      "reason": "新闻零散无统一主体，属现有能源卡噪音",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "伊朗/中东",
+      "n_candidates": 31,
+      "decision": "rejected",
+      "reason": "属于现有活跃卡片“对峙升级(美伊在霍尔木兹海峡的军事对峙再度升级)”的延续进展。",
+      "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "G20/G7峰会",
+      "n_candidates": 5,
+      "decision": "created",
+      "reason": "G20峰会召开属于具备明确主题和持续进展的重大多边外交事件，符合建卡标准。",
+      "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-13",
+      "theme": "美联储/利率",
+      "n_candidates": 8,
+      "decision": "rejected",
+      "reason": "属于现有活跃卡“鹰派立场延续”的进展，不构成新事件",
+      "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-13 20:54",
+    "generated": "2026-12-14 07:44",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
