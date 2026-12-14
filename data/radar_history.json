@@ -5245,5 +5245,162 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-14 20:55:52",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 9,
+   "after_whitelist": 5,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1430,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 390945,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 9055
+   },
+   {
+    "title": "Counter-Strike: regain vs Marsborne (BO5) - CROSSFIRE Playoffs",
+    "slug": "cs2-regain-mars-2026-12-12",
+    "vol24h": 376507,
+    "endDate": "2026-12-14T07:00:00Z",
+    "gap_usd": 23493
+   },
+   {
+    "title": "Bitcoin above ___ on December 14?",
+    "slug": "bitcoin-above-on-december-14-2026",
+    "vol24h": 326710,
+    "endDate": "2026-12-14T17:00:00Z",
+    "gap_usd": 73290
+   },
+   {
+    "title": "Elon Musk # tweets December 12 - December 14, 2026?",
+    "slug": "elon-musk-of-tweets-december-12-december-14-2026",
+    "vol24h": 303487,
+    "endDate": "2026-12-14T17:00:00Z",
+    "gap_usd": 96513
+   },
+   {
+    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
+    "slug": "elon-musk-of-tweets-december-8-december-15-2026",
+    "vol24h": 252601,
+    "endDate": "2026-12-15T17:00:00Z",
+    "gap_usd": 147399
+   },
+   {
+    "title": "Limoges: Jenny Lim vs Lucrezia Stefanini",
+    "slug": "wta-lim-stefani-2026-12-14",
+    "vol24h": 251394,
+    "endDate": "2026-12-21T09:00:00Z",
+    "gap_usd": 148606
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "slug": "which-ai-companies-default-before-2028",
+    "vol24h": 229729,
+    "endDate": "2028-01-31T04:59:00Z",
+    "gap_usd": 170271
+   },
+   {
+    "title": "Will the Iranian regime fall by June 30, 2027?",
+    "slug": "will-the-iranian-regime-fall-by-june-30-2027",
+    "vol24h": 223109,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 176891
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 213555,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 186445
+   },
+   {
+    "title": "Counter-Strike: NAVI Junior vs Prestige (BO3) - European Pro League Group D",
+    "slug": "cs2-navij1-pre-2026-12-13",
+    "vol24h": 200283,
+    "endDate": "2026-12-14T17:30:00Z",
+    "gap_usd": 199717
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 642459,
+    "days_left": 17,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 583786,
+    "days_left": 24,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "vol24h": 452340,
+    "days_left": 17,
+    "slug": "venezuela-leader-end-of-2026"
+   },
+   {
+    "title": "EPL: 2027 Champion",
+    "vol24h": 447103,
+    "days_left": 182,
+    "slug": "epl-2027-champion-20260701200428749"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 719902,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 713229,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 709032,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 435848,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "vol24h": 411938,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 719902,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "vol24h": 411938,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
