@@ -5102,5 +5102,148 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-14 15:35:59",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 7,
+   "after_whitelist": 2,
+   "after_cf": 0,
+   "distant_flagged": 0,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1151,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Venezuela leader end of 2026?",
+    "slug": "venezuela-leader-end-of-2026",
+    "vol24h": 399079,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 921
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 376239,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 23761
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 359223,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 40777
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 353066,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 46934
+   },
+   {
+    "title": "Counter-Strike: regain vs Marsborne (BO5) - CROSSFIRE Playoffs",
+    "slug": "cs2-regain-mars-2026-12-12",
+    "vol24h": 345280,
+    "endDate": "2026-12-14T07:00:00Z",
+    "gap_usd": 54720
+   },
+   {
+    "title": "Elon Musk # tweets December 12 - December 14, 2026?",
+    "slug": "elon-musk-of-tweets-december-12-december-14-2026",
+    "vol24h": 300998,
+    "endDate": "2026-12-14T17:00:00Z",
+    "gap_usd": 99002
+   },
+   {
+    "title": "Will the Iranian regime fall by June 30, 2027?",
+    "slug": "will-the-iranian-regime-fall-by-june-30-2027",
+    "vol24h": 279052,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 120948
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 252376,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 147624
+   },
+   {
+    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
+    "slug": "elon-musk-of-tweets-december-8-december-15-2026",
+    "vol24h": 229203,
+    "endDate": "2026-12-15T17:00:00Z",
+    "gap_usd": 170797
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 225650,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 174350
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "CD Guadalajara vs. CF Cruz Azul - More Markets",
+    "vol24h": 828899,
+    "days_left": -1,
+    "slug": "mex-gua-caz-2026-12-13-more-markets"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 565637,
+    "days_left": 17,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit December 7-13?",
+    "vol24h": 481311,
+    "days_left": -1,
+    "slug": "what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   {
+    "title": "EPL: 2027 Champion",
+    "vol24h": 461885,
+    "days_left": 182,
+    "slug": "epl-2027-champion-20260701200428749"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 442527,
+    "days_left": 24,
+    "slug": "highest-grossing-movie-in-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 819373,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 794175,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 819373,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
