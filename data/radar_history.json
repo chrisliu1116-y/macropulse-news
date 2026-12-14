@@ -5402,5 +5402,194 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-15 07:41:05",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 15,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1670,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Which AI companies default before 2028?",
+    "slug": "which-ai-companies-default-before-2028",
+    "vol24h": 355637,
+    "endDate": "2028-01-31T04:59:00Z",
+    "gap_usd": 44363
+   },
+   {
+    "title": "Raptors vs. Hornets",
+    "slug": "nba-tor-cha-2026-12-14",
+    "vol24h": 349659,
+    "endDate": "2026-12-15T00:00:00Z",
+    "gap_usd": 50341
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+    "vol24h": 340802,
+    "endDate": "2026-12-21T05:00:00Z",
+    "gap_usd": 59198
+   },
+   {
+    "title": "Counter-Strike: regain vs Marsborne (BO5) - CROSSFIRE Playoffs",
+    "slug": "cs2-regain-mars-2026-12-12",
+    "vol24h": 331810,
+    "endDate": "2026-12-14T07:00:00Z",
+    "gap_usd": 68190
+   },
+   {
+    "title": "Timberwolves vs. Jazz",
+    "slug": "nba-min-uta-2026-12-14",
+    "vol24h": 323629,
+    "endDate": "2026-12-15T02:00:00Z",
+    "gap_usd": 76371
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 322528,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 77472
+   },
+   {
+    "title": "Bitcoin above ___ on December 15?",
+    "slug": "bitcoin-above-on-december-15-2026",
+    "vol24h": 312069,
+    "endDate": "2026-12-15T17:00:00Z",
+    "gap_usd": 87931
+   },
+   {
+    "title": "Dota 2: Legends Gaming vs 4ikibamboni (BO3) - Esports Pro Circuit  Playoffs",
+    "slug": "dota2-legend1-4iki-2026-12-14",
+    "vol24h": 307898,
+    "endDate": "2026-12-15T01:00:00Z",
+    "gap_usd": 92102
+   },
+   {
+    "title": "Iran full airspace closure by...?",
+    "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
+    "vol24h": 284085,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 115915
+   },
+   {
+    "title": "Counter-Strike: fnatic vs WRAITH PCIFIC (BO3) - ESL Challenger League Europe Finals Playoffs",
+    "slug": "cs2-fnc-wraith-2026-12-14",
+    "vol24h": 263976,
+    "endDate": "2026-12-15T00:00:00Z",
+    "gap_usd": 136024
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Steelers vs. Jaguars",
+    "vol24h": 1699100,
+    "days_left": 0,
+    "slug": "nfl-pit-jax-2026-12-15"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 948874,
+    "days_left": 17,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Blumenau: Gabriel Schenekenberg vs Ignacio Carou",
+    "vol24h": 878595,
+    "days_left": 6,
+    "slug": "atp-schenek-carou-2026-12-14"
+   },
+   {
+    "title": "Wizards vs. Celtics",
+    "vol24h": 795235,
+    "days_left": 0,
+    "slug": "nba-was-bos-2026-12-14"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 644150,
+    "days_left": 24,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 591700,
+    "days_left": 17,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 14?",
+    "vol24h": 546346,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-14-2026"
+   },
+   {
+    "title": "76ers vs. Magic",
+    "vol24h": 521462,
+    "days_left": 0,
+    "slug": "nba-phi-orl-2026-12-14"
+   },
+   {
+    "title": "Knicks vs. Rockets",
+    "vol24h": 460900,
+    "days_left": 0,
+    "slug": "nba-nyk-hou-2026-12-14"
+   },
+   {
+    "title": "Bucks vs. Mavericks",
+    "vol24h": 424227,
+    "days_left": 0,
+    "slug": "nba-mil-dal-2026-12-14"
+   },
+   {
+    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
+    "vol24h": 413189,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-8-december-15-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 2148379,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 709813,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 603599,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 432974,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 2148379,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
