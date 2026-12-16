@@ -6245,5 +6245,178 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-16 20:55:34",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 12,
+   "after_whitelist": 2,
+   "after_cf": 0,
+   "distant_flagged": 0,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2036,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Big Bash League: Sydney Thunder vs Adelaide Strikers",
+    "slug": "cricbbl-sth-ads-2026-12-16",
+    "vol24h": 391313,
+    "endDate": "2026-12-23T08:15:00Z",
+    "gap_usd": 8687
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 352062,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 47938
+   },
+   {
+    "title": "Which characters will appear in Avengers: Doomsday?",
+    "slug": "which-characters-will-appear-in-avengers-doomsday",
+    "vol24h": 338121,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 61879
+   },
+   {
+    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+    "slug": "elon-musk-of-tweets-december-11-december-18-2026",
+    "vol24h": 327196,
+    "endDate": "2026-12-18T17:00:00Z",
+    "gap_usd": 72804
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 301058,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 98942
+   },
+   {
+    "title": "M25 Monastir: Alaa Trifi vs Diogo Marques",
+    "slug": "itf-trifi1-marque3-2026-12-16",
+    "vol24h": 280391,
+    "endDate": "2026-12-23T09:30:00Z",
+    "gap_usd": 119609
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "slug": "venezuela-leader-end-of-2026",
+    "vol24h": 276606,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 123394
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+    "vol24h": 270124,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 129876
+   },
+   {
+    "title": "What price will Bitcoin hit on December 16?",
+    "slug": "what-price-will-bitcoin-hit-on-december-16-2026",
+    "vol24h": 255167,
+    "endDate": "2026-12-17T05:00:00Z",
+    "gap_usd": 144833
+   },
+   {
+    "title": "Counter-Strike: FORZE Reload vs Tulpar (BO3) - European Pro League Playoffs",
+    "slug": "cs2-forzer-tlpr-2026-12-16",
+    "vol24h": 254959,
+    "endDate": "2026-12-16T15:20:00Z",
+    "gap_usd": 145041
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 923157,
+    "days_left": 22,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 890121,
+    "days_left": 15,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "vol24h": 716533,
+    "days_left": 15,
+    "slug": "which-company-has-best-ai-model-end-of-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 487103,
+    "days_left": 15,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Bitcoin above ___ on December 16?",
+    "vol24h": 442273,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-16-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "vol24h": 428965,
+    "days_left": 4,
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 14 - December 16, 2026?",
+    "vol24h": 427411,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-14-december-16-2026"
+   },
+   {
+    "title": "How many Jensen Huang affairs will be reported by December 31?",
+    "vol24h": 426136,
+    "days_left": 15,
+    "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31"
+   },
+   {
+    "title": "Nonthaburi 4: Jie Cui vs Kasidit Samrej",
+    "vol24h": 412748,
+    "days_left": 4,
+    "slug": "atp-cui-samrej-2026-12-13"
+   },
+   {
+    "title": "Anthropic announces a Millennium Prize solution by...?",
+    "vol24h": 402481,
+    "days_left": 380,
+    "slug": "anthropic-announces-a-millennium-prize-solution-byptptpt"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1230642,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1184025,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1184025,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
