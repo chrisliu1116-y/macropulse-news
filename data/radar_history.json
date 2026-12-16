@@ -6418,5 +6418,190 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-17 07:39:53",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 18,
+   "after_whitelist": 2,
+   "after_cf": 0,
+   "distant_flagged": 0,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2052,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 385982,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 14018
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 373191,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 26809
+   },
+   {
+    "title": "Which characters will appear in Avengers: Doomsday?",
+    "slug": "which-characters-will-appear-in-avengers-doomsday",
+    "vol24h": 362960,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 37040
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 352123,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 47877
+   },
+   {
+    "title": "Bitcoin above ___ on December 17?",
+    "slug": "bitcoin-above-on-december-17-2026",
+    "vol24h": 344696,
+    "endDate": "2026-12-17T17:00:00Z",
+    "gap_usd": 55304
+   },
+   {
+    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+    "slug": "elon-musk-of-tweets-december-11-december-18-2026",
+    "vol24h": 331125,
+    "endDate": "2026-12-18T17:00:00Z",
+    "gap_usd": 68875
+   },
+   {
+    "title": "49ers vs. Chargers",
+    "slug": "nfl-sf-lac-2026-12-18",
+    "vol24h": 323469,
+    "endDate": "2026-12-18T01:15:00Z",
+    "gap_usd": 76531
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+    "vol24h": 318906,
+    "endDate": "2026-12-21T05:00:00Z",
+    "gap_usd": 81094
+   },
+   {
+    "title": "SSC Napoli vs. ACF Fiorentina - More Markets",
+    "slug": "itc-nap-fio-2026-12-16-more-markets",
+    "vol24h": 259178,
+    "endDate": "2026-12-16T20:00:00Z",
+    "gap_usd": 140822
+   },
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+    "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+    "vol24h": 239877,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 160123
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Clippers vs. Hornets",
+    "vol24h": 1591010,
+    "days_left": 0,
+    "slug": "nba-lac-cha-2026-12-16"
+   },
+   {
+    "title": "Warriors vs. Pacers",
+    "vol24h": 1294271,
+    "days_left": 0,
+    "slug": "nba-gsw-ind-2026-12-16"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 1273086,
+    "days_left": 22,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "Spurs vs. Raptors",
+    "vol24h": 1073715,
+    "days_left": 0,
+    "slug": "nba-sas-tor-2026-12-16"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 832683,
+    "days_left": 15,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Wizards vs. Celtics",
+    "vol24h": 686853,
+    "days_left": 0,
+    "slug": "nba-was-bos-2026-12-16"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 632363,
+    "days_left": 15,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Heat vs. Grizzlies",
+    "vol24h": 622758,
+    "days_left": 0,
+    "slug": "nba-mia-mem-2026-12-16"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 16?",
+    "vol24h": 595565,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-16-2026"
+   },
+   {
+    "title": "Will the US confirm that aliens exist by...?",
+    "vol24h": 569949,
+    "days_left": 380,
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027"
+   },
+   {
+    "title": "Cavaliers vs. Magic",
+    "vol24h": 549014,
+    "days_left": 0,
+    "slug": "nba-cle-orl-2026-12-16"
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "vol24h": 547077,
+    "days_left": 15,
+    "slug": "venezuela-leader-end-of-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1249894,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 783135,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 783135,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
