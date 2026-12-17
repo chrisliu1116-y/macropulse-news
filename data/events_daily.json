@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-17 15:34",
+  "generated": "2026-12-17 20:56",
   "cards": {
     "iran": {
-      "status": "局势紧绷",
-      "progress_line": "当前态势：外交斡旋受阻，伊朗重申军事威胁，海湾国家转向直接接触。",
-      "lead": "霍尔木兹局势持续紧绷，美方主导的和平谈判前景黯淡，伊朗再度威胁对美军船只实施先发制人打击。",
-      "rest": "鉴于美方斡旋失去吸引力，海湾国家被曝已开始寻求与伊朗直接沟通以缓和关系。此前海峡附近发生多起油轮爆炸事件，目前双方军事对峙仍未缓解，通航安全风险依然高企。",
+      "status": "冲突升级",
+      "progress_line": "局势显著恶化：伊朗击落美军无人机且海峡内发生多起油轮遇袭事件",
+      "lead": "霍尔木兹海峡局势显著恶化，伊朗击落美军无人机且海峡内发生多起油轮触雷起火事件。",
+      "rest": "伊朗军方宣称在海峡区域击落一架美军MQM-170型无人机，并通报两艘参与石油转运的油轮触雷，另有一艘油轮在海峡以东起火。此前美方主导的和平谈判已陷入僵局，海湾国家正寻求与伊朗直接沟通，但当前的军事对峙与通航安全风险已升至新高。",
       "facts": [
-        "伊朗媒体称军方或采取先发制人行动打击美军船只",
-        "海湾国家因美方和平协议前景黯淡，开始各自寻求与伊朗缓和关系",
-        "多国联军拦截了两枚射向沙特东部的弹道导弹，区域安全形势恶化"
+        "伊朗军队宣称在霍尔木兹海峡区域击落一架美军MQM-170型无人机",
+        "伊朗方面称两艘参与石油转运的油轮在霍尔木兹海峡触雷，另有一艘油轮在海峡以东起火",
+        "美方主导的和平谈判前景持续黯淡，海湾国家此前已开始寻求与伊朗直接沟通以缓和关系"
       ],
       "noisy_dropped": [
-        "日本能源企业Eneos购入1月装船美国原油",
-        "美元走强施压工业金属 霍尔木兹危机下油轮运价如何演变？",
-        "原油上冲的赔率定价大增，黄金月末下探风险持续升温"
+        "特朗普要拿核协议换沙以建交，沙特为何坚决不买账？",
+        "亚马逊向以色列军方出售“围墙花园”云技术",
+        "WTI原油站上80美元/桶"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-17 15:31",
+      "updated": "2026-12-17 20:50",
       "_lead_truncated": false,
-      "summary": "霍尔木兹局势持续紧绷，美方主导的和平谈判前景黯淡，伊朗再度威胁对美军船只实施先发制人打击。鉴于美方斡旋失去吸引力，海湾国家被曝已开始寻求与伊朗直接沟通以缓和关系。此前海峡附近发生多起油轮爆炸事件，目前双方军事对峙仍未缓解，通航安全风险依然高企。",
-      "_summary_len": 122,
-      "_first_sent_len": 44,
+      "summary": "霍尔木兹海峡局势显著恶化，伊朗击落美军无人机且海峡内发生多起油轮触雷起火事件。伊朗军方宣称在海峡区域击落一架美军MQM-170型无人机，并通报两艘参与石油转运的油轮触雷，另有一艘油轮在海峡以东起火。此前美方主导的和平谈判已陷入僵局，海湾国家正寻求与伊朗直接沟通，但当前的军事对峙与通航安全风险已升至新高。",
+      "_summary_len": 152,
+      "_first_sent_len": 38,
       "metrics_plan": {
-        "plan_at": "2026-12-14 20:55",
-        "plan_status": "局势持续升级",
+        "plan_at": "2026-12-17 20:55",
+        "plan_status": "冲突升级",
         "items": [
           {
             "type": "asset",
@@ -41,30 +41,30 @@
           },
           {
             "type": "pred",
-            "name": "2027年底前海峡航运恢复正常概率",
+            "name": "12月18日前美伊维持停火概率",
             "note": "Polymarket 实时预测",
             "pred": {
-              "q": "hormuz",
-              "event": "Strait of Hormuz traffic returns to normal by...?",
-              "market": "Strait of Hormuz traffic returns to normal by December 31, 2027?",
+              "q": "iran",
+              "event": "US-Iran effective ceasefire continues through...?",
+              "market": "US x Iran effective ceasefire continues through December 18, 2026?",
               "outcome": "Yes",
-              "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
-              "market_id": "7029327",
-              "market_slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31-2027"
+              "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+              "market_id": "7745904",
+              "market_slug": "us-x-iran-effective-ceasefire-continues-through-december-18-20261130"
             }
           },
           {
             "type": "pred",
-            "name": "12月15日前美伊维持停火概率",
-            "note": "Polymarket 实时预测",
+            "name": "1月底前海峡日均通航达6艘概率",
+            "note": "反映航运受阻程度预期",
             "pred": {
-              "q": "us-iran effective ceasefire continues th",
-              "event": "US-Iran effective ceasefire continues through...?",
-              "market": "US x Iran effective ceasefire continues through December 15, 2026?",
+              "q": "hormuz",
+              "event": "Highest 7-day average ship traffic through the Strait of Hormuz by January 31?",
+              "market": "Will the 7-day average ship traffic through the Strait of Hormuz reach 6+ by January 31?",
               "outcome": "Yes",
-              "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-              "market_id": "7488574",
-              "market_slug": "us-x-iran-effective-ceasefire-continues-through-december-15-20261130"
+              "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-january-31",
+              "market_id": "7342210",
+              "market_slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-reach-6-by-january-31"
             }
           },
           {
@@ -102,13 +102,9 @@
         "美国联邦住房金融局局长普尔特公开表态称美联储应该降低利率。",
         "候任财长贝森特此前对美联储政策的滞后性提出批评。"
       ],
-      "noisy_dropped": [
-        "菲律宾央行关键利率上调25基点至5.750%",
-        "高盛：AI产业价值或向少数企业集中",
-        "日本10年期国债收益率上升9.5个基点"
-      ],
+      "noisy_dropped": [],
       "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(parse-failed)",
       "updated": "2026-12-17 15:32",
       "_lead_truncated": false,
       "summary": "紧缩预期进一步强化，美联储理事鲍曼重申抗通胀首位，市场定价明年1月加息概率超八成。美国联邦住房金融局局长普尔特最新表态称美联储应降低利率，显示出政府内部对高利率政策的压力。此前候任财长贝森特已批评政策滞后性，目前市场仍高度关注通胀数据对点阵图调整的实质影响。",
@@ -186,27 +182,28 @@
       "dormant": false
     },
     "ukraine": {
-      "status": "停火博弈",
-      "progress_line": "当前态势：外交博弈升级，美乌领导层就停战意愿出现公开分歧",
-      "lead": "俄乌围绕圣诞停火能否转为持久休战展开博弈，特朗普公开质疑乌方停战意愿引发泽连斯基回击。",
-      "rest": "欧洲委员会及法国总统马克龙正全力推动将圣诞停火转化为长期和平进程，但美乌领导层间出现信任裂痕。目前，双方在领土主张等核心分歧上仍未让步，欧盟已将额外援乌议程推迟至2027年1月，下轮三方会谈的排期与地点仍悬而未决。",
+      "status": "谈判僵持",
+      "progress_line": "圣诞停火博弈持续，欧盟批准启动乌克兰入盟谈判。",
+      "lead": "俄乌围绕圣诞停火博弈持续，欧盟批准启动乌克兰全部剩余入盟谈判，但美乌互信仍存裂痕。",
+      "rest": "特朗普公开质疑乌方停战意愿引发泽连斯基回击，双方在领土主张等核心分歧上未见让步。法国总统马克龙正推动将短期停火转化为持久休战，而下轮三方会谈的排期与地点仍悬而未决。",
       "facts": [
-        "特朗普公开质疑泽连斯基的停战意愿，泽连斯基回应称“乌克兰不想结束战争”是无稽之谈",
-        "欧盟委员会主席及法国总统马克龙呼吁将当前的圣诞停火协议转化为持久和平",
-        "欧盟决定将对乌克兰的额外援助讨论推迟至2027年1月"
+        "欧盟领导人于12月17日同意启动乌克兰全部剩余加入欧盟的谈判",
+        "特朗普公开质疑乌克兰停战意愿，泽连斯基回应称其为无稽之谈",
+        "法国总统马克龙持续推动将圣诞停火转化为长期和平进程",
+        "欧盟已将额外援乌议程推迟至2027年1月"
       ],
       "noisy_dropped": [
-        "中方对2027年与俄罗斯进一步推进合作的前景有何期待？外交部回应",
-        "俄罗斯袭击造成K地四人死亡",
-        "民调显示近六成意大利人反对军援乌克兰"
+        "乌克兰央行行长：第一副行长尼古拉伊丘克已提交辞呈",
+        "乌克兰称其击中了俄罗斯梁赞炼油厂",
+        "克里姆林宫据悉对允许银行出售俄罗斯业务部门持更开放态度"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-17 15:33",
+      "updated": "2026-12-17 20:53",
       "_lead_truncated": false,
-      "summary": "俄乌围绕圣诞停火能否转为持久休战展开博弈，特朗普公开质疑乌方停战意愿引发泽连斯基回击。欧洲委员会及法国总统马克龙正全力推动将圣诞停火转化为长期和平进程，但美乌领导层间出现信任裂痕。目前，双方在领土主张等核心分歧上仍未让步，欧盟已将额外援乌议程推迟至2027年1月，下轮三方会谈的排期与地点仍悬而未决。",
-      "_summary_len": 150,
-      "_first_sent_len": 42,
+      "summary": "俄乌围绕圣诞停火博弈持续，欧盟批准启动乌克兰全部剩余入盟谈判，但美乌互信仍存裂痕。特朗普公开质疑乌方停战意愿引发泽连斯基回击，双方在领土主张等核心分歧上未见让步。法国总统马克龙正推动将短期停火转化为持久休战，而下轮三方会谈的排期与地点仍悬而未决。",
+      "_summary_len": 123,
+      "_first_sent_len": 40,
       "metrics_plan": {
         "plan_at": "2026-12-16 07:40",
         "plan_status": "履约换俘",
@@ -289,33 +286,34 @@
       "archived_at": "2026-12-06"
     },
     "huang": {
-      "status": "法律博弈",
-      "progress_line": "法律博弈进入关键期，英伟达内部开始分担涉事高管职责",
-      "lead": "法律博弈进入关键期，英伟达需在12月18日前回应美方证据保全令，内部已启动管理层调整。",
-      "rest": "受黄仁勋婚外情余波影响，英伟达已安排人员分担涉事女高管职责。目前美国司法部及法国监管机构的调查仍在推进，特朗普此前的负面定性增加了黄仁勋回归的不确定性，董事会正面临应对监管与稳定管理层的双重压力。",
+      "status": "调查范围扩大",
+      "progress_line": "监管升级：参议院寻求董事会主席作证，众议院审查调查部门",
+      "lead": "监管压力进一步升级，美参议院寻求英伟达董事会主席作证，众议院对FBI及司法部展开审查。",
+      "rest": "随着12月18日证据保全令到期临近，美参议院银行委员会拟要求哈维·琼斯公开作证，标志着调查触及核心决策层。同时，众议院民主党人开始审查FBI与司法部的办案过程。目前，英伟达内部管理层调整仍在继续，董事会需在应对多方监管压力的同时，稳定因黄仁勋事件引发的动荡局势。",
       "facts": [
-        "英伟达需在12月18日前就美国司法部的证据保全令作出正式回应",
-        "内部管理层出现变动，受绯闻事件影响的女高管职责已被其他人员分担"
+        "美国参议院银行委员会将寻求英伟达董事会主席哈维·琼斯公开作证",
+        "美国众议院关键民主党议员对FBI和司法部就英伟达事件的调查展开审查",
+        "英伟达需在12月18日前回应美方证据保全令，内部管理层调整与职责分担仍在推进"
       ],
       "noisy_dropped": [
         "美国警方截获两辆被盗半挂卡车 追回价值超2亿美元英伟达芯片",
-        "“大空头”Burry转向看多英伟达，平仓看跌期权并买入长期看涨期权",
-        "阿波罗与高盛设计创新融资结构，以支持英伟达5000亿美元芯片项目",
-        "算力格局生变？SpaceX据称联手博通开发AI芯片，或降低对英伟达依赖！",
-        "“大空头”伯里买入英伟达看涨期权 但仍计划在200美元附近做空",
-        "“大空头”伯里买入英伟达看涨期权，但仍计划在200美元附近做空"
+        "富国银行将英伟达的目标价从250美元下调至200美元",
+        "Anthropic拟筹资170亿美元买英伟达芯片",
+        "美股盘前要闻一览：美光科技今夜盘后放榜；“大空头”买入英伟达看涨期权；莫德纳因膀",
+        "英伟达盘前涨超5% “大空头”迈克尔·伯里买入英伟达长期看涨期权",
+        "“大空头”伯里买入英伟达看涨期权"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
       "_lead_truncated": false,
-      "summary": "法律博弈进入关键期，英伟达需在12月18日前回应美方证据保全令，内部已启动管理层调整。受黄仁勋婚外情余波影响，英伟达已安排人员分担涉事女高管职责。目前美国司法部及法国监管机构的调查仍在推进，特朗普此前的负面定性增加了黄仁勋回归的不确定性，董事会正面临应对监管与稳定管理层的双重压力。",
-      "_summary_len": 141,
+      "summary": "监管压力进一步升级，美参议院寻求英伟达董事会主席作证，众议院对FBI及司法部展开审查。随着12月18日证据保全令到期临近，美参议院银行委员会拟要求哈维·琼斯公开作证，标志着调查触及核心决策层。同时，众议院民主党人开始审查FBI与司法部的办案过程。目前，英伟达内部管理层调整仍在继续，董事会需在应对多方监管压力的同时，稳定因黄仁勋事件引发的动荡局势。",
+      "_summary_len": 174,
       "_first_sent_len": 42,
       "revived_at": "2026-12-08 23:18",
       "revived_by": "manual",
       "revive_reason": "Polymarket 离职概率上升，事件重新活跃",
       "status_cls": "warn",
-      "updated": "2026-12-17 15:34",
+      "updated": "2026-12-17 20:54",
       "dormant": false,
       "metrics_plan": {
         "plan_at": "2026-12-15 07:40",
@@ -2169,10 +2167,70 @@
       "decision": "rejected",
       "reason": "属于现有法律博弈/英伟达相关事件的延续，部分为个人资产波动，不构成独立新事件。",
       "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "科技股",
+      "n_candidates": 67,
+      "decision": "rejected",
+      "reason": "属于现有“调查范围扩大”卡的直接进展，非新事件",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "美联储/利率",
+      "n_candidates": 26,
+      "decision": "rejected",
+      "reason": "属现有“紧缩预期强化”卡片的全球央行决策进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "伊朗/中东",
+      "n_candidates": 18,
+      "decision": "rejected",
+      "reason": "输入快讯属于现有活跃卡片“冲突升级 / 霍尔木兹海峡局势显著恶化”的持续进展，不构成新事件。",
+      "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "原油/能源",
+      "n_candidates": 29,
+      "decision": "rejected",
+      "reason": "多为现有地缘冲突下的行情波动，无新主体",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "贵金属",
+      "n_candidates": 13,
+      "decision": "rejected",
+      "reason": "纯行情/单点数据占比54%(负面清单硬拦截)",
+      "rejected_titles": [
+        "黄金假跌破，新的震荡下边界在何处，反弹是否结束？金十研究员Steven正在直播，立即观看>>",
+        "财联社12月17日电，现货白银日内涨幅扩大至2%，报43.24美元/盎司。",
+        "财联社12月17日电，现货白银站上43美元/盎司，日内涨1.5%。"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "俄乌",
+      "n_candidates": 15,
+      "decision": "rejected",
+      "reason": "乌克兰入盟及停火博弈进展，属现有俄乌谈判僵持卡内容。",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "关税/贸易",
+      "n_candidates": 6,
+      "decision": "rejected",
+      "reason": "输入包含美哥关税协议及多国贸易博弈，属于现有特朗普关税政策及全球贸易摩擦的持续演变，无独立重大突发事件性质。",
+      "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-17 15:34",
+    "generated": "2026-12-17 20:56",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
