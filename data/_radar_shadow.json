@@ -1,59 +1,17 @@
 {
-  "generated": "2026-12-17 20:56:05",
+  "generated": "2026-12-18 07:41:13",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2061,
-    "generated": "2026-12-17 12:50:44"
+    "n_48h": 2069,
+    "generated": "2026-12-17 23:36:10"
   },
   "candidates": [
-    {
-      "id": "31875",
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 1445316,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 691,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Republican"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
-      "id": "79987",
-      "title": "Next French Presidential Election",
-      "slug": "next-french-presidential-election",
-      "vol24h": 1022387,
-      "endDate": "2027-04-19T03:59:00Z",
-      "days_left": 122,
-      "distant": false,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "French"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
     {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 832372,
+      "vol24h": 1347946,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 41,
       "distant": false,
@@ -72,10 +30,31 @@
       "matched_card": "fed:fed"
     },
     {
+      "id": "31875",
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 1339009,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 691,
+      "distant": true,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Republican"
+        ],
+        "hits": []
+      },
+      "existing": false,
+      "matched_card": null
+    },
+    {
       "id": "30829",
       "title": "Democratic Presidential Nominee 2028",
       "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 693239,
+      "vol24h": 679565,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 691,
       "distant": true,
@@ -86,6 +65,28 @@
         "reason": "CF48h具体实体命中0条(需>=2)",
         "entities": [
           "Democratic"
+        ],
+        "hits": []
+      },
+      "existing": false,
+      "matched_card": null
+    },
+    {
+      "id": "79987",
+      "title": "French Presidential Election Winner",
+      "slug": "next-french-presidential-election",
+      "vol24h": 652810,
+      "endDate": "2027-04-19T03:59:00Z",
+      "days_left": 122,
+      "distant": false,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "French",
+          "Winner"
         ],
         "hits": []
       },
@@ -121,130 +122,148 @@
   ],
   "below_threshold": [
     {
-      "title": "Elon Musk # tweets December 11 - December 18, 2026?",
-      "slug": "elon-musk-of-tweets-december-11-december-18-2026",
-      "vol24h": 387530,
-      "endDate": "2026-12-18T17:00:00Z",
-      "gap_usd": 12470
+      "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+      "slug": "avengers-doomsday-opening-weekend-box-office",
+      "vol24h": 336023,
+      "endDate": "2026-12-20T12:00:00Z",
+      "gap_usd": 63977
     },
     {
-      "title": "Big Bash League: Hobart Hurricanes vs Brisbane Heat",
-      "slug": "cricbbl-hhu-brh-2026-12-17",
-      "vol24h": 377511,
-      "endDate": "2026-12-24T08:15:00Z",
-      "gap_usd": 22489
+      "title": "Hawks vs. Nuggets",
+      "slug": "nba-atl-den-2026-12-17",
+      "vol24h": 333731,
+      "endDate": "2026-12-18T02:00:00Z",
+      "gap_usd": 66269
     },
     {
-      "title": "Guanzate: Juan Martin vs Alec Deckers",
-      "slug": "atp-ma-deckers-2026-12-17",
-      "vol24h": 354915,
-      "endDate": "2026-12-24T09:00:00Z",
-      "gap_usd": 45085
-    },
-    {
-      "title": "What price will Bitcoin hit on December 17?",
-      "slug": "what-price-will-bitcoin-hit-on-december-17-2026",
-      "vol24h": 322120,
-      "endDate": "2026-12-18T05:00:00Z",
-      "gap_usd": 77880
-    },
-    {
-      "title": "Which company has best AI model end of 2026?",
-      "slug": "which-company-has-best-ai-model-end-of-2026",
-      "vol24h": 289217,
+      "title": "Trump out as President before 2027?",
+      "slug": "trump-out-as-president-before-2027",
+      "vol24h": 313162,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 110783
+      "gap_usd": 86838
     },
     {
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 271316,
+      "vol24h": 308112,
       "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 128684
+      "gap_usd": 91888
     },
     {
-      "title": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe Finals Playoffs",
-      "slug": "cs2-fnc-mgc-2026-12-17",
-      "vol24h": 270988,
-      "endDate": "2026-12-17T20:00:00Z",
-      "gap_usd": 129012
+      "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+      "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+      "vol24h": 282810,
+      "endDate": "2026-12-20T12:00:00Z",
+      "gap_usd": 117190
     },
     {
-      "title": "Will Satoshi move any Bitcoin by...?",
-      "slug": "will-satoshi-move-any-bitcoin-in-2026",
-      "vol24h": 268128,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 131872
+      "title": "Bitcoin above ___ on December 18?",
+      "slug": "bitcoin-above-on-december-18-2026",
+      "vol24h": 263895,
+      "endDate": "2026-12-18T17:00:00Z",
+      "gap_usd": 136105
+    },
+    {
+      "title": "What price will Ethereum hit on December 17?",
+      "slug": "what-price-will-ethereum-hit-on-december-17-2026",
+      "vol24h": 250710,
+      "endDate": "2026-12-18T05:00:00Z",
+      "gap_usd": 149290
+    },
+    {
+      "title": "Counter-Strike: M80 vs ZOTIX (BO3) - Roman Imperium Cup Playoffs",
+      "slug": "cs2-m80-zotix-2026-12-17",
+      "vol24h": 248876,
+      "endDate": "2026-12-17T17:00:00Z",
+      "gap_usd": 151124
     },
     {
       "title": "Largest Company end of December 2026?",
       "slug": "largest-company-end-of-december-2026",
-      "vol24h": 262628,
+      "vol24h": 245547,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 137372
+      "gap_usd": 154453
     },
     {
-      "title": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pacific Finals Playoffs",
-      "slug": "cs2-nexvoi-tyloo-2026-12-17",
-      "vol24h": 238480,
-      "endDate": "2026-12-17T16:15:00Z",
-      "gap_usd": 161520
+      "title": "Stars vs. Oilers",
+      "slug": "nhl-dal-edm-2026-12-17",
+      "vol24h": 231071,
+      "endDate": "2026-12-18T01:00:00Z",
+      "gap_usd": 168929
     }
   ],
   "whitelist_rejected": [
     {
+      "title": "49ers vs. Chargers",
+      "vol24h": 2095957,
+      "days_left": 0,
+      "slug": "nfl-sf-lac-2026-12-18"
+    },
+    {
+      "title": "Mavericks vs. 76ers",
+      "vol24h": 1045909,
+      "days_left": 0,
+      "slug": "nba-dal-phi-2026-12-17"
+    },
+    {
       "title": "Highest grossing movie in 2026?",
-      "vol24h": 1300227,
+      "vol24h": 856493,
       "days_left": 21,
       "slug": "highest-grossing-movie-in-2026"
     },
     {
-      "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 876204,
-      "days_left": 14,
-      "slug": "what-price-will-bitcoin-hit-before-2027"
+      "title": "Trail Blazers vs. Pacers",
+      "vol24h": 856408,
+      "days_left": 0,
+      "slug": "nba-por-ind-2026-12-17"
     },
     {
       "title": "What price will Bitcoin hit in December?",
-      "vol24h": 840376,
+      "vol24h": 848845,
       "days_left": 14,
       "slug": "what-price-will-bitcoin-hit-in-december-2026"
     },
     {
-      "title": "Will the US confirm that aliens exist by...?",
-      "vol24h": 580835,
-      "days_left": 379,
-      "slug": "will-the-us-confirm-that-aliens-exist-before-2027"
-    },
-    {
-      "title": "Venezuela leader end of 2026?",
-      "vol24h": 558129,
+      "title": "What price will Bitcoin hit in 2026?",
+      "vol24h": 747950,
       "days_left": 14,
-      "slug": "venezuela-leader-end-of-2026"
+      "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
-      "title": "Bitcoin above ___ on December 17?",
-      "vol24h": 552053,
+      "title": "What price will Bitcoin hit on December 17?",
+      "vol24h": 745098,
       "days_left": 0,
-      "slug": "bitcoin-above-on-december-17-2026"
+      "slug": "what-price-will-bitcoin-hit-on-december-17-2026"
     },
     {
       "title": "What price will Bitcoin hit December 14-20?",
-      "vol24h": 507616,
+      "vol24h": 507238,
       "days_left": 3,
       "slug": "what-price-will-bitcoin-hit-december-14-20-2026"
     },
     {
-      "title": "49ers vs. Chargers",
-      "vol24h": 426293,
+      "title": "Which company has best AI model end of 2026?",
+      "vol24h": 445668,
+      "days_left": 14,
+      "slug": "which-company-has-best-ai-model-end-of-2026"
+    },
+    {
+      "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+      "vol24h": 445297,
       "days_left": 0,
-      "slug": "nfl-sf-lac-2026-12-18"
+      "slug": "elon-musk-of-tweets-december-11-december-18-2026"
+    },
+    {
+      "title": "Bank of Japan Decision in December?",
+      "vol24h": 403278,
+      "days_left": 0,
+      "slug": "bank-of-japan-decision-in-december-20260918"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 12,
+    "poly_ge_threshold": 15,
     "after_whitelist": 4,
     "after_cf": 0,
     "distant_flagged": 2,

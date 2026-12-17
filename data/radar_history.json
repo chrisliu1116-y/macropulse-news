@@ -6930,5 +6930,194 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-18 07:41:13",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 15,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2069,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+    "slug": "avengers-doomsday-opening-weekend-box-office",
+    "vol24h": 336023,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 63977
+   },
+   {
+    "title": "Hawks vs. Nuggets",
+    "slug": "nba-atl-den-2026-12-17",
+    "vol24h": 333731,
+    "endDate": "2026-12-18T02:00:00Z",
+    "gap_usd": 66269
+   },
+   {
+    "title": "Trump out as President before 2027?",
+    "slug": "trump-out-as-president-before-2027",
+    "vol24h": 313162,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 86838
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 308112,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 91888
+   },
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+    "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+    "vol24h": 282810,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 117190
+   },
+   {
+    "title": "Bitcoin above ___ on December 18?",
+    "slug": "bitcoin-above-on-december-18-2026",
+    "vol24h": 263895,
+    "endDate": "2026-12-18T17:00:00Z",
+    "gap_usd": 136105
+   },
+   {
+    "title": "What price will Ethereum hit on December 17?",
+    "slug": "what-price-will-ethereum-hit-on-december-17-2026",
+    "vol24h": 250710,
+    "endDate": "2026-12-18T05:00:00Z",
+    "gap_usd": 149290
+   },
+   {
+    "title": "Counter-Strike: M80 vs ZOTIX (BO3) - Roman Imperium Cup Playoffs",
+    "slug": "cs2-m80-zotix-2026-12-17",
+    "vol24h": 248876,
+    "endDate": "2026-12-17T17:00:00Z",
+    "gap_usd": 151124
+   },
+   {
+    "title": "Largest Company end of December 2026?",
+    "slug": "largest-company-end-of-december-2026",
+    "vol24h": 245547,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 154453
+   },
+   {
+    "title": "Stars vs. Oilers",
+    "slug": "nhl-dal-edm-2026-12-17",
+    "vol24h": 231071,
+    "endDate": "2026-12-18T01:00:00Z",
+    "gap_usd": 168929
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "49ers vs. Chargers",
+    "vol24h": 2095957,
+    "days_left": 0,
+    "slug": "nfl-sf-lac-2026-12-18"
+   },
+   {
+    "title": "Mavericks vs. 76ers",
+    "vol24h": 1045909,
+    "days_left": 0,
+    "slug": "nba-dal-phi-2026-12-17"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 856493,
+    "days_left": 21,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "Trail Blazers vs. Pacers",
+    "vol24h": 856408,
+    "days_left": 0,
+    "slug": "nba-por-ind-2026-12-17"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 848845,
+    "days_left": 14,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 747950,
+    "days_left": 14,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit on December 17?",
+    "vol24h": 745098,
+    "days_left": 0,
+    "slug": "what-price-will-bitcoin-hit-on-december-17-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "vol24h": 507238,
+    "days_left": 3,
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026"
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "vol24h": 445668,
+    "days_left": 14,
+    "slug": "which-company-has-best-ai-model-end-of-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+    "vol24h": 445297,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-11-december-18-2026"
+   },
+   {
+    "title": "Bank of Japan Decision in December?",
+    "vol24h": 403278,
+    "days_left": 0,
+    "slug": "bank-of-japan-decision-in-december-20260918"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1347946,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 1339009,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 679565,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "vol24h": 652810,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1347946,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
