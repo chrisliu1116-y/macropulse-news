@@ -6603,5 +6603,161 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-17 15:34:53",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 13,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2691,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+    "slug": "elon-musk-of-tweets-december-11-december-18-2026",
+    "vol24h": 368835,
+    "endDate": "2026-12-18T17:00:00Z",
+    "gap_usd": 31165
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "slug": "which-company-has-best-ai-model-end-of-2026",
+    "vol24h": 323344,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 76656
+   },
+   {
+    "title": "Largest Company end of December 2026?",
+    "slug": "largest-company-end-of-december-2026",
+    "vol24h": 295753,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 104247
+   },
+   {
+    "title": "Which characters will appear in Avengers: Doomsday?",
+    "slug": "which-characters-will-appear-in-avengers-doomsday",
+    "vol24h": 272644,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 127356
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "vol24h": 240974,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 159026
+   },
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+    "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+    "vol24h": 221966,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 178034
+   },
+   {
+    "title": "Nonthaburi 4: Billy Harris vs Ognjen Milic",
+    "slug": "atp-harris-milic-2026-12-16",
+    "vol24h": 214945,
+    "endDate": "2026-12-24T04:00:00Z",
+    "gap_usd": 185055
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Warriors vs. Pacers",
+    "vol24h": 2892298,
+    "days_left": -1,
+    "slug": "nba-gsw-ind-2026-12-16"
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "vol24h": 1369844,
+    "days_left": 21,
+    "slug": "highest-grossing-movie-in-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 877182,
+    "days_left": 14,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 781111,
+    "days_left": 14,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "vol24h": 625329,
+    "days_left": 14,
+    "slug": "venezuela-leader-end-of-2026"
+   },
+   {
+    "title": "Will the US confirm that aliens exist by...?",
+    "vol24h": 568619,
+    "days_left": 379,
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027"
+   },
+   {
+    "title": "Bitcoin above ___ on December 17?",
+    "vol24h": 513509,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-17-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "vol24h": 415065,
+    "days_left": 3,
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026"
+   },
+   {
+    "title": "49ers vs. Chargers",
+    "vol24h": 400657,
+    "days_left": 0,
+    "slug": "nfl-sf-lac-2026-12-18"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Next French Presidential Election",
+    "vol24h": 1083905,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 818079,
+    "reason": "CF48h具体实体命中1条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 679863,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 451861,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 818079,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
