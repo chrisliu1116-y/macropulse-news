@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-18 20:54:59",
+  "generated": "2026-12-19 07:40:58",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2242,
-    "generated": "2026-12-18 12:50:54"
+    "n_48h": 2241,
+    "generated": "2026-12-18 23:35:44"
   },
   "candidates": [
     {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1364779,
+      "vol24h": 1386092,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 40,
       "distant": false,
@@ -33,7 +33,7 @@
       "id": "31552",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 443215,
+      "vol24h": 477684,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 690,
       "distant": true,
@@ -51,10 +51,10 @@
       "matched_card": null
     },
     {
-      "id": "30829",
-      "title": "Democratic Presidential Nominee 2028",
-      "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 406208,
+      "id": "31875",
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 437094,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 690,
       "distant": true,
@@ -64,12 +64,36 @@
         "pass": false,
         "reason": "CF48h具体实体命中0条(需>=2)",
         "entities": [
-          "Democratic"
+          "Republican"
         ],
         "hits": []
       },
       "existing": false,
       "matched_card": null
+    },
+    {
+      "id": "486199",
+      "title": "Russia x Ukraine Ceasefire by...?",
+      "slug": "russia-x-ukraine-ceasefire-by",
+      "vol24h": 435589,
+      "endDate": "2028-01-01T04:59:00Z",
+      "days_left": 378,
+      "distant": true,
+      "n_markets": 7,
+      "category": "geo_energy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Russia",
+          "Ukraine",
+          "russia",
+          "ukraine"
+        ],
+        "hits": []
+      },
+      "existing": true,
+      "matched_card": "iran:ceasefire"
     }
   ],
   "existing_cards": [
@@ -100,129 +124,159 @@
   ],
   "below_threshold": [
     {
-      "title": "Counter-Strike: Luminosity vs HOTU (BO3) - DraculaN Playoffs",
-      "slug": "cs2-lg6-hotu-2026-12-18",
-      "vol24h": 382322,
-      "endDate": "2026-12-18T18:10:00Z",
-      "gap_usd": 17678
+      "title": "What price will Bitcoin hit December 14-20?",
+      "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+      "vol24h": 353638,
+      "endDate": "2026-12-21T05:00:00Z",
+      "gap_usd": 46362
+    },
+    {
+      "title": "Jazz vs. Celtics",
+      "slug": "nba-uta-bos-2026-12-18",
+      "vol24h": 352934,
+      "endDate": "2026-12-19T00:30:00Z",
+      "gap_usd": 47066
+    },
+    {
+      "title": "Elon Musk # tweets December 17 - December 19, 2026?",
+      "slug": "elon-musk-of-tweets-december-17-december-19-2026",
+      "vol24h": 340162,
+      "endDate": "2026-12-19T17:00:00Z",
+      "gap_usd": 59838
+    },
+    {
+      "title": "Who will die in Avengers: Doomsday?",
+      "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+      "vol24h": 335282,
+      "endDate": "2026-12-19T04:59:00Z",
+      "gap_usd": 64718
+    },
+    {
+      "title": "Rockets vs. Grizzlies",
+      "slug": "nba-hou-mem-2026-12-18",
+      "vol24h": 334324,
+      "endDate": "2026-12-19T01:00:00Z",
+      "gap_usd": 65676
     },
     {
       "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
       "slug": "avengers-doomsday-opening-weekend-box-office",
-      "vol24h": 374673,
+      "vol24h": 325238,
       "endDate": "2026-12-20T12:00:00Z",
-      "gap_usd": 25327
+      "gap_usd": 74762
     },
     {
-      "title": "What price will Bitcoin hit December 14-20?",
-      "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
-      "vol24h": 354982,
-      "endDate": "2026-12-21T05:00:00Z",
-      "gap_usd": 45018
-    },
-    {
-      "title": "Which characters will appear in Avengers: Doomsday?",
-      "slug": "which-characters-will-appear-in-avengers-doomsday",
-      "vol24h": 344386,
-      "endDate": "2027-07-01T03:59:00Z",
-      "gap_usd": 55614
+      "title": "Trump out as President before 2027?",
+      "slug": "trump-out-as-president-before-2027",
+      "vol24h": 314513,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 85487
     },
     {
       "title": "French Presidential Election Winner",
       "slug": "next-french-presidential-election",
-      "vol24h": 340135,
+      "vol24h": 299258,
       "endDate": "2027-04-19T03:59:00Z",
-      "gap_usd": 59865
+      "gap_usd": 100742
     },
     {
-      "title": "Nonthaburi 4: Luca Castelnuovo vs Marat Sharipov",
-      "slug": "atp-casteln-sharipo-2026-12-17",
-      "vol24h": 321304,
-      "endDate": "2026-12-25T04:00:00Z",
-      "gap_usd": 78696
+      "title": "Magic vs. Nets",
+      "slug": "nba-orl-bkn-2026-12-18",
+      "vol24h": 285315,
+      "endDate": "2026-12-19T00:30:00Z",
+      "gap_usd": 114685
     },
     {
-      "title": "Highest grossing movie in 2026?",
-      "slug": "highest-grossing-movie-in-2026",
-      "vol24h": 297970,
-      "endDate": "2027-01-08T04:59:00Z",
-      "gap_usd": 102030
-    },
-    {
-      "title": "Big Bash League: Melbourne Stars vs Adelaide Strikers",
-      "slug": "cricbbl-mst-ads-2026-12-18",
-      "vol24h": 279779,
-      "endDate": "2026-12-25T08:15:00Z",
-      "gap_usd": 120221
-    },
-    {
-      "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-      "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
-      "vol24h": 270146,
-      "endDate": "2026-12-20T12:00:00Z",
-      "gap_usd": 129854
-    },
-    {
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 261711,
-      "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 138289
+      "title": "Kings vs. Pelicans",
+      "slug": "nba-sac-nop-2026-12-18",
+      "vol24h": 263091,
+      "endDate": "2026-12-19T01:00:00Z",
+      "gap_usd": 136909
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "What price will Bitcoin hit in December?",
-      "vol24h": 640796,
-      "days_left": 13,
-      "slug": "what-price-will-bitcoin-hit-in-december-2026"
+      "title": "Cincinnati vs. Alabama",
+      "vol24h": 2021403,
+      "days_left": -1,
+      "slug": "cfb-cin-ala-2026-12-18"
+    },
+    {
+      "title": "UConn vs. Florida Atlantic",
+      "vol24h": 1331682,
+      "days_left": -1,
+      "slug": "cfb-uconn-flatl-2026-12-18"
+    },
+    {
+      "title": "Knicks vs. Wizards",
+      "vol24h": 1250038,
+      "days_left": 0,
+      "slug": "nba-nyk-was-2026-12-18"
+    },
+    {
+      "title": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
+      "vol24h": 1149898,
+      "days_left": 0,
+      "slug": "cs2-mgc-fnc-2026-12-18"
+    },
+    {
+      "title": "Warriors vs. Raptors",
+      "vol24h": 1008001,
+      "days_left": 0,
+      "slug": "nba-gsw-tor-2026-12-18"
     },
     {
       "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 566033,
+      "vol24h": 718114,
       "days_left": 13,
       "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
-      "title": "Elon Musk # tweets December 11 - December 18, 2026?",
-      "vol24h": 516846,
+      "title": "Which characters will appear in Avengers: Doomsday?",
+      "vol24h": 648641,
+      "days_left": 194,
+      "slug": "which-characters-will-appear-in-avengers-doomsday"
+    },
+    {
+      "title": "Lakers vs. Timberwolves",
+      "vol24h": 632677,
       "days_left": 0,
-      "slug": "elon-musk-of-tweets-december-11-december-18-2026"
+      "slug": "nba-lal-min-2026-12-18"
     },
     {
-      "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
-      "vol24h": 498823,
+      "title": "Indiana vs. BYU",
+      "vol24h": 630876,
       "days_left": 0,
-      "slug": "cs2-altere-tyloo-2026-12-18"
+      "slug": "cfb-ind-byu-2026-12-18"
     },
     {
-      "title": "Bitcoin above ___ on December 18?",
-      "vol24h": 496227,
+      "title": "What price will Bitcoin hit on December 18?",
+      "vol24h": 597079,
       "days_left": 0,
-      "slug": "bitcoin-above-on-december-18-2026"
+      "slug": "what-price-will-bitcoin-hit-on-december-18-2026"
     },
     {
-      "title": "Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri",
-      "vol24h": 440839,
-      "days_left": 6,
-      "slug": "atp-gulin-gadamau-2026-12-18"
+      "title": "Counter-Strike: HOTU vs BBL (BO3) - DraculaN Playoffs",
+      "vol24h": 570549,
+      "days_left": 0,
+      "slug": "cs2-hotu-bbl1-2026-12-18"
     },
     {
-      "title": "Limoges: Joanna Garland vs Jessika Ponchet",
-      "vol24h": 440344,
-      "days_left": 6,
-      "slug": "wta-garland-ponchet-2026-12-18"
+      "title": "What price will Bitcoin hit in December?",
+      "vol24h": 544044,
+      "days_left": 13,
+      "slug": "what-price-will-bitcoin-hit-in-december-2026"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 10,
-    "after_whitelist": 3,
+    "poly_ge_threshold": 18,
+    "after_whitelist": 4,
     "after_cf": 0,
-    "distant_flagged": 2,
+    "distant_flagged": 3,
     "llm_keep": 0,
-    "existing_skipped": 1,
+    "existing_skipped": 2,
     "genuine_new": 0
   }
 }
