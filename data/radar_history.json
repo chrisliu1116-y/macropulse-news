@@ -7265,5 +7265,165 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-18 20:54:59",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 10,
+   "after_whitelist": 3,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2242,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Counter-Strike: Luminosity vs HOTU (BO3) - DraculaN Playoffs",
+    "slug": "cs2-lg6-hotu-2026-12-18",
+    "vol24h": 382322,
+    "endDate": "2026-12-18T18:10:00Z",
+    "gap_usd": 17678
+   },
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+    "slug": "avengers-doomsday-opening-weekend-box-office",
+    "vol24h": 374673,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 25327
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+    "vol24h": 354982,
+    "endDate": "2026-12-21T05:00:00Z",
+    "gap_usd": 45018
+   },
+   {
+    "title": "Which characters will appear in Avengers: Doomsday?",
+    "slug": "which-characters-will-appear-in-avengers-doomsday",
+    "vol24h": 344386,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 55614
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "slug": "next-french-presidential-election",
+    "vol24h": 340135,
+    "endDate": "2027-04-19T03:59:00Z",
+    "gap_usd": 59865
+   },
+   {
+    "title": "Nonthaburi 4: Luca Castelnuovo vs Marat Sharipov",
+    "slug": "atp-casteln-sharipo-2026-12-17",
+    "vol24h": 321304,
+    "endDate": "2026-12-25T04:00:00Z",
+    "gap_usd": 78696
+   },
+   {
+    "title": "Highest grossing movie in 2026?",
+    "slug": "highest-grossing-movie-in-2026",
+    "vol24h": 297970,
+    "endDate": "2027-01-08T04:59:00Z",
+    "gap_usd": 102030
+   },
+   {
+    "title": "Big Bash League: Melbourne Stars vs Adelaide Strikers",
+    "slug": "cricbbl-mst-ads-2026-12-18",
+    "vol24h": 279779,
+    "endDate": "2026-12-25T08:15:00Z",
+    "gap_usd": 120221
+   },
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+    "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+    "vol24h": 270146,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 129854
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 261711,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 138289
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 640796,
+    "days_left": 13,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 566033,
+    "days_left": 13,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+    "vol24h": 516846,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-11-december-18-2026"
+   },
+   {
+    "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
+    "vol24h": 498823,
+    "days_left": 0,
+    "slug": "cs2-altere-tyloo-2026-12-18"
+   },
+   {
+    "title": "Bitcoin above ___ on December 18?",
+    "vol24h": 496227,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-18-2026"
+   },
+   {
+    "title": "Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri",
+    "vol24h": 440839,
+    "days_left": 6,
+    "slug": "atp-gulin-gadamau-2026-12-18"
+   },
+   {
+    "title": "Limoges: Joanna Garland vs Jessika Ponchet",
+    "vol24h": 440344,
+    "days_left": 6,
+    "slug": "wta-garland-ponchet-2026-12-18"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1364779,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 443215,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 406208,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1364779,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
