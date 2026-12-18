@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-18 20:55",
+  "generated": "2026-12-19 07:41",
   "cards": {
     "iran": {
-      "status": "封锁僵持",
-      "progress_line": "当前态势：封锁僵持。伊朗拒绝重开海峡并通报油轮触雷。",
-      "lead": "伊朗外长重申在诉求满足前不会重开霍尔木兹海峡，且海峡内发生多起油轮触雷起火事件。",
-      "rest": "伊朗革命卫队海军宣布加强对非法原油转运船只的监控。目前双方仍处于严重对峙阶段，伊方坚持以解除制裁作为谈判前提，海峡通航安全风险因水雷威胁进一步上升，和平斡旋进程未见转机。",
+      "status": "对峙升级",
+      "progress_line": "当前态势：对峙升级。美方威胁彻底切断伊朗石油出口，海峡再现油轮触雷。",
+      "lead": "美伊对峙持续升级，特朗普威胁两周内切断伊朗石油出口，海峡东部再现油轮触雷起火。",
+      "rest": "特朗普称需通过国防法案以完成对伊任务，并表示相关行动将无阻碍。伊朗方面确认霍尔木兹海峡以东海域发生新的油轮触雷及起火事件，航道安全风险进一步恶化。与此同时，美国众议院民主党领袖提出结束对伊战事的议程，显示美内部在对伊政策上存在分歧。",
       "facts": [
-        "伊朗外长表示在伊方诉求得到满足前不会重新开放霍尔木兹海峡",
-        "伊朗官方通报称四艘油轮在霍尔木兹海峡因触雷起火",
-        "伊朗革命卫队海军指挥部宣布将对参与非法原油船对船转运的船只实施更严格监控"
+        "特朗普称再过两周伊朗将没有石油，并要求通过国防法案以完成伊朗任务",
+        "伊朗确认霍尔木兹海峡以东海域又有一艘油轮触雷并起火",
+        "美国众议院民主党领袖公布新议程，提议结束对伊朗战事"
       ],
       "noisy_dropped": [
-        "以色列总理办公室：埃森科特今天上午在加沙部队总部召开了安全会议",
-        "特朗普称中美正探讨将美国原油运往中国进行提炼",
-        "布伦特原油失守87美元/桶"
+        "沙特能源部：电力已恢复；吉赞袭击导致部分民众供电中断",
+        "CFTC：截至12月16日当周原油投机者将WTI净多头头寸削减1,318份合约",
+        "巴克莱维持对2027年布伦特原油每桶88美元价格预测"
       ],
       "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-18 20:51",
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(heavy-reparse-ok)",
+      "updated": "2026-12-19 07:36",
       "_lead_truncated": false,
-      "summary": "伊朗外长重申在诉求满足前不会重开霍尔木兹海峡，且海峡内发生多起油轮触雷起火事件。伊朗革命卫队海军宣布加强对非法原油转运船只的监控。目前双方仍处于严重对峙阶段，伊方坚持以解除制裁作为谈判前提，海峡通航安全风险因水雷威胁进一步上升，和平斡旋进程未见转机。",
-      "_summary_len": 125,
-      "_first_sent_len": 39,
+      "summary": "美伊对峙持续升级，特朗普威胁两周内切断伊朗石油出口，海峡东部再现油轮触雷起火。特朗普称需通过国防法案以完成对伊任务，并表示相关行动将无阻碍。伊朗方面确认霍尔木兹海峡以东海域发生新的油轮触雷及起火事件，航道安全风险进一步恶化。与此同时，美国众议院民主党领袖提出结束对伊战事的议程，显示美内部在对伊政策上存在分歧。",
+      "_summary_len": 155,
+      "_first_sent_len": 38,
       "metrics_plan": {
-        "plan_at": "2026-12-18 07:41",
-        "plan_status": "军事对峙升温",
+        "plan_at": "2026-12-19 07:40",
+        "plan_status": "对峙升级",
         "items": [
           {
             "type": "asset",
@@ -41,30 +41,16 @@
           },
           {
             "type": "pred",
-            "name": "12月14日当周通航14艘以上概率",
-            "note": "Polymarket 实时预测",
+            "name": "12月22日前美伊维持停火概率",
+            "note": "反映短期军事冲突风险预期",
             "pred": {
-              "q": "hormuz",
-              "event": "Ship traffic through the Strait of Hormuz week of December 14?",
-              "market": "Will 14+ ships transit the Strait of Hormuz week of December 14?",
+              "q": "iran",
+              "event": "US-Iran effective ceasefire continues through...?",
+              "market": "US x Iran effective ceasefire continues through December 22, 2026?",
               "outcome": "Yes",
-              "slug": "ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
-              "market_id": "7741646",
-              "market_slug": "will-14-ships-transit-the-strait-of-hormuz-week-of-december-14"
-            }
-          },
-          {
-            "type": "pred",
-            "name": "1月底前海峡日均通航达6艘概率",
-            "note": "反映航运受阻程度预期",
-            "pred": {
-              "q": "hormuz",
-              "event": "Highest 7-day average ship traffic through the Strait of Hormuz by January 31?",
-              "market": "Will the 7-day average ship traffic through the Strait of Hormuz reach 6+ by January 31?",
-              "outcome": "Yes",
-              "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-january-31",
-              "market_id": "7342210",
-              "market_slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-reach-6-by-january-31"
+              "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+              "market_id": "7503886",
+              "market_slug": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130"
             }
           },
           {
@@ -92,27 +78,27 @@
       "dormant": false
     },
     "fed": {
-      "status": "紧缩路径明确",
-      "progress_line": "当前态势：紧缩预期延续，点阵图明确明年加息两次但暂停条件不明。",
-      "lead": "紧缩路径进一步明确，美联储点阵图显示明年将再加息两次，但暂停加息条件仍不明朗。",
-      "rest": "市场对明年1月加息的押注维持高位，特朗普的降息诉求与美联储内部的抗通胀立场持续博弈。尽管点阵图给出了明确的加息路径，但官方对于何时停止紧缩尚未达成共识，政策走向仍高度依赖后续宏观数据表现。",
+      "status": "紧缩预期升温",
+      "progress_line": "紧缩路径延长：美联储官员暗示加息必要性，CBO上调长期利率预测",
+      "lead": "紧缩周期恐进一步延长，美联储官员暗示AI投资热潮推升加息必要性，特朗普再度施压联储人事。",
+      "rest": "美国国会预算办公室上调通胀预期，预计明年二季度利率将升至4.5%并持续加息至2027年。特朗普重申拟解雇美联储理事库克，引发市场对联储独立性的担忧。目前政策路径受财政扩张预期与抗通胀立场双重驱动，紧缩终点仍具高度不确定性。",
       "facts": [
-        "美联储点阵图指向2027年将再加息两次",
-        "官方表示暂停加息的条件目前仍不明朗",
-        "市场对明年1月加息的概率定价维持在87.3%附近的高位"
+        "美联储“三把手”暗示AI投资热潮带来的通胀压力或迫使联储继续加息",
+        "美国国会预算办公室（CBO）预计2027年美联储将继续加息，并将明年二季度利率预期上调至4.5%",
+        "特朗普重申拟解雇美联储理事库克，政治压力对联储独立性构成挑战"
       ],
       "noisy_dropped": [
-        "俄罗斯央行行长纳比乌琳娜：明年关键利率走势更有可能维持在较高水平",
-        "机构：日本央行政策委员换届或令2027年加息面临阻力",
-        "*ST美丽：拟签执行和解协议，利息年利率由12%调至3.5%"
+        "韩国总统李在明：将保障韩国央行的利率政策独立性",
+        "哥伦比亚央行将贷款利率从12.25%上调至12.50%",
+        "Anthropic总市值突破2万亿美元"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-18 20:52",
+      "updated": "2026-12-19 07:37",
       "_lead_truncated": false,
-      "summary": "紧缩路径进一步明确，美联储点阵图显示明年将再加息两次，但暂停加息条件仍不明朗。市场对明年1月加息的押注维持高位，特朗普的降息诉求与美联储内部的抗通胀立场持续博弈。尽管点阵图给出了明确的加息路径，但官方对于何时停止紧缩尚未达成共识，政策走向仍高度依赖后续宏观数据表现。",
-      "_summary_len": 133,
-      "_first_sent_len": 38,
+      "summary": "紧缩周期恐进一步延长，美联储官员暗示AI投资热潮推升加息必要性，特朗普再度施压联储人事。美国国会预算办公室上调通胀预期，预计明年二季度利率将升至4.5%并持续加息至2027年。特朗普重申拟解雇美联储理事库克，引发市场对联储独立性的担忧。目前政策路径受财政扩张预期与抗通胀立场双重驱动，紧缩终点仍具高度不确定性。",
+      "_summary_len": 155,
+      "_first_sent_len": 43,
       "metrics_plan": {
         "plan_at": "2026-12-14 07:41",
         "plan_status": "鹰派立场延续",
@@ -186,26 +172,26 @@
     },
     "ukraine": {
       "status": "停火博弈",
-      "progress_line": "谈判僵持：俄方明确黑海停火前提，欧乌签署国防协定强化合作。",
-      "lead": "俄乌围绕假日停火范围持续博弈，俄方称若乌方停火则涵盖黑海，但下轮会谈排期仍未敲定。",
-      "rest": "欧盟与乌克兰正式签署协定加强国防工业合作，欧洲力量介入程度加深。马克龙与泽连斯基公开反驳特朗普对乌克兰局势的质疑表态，显示美欧乌三方在谈判立场上仍存显著分歧，互信裂痕持续制约阿布扎比会谈进程。",
+      "progress_line": "停火范围博弈：乌方回应俄方提议，要求停火协议覆盖黑海。",
+      "lead": "俄乌双方围绕假日停火范围展开博弈，乌方正式要求停火协议必须涵盖黑海地区。",
+      "rest": "泽连斯基此番表态是对俄方此前“停火涵盖黑海”提议的正面回应，标志着双方在具体条款上进入实质博弈阶段。然而，阿布扎比下轮会谈的正式排期仍未敲定，美欧乌三方在谈判立场上的互信裂痕依然存在，制约了整体进程的推进。",
       "facts": [
-        "俄罗斯表示若乌克兰停止交火，假日停火安排将涵盖黑海区域。",
-        "欧盟与乌克兰签署协定加强国防工业合作，进一步介入冲突后续安排。",
-        "马克龙与泽连斯基共同反驳特朗普涉乌表态，美乌欧三方立场分歧凸显。"
+        "乌克兰总统泽连斯基12月18日明确表示，停火协议也应适用于黑海地区",
+        "俄罗斯此前曾表态若乌方停火则范围可涵盖黑海，双方目前在停火地理边界上存在互动",
+        "阿布扎比下轮会谈的具体时间表与地点仍处于待定状态"
       ],
       "noisy_dropped": [
-        "俄罗斯央行行长纳比乌琳娜：劳动力市场紧张状况逐步缓解",
-        "普京签署总统令 俄武装力量编制员额增加2200名",
-        "俄罗斯奥索拉东北偏东52公里处发生5.2级地震"
+        "加拿大将对含俄罗斯原材料的钢铁和铝征收25%关税",
+        "普京签署总统令增加俄武装力量编制员额",
+        "俄罗斯计划恢复克里米亚大桥交通"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-18 20:53",
+      "updated": "2026-12-19 07:38",
       "_lead_truncated": false,
-      "summary": "俄乌围绕假日停火范围持续博弈，俄方称若乌方停火则涵盖黑海，但下轮会谈排期仍未敲定。欧盟与乌克兰正式签署协定加强国防工业合作，欧洲力量介入程度加深。马克龙与泽连斯基公开反驳特朗普对乌克兰局势的质疑表态，显示美欧乌三方在谈判立场上仍存显著分歧，互信裂痕持续制约阿布扎比会谈进程。",
-      "_summary_len": 137,
-      "_first_sent_len": 40,
+      "summary": "俄乌双方围绕假日停火范围展开博弈，乌方正式要求停火协议必须涵盖黑海地区。泽连斯基此番表态是对俄方此前“停火涵盖黑海”提议的正面回应，标志着双方在具体条款上进入实质博弈阶段。然而，阿布扎比下轮会谈的正式排期仍未敲定，美欧乌三方在谈判立场上的互信裂痕依然存在，制约了整体进程的推进。",
+      "_summary_len": 139,
+      "_first_sent_len": 35,
       "metrics_plan": {
         "plan_at": "2026-12-16 07:40",
         "plan_status": "履约换俘",
@@ -265,7 +251,7 @@
         ],
         "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       },
-      "status_cls": "warn"
+      "status_cls": "live"
     },
     "apec": {
       "status": "跟踪观察",
@@ -288,33 +274,32 @@
       "archived_at": "2026-12-06"
     },
     "huang": {
-      "status": "监管博弈",
-      "progress_line": "阶段定性：监管博弈升级。最新核心动作：美商务部长国会力挺黄仁勋并预警出口管制损失。",
-      "lead": "监管博弈持续升级，美商务部长在国会力挺黄仁勋并预警出口管制损失，议员持股丑闻引发公正性质疑。",
-      "rest": "商务部长雷蒙多称出口许可限制已导致约400亿美元损失，并预告将推出芯片自毁新规。与此同时，约40名参与调查的议员被曝持有英伟达股票，其中9人任职于核心调查委员会，利益冲突令调查公信力受挫。12月18日证据保全令到期，董事会仍需在多方政治角力中应对管理层动荡风险。",
+      "status": "复职博弈",
+      "progress_line": "当前态势：复职推进。特朗普证实已与其沟通，董事会正游说政府官员推动其回归。",
+      "lead": "美国总统特朗普介入沟通，英伟达董事会正游说政府官员以推动黄仁勋复职。",
+      "rest": "董事会公开表达对失去黄仁勋的担忧，并已就其回归事宜与多名政府官员接触。此前，商务部长曾就出口管制损失发声，而议员利益冲突丑闻令调查公信力受挫，目前多方政治角力正转向支持其重掌帅印。",
       "facts": [
-        "美商务部长在国会听证会上公开支持黄仁勋，称H200许可限制导致约400亿美元损失",
-        "约40名国会议员被曝持有英伟达股票，其中9人直接任职于相关调查委员会",
-        "商务部长预告将针对芯片出口推出“自毁”新规，以应对安全审查",
-        "12月18日为此前设定的证据保全令到期日，调查进入关键取证节点"
+        "美国总统特朗普证实已通过代表与英伟达CEO黄仁勋进行交谈",
+        "英伟达董事会已联系特朗普政府官员，旨在推动黄仁勋回归担任CEO",
+        "董事会表示对没有黄仁勋的未来感到担忧，正积极寻求管理层稳定"
       ],
       "noisy_dropped": [
-        "三星电子与英伟达合作将HDR10+技术引入GeForce Now",
+        "美股费城半导体指数跌超3%",
+        "英伟达拟按小时分成，云厂商利润如何重算",
         "华尔街科技老将丹·奈尔斯清仓英伟达",
-        "英伟达拟按小时分成重算云厂商利润",
         "【机构龙虎榜解读】算力+英伟达+铜缆高速连接，系英伟达双Elite精英级合作伙伴"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "_lead_truncated": true,
-      "summary": "监管博弈持续升级，美商务部长在国会力挺黄仁勋并预警出口管制损失…商务部长雷蒙多称出口许可限。与此同时，约40名参与调查的议员被曝持有英伟达股票，其中9人任职于核心调查委员会，利益冲突令调查公信力受挫。12月18日证据保全令到期，董事会仍需在多方政治角力中应对管理层动荡风险。",
-      "_summary_len": 137,
-      "_first_sent_len": 45,
+      "_lead_truncated": false,
+      "summary": "美国总统特朗普介入沟通，英伟达董事会正游说政府官员以推动黄仁勋复职。董事会公开表达对失去黄仁勋的担忧，并已就其回归事宜与多名政府官员接触。此前，商务部长曾就出口管制损失发声，而议员利益冲突丑闻令调查公信力受挫，目前多方政治角力正转向支持其重掌帅印。",
+      "_summary_len": 124,
+      "_first_sent_len": 33,
       "revived_at": "2026-12-08 23:18",
       "revived_by": "manual",
       "revive_reason": "Polymarket 离职概率上升，事件重新活跃",
-      "status_cls": "warn",
-      "updated": "2026-12-18 20:54",
+      "status_cls": "live",
+      "updated": "2026-12-19 07:39",
       "dormant": false,
       "metrics_plan": {
         "plan_at": "2026-12-15 07:40",
@@ -2380,10 +2365,66 @@
       "decision": "rejected",
       "reason": "输入快讯包含多条不同主题内容且多属于现有监管与制裁博弈的延续，不构成单一独立新事件。",
       "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "原油/能源",
+      "n_candidates": 23,
+      "decision": "rejected",
+      "reason": "属于现有美伊对峙进展或纯行情，无独立新事件",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "美联储/利率",
+      "n_candidates": 47,
+      "decision": "rejected",
+      "reason": "输入快讯主要围绕美联储加息预期、官员表态及人事博弈，属于现有活跃卡“紧缩预期升温”的持续进展，不构成新事件。",
+      "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "贵金属",
+      "n_candidates": 10,
+      "decision": "rejected",
+      "reason": "纯行情波动播报，无独立重大事件驱动。",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "科技股",
+      "n_candidates": 37,
+      "decision": "rejected",
+      "reason": "属于现有事件延续及零散多主体新闻，非单一新事件",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "伊朗/中东",
+      "n_candidates": 16,
+      "decision": "rejected",
+      "reason": "快讯内容均为美伊对峙升级及霍尔木兹海峡相关进展，属于现有活跃卡主题。",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "俄乌",
+      "n_candidates": 13,
+      "decision": "rejected",
+      "reason": "无Polymarket活跃合约(严格模式拒绝建卡)",
+      "channel": "gemini/gemini-flash-lite-latest(no-poly-contract)"
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "关税/贸易",
+      "n_candidates": 3,
+      "decision": "rejected",
+      "reason": "属于常规外交表态及碎片化政策信息，未构成单一重大持续性事件",
+      "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-18 20:55",
+    "generated": "2026-12-19 07:41",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
