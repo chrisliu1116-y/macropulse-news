@@ -1,30 +1,30 @@
 {
-  "generated": "2026-12-19 20:54",
+  "generated": "2026-12-20 07:40",
   "cards": {
     "iran": {
-      "status": "航道受阻",
-      "progress_line": "当前态势：航道风险持续，美方解除部分油轮制裁",
-      "lead": "美国财政部解除对9艘关联油轮制裁，伊朗革命卫队证实霍尔木兹海峡再现油轮触雷起火。",
-      "rest": "尽管美方针对特定走私网络实施了制裁松绑，但海峡东部航道安全形势依然严峻。伊朗总统佩泽希齐扬强调敌方正通过经济压力施压，目前双方在封锁与反封锁上的军事对峙暂无实质缓和，航道通航风险仍处于高位。",
+      "status": "冲突升级",
+      "progress_line": "当前态势：航道封锁风险升级；最新核心动作：海峡内新增两艘油轮爆炸起火",
+      "lead": "霍尔木兹海峡安全形势再度恶化，伊朗革命卫队证实海峡内又有两艘油轮发生爆炸起火。",
+      "rest": "继昨日油轮触雷后，航道内连续发生袭击，显示封锁与反封锁的军事对峙正向实战化演变。尽管美方此前释放了部分制裁松绑信号，但伊朗方面仍通过强化海峡控制权应对经济压力，目前通航风险已升至极高水平，双方暂无实质缓和迹象。",
       "facts": [
-        "美国财政部宣布解除对涉嫌走私伊朗石油的6家公司及9艘油轮的制裁",
-        "伊朗革命卫队证实两艘油轮在霍尔木兹海峡触雷起火，验证了航道封锁风险"
+        "伊朗革命卫队证实霍尔木兹海峡内又有两艘油轮发生爆炸起火",
+        "美国财政部此前虽解除对9艘关联油轮制裁，但未能有效缓和海峡军事对峙"
       ],
       "noisy_dropped": [
-        "也门胡塞武装称袭击了沙特吉赞地区的三座发电站",
-        "特朗普下周将会见以色列新总理讨论中东政策",
-        "伊朗国家天然气公司切断对逾9.1万栋别墅的天然气供应"
+        "也门胡塞武装威胁袭击沙特所有红海港口",
+        "以色列总理内塔尼亚胡呼吁推翻艾森科特政府",
+        "阿联酋总统祝贺艾森科特出任以色列新任总理"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-19 20:50",
+      "updated": "2026-12-20 07:35",
       "_lead_truncated": false,
-      "summary": "美国财政部解除对9艘关联油轮制裁，伊朗革命卫队证实霍尔木兹海峡再现油轮触雷起火。尽管美方针对特定走私网络实施了制裁松绑，但海峡东部航道安全形势依然严峻。伊朗总统佩泽希齐扬强调敌方正通过经济压力施压，目前双方在封锁与反封锁上的军事对峙暂无实质缓和，航道通航风险仍处于高位。",
-      "_summary_len": 135,
-      "_first_sent_len": 39,
+      "summary": "霍尔木兹海峡安全形势再度恶化，伊朗革命卫队证实海峡内又有两艘油轮发生爆炸起火。继昨日油轮触雷后，航道内连续发生袭击，显示封锁与反封锁的军事对峙正向实战化演变。尽管美方此前释放了部分制裁松绑信号，但伊朗方面仍通过强化海峡控制权应对经济压力，目前通航风险已升至极高水平，双方暂无实质缓和迹象。",
+      "_summary_len": 144,
+      "_first_sent_len": 38,
       "metrics_plan": {
-        "plan_at": "2026-12-19 15:36",
-        "plan_status": "航道风险升级",
+        "plan_at": "2026-12-20 07:40",
+        "plan_status": "冲突升级",
         "items": [
           {
             "type": "asset",
@@ -40,30 +40,30 @@
           },
           {
             "type": "pred",
-            "name": "12月31日海峡日均通航2艘以上概率",
-            "note": "反映航道受阻程度预期",
+            "name": "12月25日前美伊维持停火概率",
+            "note": "反映短期军事冲突升级风险",
             "pred": {
-              "q": "hormuz",
-              "event": "7-day average ship traffic through the Strait of Hormuz on December 31?",
-              "market": "Will the 7-day average ship traffic through the Strait of Hormuz be 2+ on December 31?",
+              "q": "us-iran effective ceasefire continues th",
+              "event": "US-Iran effective ceasefire continues through...?",
+              "market": "US x Iran effective ceasefire continues through December 25, 2026?",
               "outcome": "Yes",
-              "slug": "7-day-average-ship-traffic-through-the-strait-of-hormuz-on-december-31",
-              "market_id": "7029398",
-              "market_slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-be-2-on-december-31"
+              "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+              "market_id": "7745903",
+              "market_slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
             }
           },
           {
             "type": "pred",
-            "name": "12月31日海峡日均通航3艘以上概率",
-            "note": "反映航道恢复正常通航的信心",
+            "name": "1月底前海峡日均通航达4艘概率",
+            "note": "反映航道运力恢复预期",
             "pred": {
               "q": "hormuz",
-              "event": "7-day average ship traffic through the Strait of Hormuz on December 31?",
-              "market": "Will the 7-day average ship traffic through the Strait of Hormuz be 3+ on December 31?",
+              "event": "Highest 7-day average ship traffic through the Strait of Hormuz by January 31?",
+              "market": "Will the 7-day average ship traffic through the Strait of Hormuz reach 4+ by January 31?",
               "outcome": "Yes",
-              "slug": "7-day-average-ship-traffic-through-the-strait-of-hormuz-on-december-31",
-              "market_id": "7029399",
-              "market_slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-be-3-on-december-31"
+              "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-january-31",
+              "market_id": "7342209",
+              "market_slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-reach-4-by-january-31"
             }
           },
           {
@@ -91,28 +91,28 @@
       "dormant": false
     },
     "fed": {
-      "status": "政策独立承压",
-      "progress_line": "行政干预风险加剧：特朗普重申解雇理事意愿，CBO上调利率路径预测",
-      "lead": "美联储政策独立性面临行政干预风险，特朗普重申拟解雇理事库克，同时CBO预计加息将持续至2027年。",
-      "rest": "特朗普多次公开指责理事库克不适合现职，引发市场对货币政策受政治干扰的深度担忧。美国国会预算办公室（CBO）最新预测显示，受增长与通胀预期上调驱动，明年二季度利率或升至4.5%，且紧缩周期将显著拉长。此外，美联储隔夜逆回购（RRP）使用规模维持在4.68亿美元低位。",
+      "status": "行政干预升温",
+      "progress_line": "当前态势：行政干预风险加剧，特朗普重申解雇美联储理事意图，CBO上调长期加息预期。",
+      "lead": "特朗普重申解雇美联储理事意图，行政干预风险升温，CBO预计紧缩周期将延长至2027年。",
+      "rest": "特朗普公开表示理事库克不适合继续担任现职，引发市场对美联储政策独立性的担忧。美国国会预算办公室（CBO）基于增长与通胀预期上调，预测明年二季度利率将升至4.5%，且加息进程可能持续至2027年。流动性方面，12月18日隔夜逆回购（RRP）规模维持在4.68亿美元低位。",
       "facts": [
-        "特朗普重申美联储理事库克不适合继续担任现职，并表达了解雇意愿",
-        "美国国会预算办公室（CBO）上调通胀预期，预计2027年美联储将继续加息",
-        "CBO预测受财政扩张等因素影响，明年二季度美联储利率将升至4.5%",
+        "特朗普多次公开表示美联储理事库克不适合担任现职并表达解雇意图",
+        "美国国会预算办公室（CBO）上调增长与通胀预期，预计2027年美联储将继续加息",
+        "CBO预测明年二季度美联储利率将升至4.5%",
         "12月18日美联储隔夜逆回购（RRP）使用规模为4.68亿美元"
       ],
       "noisy_dropped": [
-        "韩国总统李在明保障央行独立性表态",
-        "哥伦比亚央行加息至12.50%",
-        "思源电气储能业务毛利率情况"
+        "韩国总统李在明：将保障韩国央行的利率政策独立性",
+        "哥伦比亚央行将贷款利率从12.25%上调至12.50%",
+        "思源电气：储能业务增长很快，但整体毛利率较低"
       ],
       "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-19 20:52",
-      "_lead_truncated": true,
-      "summary": "美联储政策独立性面临行政干预风险。美国国会预算办公室（CBO）最新预测显示，受增长与通胀预期上调驱动，明年二季度利率或升至4.5%，且紧缩周期将显著拉长。此外，美联储隔夜逆回购（RRP）使用规模维持在4.68亿美元低位。",
-      "_summary_len": 110,
-      "_first_sent_len": 16,
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(heavy-reparse-ok)",
+      "updated": "2026-12-20 07:37",
+      "_lead_truncated": false,
+      "summary": "特朗普重申解雇美联储理事意图，行政干预风险升温，CBO预计紧缩周期将延长至2027年。特朗普公开表示理事库克不适合继续担任现职，引发市场对美联储政策独立性的担忧。美国国会预算办公室（CBO）基于增长与通胀预期上调，预测明年二季度利率将升至4.5%，且加息进程可能持续至2027年。流动性方面，12月18日隔夜逆回购（RRP）规模维持在4.68亿美元低位。",
+      "_summary_len": 177,
+      "_first_sent_len": 42,
       "metrics_plan": {
         "plan_at": "2026-12-14 07:41",
         "plan_status": "鹰派立场延续",
@@ -186,25 +186,26 @@
     },
     "ukraine": {
       "status": "条款博弈",
-      "progress_line": "当前态势：进入具体条款博弈阶段，乌方要求停火协议涵盖黑海地区",
-      "lead": "俄乌双方围绕停火协议范围展开实质博弈，乌方正式要求协议必须涵盖黑海地区。",
-      "rest": "此举是对俄方提议的正面回应，标志着谈判进入具体条款博弈阶段。目前阿布扎比下轮会谈的正式排期仍未敲定，美欧乌三方在立场上的互信裂痕依然存在，制约了整体进程的推进。",
+      "progress_line": "当前态势：条款博弈阶段。俄乌双方就黑海停火范围展开拉锯，下轮会谈排期仍未明确。",
+      "lead": "俄乌谈判进入具体条款博弈阶段，乌方要求停火协议涵盖黑海，但下轮会谈排期仍未敲定。",
+      "rest": "目前乌方已正式要求协议必须涵盖黑海地区，欧盟方面亦公开呼吁在黑海实现停火以确保粮食出口通道。然而，美欧乌三方在立场上的互信裂痕依然存在，阿布扎比下轮会谈的正式时间表仍未达成共识，整体进程推进缓慢。",
       "facts": [
-        "乌克兰总统泽连斯基表示停火协议也应适用于黑海地区",
-        "阿布扎比下轮会谈的正式排期目前仍未敲定"
+        "乌克兰正式要求停火协议必须涵盖黑海地区，作为对俄方提议的正面回应，标志着谈判进入具体条款博弈阶段",
+        "欧盟外交与安全政策高级代表卡拉斯持续呼吁在黑海实现停火，以确保粮食出口的安全通道",
+        "阿布扎比下轮会谈的正式排期目前仍未敲定，美欧乌三方立场裂痕制约了整体进程的实质性突破"
       ],
       "noisy_dropped": [
-        "欧盟开启乌克兰入盟最后两领域谈判",
-        "日本向乌克兰提供总额35亿美元的额外财政支持",
-        "加拿大将对含俄罗斯原材料的钢铁和铝征收25%关税"
+        "乌克兰前武装部队总司令扎卢日内辞职或有意竞选总统",
+        "俄军打击扎波罗热水电站大坝及多处桥梁结构",
+        "乌克兰崛起为欧洲最大电诈之都"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-19 20:53",
+      "updated": "2026-12-20 07:38",
       "_lead_truncated": false,
-      "summary": "俄乌双方围绕停火协议范围展开实质博弈，乌方正式要求协议必须涵盖黑海地区。此举是对俄方提议的正面回应，标志着谈判进入具体条款博弈阶段。目前阿布扎比下轮会谈的正式排期仍未敲定，美欧乌三方在立场上的互信裂痕依然存在，制约了整体进程的推进。",
-      "_summary_len": 116,
-      "_first_sent_len": 35,
+      "summary": "俄乌谈判进入具体条款博弈阶段，乌方要求停火协议涵盖黑海，但下轮会谈排期仍未敲定。目前乌方已正式要求协议必须涵盖黑海地区，欧盟方面亦公开呼吁在黑海实现停火以确保粮食出口通道。然而，美欧乌三方在立场上的互信裂痕依然存在，阿布扎比下轮会谈的正式时间表仍未达成共识，整体进程推进缓慢。",
+      "_summary_len": 138,
+      "_first_sent_len": 39,
       "metrics_plan": {
         "plan_at": "2026-12-16 07:40",
         "plan_status": "履约换俘",
@@ -264,7 +265,7 @@
         ],
         "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       },
-      "status_cls": "live"
+      "status_cls": "watch"
     },
     "apec": {
       "status": "跟踪观察",
@@ -287,14 +288,14 @@
       "archived_at": "2026-12-06"
     },
     "huang": {
-      "status": "复职游说中",
-      "progress_line": "当前态势：多方博弈。最新核心动作：特朗普证实已通过代表与黄仁勋沟通，董事会密集游说复职。",
+      "status": "推动复职",
+      "progress_line": "当前态势：多方博弈复职，特朗普证实已与黄仁勋建立沟通渠道",
       "lead": "特朗普证实已通过代表与黄仁勋交谈，英伟达董事会正密集游说政府官员推动其复职。",
       "rest": "董事会公开表达对失去黄仁勋的担忧，认为其复出对公司未来至关重要。此前商务部长曾就出口管制导致的400亿美元损失发声，加之议员利益冲突丑闻削弱了调查公信力，目前多方政治力量正向支持其重掌帅印倾斜。",
       "facts": [
-        "特朗普表示已通过代表与英伟达CEO黄仁勋进行交谈",
-        "英伟达董事会已联系特朗普政府官员，就黄仁勋回归担任CEO一事进行沟通",
-        "董事会明确表示对没有黄仁勋的未来感到担忧，认为必须促成其复职"
+        "特朗普证实已通过代表与英伟达CEO黄仁勋进行交谈",
+        "英伟达董事会已联系多名特朗普政府官员，就黄仁勋复职事宜进行沟通",
+        "董事会明确表示对没有黄仁勋的未来感到担忧，认为必须让他复出"
       ],
       "noisy_dropped": [
         "美媒爆料：黄仁勋风波后女儿风格大变",
@@ -312,7 +313,7 @@
       "revived_by": "manual",
       "revive_reason": "Polymarket 离职概率上升，事件重新活跃",
       "status_cls": "live",
-      "updated": "2026-12-19 20:54",
+      "updated": "2026-12-20 07:39",
       "dormant": false,
       "metrics_plan": {
         "plan_at": "2026-12-15 07:40",
@@ -2546,10 +2547,50 @@
       "decision": "rejected",
       "reason": "属于现有活跃卡主题“美联储政策独立性面临行政干预风险”的延续进展。",
       "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "俄乌",
+      "n_candidates": 17,
+      "decision": "rejected",
+      "reason": "属于现有俄乌谈判及冲突升级卡片的延续进展。",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "科技股",
+      "n_candidates": 5,
+      "decision": "rejected",
+      "reason": "多为孤立新闻或口头表态，非同一重大事件",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "伊朗/中东",
+      "n_candidates": 34,
+      "decision": "rejected",
+      "reason": "胡塞袭击与航道受阻属现有‘霍尔木兹/冲突’卡进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "原油/能源",
+      "n_candidates": 4,
+      "decision": "rejected",
+      "reason": "属美伊冲突/中东局势现有卡片进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "贵金属",
+      "n_candidates": 3,
+      "decision": "rejected",
+      "reason": "属于贵金属纯行情与持仓数据播报，无独立重大事件驱动",
+      "channel": "groq/qwen3.8-27b"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-19 20:54",
+    "generated": "2026-12-20 07:40",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
