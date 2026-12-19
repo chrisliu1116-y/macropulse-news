@@ -7625,5 +7625,205 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-19 15:36:08",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 18,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1924,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 394326,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 5674
+   },
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+    "slug": "avengers-doomsday-opening-weekend-box-office",
+    "vol24h": 375152,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 24848
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "slug": "next-french-presidential-election",
+    "vol24h": 368566,
+    "endDate": "2027-04-19T03:59:00Z",
+    "gap_usd": 31434
+   },
+   {
+    "title": "Trump out as President before 2027?",
+    "slug": "trump-out-as-president-before-2027",
+    "vol24h": 321240,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 78760
+   },
+   {
+    "title": "Who will die in Avengers: Doomsday?",
+    "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+    "vol24h": 319491,
+    "endDate": "2026-12-19T04:59:00Z",
+    "gap_usd": 80509
+   },
+   {
+    "title": "Will the US confirm that aliens exist by...?",
+    "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+    "vol24h": 310491,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 89509
+   },
+   {
+    "title": "Will Anthropic’s valuation hit __ by December 31?",
+    "slug": "will-anthropics-valuation-hit-by-december-31",
+    "vol24h": 276117,
+    "endDate": "2027-01-05T04:59:00Z",
+    "gap_usd": 123883
+   },
+   {
+    "title": "Nonthaburi 4: Ognjen Milic vs Hiroki Moriya",
+    "slug": "atp-milic-moriya-2026-12-18",
+    "vol24h": 264918,
+    "endDate": "2026-12-26T04:00:00Z",
+    "gap_usd": 135082
+   },
+   {
+    "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+    "slug": "elon-musk-of-tweets-december-15-december-22-2026",
+    "vol24h": 256828,
+    "endDate": "2026-12-22T17:00:00Z",
+    "gap_usd": 143172
+   },
+   {
+    "title": "Dota 2: Mongolia vs Belarus (BO3) - IESF World Championship Playoffs",
+    "slug": "dota2-mgl-blr-2026-12-18",
+    "vol24h": 213902,
+    "endDate": "2026-12-19T09:00:00Z",
+    "gap_usd": 186098
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Lakers vs. Timberwolves",
+    "vol24h": 4364797,
+    "days_left": -1,
+    "slug": "nba-lal-min-2026-12-18"
+   },
+   {
+    "title": "Knicks vs. Wizards",
+    "vol24h": 3006127,
+    "days_left": -1,
+    "slug": "nba-nyk-was-2026-12-18"
+   },
+   {
+    "title": "Cincinnati vs. Alabama",
+    "vol24h": 2228035,
+    "days_left": -1,
+    "slug": "cfb-cin-ala-2026-12-18"
+   },
+   {
+    "title": "Magic vs. Nets",
+    "vol24h": 1580315,
+    "days_left": -1,
+    "slug": "nba-orl-bkn-2026-12-18"
+   },
+   {
+    "title": "Jazz vs. Celtics",
+    "vol24h": 1351976,
+    "days_left": -1,
+    "slug": "nba-uta-bos-2026-12-18"
+   },
+   {
+    "title": "UConn vs. Florida Atlantic",
+    "vol24h": 1314266,
+    "days_left": -1,
+    "slug": "cfb-uconn-flatl-2026-12-18"
+   },
+   {
+    "title": "Which characters will appear in Avengers: Doomsday?",
+    "vol24h": 1115162,
+    "days_left": 193,
+    "slug": "which-characters-will-appear-in-avengers-doomsday"
+   },
+   {
+    "title": "Suns vs. Bucks",
+    "vol24h": 1109622,
+    "days_left": -1,
+    "slug": "nba-phx-mil-2026-12-18"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 757330,
+    "days_left": 12,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 598779,
+    "days_left": 12,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "vol24h": 471608,
+    "days_left": 1,
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026"
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "vol24h": 437932,
+    "days_left": 407,
+    "slug": "which-ai-companies-default-before-2028"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1381306,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 807391,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 596530,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Russia x Ukraine Ceasefire by...?",
+    "vol24h": 404268,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1381306,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Russia x Ukraine Ceasefire by...?",
+    "vol24h": 404268,
+    "matched": "iran:ceasefire"
+   }
+  ],
+  "llm_reject": []
  }
 ]
