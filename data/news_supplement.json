@@ -1,21 +1,1333 @@
 {
-  "generated": "2026-12-20 15:30:39",
+  "generated": "2026-12-20 20:50:43",
   "window_hours": 72,
   "sources": [
     "金十数据:49",
     "华尔街见闻:FAIL(华尔街见闻无条目)",
-    "财联社:100",
-    "财联社深度:32",
+    "财联社:FAIL(fetch failed)",
+    "财联社深度:26",
     "格隆汇:15",
     "同花顺:50",
     "东方财富:50",
     "口罩哥KZG:12",
     "川普言论:12",
-    "新浪财经:FAIL(Expected property name or '}' in JSON at position )"
+    "新浪财经:30"
   ],
   "ok_sources": 8,
-  "n": 2216,
+  "n": 2009,
   "items": [
+    {
+      "id": "glh-576105117",
+      "ts": 1797770742260,
+      "title": "G字头改T “老赖”也能坐时速300公里动车了？",
+      "brief": "格隆汇12月20日｜12月28日零时起全国铁路将实行2027年一季度列车运行图，同时启用新的动车组列车车次编码体系：G字头‌继续留给最高时速350公里的复兴号动车组；<u>原最高时速300公里的G、C字头动车组改为T字头；原最高时速200至250公里的D、C字头动车组改为K字头</u>。 根据最高人民法院规定，<u>消费限高人员乘坐动车的限制是G字头动车组列车全部座位都不能坐</u>，其他动车组列车一等以上座位不能坐‌。这意味着：‌‌车还是那趟车，速度还是那个速度，停站还是那些停站，唯独车次前面那个字母变了，<u>字母一换，那趟车就不叫G了，二等座就能买了</u>。 不过届时消费限高人员能否合",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959896364",
+      "ts": 1797770700000,
+      "title": "利元亨获评“2026年度新势力·先进智造企业”：固态电池迈向量产验证，液冷部件小批量供货",
+      "brief": "【利元亨获评“2026年度新势力·先进智造企业”：固态电池迈向量产验证，液冷部件小批量供货】12月18日，在上海举行的陆家嘴金融沙龙暨“先声·新局”财联社第九届投资年会上，广东利元亨智能装备股份有限公司（688499.SH）凭借固态电池装备的全流程工艺设备链路，以及精密制造能力向液冷部件等场景的延伸，获评“2026年度新势力·先进智造企业”。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2567075",
+      "ts": 1797770634000,
+      "title": "科创板IPO周报|思哲睿终止注册，擎科生物、云洲智能、海和药物更新进展",
+      "brief": "①思哲睿IPO，选择的是科创板第五套上市标准，即不适用营业收入相关指标，主要考量预计市值、市场空间与阶段性成果。 ②合成生物企业擎科生物则是2026年上半年受理企业中为数不多实现盈利的企业，不过，报告期内毛利率车持续走低、研发人员数量减少。",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292167",
+      "ts": 1797770427000,
+      "title": "伊朗德黑兰省发生两辆汽车爆炸事件，造成两人死亡",
+      "brief": "当地时间12月20日，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，造成人员伤亡。据伊朗方面消息，本次事件发生在德黑兰省马拉德县萨法达什特地区。当天上午，一辆汽车发生爆炸并起火，随后，火势蔓延至停放在附近的另一辆汽车。据悉，本次事件造成两人死亡，其中一人为附近一家私营企业经理，另一人为该企业司机。目前，针对事故原因的调查正在进行中。（央视新闻）",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292166",
+      "ts": 1797770111000,
+      "title": "为节约能源，伊朗政府宣布12月22日全国政府机构停办公一天",
+      "brief": "为节约能源，伊朗内阁批准全国政府部门及公共行政机构于12月22日（周二）暂停办公。银行值班网点、公共服务机构及执法部门将继续运作，学校将转为线上教学，并推迟两小时开课。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292165",
+      "ts": 1797770031000,
+      "title": "伊朗宣布本周周二放假以节约能源开支。",
+      "brief": "伊朗宣布本周周二放假以节约能源开支。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "glh-1133097691",
+      "ts": 1797769962260,
+      "title": "格隆汇12月20日丨黎巴嫩真主党领导人纳伊姆·卡西姆呼吁将美国大使驱逐出黎巴嫩。",
+      "brief": "格隆汇12月20日丨黎巴嫩真主党领导人纳伊姆·卡西姆呼吁将美国大使驱逐出黎巴嫩。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220202930987800",
+      "ts": 1797769770000,
+      "title": "消息人士称，南苏丹部分地区最早可能于本月面临饥荒。",
+      "brief": "消息人士称，南苏丹部分地区最早可能于本月面临饥荒。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220202922957800",
+      "ts": 1797769762000,
+      "title": "Hezbollah leader Naim Qassem called for the U.S. ambassador ",
+      "brief": "Hezbollah leader Naim Qassem called for the U.S. ambassador to be expelled from Lebanon.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220202918527800",
+      "ts": 1797769758000,
+      "title": "黎巴嫩真主党领导人纳伊姆·卡西姆呼吁将美国大使驱逐出黎巴嫩。",
+      "brief": "黎巴嫩真主党领导人纳伊姆·卡西姆呼吁将美国大使驱逐出黎巴嫩。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292164",
+      "ts": 1797769706000,
+      "title": "国家安全部：攻击者借Optimizely漏洞向178家机构官网注入恶意代码",
+      "brief": "12月20日，据国家安全部微信公众号消息，近日有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入恶意代码。这些网站服务器未被攻破，但恶意脚本随网站正常调用的第三方服务进入用户浏览器；链上交易记录显示攻击者钱包已收到多笔加密货币，流向其服务器的银行卡号和登录凭据数量仍不得而知。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292163",
+      "ts": 1797769630000,
+      "title": "真主党领导人纳伊姆·卡西姆呼吁将美国大使驱逐出黎巴嫩。",
+      "brief": "真主党领导人纳伊姆·卡西姆呼吁将美国大使驱逐出黎巴嫩。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959893529",
+      "ts": 1797769555000,
+      "title": "南昌天然气日供气量刷新历史纪录",
+      "brief": "【南昌天然气日供气量刷新历史纪录】据南昌发布，12月19日，南昌迎来降雪，气温大幅走低，全市天然气日用气量飙升至288.6万立方米，刷新历史纪录，超过2024年1月24日282.3万立方米的历史峰值。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220202432291800",
+      "ts": 1797769472000,
+      "title": "China's largest single-site polarizer production base starts operations after 2.16 bln yuan investment",
+      "brief": "Hubei Liyou Optoelectronics' Huanggang plant has started operations. The 2.16 bln yuan project covers about 180 mu and is designed to produce 47.6 mln square meters of polarizers a year at full capacity, making it China's largest single-site production base. It was jointly funded by Shenzhen Sunnypo",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220202426588800",
+      "ts": 1797769466000,
+      "title": "总投资21.6亿元 国内单体规模最大偏光片生产基地投产",
+      "brief": "金十数据12月20日讯，近日，湖北利友光电黄冈基地正式投产。项目总投资21.6亿元，占地约180亩，达产后年产能4760万平方米，是目前国内单体规模最大的偏光片生产基地。项目由深圳市三利谱光电科技股份有限公司联合黄冈产业基金共同投资建设。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939283",
+      "ts": 1797769395000,
+      "title": "崔东树：磷酸铁锂主导强化，高补贴下的纯电动货车高增、乘用车承压",
+      "brief": "乘联分会崔东树发文称，2026年11月动力电池市场延续“总量高增、结构分化”，产量263.7GWh，同比增50%，1—11月2341.8GWh、增59%；磷酸铁锂电池11月产量229.3GWh、增64%、占87%；三元电池11月产量33.8GWh、降7%，占13%且连续两月负增长。11月动力电池装车123.3GWh、同比增32%、环比增24%，1-11月累计798.9GWh、增19%，超2025年全年；11月动力电池中磷酸铁锂占88%，三元降至11%。车型端纯电乘用车仍为基本盘，但11月占比53.7%；11月纯电货车装车35.8GWh、增113%，占比29%成第二大；插混走弱、客车边缘化。测算",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292161",
+      "ts": 1797769277000,
+      "title": "克里米亚政府首脑戈察纽克表示，因事故，克里米亚电力供应临时受限。赫尔松州和扎波罗热州供电也出现中断。",
+      "brief": "克里米亚政府首脑戈察纽克表示，因事故，克里米亚电力供应临时受限。赫尔松州和扎波罗热州供电也出现中断。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292160",
+      "ts": 1797769202000,
+      "title": "本周两融余额增幅最大：鸣志电器两融余额：4.28亿元，余额增幅：67.94%，融资买入额：1.83亿元，融券卖出量：0.",
+      "brief": "本周两融余额增幅最大：鸣志电器两融余额：4.28亿元，余额增幅：67.94%，融资买入额：1.83亿元，融券卖出量：0.56万；杭州热电两融余额：0.95亿元，余额增幅：66.93%，融资买入额：0.67亿元，融券卖出量：500",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292159",
+      "ts": 1797769092000,
+      "title": "乌克兰大敖德萨地区港口停运五个月，外汇收入损失约85亿美元",
+      "brief": "据测算，自7月22日以来，乌克兰敖德萨、切尔诺莫尔斯克和尤日内港口持续停运，导致乌克兰外汇收入损失约85亿美元。目前，乌克兰主要依靠铁路及多瑙河港口维持出口，第四季度农产品出口量仅能达到原计划的一半，冶金产品出口则自9月底以来完全停滞。乌克兰每日外汇收入损失已从8月的约7000万美元降至9月至12月的5000万至6000万美元。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "glh-1088484310",
+      "ts": 1797769002260,
+      "title": "格隆汇12月20日｜美国总统特朗普：我们已及时提交了一份关于选举舞弊及外国干预选举的报告。该报告内容详尽且高度准确；目前，它被暂时列为机密文件，但将在适当的时候予以解​​密。感谢国家情报总监杰伊·克莱顿以及所有参与撰写这份重要报告的人员。同时，也要感谢白宫政府透明度特别工作组；由于其调查发现内容广泛，该工作组的期限已获延长。",
+      "brief": "格隆汇12月20日｜美国总统特朗普：我们已及时提交了一份关于选举舞弊及外国干预选举的报告。该报告内容详尽且高度准确；目前，它被暂时列为机密文件，但将在适当的时候予以解​​密。感谢国家情报总监杰伊·克莱顿以及所有参与撰写这份重要报告的人员。同时，也要感谢白宫政府透明度特别工作组；由于其调查发现内容广泛，该工作组的期限已获延长。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220201531810800",
+      "ts": 1797768931000,
+      "title": "President Trump said a detailed, highly accurate report on e",
+      "brief": "President Trump said a detailed, highly accurate report on election fraud and foreign interference had been submitted on time. It is temporarily classified and will be declassified when appropriate. He thanked Director of National Intelligence Jay Clayton and contributors, and said the White House T",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "trump-28688045",
+      "ts": 1797768926000,
+      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117818583793659520 Quoted Donal…",
+      "brief": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117818583793659520 Quoted Donald J. Trump",
+      "src": "川普言论",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220201525315800",
+      "ts": 1797768925000,
+      "title": "美国总统特朗普：我们已及时提交了一份关于选举舞弊及外国干预选举的报告。该报告内容详尽且高度准确；目前，它被暂时列为机密文",
+      "brief": "美国总统特朗普：我们已及时提交了一份关于选举舞弊及外国干预选举的报告。该报告内容详尽且高度准确；目前，它被暂时列为机密文件，但将在适当的时候予以解​​密。感谢国家情报总监杰伊·克莱顿以及所有参与撰写这份重要报告的人员。同时，也要感谢白宫政府透明度特别工作组；由于其调查发现内容广泛，该工作组的期限已获延长。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292158",
+      "ts": 1797768913000,
+      "title": "特朗普：美国已提交有关选举舞弊及外国干预选举的报告",
+      "brief": "美国总统特朗普表示，政府已按时提交有关选举舞弊及外国干预选举的报告，该报告内容全面且高度准确，目前暂被列为机密文件，将在适当时候解密。此外，由于白宫政府透明度工作组取得了大量调查发现，其工作期限已获延长。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "trump-28688046",
+      "ts": 1797768865000,
+      "title": "We have submitted a Report on Election Fraud and Foreign Election Interference in a timely…",
+      "brief": "We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment, temporarily classified, but will be declassified at the appropriate time. Thank you to Jay Clayton, the Director of Nationa",
+      "src": "川普言论",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959891833",
+      "ts": 1797768790000,
+      "title": "新疆铁路年内货运发送量超2.5亿吨",
+      "brief": "【新疆铁路年内货运发送量超2.5亿吨】今年截至12月19日，新疆铁路货运发送量超2.5亿吨，较去年提前12天达成，同比增长3.3%。其中“疆煤外运”1.03亿吨，同比增长10.9%。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292156",
+      "ts": 1797768726000,
+      "title": "单抗生物药集采进入开标倒计时：340亿元市场迎规则大考",
+      "brief": "在单抗生物药集采1号文发布后不到一个月，全国单抗类制剂联盟采购办公室在寒冬的深夜正式发布了《全国药品联盟集中带量采购（单克隆抗体类）采购文件》（简称“2号文”）。根据采购文件，此次集采涉及7个通用名、8个品种、15个品规（儿童专用规格、皮下注射制剂除外），采购范围覆盖参照药与生物类似药，采购周期自中选结果实际执行日起至2030年6月30日。相关统计数据显示，此次涉及的集采单抗品种2025年的整体市场规模超过340亿元。其中，市场规模最大的是贝伐珠单抗，销售额达147亿元，曲妥珠单抗和利妥昔单抗紧随其后，销售额分别为86.2亿元和52.7亿元，托珠单抗的市场规模最小，仅为6.4亿元。按照采购安排",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "trump-28688048",
+      "ts": 1797768623000,
+      "title": "RT @SchoenlawWhat the mainstream media has missed for the most part in this heated discuss…",
+      "brief": "RT @SchoenlawWhat the mainstream media has missed for the most part in this heated discussion about Congress’s recent action on the Jeffrey Epstein files is at least the following:1. President Trump certainly understands the public clamor for more information. He is the one (and the only one among s",
+      "src": "川普言论",
+      "supplement": true
+    },
+    {
+      "id": "glh-47305397",
+      "ts": 1797768522260,
+      "title": "香港证监会原主席梁定邦：金融业应用人工智能，需警惕模型“黑箱”与“羊群效应”",
+      "brief": "格隆汇12月20日｜据一财，“人工智能面临的已不仅是过去所见的幻觉、输出不准确等问题，这些问题已退居次要位置，当下最核心的问题是人类能否控制它。”12月20日，香港证监会原主席、中国证监会原首席顾问梁定邦表示，今年以来，人工智能在推动金融业及其他行业发展的同时，也暴露出突破封闭环境、自主决策等问题，引起了全球金融监管机构乃至各国政要的高度关注。在梁定邦看来，2027年可能是非常关键的一年。随着人工智能进一步演进，如何在风险事件发生前训练好模型、在风险事件发生后妥善处置，将成为各国监管机构面临的两大核心课题。梁定邦认为，症结在于模型内部的运作路径无人知晓，这个“黑箱”迄今无人能够完全掌控。未来可",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292155",
+      "ts": 1797768389000,
+      "title": "1—11月石家庄市规模以上工业增加值同比增长1.8%",
+      "brief": "据石家庄市统计局数据，1—11月份，全市规模以上工业增加值同比增长1.8%。分行业看，铁路、船舶、航空航天和其他运输设备制造业增长29.6%，医药制造业增长14.2%，计算机、通信和其他电子设备制造业增长5.1%。部分产品产量快速增长，电子计算机整机增长315.6%，集成电路增长75.8%，电动机增长10.8%。高新技术产业增加值增长8.6%，占规模以上工业增加值比重为42.1%。装备制造业增加值增长15.3%，快于规模以上工业增加值增速13.5个百分点。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292154",
+      "ts": 1797768156000,
+      "title": "中网投董事长吴海：耐心资本助力科技创新要注意警惕口径时滞、一哄而上、场景未验证等风险",
+      "brief": "中国互联网投资基金董事长吴海今日在国民财富发展研究合作平台“创新生态”大会上表示，耐心资本助力科技创新，要注意阶段匹配，按0到1、1到10、10到N的不同阶段匹配资本节奏，投早、投小、投硬科技；另外，要敬畏节奏，以可验证订单、可控口径风险、可持续运营机制为判断依据，警惕口径时滞、一哄而上、场景未验证与运营长周期风险；同时，要注意发展与安全并重，统筹供应链安全、数据安全、AI治理与伦理规则，参与标准制定与生态共建；此外，生态赋能，探索“政策引导+资源对接+生态共建”的赋能模式。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292153",
+      "ts": 1797768109000,
+      "title": "年内险企发债规模降至638.1亿元，中小险企接棒成主力",
+      "brief": "临近年末，险企发债节奏再次升温。12月18日，招商局仁和人寿和交银人寿分别获批发行不超过11亿元10年期可赎回资本补充债券和不超过15亿元无固定期限资本债券。据北京商报统计，年内已有19家险企发行资本补充债和永续债24只，累计规模638.10亿元，较上年同期741.7亿元下降明显，也较此前三年连续超千亿元规模回落。（北京商报）",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2567069",
+      "ts": 1797768076000,
+      "title": "57家券商年内撤销253个网点，这一波网点优化是何逻辑？",
+      "brief": "①年内至少57家券商公告撤销网点，参与家数多于2025年全年，撤销总量有所回落； ②网点裁撤正从少数头部集中出清转为多数券商分散微调，并购整合与头部优化并行； ③头部券商批量公告主导波峰，新设资源转向线上化、集约化分支机构。",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292152",
+      "ts": 1797768068000,
+      "title": "特朗普政治影响力减弱，白宫准备应对民主党密集调查",
+      "brief": "据报道，随着共和党在中期选举中失去国会两院控制权，特朗普将在2027年面临日益严峻的执政环境，共和党内部也在爱泼斯坦案文件公开、对俄政策等问题上与特朗普产生明显分歧。知情人士透露，白宫已扩充法律团队，准备应对民主党掌控国会后发起的一系列监督调查。特朗普预计将继续通过签署行政命令和行使总统否决权维持政策主导权，同时寻求在医疗保健、交通基础设施等领域与民主党达成妥协。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220200054895800",
+      "ts": 1797768054000,
+      "title": "Anthony Neoh warns of AI ‘black box’ and herd-effect risks in financial services",
+      "brief": "AI risks now extend beyond hallucinations and inaccurate outputs; the core question is whether humans can control the technology, former SFC chairman and former CSRC chief adviser Anthony Neoh said on Dec. 20. AI’s ability to escape closed environments and make autonomous decisions has drawn global ",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220195406123800",
+      "ts": 1797767645000,
+      "title": "Cui Dongshu: LFP dominance strengthens as subsidized electric truck sales surge; passenger cars face pressure and high-energy-density batteries struggle to recover",
+      "brief": "CPCA’s Cui Dongshu said China’s power-battery market continued to show strong overall growth and a widening structural split in November 2026. Output rose 50% YoY to 263.7 GWh; January-November output increased 59% to 2,341.8 GWh. LFP output climbed 64% to 229.3 GWh, accounting for 87% of the total,",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "glh-1542623026",
+      "ts": 1797767562260,
+      "title": "腾讯云副总裁胡利明：AI入口与传统App将长期并存，金融机构应双通道布局",
+      "brief": "格隆汇12月20日｜据大河财立方，今日，国民财富发展研究合作平台“创新生态”大会在北京举行，腾讯云副总裁胡利明围绕金融业AI落地路径、服务入口演化等话题分享了观点。针对行业关注的金融服务入口是否走向差异化、多样化的问题，胡利明认为，AI入口与金融机构自有移动端App，在未来较长一段时间内将处于并存格局，AI入口的使用频次和覆盖场景还会持续增长。因为金融属于强持牌监管行业，开户、交易等业务涉及用户信任与合规约束，这也是两类入口将长期共存的核心原因。胡利明表示，金融机构使用AI平台落地的业务需要做到可控推进。“目前客服助手类应用已较为普遍，部分机构已经开展灰度试点，后续将逐步拓展至更多业务场景。落",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-1578126919",
+      "ts": 1797767502260,
+      "title": "中国电建总承包的柬埔寨菩萨水电站机组并网发电",
+      "brief": "格隆汇12月20日｜中国电建总承包的柬埔寨菩萨水电站机组完成72小时试运行，两台机组全部并网发电。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-139245966",
+      "ts": 1797767442260,
+      "title": "下周大事提醒丨圣诞周PCE与GDP数据检验美联储1月加息预期，Anthropic入纳、俄乌停火三天",
+      "brief": "格隆汇12月20日｜欧美市场将迎来圣诞假期，美国11月PCE物价指数及第三季度GDP终值将于周三集中公布，成为检验美联储明年1月加息预期的重要线索。此外，Anthropic正式纳入纳斯达克100指数、美以领导人会晤及霍尔木兹海峡局势也受到市场关注。 <u>12月21日(周一)：</u> 05:00 SpaceX星舰第16次试飞，首次尝试回收飞船与助推器 08:00 韩国12月出口20天同比 09:00 1年期、5年期LPR Anthropic纳入纳斯达克100指数生效。 <u>12月22日(周二)：</u> 05:00 美国众议院表决MATCH、Chip Security、AlOVERWATC",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-1481466463",
+      "ts": 1797767442260,
+      "title": "英国政府被指暗中批评国王 首相紧急澄清",
+      "brief": "格隆汇12月20日｜本周末，英国首相安迪·伯纳姆试图制止政府内部人士在媒体上批评白金汉宫。此前，针对伯纳姆试图废除拥有数百年历史的上议院的计划，查尔斯三世国王发表了一份声明，对此提出了质疑。尽管英国在体制上属于君主立宪制国家，但君主通常不会介入政治事务。因此，当白金汉宫周四发表声明，表示正寻求就伯纳姆计划的“实际可行性”获得保证，并探讨如何维护非民选上议院“现有优势”时，这被视为查尔斯国王一次不同寻常的干预。首相府与白金汉宫之间若出现裂痕，将动摇英国政府体制的根基，因此这一问题也受到了英国媒体的高度关注。周六，《泰晤士报》刊登了一篇措辞尖锐的报道，其中援引了一位“政府高层人士”的言论，对查尔斯",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-961297749",
+      "ts": 1797767442260,
+      "title": "月之暗面徐天天：技术只是手段，金融的本质没有发生改变",
+      "brief": "格隆汇12月20日｜据大河财立方，国民财富发展研究合作平台“创新生态”大会在北京举行。谈及对AI原生金融机构的看法，月之暗面金融行业与生态负责人徐天天认为，技术只是手段，金融的本质没有发生改变。在徐天天看来，AI原生金融机构不是在原有业务体系上简单叠加AI工具，而是依托这颗新“大脑”提升金融服务能力。AI时代下，金融组织更应当回归业务本源，重新审视自身在行业当中的生态定位。立足业务实践，徐天天也给金融机构提出建议，首次布局AI不必追求一次性大规模重金投入，可以随着技术、Harness及模型能力的不断提升，分多次、小批量尝试投入，跟随技术进展去调整业务战略。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-1758714690",
+      "ts": 1797767442260,
+      "title": "格隆汇12月20日｜据伊朗新闻网站Raja News，伊朗一家科技公司的两名研究人员在德黑兰郊区的一起车辆爆炸中遇难。",
+      "brief": "格隆汇12月20日｜据伊朗新闻网站Raja News，伊朗一家科技公司的两名研究人员在德黑兰郊区的一起车辆爆炸中遇难。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-814606392",
+      "ts": 1797767442260,
+      "title": "高盛、摩根大通和瑞银等国际投行加码阿联酋财富管理业务",
+      "brief": "格隆汇12月20日丨尽管伊朗战争一度冲击阿联酋作为全球财富管理中心的地位，但高盛、摩根大通、瑞银、野村证券、巴克莱及德意志银行仍在当地扩大业务布局。其中，摩根大通过去一年在迪拜的私人银行团队规模增至原来的三倍以上。波士顿咨询集团数据显示，2025年阿联酋跨境财富规模同比增长11.1%至7210亿美元。尽管部分富裕家族将金融资产转移至新加坡等地，但此前市场担忧的大规模财富外流并未发生。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-1770051484",
+      "ts": 1797767442260,
+      "title": "格隆汇12月20日｜消息人士：黎巴嫩贝鲁特的真主党集会有超过7.5万名抗议者参加。",
+      "brief": "格隆汇12月20日｜消息人士：黎巴嫩贝鲁特的真主党集会有超过7.5万名抗议者参加。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "glh-1833778428",
+      "ts": 1797767442260,
+      "title": "担忧AI安全，谷歌、OpenAI、Anthropic近半年接连出现员工离职情况",
+      "brief": "格隆汇12月20日｜今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。Anthropic公司一个安全团队的前负责人乔·本顿在不久前辞职后撰文表示，美国前沿AI企业在安全方面投入不足，相关企业应提高透明度，强化安全事件报告制度，并接受独立的安全评估。",
+      "src": "格隆汇",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959888153",
+      "ts": 1797767396000,
+      "title": "崔东树：磷酸铁锂主导强化 高补贴下的纯电动货车高增、乘用车承压",
+      "brief": "【崔东树：磷酸铁锂主导强化 高补贴下的纯电动货车高增、乘用车承压】乘联分会崔东树发文称，2026年11月动力电池市场延续“总量高增、结构分化”，产量263.7GWh，同比增50%，1—11月2341.8GWh、增59%；磷酸铁锂电池11月产量229.3GWh、增64%、占87%；三元电池11月产量33.8GWh、降7%，占13%且连续两月负增长。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292151",
+      "ts": 1797767342000,
+      "title": "12月20日《新闻联播》主要内容",
+      "brief": "今天《新闻联播》主要内容有： 1.【新思想引领新征程】高标准建设海南自由贸易港 加快推进高水平开放； 2.《尺牍情深——习近平书信里的故事》即将播出； 3.让人民群众切实感受到公平正义就在身边； 4.“强国复兴有我”群众性主题宣传教育活动在各地火热开展； 5.新质生产力等重点领域投资较快增长； 6.我国商业航天海上发射协同能力不断增强； 7.【一线调研】26把锁的“破”与“立”； 8.澳门举行活动庆祝回归祖国27周年； 9.国内联播快讯： （1）11月我国全社会用电量同比增长4.3%； （2）2027年主要粮油作物优良品种和技术模式发布； （3）我国加快建设人形机器人产业标准体系； （4）市场",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939255",
+      "ts": 1797767285000,
+      "title": "12月20日 周日《新闻联播》要闻16条",
+      "brief": "1、高标准建设海南自由贸易港 加快推进高水平开放； 2、《尺牍情深——习近平书信里的故事》即将播出； 3、让人民群众切实感受到公平正义就在身边； 4、新质生产力等重点领域投资较快增长； 5、我国商业航天海上发射协同能力不断增强； 6、【一线调研】26把锁的“破”与“立”； 7、11月我国全社会用电量同比增长4.3%； 8、2027年主要粮油作物优良品种和技术模式发布； 9、我国加快建设人形机器人产业标准体系； 10、市场监管总局批准发布635项国家标准； 11、南水北调东线北延应急供水工程启动2026—2027年度调水； 12、青海湖流域生态保护修复成效显著； 13、日本民众集会反对政府借新版",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220194639960800",
+      "ts": 1797767199000,
+      "title": "Tencent Cloud VP: AI platforms and traditional apps to coexist; financial firms should pursue dual-channel strategy",
+      "brief": "Tencent Cloud Vice President Hu Liming said AI platforms and financial institutions’ own mobile apps will coexist for an extended period, with AI usage and coverage continuing to grow. Licensing, customer trust and compliance requirements for services such as account opening and trading underpin the",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2567066",
+      "ts": 1797767142000,
+      "title": "公募少分红了590亿，谁左右了分红格局？",
+      "brief": "①年内公募分红1636亿元，同比缩减590亿元，约九成降幅来自债基，但分红主力地位未变； ②权益分红贡献逆势提升，增势主要由ETF股息传导支撑； ③分红制度化趋势明显，规模将更多由指数股息、产品规模及合同约定等决定。",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220194535037800",
+      "ts": 1797767134000,
+      "title": "Moonshot AI's Xu Tiantian: Technology is a tool; finance's fundamentals are unchanged",
+      "brief": "AI-native financial institutions should use AI to improve financial services, not simply add tools to existing operations, Moonshot AI financial industry and ecosystem head Xu Tiantian said. Firms should make staged, smaller investments and adjust business strategies as technology, harnesses and mod",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959887760",
+      "ts": 1797767114000,
+      "title": "新质生产力等重点领域投资较快增长",
+      "brief": "【新质生产力等重点领域投资较快增长】今年前11个月，新质生产力等重点领域投资较快增长，带动投资结构不断优化，现代化产业体系加快建设。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292149",
+      "ts": 1797767065000,
+      "title": "以色列未来12个月通胀预测调查结果上调至+2.3%。",
+      "brief": "以色列未来12个月通胀预测调查结果上调至+2.3%。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220194307946800",
+      "ts": 1797766987000,
+      "title": "UK government accused of criticizing king; PM moves to contain fallout",
+      "brief": "Prime Minister Andy Burnham sought over the weekend to stop government insiders criticizing Buckingham Palace after King Charles III questioned his plan to abolish the centuries-old House of Lords. The palace said Thursday it was seeking assurances on the plan’s practicality and how the unelected ch",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220193615775800",
+      "ts": 1797766575000,
+      "title": "伊朗武装部队总参谋长阿里·阿卜杜拉希：我们的生产能力非常强；我们已经补齐了几乎所有消耗掉的弹药。",
+      "brief": "伊朗武装部队总参谋长阿里·阿卜杜拉希：我们的生产能力非常强；我们已经补齐了几乎所有消耗掉的弹药。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220193554472800",
+      "ts": 1797766554000,
+      "title": "伊朗新闻网站Raja News报道，伊朗一家科技公司的两名研究人员在德黑兰郊区的一起车辆爆炸中遇难。",
+      "brief": "伊朗新闻网站Raja News报道，伊朗一家科技公司的两名研究人员在德黑兰郊区的一起车辆爆炸中遇难。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292147",
+      "ts": 1797766533000,
+      "title": "以色列国防部长计划延长义务兵役期限。",
+      "brief": "以色列国防部长计划延长义务兵役期限。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292146",
+      "ts": 1797766291000,
+      "title": "以色列内阁批准推进极端正统派征兵法案。",
+      "brief": "以色列内阁批准推进极端正统派征兵法案。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220193039489800",
+      "ts": 1797766239000,
+      "title": "Sources: More than 75,000 protesters attended a Hezbollah ra",
+      "brief": "Sources: More than 75,000 protesters attended a Hezbollah rally in Beirut, Lebanon.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220193036037800",
+      "ts": 1797766236000,
+      "title": "消息人士：黎巴嫩贝鲁特的真主党集会有超过7.5万名抗议者参加。",
+      "brief": "消息人士：黎巴嫩贝鲁特的真主党集会有超过7.5万名抗议者参加。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220193000987800",
+      "ts": 1797766200000,
+      "title": "Iranian Armed Forces Chief of Staff Maj. Gen. Ali Abdollahi ",
+      "brief": "Iranian Armed Forces Chief of Staff Maj. Gen. Ali Abdollahi visited the Islamic Republic of Iran Broadcasting headquarters in Tehran and met with its officials and staff, Press TV reported.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220192956333800",
+      "ts": 1797766196000,
+      "title": "伊朗Press TV：伊朗武装部队总参谋长阿里·阿卜杜拉希（Ali Abdollahi）少将访问了位于德黑兰的伊朗伊斯兰",
+      "brief": "伊朗Press TV：伊朗武装部队总参谋长阿里·阿卜杜拉希（Ali Abdollahi）少将访问了位于德黑兰的伊朗伊斯兰共和国广播电视台（IRIB）总部，并与该台负责人及工作人员进行了会面。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220192910425800",
+      "ts": 1797766150000,
+      "title": "Iranian media outlet Fars News reported that a Nissan car ex",
+      "brief": "Iranian media outlet Fars News reported that a Nissan car exploded in Tehran after its compressed natural gas (CNG) tank ruptured.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220192905339800",
+      "ts": 1797766145000,
+      "title": "据伊朗媒体Fars News：德黑兰发生爆炸的汽车是日产汽车，此次爆炸是由该车的压缩天然气（CNG）储气罐爆裂引起的。",
+      "brief": "据伊朗媒体Fars News：德黑兰发生爆炸的汽车是日产汽车，此次爆炸是由该车的压缩天然气（CNG）储气罐爆裂引起的。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959881542",
+      "ts": 1797765935000,
+      "title": "担忧AI安全 谷歌、OpenAI、Anthropic近半年接连出现员工离职情况",
+      "brief": "【担忧AI安全 谷歌、OpenAI、Anthropic近半年接连出现员工离职情况】今年6月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和Anthropic公司已有20多名从事AI安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10人在辞职时明确表达了对AI安全或治理问题的担忧，8人为从事独立的AI安全工作而离职。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292144",
+      "ts": 1797765930000,
+      "title": "崖州湾国家实验室与华为发布新型农业科研基础设施",
+      "brief": "12月20日，崖州湾国家实验室与华为共同发布了“繁|未来农业智能枢纽”实践成果。据介绍，这是农业领域首个以科研AI数据湖为底座、以本体技术为核心的新型农业科研基础设施，集成了分布式数据基础设施、数据智能加工平台、科研语义与知识底座、科学模型与工具库、多智能体开发与运行平台，可为南繁硅谷跨机构、跨学科的大规模协同科研提供数智化支撑。（崖州湾国家实验室）",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220192148952800",
+      "ts": 1797765708000,
+      "title": "民调显示多数美国人担心AI引发重大危机 认为监管力度不足",
+      "brief": "金十数据12月20日讯，根据《华盛顿邮报》与益普索联合开展的一项民调，大多数美国人担心，人工智能将在未来一年内引发美国重大危机，并认为联邦政府对AI的监管力度不足。约七成美国人表示，他们担心AI将在未来一年内引发美国重大危机，其中25%的人表示自己“非常担忧”。近80%的民主党人至少对此表示“有些担忧”，共和党人中的这一比例为60%。这项调查结果显示，近期美国国会议员和公众对AI系统能力不断增强的担忧正在加剧，其中包括AI被用于发动网络攻击，以及可能破解支撑常见数字信息安全保护方式的数学基础。68%的美国人认为，华盛顿方面对AI的监管力度不足。来自美国两大主要政党的受访者中，均有过半数持这一观",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959880417",
+      "ts": 1797765557000,
+      "title": "日本防卫省2027年度预算案曝光 预算规模或创新高",
+      "brief": "【日本防卫省2027年度预算案曝光 预算规模或创新高】据日本方面19日消息，日本政府将在年内编制的2027年度日本防卫省预算案具体内容已经曝光。根据预算案，日本海上自卫队将新设专门运用无人机的部队。计入驻日美军重组相关经费等后，预算规模预计将超过13万亿日元，创历史新高。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959879431",
+      "ts": 1797765510000,
+      "title": "伊朗发生两辆汽车爆炸事件",
+      "brief": "【伊朗发生两辆汽车爆炸事件】伊朗德黑兰省马拉德区域今天（12月20日）发生两辆汽车爆炸事件，爆炸造成人员伤亡，目前当地政府暂未披露事件更多细节。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220191737925800",
+      "ts": 1797765457000,
+      "title": "Trump family-endorsed gold dealer Goldco accused of misleading retirement savers",
+      "brief": "Goldco agreed to pay $6.1 million to settle U.S. regulators’ allegations that it misled thousands of retirement savers, The Washington Post reported. The company was promoted by Donald Trump Jr. and his wife, Lara Trump. Former SEC lawyers called the settlement unusually lenient, saying investors wo",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220191728170800",
+      "ts": 1797765448000,
+      "title": "黄金交易商Goldco被指误导退休储蓄者 特朗普家族曾为其背书",
+      "brief": "金十数据12月20日讯，据华盛顿邮报，一家曾获美国总统特朗普之子小唐纳德·特朗普及其儿媳劳拉·特朗普宣传的黄金交易商，同意支付610万美元，以了结美国联邦监管机构有关其误导数千名退休储蓄者的指控。美国证券交易委员会（SEC）前律师表示，这一和解条件异常宽松，而且投资者此前遭受的损失将得不到任何赔偿。SEC在一份诉状中指控，Goldco Direct的销售人员告诉客户，他们持有的股票投资组合不安全，劝说客户将股票套现，并把资金转入自主投资型个人退休账户（IRA），随后向他们出售所谓的“优质”金银币。这些金币和银币仅由Goldco独家销售，使客户难以通过其他渠道比较价格。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292143",
+      "ts": 1797765428000,
+      "title": "云南咖啡豆变小金豆",
+      "brief": "眼下，云南普洱迎来咖啡采摘季，全市咖啡种植面积超73万亩，当地的咖啡豆正在变成带动群众增收致富的“小金豆”。近年来，普洱曼东山村以合作社为纽带，统一收购村民咖啡豆，在村里的咖啡厂进行初加工后销往下游企业，让产业增值收益留在村里。曼东山村党总支书记张文学介绍：“鲜果收购7元一公斤，经过粗加工后能到45元一公斤。”近年来，普洱不少咖啡企业从初加工向精深加工延伸，从“卖原料”向“卖产品”“卖品牌”转变。（央视财经）",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220191510365800",
+      "ts": 1797765310000,
+      "title": "Two car explosions reported in Iran",
+      "brief": "Two cars exploded in Malard, Tehran province, on Dec. 20, causing casualties. Local authorities have not released further details.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959876681",
+      "ts": 1797765304000,
+      "title": "OpenAI面临来自贷款机构的更高要求 市场对其偿债能力担忧加剧",
+      "brief": "【OpenAI面临来自贷款机构的更高要求 市场对其偿债能力担忧加剧】随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，这使得该公司在为算力投资进行融资时变得更加困难。知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939209",
+      "ts": 1797765280000,
+      "title": "因其未来增长受到质疑，OpenAI贷款方要求缩短贷款融资合同期限",
+      "brief": "。（财联社）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292141",
+      "ts": 1797765200000,
+      "title": "伊朗首都德黑兰以西的萨法达什特有两辆汽车发生爆炸，原因不明。",
+      "brief": "伊朗首都德黑兰以西的萨法达什特有两辆汽车发生爆炸，原因不明。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220191233234800",
+      "ts": 1797765153000,
+      "title": "Iran’s Mehr news agency reported that two cars exploded in S",
+      "brief": "Iran’s Mehr news agency reported that two cars exploded in Safadasht, west of Tehran; the cause is unclear.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220191229577800",
+      "ts": 1797765149000,
+      "title": "伊朗迈赫尔通讯社：在伊朗首都德黑兰以西的萨法达什特（Safadasht），有两辆汽车发生爆炸，原因尚不明确。",
+      "brief": "伊朗迈赫尔通讯社：在伊朗首都德黑兰以西的萨法达什特（Safadasht），有两辆汽车发生爆炸，原因尚不明确。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220190927859800",
+      "ts": 1797764967000,
+      "title": "Annual water transfer begins for northern extension of China's East Route project",
+      "brief": "The 2026-27 annual water transfer under the northern extension of the East Route Phase I emergency water supply project began on the 20th, China South-to-North Water Diversion Group said. The project plans to supply 249 mln cubic meters of water to Hebei and Tianjin, supporting groundwater managemen",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220190922845800",
+      "ts": 1797764962000,
+      "title": "南水北调东线北延应急供水工程启动年度调水",
+      "brief": "金十数据12月20日讯，记者从中国南水北调集团了解到，南水北调东线一期工程北延应急供水工程2026至2027年度调水20日启动。记者了解到，根据年度水量调度计划，本年度东线北延应急供水工程计划向河北、天津供水2.49亿立方米，持续支撑华北地下水超采综合治理与沿线河湖生态环境复苏，助力京杭大运河全线水流贯通。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220190847433800",
+      "ts": 1797764927000,
+      "title": "Lenders tighten financing terms as concerns mount over OpenAI’s debt-servicing capacity",
+      "brief": "Lenders are raising financing hurdles for OpenAI as concerns grow over its ability to service debt, making it harder for the company to fund computing capacity investments, the Financial Times reported. OpenAI faces particularly stringent demands when seeking loans secured by chips, a fast-growing s",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220190839700800",
+      "ts": 1797764919000,
+      "title": "市场对OpenAI偿债能力担忧加剧 贷款机构收紧融资条件",
+      "brief": "金十数据12月20日讯，据英国金融时报，随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，这使得该公司在为算力投资进行融资时变得更加困难。据多名知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，尤其面临贷款机构提出的更高要求。以芯片作为抵押融资，正成为AI行业为业务扩张筹集资金的增长最快的方式之一。贷款条件趋严，包括缩短贷款期限，这凸显出一个趋势：未来几年，原本计划为数万亿美元AI基础设施建设提供资金的投资者，正更加审慎地评估与之开展业务的各家公司的财务状况。这可能导致头部AI实验室之间的增长速度出现分化。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959876323",
+      "ts": 1797764889000,
+      "title": "湖北：前瞻布局具身智能、脑机接口、6G、量子精密测量等未来产业",
+      "brief": "【湖北：前瞻布局具身智能、脑机接口、6G、量子精密测量等未来产业】湖北省委经济工作会议在武汉召开。会议强调，要统筹产业布局和行业发展，优化提升汽车、钢铁、化工、建筑等传统产业，培育壮大光电子信息、时空地理信息、绿色智能船舶、大健康等新兴产业，前瞻布局具身智能、脑机接口、6G、量子精密测量等未来产业，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292140",
+      "ts": 1797764848000,
+      "title": "市场消息：塞尔维亚一家被毁的工厂是俄罗斯的潜在目标之一。",
+      "brief": "市场消息：塞尔维亚一家被毁的工厂是俄罗斯的潜在目标之一。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220190522259800",
+      "ts": 1797764722000,
+      "title": "Reports that Shangjie is leaving Harmony Intelligent Mobility are false",
+      "brief": "Social media posts circulating since the evening of Dec. 19 claimed Shangjie had confirmed its exit from Harmony Intelligent Mobility and would drop the Harmony logo. On Dec. 20, Huawei's Smart Selection vehicle product director for the Shangjie brand said the claims were fabricated.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220190516392800",
+      "ts": 1797764716000,
+      "title": "尚界退出鸿蒙智行消息不实",
+      "brief": "金十数据12月20日讯，12月19日晚上开始，“尚界确认退出鸿蒙智行”、“确认完全脱离，鸿蒙标都不要了”的消息在社交媒体上流传，引发关注。12月20日上午，也有网友就传言向华为智选车产品总监（尚界系列）@尚界Jeff求证，获得回复“确实是造谣”。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292139",
+      "ts": 1797764696000,
+      "title": "报道：OpenAI面临更严苛的融资条件，贷款期限由5年缩短至3年",
+      "brief": "据知情人士透露，由于OpenAI亏损和资本支出不断扩大，债权人正收紧对其芯片抵押融资的要求，部分贷款期限由通常的5年缩短至3年，私募资本机构还要求其在租赁期结束前全额偿还债务。OpenAI计划到2030年在芯片、算力及基础设施领域投入6000亿美元，截至今年9月底持有约1300亿美元现金及现金等价物，预计今年亏损约450亿美元。此外，OpenAI仍在努力完成最新一轮200亿美元股权融资，此前因投资者认购意愿不足，已将融资目标从300亿美元下调。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220190316586800",
+      "ts": 1797764596000,
+      "title": "Hubei to advance planning for embodied AI, brain-computer interfaces, 6G and quantum precision measurement",
+      "brief": "Hubei will upgrade traditional industries including autos, steel, chemicals and construction; expand emerging sectors such as optoelectronics, geospatial information, green intelligent ships and healthcare; and develop future industries including embodied AI, brain-computer interfaces, 6G and quantu",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "sn-5292138",
+      "ts": 1797764587000,
+      "title": "市场消息：随着外界对OpenAI未来前景的疑虑加剧，贷款方向其提出了更严苛的要求。",
+      "brief": "市场消息：随着外界对OpenAI未来前景的疑虑加剧，贷款方向其提出了更严苛的要求。",
+      "src": "新浪财经",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220185236281800",
+      "ts": 1797763956000,
+      "title": "Kubuqi-Ordos 4-GW renewable power transmission project commissioned",
+      "brief": "The transmission project for the 4-GW Kubuqi Desert renewable energy base in Ordos, Inner Mongolia, has completed commissioning and entered service, State Grid Inner Mongolia Eastern Electric Power said. The project includes two new 500-kV substations and 279 km of transmission lines, and is a key l",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220185231008800",
+      "ts": 1797763951000,
+      "title": "库布其鄂尔多斯400万千瓦新能源送出工程顺利投运",
+      "brief": "金十数据12月20日讯，记者20日从国网内蒙古东部电力有限公司获悉，随着500千伏大路站保护相量复测工作顺利完成，库布其沙漠基地鄂尔多斯400万千瓦新能源项目送出工程完成启动调试、正式送电投运。此项工程是蒙西—天津南特高压工程重点配套新能源送出项目，也是国家第二批“沙戈荒”大型风电光伏基地的配套送出工程，专门服务于库布其沙漠基地鄂尔多斯400万千瓦新能源项目的电力外送。工程于2025年12月开工建设，全线新建500千伏布尔陶、大路2座变电站，架设500千伏线路279公里、铁塔340基，线路衔接500千伏大路变电站、布尔陶变电站及1000千伏特高压鄂尔多斯站，是蒙西地区新能源外送的重要通道。工程",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220185200449800",
+      "ts": 1797763920000,
+      "title": "Main forum of 2026 rural revitalization and industrial development conference held in Zhengzhou",
+      "brief": "China’s 2026 Rural Revitalization and Industrial Development Conference opened in Zhengzhou, Henan, on Dec. 20. Henan will prioritize food security, develop industries to boost rural incomes and support agricultural innovation, Henan Executive Vice Governor Wang Lujin said. Agriculture Vice Minister",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220185155675800",
+      "ts": 1797763915000,
+      "title": "2026乡村振兴与产业发展大会主论坛在河南郑州举行",
+      "brief": "金十数据12月20日讯，2026乡村振兴与产业发展大会主论坛12月20日在河南郑州举行。与会专家学者就筑牢农业农村发展基础、推进乡村全面振兴等议题展开讨论。河南省委副书记、代省长王陆进对大会的召开表示祝贺。他表示，河南将始终把保障粮食安全作为头等大事，把发展富民产业作为重要任务，把农业科技创新作为关键支撑，久久为功、接续奋斗，一体推进农业现代化和农村现代化，持续巩固拓展脱贫攻坚成果，为端牢中国饭碗贡献河南力量。农业农村部副部长张兴旺表示，要锚定建设农业强国目标，坚持产量产能、生产生态、增产增收一起抓，统筹发展科技农业、绿色农业、质量农业、品牌农业，加快把农业建成现代化大产业。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220185134040800",
+      "ts": 1797763893000,
+      "title": "Zhang Guoqing meets Iranian Vice President Afshin in Shanghai",
+      "brief": "Shanghai is developing artificial intelligence as one of three priority industries, Shanghai Communist Party chief Zhang Guoqing told Iranian Vice President Afshin on Dec. 20, saying the city was ready to expand cooperation with Iran.",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220185127685800",
+      "ts": 1797763887000,
+      "title": "张国清会见来沪出席世界人工智能合作组织理事会全体会议的伊朗副总统阿夫辛",
+      "brief": "金十数据12月20日讯，中共中央政治局委员、上海市委书记张国清今天（12月20日）会见了来沪出席世界人工智能合作组织理事会全体会议的伊朗副总统阿夫辛一行。张国清表示，作为中国的经济中心城市和改革开放的前沿窗口，上海正深化建设“五个中心”，人工智能是我们大力发展的三大先导产业之一。愿同伊方一道，落实好两国领导人重要共识，开展好各领域交流交往，为中伊关系发展作出地方的积极贡献。",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2566049",
+      "ts": 1797763784000,
+      "title": "【明日主题前瞻】新兴领域需求崛起，PEEK材料或打开成长空间",
+      "brief": "①新兴领域需求崛起，PEEK材料或打开成长空间；②商业航天产业化提速，多个环节有望迎来增量需求；③AI推理引爆KVCache容量！SSD或成明年技术主线。",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959875774",
+      "ts": 1797763784000,
+      "title": "6G工业场景技术试验在湖北武汉启动",
+      "brief": "【6G工业场景技术试验在湖北武汉启动】近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220184636292800",
+      "ts": 1797763596000,
+      "title": "6G industrial technology trial launched in Wuhan",
+      "brief": "China Mobile has launched a 6G technology trial at a TCL air-conditioner factory in Wuhan, Hubei province, under an initiative coordinated by the Ministry of Industry and Information Technology. The trial will test applications in industrial control, smart logistics and digital twins without changin",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "j10-20261220183951387800",
+      "ts": 1797763190000,
+      "title": "Rubio: We have done substantial work in the region toward la",
+      "brief": "Rubio: We have done substantial work in the region toward lasting peace between Israel and Lebanon, with real progress this year. Syria also has potential for peace, and significant work has been done on a Gaza ceasefire. These issues are important, though not all will be resolved at next week’s mee",
+      "src": "金十数据",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959874159",
+      "ts": 1797763179000,
+      "title": "俄官员：乌克兰问题谈判前景仍不明朗",
+      "brief": "【俄官员：乌克兰问题谈判前景仍不明朗】当地时间12月20日，俄武装力量总参谋部情报总局局长、阿布扎比三方会谈俄方谈判代表之一的科斯秋科夫在一档电视节目中表示，乌克兰问题谈判前景仍不明朗，因为乌方仍未把加入北约、在本国领土上部署北约军队、过高的兵力规模从议程中拿掉。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939141",
+      "ts": 1797762698000,
+      "title": "巴印就印方打死巴人员事件分别召见对方外交官",
+      "brief": "巴基斯坦20日就印度边境安全部队人员日前在两国边境地区打死一名巴方人员召见对方高级外交官并提出强烈抗议。同日，印方召见巴基斯坦驻印度高级专员公署官员，就近期发生在印巴边境的“跨境渗透”事件向巴方提出交涉。(新华社)",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959872445",
+      "ts": 1797762618000,
+      "title": "东吴证券：“内需牛”和“AI应用牛”——2027年A股投资策略展望",
+      "brief": "【东吴证券：“内需牛”和“AI应用牛”——2027年A股投资策略展望】2027年A股市场的超额收益依然来自于对大类风格的把握。全年来看，成长风格表现可能均受到流动性周期和业绩增速下行的压制，而具备“三低”（估值低、预期低、仓位低）特征的内需板块将成为全年最重要的胜负手，此外，较少的成长结构性机会可能来自于AI应用和国产算力。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2567050",
+      "ts": 1797762610000,
+      "title": "中信证券：2027年港股有望较A股更受益于国内消费复苏",
+      "brief": "①近期促消费政策密集落地，消费复苏方向渐明； ②建议以兼具股息回报和盈利修复空间的消费红利股作为底仓，重点关注出行和餐饮龙头，并把握食品饮料行业的周期回升机会。",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939137",
+      "ts": 1797762594000,
+      "title": "孟加拉国中部冲突死亡人数升至8人，多地客运暂停",
+      "brief": "据孟加拉国方面12月20日消息，该国内政部长萨拉胡丁·艾哈迈德表示，19日孟加拉国安全部队在该国中部与前总理哈西娜的支持者发生冲突，目前已造成8人死亡，另有60多人受伤。具体死因及涉枪致死情况需待尸检报告最终确认。 据悉，哈西娜支持者从20日发起为期五天的全国封锁行动，该行动计划持续至12月24日。 20日，抗议者在达卡至南部城市巴里萨尔的一些路段点燃轮胎并封锁道路，导致达卡与该国南部及西南部地区之间的长途客运暂停。（央视新闻）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959872310",
+      "ts": 1797762535000,
+      "title": "伊朗议会批准博瓦尔德正式出任石油部长",
+      "brief": "【伊朗议会批准博瓦尔德正式出任石油部长】据伊朗伊斯兰共和国通讯社20日报道，伊朗伊斯兰议会当天通过对石油部长提名人选哈米德·博瓦尔德的信任投票，批准其正式出任石油部长。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939133",
+      "ts": 1797762286000,
+      "title": "香港九龙西新通道即将开放",
+      "brief": "香港特区政府财政司司长陈茂波表示，优化海滨的工作已推进至九龙西，连接西九文化区和大角咀的行人通道12月28日开放。通道近一公里长，步行约15分钟。他指出，特区政府已预留65亿港元专项拨款，支持各个海滨长廊的项目稳步推展，并善用市场力量，在海滨引入餐饮、零售和大型活动。（大湾区之声）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939127",
+      "ts": 1797762183000,
+      "title": "贝壳组织调整：贝好家战略地位提升，事业线总经理周颖改向彭永东直接汇报",
+      "brief": "记者获悉，近日，贝壳贝好家组织调整，贝壳集团副总裁、贝好家事业线总经理周颖改为向贝壳董事长兼CEO彭永东直接汇报，贝壳集团副董事长徐万刚卸任贝好家事业线首席执行官，并将聚焦贝壳整装业务的战略发展。从该组织调整可以看出，贝壳新房业务的变革或将正式开启。事实上，在今年3月业绩会上，贝壳管理层早已明确表态，贝壳正在把新房业务从渠道角色升级为项目全周期合作伙伴。 （新浪科技）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939123",
+      "ts": 1797762059000,
+      "title": "威海环翠区5座新能源充电站建成投运",
+      "brief": "据威海发布，近日，由政府主导、国企投建的环翠区充电基础设施补短板示范项目全面建成投运。该项目共新建5座新能源车充电站，累计投用134个超充终端，单枪最大功率可达480kW，其中还包含一座光储充放一体式示范站。这是环翠区落实省、市县域充换电设施补短板试点部署的又一实质性成果，标志着区域充电网络从“有”向“优”迈出关键一步。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959872170",
+      "ts": 1797762023000,
+      "title": "国产6000米级电动作业级无人遥控潜水器进入研制阶段",
+      "brief": "【国产6000米级电动作业级无人遥控潜水器进入研制阶段】近日，申昊科技与鹭江创新实验室宣布共创新一代AI感知增强型6000米级电动作业级ROV（无人遥控潜水器）“禹航”系列。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959872017",
+      "ts": 1797761700000,
+      "title": "中央气象台12月20日18时继续发布低温黄色预警",
+      "brief": "【中央气象台12月20日18时继续发布低温黄色预警】受冷空气影响，预计12月20日20时至22日08时，新疆北部、西北地区东部、东北地区北部和东部、西南地区北部和东部、江汉、江淮、江南、华南等地部分地区的日最低气温较历史同期偏低5℃以上。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959871973",
+      "ts": 1797761217000,
+      "title": "700项重要国家标准发布！涉高新、安全、民生",
+      "brief": "【700项重要国家标准发布！涉高新、安全、民生】记者今天了解到，市场监管总局批准发布700项重要国家标准及国家标准化指导性技术文件。其中，强制性国家标准21项，推荐性国家标准614项，国家标准化指导性技术文件65项。涉及高新技术、产业发展、安全生产、百姓生活等领域。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2567039",
+      "ts": 1797761176000,
+      "title": "马斯克：对中国怀着极强的敬意",
+      "brief": "",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2567036",
+      "ts": 1797761157000,
+      "title": "延长业绩考核期 400亿光模块概念股调整光芯片公司收购方案|盘后公告集锦",
+      "brief": "",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959871394",
+      "ts": 1797760863000,
+      "title": "中信证券：新一轮智能爆发拉动产业热度在2027年一季度重新跃升的概率正在增加",
+      "brief": "【中信证券：新一轮智能爆发拉动产业热度在2027年一季度重新跃升的概率正在增加】中信证券研报指出，当前A股处于类平准基金主动托底、场内短线结构轮动、场外增量节前观望与期指持续深贴水的低波均衡状态，破局必须依托独立于存量博弈的新线索。考虑到自Gemini 4 Carbon以来北美模型智能水平与质价比快速迭代，叠加近期Token单价反弹印证用户向高阶闭源模型迁移，新一轮产业热度在2027年一季度跃升的概率正在明显增加。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959871785",
+      "ts": 1797760841000,
+      "title": "十大机构论市：横盘之后 市场将如何选择方向？",
+      "brief": "【十大机构论市：横盘之后 市场将如何选择方向？】本周沪指下跌0.26%，深证成指上涨0.36%，创业板指上涨0.93%。下周A股将如何运行？我们汇总了各大机构的最新投资策略，供投资者参考。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959868361",
+      "ts": 1797760364000,
+      "title": "消息称扎卢日内有意竞选乌克兰总统",
+      "brief": "【消息称扎卢日内有意竞选乌克兰总统】据美国方面19日消息，有知情人士称，乌克兰驻英国大使扎卢日内在递交辞呈后，正准备在未来选举中角逐乌克兰总统一职。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959868244",
+      "ts": 1797760333000,
+      "title": "美媒：美国国防授权法案未在参议院通过",
+      "brief": "【美媒：美国国防授权法案未在参议院通过】据美国媒体20日报道，美国国会参议院就规模达1.15万亿美元的国防授权法案进行程序性投票，法案未在参议院获得通过。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959868176",
+      "ts": 1797760308000,
+      "title": "俄方拘捕两名涉克里米亚破坏活动人员",
+      "brief": "【俄方拘捕两名涉克里米亚破坏活动人员】俄新社20日援引俄联邦安全局相关机构的消息报道，俄方拘捕两名涉嫌参与筹备在克里米亚地区实施破坏活动的人员。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939107",
+      "ts": 1797760058000,
+      "title": "华康洁净越南电子半导体EPC项目进入建设阶段",
+      "brief": "据华康洁净消息，11月，华康洁净中标7500万元越南某电子半导体洁净厂房EPC项目。近日，该项目在越南举行开工仪式。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959867752",
+      "ts": 1797759741000,
+      "title": "中信建投：政策靠前发力 关注内需修复与经济转型",
+      "brief": "【中信建投：政策靠前发力，关注内需修复与经济转型】中信建投研报称，中央经济工作会议召开后，各部委及地方密集研究部署贯彻落实举措，2027年经济工作的政策抓手进一步明确。中信建投认为，当前政策信号主要体现为三个方面。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959867619",
+      "ts": 1797759652000,
+      "title": "中信建投：欧洲混动配额影响11月出口 零售数据回暖渗透率持续走高",
+      "brief": "【中信建投：欧洲混动配额影响11月出口 零售数据回暖渗透率持续走高】中信建投研报称，11月中汽协口径新能源车销量205.0万辆，同/环比+12.5%/+5.7%，其中内销148.9万辆，环比+11.6%，出口56.2万辆，同/环比+86.9%/-7.4%，出口同比增速维持高位但有所下滑，主要系欧洲混动车配额政策影响。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939103",
+      "ts": 1797759650000,
+      "title": "中信建投：欧洲混动配额影响11月出口，零售数据回暖渗透率持续走高",
+      "brief": "中信建投研报称，11月中汽协口径新能源车销量205.0万辆，同/环比+12.5%/+5.7%，其中内销148.9万辆，环比+11.6%，出口56.2万辆，同/环比+86.9%/-7.4%，出口同比增速维持高位但有所下滑，主要系欧洲混动车配额政策影响。乘联会口径新能源乘用车批售188.2万辆，同/环比+10.1%/+5.8%，批售/零售渗透率分别为70.0%/72.6%。分级零售方面，B级及以上占比54.3%，环比+2.1pct，其中B级销量环比增长28.7%，带动中高级车型份额回升；A级占比环比-1.3pct至23.0%，A00+A0级占比环比-0.8pct至22.7%。1-11月新能源车销量",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959867198",
+      "ts": 1797759501000,
+      "title": "微软将关键产品和服务的后量子密码迁移目标提前至2027年底",
+      "brief": "【微软将关键产品和服务的后量子密码迁移目标提前至2027年底】12月18日，微软宣布，将关键产品和服务迁移至混合密码体系的目标时间从2029年提前至2027年底。混合密码体系将传统密码算法与后量子密码（PQC）算法结合，以增强密码安全性，并提升未来更新算法的灵活性。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939101",
+      "ts": 1797759137000,
+      "title": "上海出租汽车新规实施首日：司机算新账，管理部门回应运力",
+      "brief": "2026年12月20日，新版《上海市出租汽车条例》（以下简称新《条例》）正式施行。新《条例》最大的变化，就是把巡游出租车与网约车第一次被装进同一部法规，合称“出租汽车”，纳入一体化管理。 当天，记者跟随上海市交通委执法总队前往现场执法，并采访多位政府部门、企业相关负责人，对近期乘客关心的运力、价格等问题进行回应。 针对部分市民反映的“打车难”、等待时间变长、打车体感变差等情况，上海市交通委相关负责人表示已关注到。 “这几天的动态监测数据显示，上海日均单量维持在200万单以上，运力供应基本上是充足的。”上海市交通委客运处处长王建军在接受澎湃新闻记者采访时表示，清退不合规车辆，是落实新《条例》的必",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959867031",
+      "ts": 1797759060000,
+      "title": "纳指ETF汇添富：将于12月21日开市起至当日10:30停牌",
+      "brief": "【纳指ETF汇添富：将于12月21日开市起至当日10:30停牌】21财经12月20日电，汇添富基金公告，汇添富纳斯达克100交易型开放式指数证券投资基金（基金代码：159660）将于2026年12月21日开市起停牌，自2026年12月21日10:30起复牌。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939099",
+      "ts": 1797758813000,
+      "title": "华夏基金旗下华夏恒生ETF暂停申购赎回业务",
+      "brief": "华夏基金管理有限公司公告，公司旗下基金华夏恒生ETF自2026年12月24日开始暂停申购和赎回业务。此次暂停是根据中国香港证券市场节假日休市安排，旨在保护现有基金份额持有人的利益，保障基金平稳运作。2026年12月24日下午、2026年12月25日香港证券交易所因节假日休市。投资者在2026年12月24日、2026年12月25日仍可进行本基金的二级市场交易。2026年12月28日起本基金恢复办理申购、赎回业务。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959866031",
+      "ts": 1797758735000,
+      "title": "机构：香港11月商厦租赁“价量齐升” 预计12月交投量将突破550宗水平",
+      "brief": "【机构：香港11月商厦租赁“价量齐升” 预计12月交投量将突破550宗水平】中原(工商铺)写字楼部董事陈雁楼表示，11月份商厦市场录得约563宗租赁成交，环比及同比同告上升约12.15%及约25.11%；涉及租用楼面约156.39万平方呎，较上月及去年同期分别上升约34.92%及约25.35%。在金融及商业活动持续支撑下，12月份整体商厦租赁交投仍会维持平稳发展，交投量将会突破550宗水平，并有力挑战600宗水平。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959865188",
+      "ts": 1797757856000,
+      "title": "上海发布中心城区低温蓝色预警",
+      "brief": "【上海发布中心城区低温蓝色预警】上海市气象台2026年12月20日17时00分发布中心城区低温蓝色预警信号：预计明天早晨中心城区最低气温将降至0℃以下，请敏感人群做好防寒保暖措施。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939073",
+      "ts": 1797757429000,
+      "title": "巡天千河总部基地在沪启用",
+      "brief": "记者获悉，12月20日，上海巡天千河空间技术有限公司(下称巡天千河)总部基地在上海松江启用。总部占地2万平方米，可支撑大型算力卫星、高分辨率光学遥感卫星、高分辨率SAR卫星、通信卫星等多类型卫星的研发试验。 同日，上海“星枢计划”算力星座先导试验星完成研发并正式出厂，计划于2027年初择机发射入轨。“星枢计划”是上海重点布局的太空算力产业标杆项目。（界面新闻）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959863415",
+      "ts": 1797757078000,
+      "title": "剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年",
+      "brief": "【剑桥科技：调整收购苏州鼎芯20%股权方案 业绩考核期延长至2028年】剑桥科技(603083.SH)公告称，公司与永鼎股份签署股权转让补充协议，调整收购苏州鼎芯20%股权方案。业绩考核期延长至2028年，分两期触发或有对价支付，目标公司2027年、2028年营收分别超12亿元、15亿元。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959863373",
+      "ts": 1797756913000,
+      "title": "宁德时代首列锂电池通用箱专列开行",
+      "brief": "【宁德时代首列锂电池通用箱专列开行】据宁德时代消息，12月20日，装载宁德时代锂电池的专列从宁德陆港首发。20个集装箱经铁路运输到厦门后，再转海运班轮抵达德国。这是锂电池首次以普通集装箱整列运输，并开展“铁路＋海运”铁水联运。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939067",
+      "ts": 1797756911000,
+      "title": "宁德时代：首列锂电池通用箱专列开行",
+      "brief": "据宁德时代消息，12月20日，装载宁德时代锂电池的专列从宁德陆港首发。20个集装箱经铁路运输到厦门后，再转海运班轮抵达德国。这是锂电池首次以普通集装箱整列运输，并开展“铁路＋海运”铁水联运。这条运输通道开通及运力条件成熟后，宁德时代可以根据客户需求，更灵活地组合公路、铁路和海运资源。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939063",
+      "ts": 1797756627000,
+      "title": "梧州环城高速南段项目通车 广昆包茂高速实现直连",
+      "brief": "由广西交通投资集团投资建设的梧州环城高速南段项目20日建成通车，实现了广昆高速与包茂高速的直接连通。梧州（龙眼咀）至硕龙公路（梧州环城高速南段）是《广西高速公路网规划（2018—2030年）》“横7线”梧州（龙眼咀）至硕龙高速公路中的一段，同时也是规划梧州南城市过境线。(新华社)",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959859170",
+      "ts": 1797756600000,
+      "title": "科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资",
+      "brief": "【科德教育：参股公司中昊芯英被立案 公司已提请回购及定向减资】科德教育(300192.SZ)发布投资者关系活动记录表，公司于2023年4月对中昊芯英进行投资，目前持有其股份81.12万股，占其总股本的5.0582%，中昊芯英为公司参股公司。鉴于《增资协议》约定的回购期限即将届满，公司于2026年10月就回购事项进行充分论证，11月向中昊芯英发出书面函件，要求其提出切实可行的解决方案。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959862888",
+      "ts": 1797756517000,
+      "title": "我国中东部地区出现2024年11月以来最强低温雨雪冰冻过程",
+      "brief": "【我国中东部地区出现2024年11月以来最强低温雨雪冰冻过程】12月12日至15日和17日至19日，我国中东部地区出现大范围低温雨雪冰冻天气过程。综合研判，12月中旬中东部地区低温雨雪冰冻过程为强等级，强度不及2024年1月31日至2月8日、2月19日至26日特强过程，为2024年11月以来最强。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939057",
+      "ts": 1797756245000,
+      "title": "永鼎股份：签订苏州鼎芯股权转让补充协议",
+      "brief": "永鼎股份公告，公司拟转让控股子公司苏州鼎芯20%股权予剑桥科技，转让总价15.20亿元，现双方签订补充协议，调整价款分期支付安排及业绩对赌条件，不涉及交易主体、标的股权比例、转让价款总额变更。第一笔转让价款由3.90亿元调整为10.64亿元，第二笔由9.10亿元调整为3.04亿元，第三笔由2.20亿元调整为1.52亿元。业绩对赌新增2028年营收要求，对应第二、三笔价款支付条件。该事项尚需提交公司股东会审议。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939055",
+      "ts": 1797756225000,
+      "title": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+      "brief": "记者获悉，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑事强制措施60人，检察机关已批准逮捕15人，省纪委监委对该事件立案审查调查，其中已对5人采取留置措施。黑龙江省将以“零容忍”态度深挖彻查，严惩犯罪，严肃追责，无论涉及什么单位、什么人都将一查到底，让危害食品安全的犯罪分子和相关责任人受到应有惩罚，绝不姑息。（“极光新闻 东北网”微信公号）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939053",
+      "ts": 1797756200000,
+      "title": "北京首个人工智能安全产业园开园",
+      "brief": "12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。园区定位为“人工智能安全产业创新策源地与特色集聚区”，三六零作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。 （人民财讯）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959862590",
+      "ts": 1797755631000,
+      "title": "璞泰来：拟合计投资105.8亿元建设四个锂电材料项目",
+      "brief": "【璞泰来：拟合计投资105.8亿元建设四个锂电材料项目】璞泰来12月20日公告，公司2026年第四次临时股东会将审议多项议案，其中投资建设新项目议案涉及四个项目：子公司四川卓勤拟投50亿元建年产60亿平方米锂离子电池隔膜项目，江苏卓高、江苏卓立拟投30亿元建功能涂层隔膜五期项目，乳源氟树脂拟投10.80亿元建年产3万吨PVDF扩建项目，广东卓高拟投15亿元建锂电材料生产制造二期项目，上述项目均预计2028年底前建成投产。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959858695",
+      "ts": 1797755280000,
+      "title": "博实股份：参股公司思哲睿撤回科创板上市申请文件",
+      "brief": "【博实股份：参股公司思哲睿撤回科创板上市申请文件】博实股份(002698)12月20日公告，近日，公司参股公司哈尔滨思哲睿智能医疗设备股份有限公司（简称“思哲睿”）向上海证券交易所申请撤回首次公开发行股票并在科创板上市申请文件，目前项目审核状态已显示为“终止注册”。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "clsn-2567016",
+      "ts": 1797755158000,
+      "title": "周末要闻汇总：证监会召开座谈会，吴清发声；“尊界V800事件”调查结果公布",
+      "brief": "",
+      "src": "财联社要闻",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939039",
+      "ts": 1797755155000,
+      "title": "蔚来李斌回应与宁德时代换电竞争、汽车供应链等话题",
+      "brief": "12月20日，NIO DAY 2026媒体沟通会上，在接受证券时报等媒体采访时，蔚来方面对换电竞争、车企供应链、智驾收费、蔚来出海等热点问题作出回应。继与吉利合作后，蔚来明确，明年还要再建1000座换电站，比目前的保有量增加超20%。 蔚来汽车联合创始人、总裁秦力洪对此分析说，蔚来充换电体验和车辆销售是“鸡和蛋”问题。中国最近十年车市最大的变化是动力形式的切换，蔚来需要让产品体验先好起来。他说：“这1000座要顺利落成，还是有挑战的；但从油转电大趋势来看，1000座比‘够用’提前了一年多时间，背后原因就是蔚来希望能提供超越用户的体验。” 秦力洪说：“换电站的定位一直是利润中心，只不过有些站利润",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959855531",
+      "ts": 1797754806000,
+      "title": "协创数据：向特定对象发行股票申请获深交所审核通过",
+      "brief": "【协创数据：向特定对象发行股票申请获深交所审核通过】协创数据(300857.SZ)公告称，公司于2026年12月18日收到深交所上市审核中心出具的审核中心意见告知函，认为公司符合发行条件、上市条件和信息披露要求，后续深交所将按规定报证监会履行相关注册程序。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959862774",
+      "ts": 1797754801000,
+      "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施",
+      "brief": "【黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查 60人已被采取刑事强制措施】记者获悉，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑事强制措施60人，检察机关已批准逮捕15人，省纪委监委对该事件立案审查调查，其中已对5人采取留置措施。黑龙江省将以“零容忍”态度深挖彻查，严惩犯罪，严肃追责，无论涉及什么单位、什么人都将一查到底，让危害食品安全的犯罪分子和相关责任人受到应有惩罚，绝不姑息。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959855332",
+      "ts": 1797754748000,
+      "title": "ST棕榈：控股股东拟无偿划转5%股份至中豫产投",
+      "brief": "【ST棕榈：控股股东拟无偿划转5%股份至中豫产投】ST棕榈(002431.SZ)公告称，公司控股股东豫资保障房拟将其持有的公司9012.03万股股份(占总股本5%)无偿划转至中豫产投。本次划转完成后，豫资保障房持股比例降至24.99%，中豫产投持股5%成为公司大股东。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939037",
+      "ts": 1797754744000,
+      "title": "建研设计：使用募集资金6262.50万元向建院能源增资建设综合能源建设运营项目",
+      "brief": "建研设计在投资者关系活动中表示，在新能源领域，公司重点围绕零碳低碳园区、建筑光伏一体化等开展设计咨询与市场拓展，并通过控股子公司建院能源发展合同能源管理及综合能源服务业务。公司已使用募集资金6262.50万元向建院能源增资，专项用于建设新募投项目“综合能源建设运营项目”，以满足项目建设及长期发展的资金需求，加快拓展绿色低碳和综合能源服务业务，打造增长新动能。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959855477",
+      "ts": 1797754668000,
+      "title": "广田集团：控股股东拟增持1.33亿元至2.66亿元股份",
+      "brief": "【广田集团：控股股东拟增持1.33亿元至2.66亿元股份】广田集团(002482.SZ)公告称，公司控股股东特区建工集团计划自公告披露之日起6个月内，以集中竞价方式增持公司股份，增持金额不低于1.33亿元，不高于2.66亿元。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939033",
+      "ts": 1797754576000,
+      "title": "*ST英飞：重大诉讼原告撤诉 法院裁定准许",
+      "brief": "*ST英飞公告称，此前中国银行布吉支行因金融借款合同纠纷起诉公司，诉求公司支付本金、利息等共计1.76亿元，并请求对公司名下英飞拓大楼享有抵押权，该房产曾被法院查封。近日公司收到龙岗区人民法院民事裁定书，中国银行布吉支行申请撤诉，法院已裁定准许其撤回起诉。本次撤诉不会对公司本期或期后利润产生重大不利影响。截至公告披露日，公司及控股子公司无其他应披露未披露的诉讼、仲裁事项。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939031",
+      "ts": 1797754567000,
+      "title": "广田集团：控股股东拟增持1.33亿元-2.66亿元股份",
+      "brief": "广田集团公告称，公司控股股东深圳市特区建工集团有限公司计划自公告披露之日起6个月内，以集中竞价方式增持公司股份，增持金额不低于1.33亿元，不高于2.66亿元。本次增持不设定价格区间，将择机实施。本次增持前，特区建工集团持有公司股份8.25亿股，占公司总股本的22%。增持计划实施可能因市场情况变化等存在延迟或无法实施的风险，敬请投资者注意投资风险。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939029",
+      "ts": 1797754488000,
+      "title": "科德教育：就中昊芯英回购事项推进相关工作",
+      "brief": "科德教育公告称，公司2023年4月出资1.30亿元投资参股中昊芯英，持股5.0582%，该投资为财务性投资，双方无业务往来。因中昊芯英未在2026年12月31日前完成合格IPO或被收购，触发回购条款，公司未签署回购豁免协议。2026年12月17日，公司向中昊芯英发函提请召集股东会审议定向减资事项，同时要求查阅其会计账簿等资料。截至目前，公司未被要求协助调查中昊芯英相关事件，经营情况正常，后续将依法行使回购权并采取风险处置措施。此外，公司香港子公司已完成境内ODI备案，苏州一颗芯投资合伙企业已完成设立登记，尚未开展投资业务。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939027",
+      "ts": 1797754435000,
+      "title": "广大特材：缪利惠因个人原因，辞去公司董事、副总经理等职务",
+      "brief": "广大特材公告，董事会于2026 年12月19 日收到公司董事兼副总经理缪利惠女士向董事会提交的书面辞职报告，缪利惠女士因个人原因，申请辞去公司第三届董事会非独立董事、第三届董事会战略与发展委员会委员、第三届董事会薪酬与考核委员会委员及公司副总经理职务。辞去上述职务后，缪利惠女士不再担任公司任何职务。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939025",
+      "ts": 1797754382000,
+      "title": "广大特材：总经理徐卫明因涉嫌内幕交易，被取保候审",
+      "brief": "广大特材公告，公司于2026年12月19日收到公司实际控制人之一、董事长兼总经理徐卫明先生通知，徐卫明先生因涉嫌内幕交易案，根据《中华人民共和国刑事诉讼法》的相关规定，常州市公安局对徐卫明先生出具了《取保候审决定书》，期限自2026年12月18日起算。截至本公告披露日，徐卫明先生能够正常履职，公司日常经营运作正常，各项工作有序开展，公司及子公司各项生产经营情况正常。公司控制权未发生变化。截至本公告披露日，公司尚未收到相关机关对公司的任何调查或者配合调查文件，公司亦未知悉上述事项调查的进展及结论，公司将持续关注上述事项的后续情况，并及时履行信息披露义务、提示相关风险。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "clsd-2567011",
+      "ts": 1797754250000,
+      "title": "胖东来发布闭店公告",
+      "brief": "",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959855049",
+      "ts": 1797754110000,
+      "title": "互袭持续 胡塞武装威胁袭击沙特所有红海港口",
+      "brief": "【互袭持续 胡塞武装威胁袭击沙特所有红海港口】也门胡塞武装19日发表声明，威胁袭击包括吉达港在内的沙特阿拉伯所有红海沿岸港口，以报复沙特当天对也门港口发动的袭击。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939023",
+      "ts": 1797754047000,
+      "title": "广电运通：控股子公司中金支付《支付业务许可证》处于中止续展审查阶段",
+      "brief": "广电运通公告，中国人民银行公布《非银行支付机构〈支付业务许可证〉续展（换证）公示信息（2026年12月批次）》，公司控股子公司中金支付有限公司《支付业务许可证》现处于中止续展审查阶段。本次中止审查系中金支付依据《中国人民银行行政许可实施办法》第二十四条第（五）项规定主动申请，主要为推进前期个别历史风险商户相关合规整改，截至公告日相关问题整改工作已基本完成。中止审查期间，中金支付各项支付业务仍继续正常开展，客户资金安全及服务不受影响。中金支付2025年、2026年1-6月营业收入占公司营业收入的比重分别是4.52%、4.58%，净利润占公司净利润的比重分别是0.84%、-0.37%。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939019",
+      "ts": 1797753932000,
+      "title": "脆皮捏捏乐海外爆单",
+      "brief": "临近年底，一款质感偏脆、挤压后会有碎裂声响的脆皮捏捏乐解压玩具，吸引了不少消费者关注。随着海外社交平台的传播，这类解压玩具的订单量持续上涨。据宁波海关统计，2026年1至10月，宁波口岸监管出口“捏捏乐”玩具货值达1.47亿元，同比增长10.33倍。随着“脆皮捏捏乐”的热卖，工厂承接大量订单，不少海外订单排到了一个月之后。不过，部分低价产品存在甲醛释放量超标的问题；“脆皮捏捏乐”捏碎后会产生细小碎屑，易飘入眼鼻引发刺激，对低龄儿童来说，还存在误食、呛咳甚至窒息的风险。目前，义乌市市场监督管理局已加大抽查力度。（央视财经）",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959854846",
+      "ts": 1797753922000,
+      "title": "“脆皮捏捏”火到国外了 海外订单排到一个月后",
+      "brief": "【“脆皮捏捏”火到国外了 海外订单排到一个月后】质感偏脆、挤压后会有碎裂声响……今年，以“脆皮捏捏乐”为代表的解压玩具在社交平台走红，火到了全球多地。在浙江义乌，“脆皮捏捏乐”的海外订单量大增。有商户表示，单个客户每次的订单量都是50到300箱，不少海外订单已经排到了一个月之后。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939017",
+      "ts": 1797753896000,
+      "title": "沙特主导联军称吉达一天然气公司遭胡塞武装袭击",
+      "brief": "沙特阿拉伯主导的多国联军发言人图尔基·马利基20日说，沙特西部港口城市吉达的一家天然气公司当天遭也门胡塞武装无人机袭击。马利基在社交媒体上发文说，联军将对“胡塞武装针对平民和民用设施的袭击”予以坚决回应。马利基未透露此次袭击造成的人员伤亡及财产损失情况。胡塞武装19日发表声明，威胁袭击包括吉达港在内的沙特所有红海沿岸港口，以报复沙特当天对也门港口发动的袭击。2014年，胡塞武装夺取萨那，也门政府被迫迁至南部城市亚丁。2015年，沙特主导的多国联军介入也门冲突，支持也门政府打击胡塞武装。近期，沙特与胡塞武装互袭力度增强。与此同时，胡塞武装与沙特支持的也门政府军在多条战线的交火也日趋激烈。(新华社",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959854624",
+      "ts": 1797753856000,
+      "title": "国家文物局原党组成员、副局长胡冰被查",
+      "brief": "【国家文物局原党组成员、副局长胡冰被查】国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939015",
+      "ts": 1797753649000,
+      "title": "国家文物局原党组成员、副局长胡冰接受审查调查",
+      "brief": "国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。(新华社)",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939011",
+      "ts": 1797753465000,
+      "title": "2连板太极股份：不存在应披露而未披露的重大信息",
+      "brief": "2连板太极股份披露股票交易异动公告称，经公司自查并向公司控股股东及实际控制人核实，截至目前，不存在应披露而未披露的重大信息。公司股价近期累计涨幅显著偏离大盘指数，公司郑重提醒广大投资者理性决策，审慎投资，注意二级市场交易风险。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "em-202612203959841898",
+      "ts": 1797753276000,
+      "title": "伊朗库姆市一处机油仓库发生火灾",
+      "brief": "【伊朗库姆市一处机油仓库发生火灾】当地时间20日上午，伊朗库姆市消防部门接到报告，称当地一处机油仓库发生火灾。",
+      "src": "东方财富",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939005",
+      "ts": 1797753176000,
+      "title": "复星医药：控股子公司药品获美国FDA突破性疗法认定",
+      "brief": "复星医药公告，近日，控股子公司上海复宏汉霖生物技术股份有限公司及其控股子公司（以下合称“复宏汉霖”）在研药品注射用 HLX43（即靶向 PD-L1 抗体偶联药物，简称“HLX43”）用于在含铂化疗期间或之后出现疾病进展的晚期或转移性胸腺癌（TC）成年患者治疗获美国FDA（即美国食品药品监督管理局）的突破性疗法认定（Breakthrough TherapyDesignation）。",
+      "src": "同花顺",
+      "supplement": true
+    },
+    {
+      "id": "ths-5939003",
+      "ts": 1797753147000,
+      "title": "真金白银稳预期 上市公司纷纷推出回购增持计划",
+      "brief": "近日，多家上市公司披露回购增持计划，用真金白银稳预期。数据显示，截至12月20日，今年以来已有1512家上市公司实施回购，期间累计回购金额1844.40亿元。专家表示，股份回购是上市公司维护自身投资价值、优化资本结构、健全投资者回报机制的重要制度安排。回购已成为上市公司传递信心、稳定预期的重要方式。（中证金牛座）",
+      "src": "同花顺",
+      "supplement": true
+    },
     {
       "id": "em-202612203959836989",
       "ts": 1797751792000,
@@ -222,14 +1534,6 @@
       "title": "Third 2026 meeting on Shanghai (Yangtze River Delta) International Science and Technology Innovation Center held in Hefei",
       "brief": "The third 2026 meeting of science and technology authorities from Shanghai, Jiangsu, Zhejiang and Anhui to advance the Shanghai (Yangtze River Delta) International Science and Technology Innovation Center was held in Hefei on Dec. 19, the Shanghai Municipal Science and Technology Commission said. Pa",
       "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "ths-5938925",
-      "ts": 1797750089000,
-      "title": "胖东来发布闭店公告",
-      "brief": "12月20日上午，胖东来通过社媒发文宣布，原计划2026年12月底关闭许昌市胖东来生活广场店，现延迟至2027年2月22日关闭。文中介绍，许昌市胖东来生活广场店是胖东来2002年1月开业的第一家综合型商场，由于科技广场项目增加了广场地面工程，开业时间推后，原计划2026年12月底关闭生活广场，现延迟至2027年2月22日关闭。(每日经济新闻)",
-      "src": "同花顺",
       "supplement": true
     },
     {
@@ -1113,6 +2417,14 @@
       "supplement": true
     },
     {
+      "id": "clsd-2566915",
+      "ts": 1797731545000,
+      "title": "拟10派31.25元，A股大手笔分红下周落地",
+      "brief": "①多家A股公司下周迎来现金分红实施窗口。 ②艾罗能源2026年前三季度每10股派发现金红利31.25元（含税）。",
+      "src": "财联社深度",
+      "supplement": true
+    },
+    {
       "id": "ths-5938663",
       "ts": 1797730946000,
       "title": "机构：中国AI核心产业规模将达2.1万亿元",
@@ -1278,14 +2590,6 @@
       "title": "AI炒股迈向自动化：美券商允许Grok下单免去逐笔确认",
       "brief": "格隆汇12月20日｜美国互联网券商Robinhood日前宣布，用户可以授权人工智能(AI)助手Grok Bot自动买卖股票、期权和加密货币等资产，无需逐笔确认符合条件的交易。根据Robinhood发布的新闻稿，<u>用户现已可以通过插件或连接器，将自己的交易账户接入多款主流AI智能体，包括埃隆·马斯克旗下的Grok Bot、OpenAI的ChatGPT以及Meta的Muse</u>。不同AI智能体获得的交易权限有所区别。通过ChatGPT和Muse进行交易时，用户仍需在下单前予以确认，而使用Grok Bot的用户则可以选择关闭这一环节，允许AI自动执行符合条件的交易。",
       "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "trump-28708904",
-      "ts": 1797722786000,
-      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996 Quoted Donal…",
-      "brief": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996 Quoted Donald J. Trump",
-      "src": "川普言论",
       "supplement": true
     },
     {
@@ -14781,2966 +16085,6 @@
       "ts": 1797511862000,
       "title": "【财联社早知道】癌症疫苗取得关键进展，Moderna盘前大涨近30%，机构称mRNA肿瘤疫苗正朝着商业化阶段迈进，这家公司的mRNA管线已形成“预防+治疗”双线布局",
       "brief": "①癌症疫苗取得关键进展，Moderna盘前大涨近30%，机构称mRNA肿瘤疫苗正朝着商业化阶段迈进，这家公司的mRNA管线已形成“预防+治疗”双线布局； ②拓竹科技官宣与《英雄联盟手游》联动开启3D打印，机构称3D打印上游原材料景气度高涨，这家公司所有产线均可生产应用于3D打印领域的聚乳酸； ③这家公司100mW CW DFB在手订单充足，400mW CW DFB COC已实现小批量订单落地。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565321",
-      "ts": 1797511801000,
-      "title": "涉嫌欺诈发行证券罪、违规披露重要信息罪！26亿电力股被提起公诉|盘后公告集锦",
-      "brief": "",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565322",
-      "ts": 1797511766000,
-      "title": "美股盘前要闻一览：美光科技今夜盘后放榜；“大空头”买入英伟达看涨期权；莫德纳因膀胱癌疫苗试验传利好大涨25%",
-      "brief": "【美股盘前要闻一览：美光科技今夜盘后放榜；“大空头”买入英伟达看涨期权；莫德纳因膀胱癌疫苗试验传利好大涨25%】财联社12月17日电，投资者需重点关注的美股市场财经要闻如下： 1、美三大股指期货集体上行。道琼斯指数期货涨0.75%，标普500指数期货涨1.35%，纳斯达克100指数期货涨2.00%。 2、国际油价集体走高。WTI原油期货价格涨2.54%，报79.918美元/桶；布伦特原油期货价格涨2.56%，报88.386美元/桶。 3、国际金银现货双双上涨。现货黄金价格涨0.68%，报3682.89美元/盎司；现货白银价格涨2.60%，报43.47美元/盎司。 4、欧洲三大股指全线上扬。英国",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923535",
-      "ts": 1797511732000,
-      "title": "SpaceX美股盘前涨超2%",
-      "brief": "，现报150.16美元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565310",
-      "ts": 1797511669000,
-      "title": "不止黑色素瘤！莫德纳mRNA癌症疫苗再传捷报",
-      "brief": "①莫德纳与默沙东联合宣布，个性化mRNA癌症疫苗在有关高危肌层浸润性尿路上皮癌临床试验中取得积极进展，首次在黑色素瘤以外的癌种中获得令人鼓舞的随机对照试验数据； ②这款疫苗能否将黑色素瘤领域的成功复制到更多癌种，一直是华尔街关注的焦点。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923525",
-      "ts": 1797511619000,
-      "title": "西部数据美股盘前涨超5%",
-      "brief": "，现报365.43美元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "glh-949446934",
-      "ts": 1797511344990,
-      "title": "美元/日元跌0.3%",
-      "brief": "格隆汇12月17日｜美元/日元延续跌势，下跌0.3%，至161.71的日内低点。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-461835312",
-      "ts": 1797511344990,
-      "title": "2连板鸣志电器：机器人相关应用领域业务营收占比约9% 预计对2026年度业绩不构成重大影响",
-      "brief": "格隆汇12月17日｜鸣志电器(603728.SH)公告称，公司股票于12月16日、17日连续两个交易日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。经自查，公司生产经营活动正常，不存在应披露而未披露的重大信息。公司市盈率为249.85，显著高于行业水平17.59。公司提示，机器人(含人形机器人)相关应用领域业务营收占比约9%，预计对2026年度业绩不构成重大影响。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-2136951267",
-      "ts": 1797511284990,
-      "title": "格隆汇12月17日｜全球基金于12月17日净买入147亿卢比的印度股票。",
-      "brief": "格隆汇12月17日｜全球基金于12月17日净买入147亿卢比的印度股票。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923493",
-      "ts": 1797511270000,
-      "title": "吉鑫科技：第七届董事会选举朱陶芸为董事长并聘任其为经理",
-      "brief": "吉鑫科技公告，公司第七届董事会第一次会议审议通过，选举朱陶芸女士为第七届董事会董事长，并出任公司法定代表人；同意聘任朱陶芸女士为公司经理，聘任张燕民先生、朱旺杰先生为公司副经理，聘任李东亮先生为公司财务总监，聘任杨扬女士为公司董事会秘书，聘任缪嫦女士为公司证券事务代表。会议同时选举产生第七届董事会战略委员会、审计委员会、薪酬与考核委员会、提名委员会四个专门委员会委员，上述人员任期自董事会会议审议通过之日起至公司第七届董事会届满之日止。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565319",
-      "ts": 1797511269000,
-      "title": "财联社12月17日电，美元/日元延续跌势，下跌0.3%，至161.71的日内低点。",
-      "brief": "财联社12月17日电，美元/日元延续跌势，下跌0.3%，至161.71的日内低点。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923483",
-      "ts": 1797511250000,
-      "title": "鸣志电器：股票交易异常波动，机器人相关应用领域业务占营业收入约9%",
-      "brief": "鸣志电器公告，公司股票于2026年12月16日、12月17日连续二个交易日内日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动情形。公司注意到市场上人形机器人相关热点概念的关注度较高，公司主营业务为运动控制领域的核心部件、模组及驱动控制系统的研发与经营，相关业务占比公司今年前三季度总营业收入的88%。2026年上半年，公司机器人（含人形机器人）相关应用领域业务在营业收入的占比约9%，占比较低，预计该业务对公司2026年度经营业绩不构成重大影响。截至2026年12月17日收盘，公司收盘价格为66.5元，公司市盈率为249.85，所属中上协行业分类“C38电气机械和器材制造业”市盈率为17.",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923475",
-      "ts": 1797511191000,
-      "title": "NYMEX天然气主力合约跌超4%",
-      "brief": "，现报3.74美元/百万英热。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565315",
-      "ts": 1797511139000,
-      "title": "财联社12月17日电，全球基金于12月17日净买入147亿卢比的印度股票。",
-      "brief": "财联社12月17日电，全球基金于12月17日净买入147亿卢比的印度股票。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958128089",
-      "ts": 1797511139000,
-      "title": "全球基金于12月17日净买入147亿卢比的印度股票",
-      "brief": "全球基金于12月17日净买入147亿卢比的印度股票。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958129839",
-      "ts": 1797511122000,
-      "title": "英国政府考虑投资本土AI企业及项目 目标构建自主AI能力",
-      "brief": "【英国政府考虑投资本土AI企业及项目 目标构建自主AI能力】据英国政府12月17日声明，英国首相伯纳姆当日公布一项为期十年的计划。其中提到，英国将构建自主AI能力，并通过新建数据中心，确保英国国家医疗服务体系（NHS）等关键公共服务部门能够可靠地获取英国本土的计算资源。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923465",
-      "ts": 1797511045000,
-      "title": "思特奇：当前股票可能存在市场情绪过热和非理性炒作的情形",
-      "brief": "思特奇公告，公司股票于2026年12月15日、16日、17日连续三个交易日收盘价涨幅偏离值累计超过30%，属于股票交易异常波动。公司于2026年10月23日披露的2026年第三季度报告显示，2026年前三季度公司实现归属于上市公司股东的净利润-1.61亿元，本次季度报告未经审计。经自查，公司近期日常经营情况正常，未发生重大变化，市场环境、行业政策未发生重大调整，内部生产经营秩序正常；未发现近期公共媒体报道了可能或已经对公司股票及衍生品种交易价格产生较大影响的未公开重大信息；控股股东不存在关于公司的应披露而未披露的重大事项，也不存在处于筹划阶段的重大事项，其在股票交易异常波动期间不存在买卖公司股",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923459",
-      "ts": 1797511009000,
-      "title": "克利夫兰联储主席哈马克表示，2027年还需再加息几次",
-      "brief": "。（财联社）",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "glh-622505071",
-      "ts": 1797510984990,
-      "title": "克利夫兰联储主席哈马克：2027年还需再加息几次",
-      "brief": "格隆汇12月17日｜克利夫兰联储主席哈马克表示，2027年还需再加息几次。通胀一直较为广泛，且持续处于高位。降低通胀是我的首要任务。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-552762340",
-      "ts": 1797510924990,
-      "title": "富兰克林邓普顿：英国央行暂停加息释放圣诞善意",
-      "brief": "格隆汇12月17日｜富兰克林邓普顿研究所全球投资策略师迈克尔·布朗在一份报告中表示，英国央行“意外决定不提高基准利率，将被视为货币政策委员会在圣诞节之际释放善意的举措”。英国央行以5比4的微弱票数优势决定将利率维持在4.0%不变。布朗表示，近期数据显示英国经济正在降温，加之明年1月份家庭电费和天然气账单将大幅上涨，消费者已经开始面临压力。“货币政策委员会继续坚持以数据为依据、采取观望态度的政策方针，正在谨慎寻求微妙的平衡。”",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-1450292897",
-      "ts": 1797510924990,
-      "title": "格隆汇12月17日｜伊拉克武装部队总司令办公室：伊拉克反恐部队在巴格达郊区三座仓库查获181架无人机及军事装备。",
-      "brief": "格隆汇12月17日｜伊拉克武装部队总司令办公室：伊拉克反恐部队在巴格达郊区三座仓库查获181架无人机及军事装备。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-1382206393",
-      "ts": 1797510924990,
-      "title": "莫德纳因中期膀胱癌疫苗分析结果大涨",
-      "brief": "格隆汇12月17日｜莫德纳美股盘前大涨40%，默沙东盘前涨7%，因其癌症疫苗显现早期希望。莫德纳和默沙东两家公司周四宣布，两家公司联合开发的个体化mRNA癌症疫苗intismeran autogene与默克旗下药物Keytruda联合使用后，在一项针对肌层浸润性膀胱癌患者的中期临床试验早期分析中，改善了患者的无病生存期。两家公司并未披露此次中期临床试验的具体数据，但表示，中期分析结果“达到了扩大临床开发项目的标准”。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565296",
-      "ts": 1797510837000,
-      "title": "南向资金追踪｜净买入超22亿港元 加仓建行及长飞光纤光缆减持智谱",
-      "brief": "①南向资金当日成交约646亿港元，资金持续流入哪些个股？ ②资金流入建设银行超11亿港元，近期持仓趋势有何变化？",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565309",
-      "ts": 1797510806000,
-      "title": "财联社12月17日电，英国考虑采取措施限制燃气发电厂利润。",
-      "brief": "财联社12月17日电，英国考虑采取措施限制燃气发电厂利润。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958121241",
-      "ts": 1797510806000,
-      "title": "英国考虑采取措施限制燃气发电厂利润",
-      "brief": "英国考虑采取措施限制燃气发电厂利润。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565307",
-      "ts": 1797510803000,
-      "title": "12月17日周四《新闻联播》要闻19条",
-      "brief": "【12月17日周四《新闻联播》要闻19条】财联社12月17日电，今天《新闻联播》主要内容有： 1、习近平圆满结束出席二十国集团领导人第二十一次峰会； 2、习近平结束出席二十国集团领导人第二十一次峰会回到北京； 3、《习近平谈治国理政》第五卷5种民族文字版出版发行； 4、【新思想引领新征程】我国不断提升农业综合产能和质量效益； 5、实施新时代立德树人工程 努力培养合格的社会主义建设者和接班人——习近平对高校思想政治工作的重要指示引发热烈反响； 6、王沪宁会见中国宋庆龄基金会第九届理事大会全体代表； 7、用电负荷首创冬季新高 各地电力供应平稳有序； 8、总台2027年春晚主题 主标识 吉祥物等发布",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958127998",
-      "ts": 1797510779000,
-      "title": "*ST美谷：拟使用不超3亿元闲置自有资金开展委托理财",
-      "brief": "【*ST美谷：拟使用不超3亿元闲置自有资金开展委托理财】*ST美谷(000615)12月17日公告，公司及纳入合并报表范围的下属子公司拟使用不超过3亿元的闲置自有资金开展理财业务。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203239832800",
-      "ts": 1797510759000,
-      "title": "Iraqi counterterrorism forces seized 181 drones and military",
-      "brief": "Iraqi counterterrorism forces seized 181 drones and military equipment from three warehouses on the outskirts of Baghdad, the office of the commander-in-chief of the Iraqi armed forces said.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203237121800",
-      "ts": 1797510757000,
-      "title": "伊拉克武装部队总司令办公室：伊拉克反恐部队在巴格达郊区三座仓库查获181架无人机及军事装备。",
-      "brief": "伊拉克武装部队总司令办公室：伊拉克反恐部队在巴格达郊区三座仓库查获181架无人机及军事装备。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203232363800",
-      "ts": 1797510752000,
-      "title": "Moderna surges on interim bladder cancer vaccine analysis",
-      "brief": "Moderna shares rose as much as 40% and Merck gained nearly 7% premarket after the companies said their personalized mRNA cancer vaccine, intismeran autogene, combined with Keytruda improved disease-free survival in an early interim analysis of a mid-stage trial in patients with muscle-invasive bladd",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "glh-247644991",
-      "ts": 1797510744990,
-      "title": "毕马威：英国央行暂停加息并不意味着加息周期结束",
-      "brief": "格隆汇12月17日｜毕马威经济学家耶尔·塞尔芬表示，英国央行意外将利率维持在4.0%不变，不应被解读为其加息周期已经结束。她表示：“鉴于伊朗冲突仍未解决，未来能源价格走势及可能产生的第二轮效应仍存在较高的不确定性，明年可能需要再加息25个基点，以应对这些风险。”不过，自11月份以来，能源批发价格已有所下降，英国劳动力市场也依然疲软。她表示，如果明年年初的新一轮薪资谈判所确定的薪资涨幅符合英国央行的通胀目标，且伊朗危机逐步得到解决，政策制定者可能无需在2027年进一步加息。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-2057883503",
-      "ts": 1797510744990,
-      "title": "格隆汇12月17日｜英国首相伯纳姆的十年规划拒绝“净零移民”的呼声。",
-      "brief": "格隆汇12月17日｜英国首相伯纳姆的十年规划拒绝“净零移民”的呼声。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958118788",
-      "ts": 1797510740000,
-      "title": "天佑德酒：拟向青海天佑德教育基金会捐赠330万元",
-      "brief": "【天佑德酒：拟向青海天佑德教育基金会捐赠330万元】12月17日，天佑德酒发布公告，公司董事会同意公司全资子公司青海互助青稞酒销售有限公司向青海天佑德教育基金会捐赠人民币330万元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203200176800",
-      "ts": 1797510719000,
-      "title": "KPMG: Bank of England rate pause does not mean hiking cycle is over",
-      "brief": "KPMG economist Yael Selfin said the Bank of England’s surprise decision to hold rates at 4.0% should not be seen as the end of its hiking cycle. With the Iran conflict unresolved, uncertainty over future energy prices and potential second-round effects remains high, and a further 25-bp hike may be n",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203158466800",
-      "ts": 1797510718000,
-      "title": "特朗普要拿核协议换沙以建交，沙特为何坚决不买账？",
-      "brief": "美沙民用核能协议原本最快本周生效，却因特朗普坚持要求沙特先与以色列建交而陷入变数。胡塞武装持续袭击沙特目标，进一步削弱利雅得对美国安全承诺的信心。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203139799800",
-      "ts": 1797510699000,
-      "title": "British Prime Minister Burnham’s 10-year plan rejects calls ",
-      "brief": "British Prime Minister Burnham’s 10-year plan rejects calls for net-zero immigration.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203135676800",
-      "ts": 1797510695000,
-      "title": "英国首相伯纳姆的十年规划拒绝“净零移民”的呼声。",
-      "brief": "英国首相伯纳姆的十年规划拒绝“净零移民”的呼声。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "glh-716403436",
-      "ts": 1797510684990,
-      "title": "格隆汇12月17日｜英国首相伯纳姆：人工智能基础设施支出可能计入国家安全支出。",
-      "brief": "格隆汇12月17日｜英国首相伯纳姆：人工智能基础设施支出可能计入国家安全支出。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-1189127141",
-      "ts": 1797510684990,
-      "title": "英国首相：我们反对脱欧 将重新调整与欧盟的关系",
-      "brief": "格隆汇12月17日｜英国首相伯纳姆：我们反对脱欧，脱欧给英国造成了严重损害，我们将重新调整与欧盟的关系。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-611878480",
-      "ts": 1797510684990,
-      "title": "美国天然气期货跌3%",
-      "brief": "格隆汇12月17日｜美国天然气期货日内走低3%，现报3.780美元/百万英热。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203029037800",
-      "ts": 1797510629000,
-      "title": "黄金假跌破，新的震荡下边界在何处，反弹是否结束？金十研究员Steven正在直播，立即观看>>",
-      "brief": "黄金假跌破，新的震荡下边界在何处，反弹是否结束？金十研究员Steven正在直播，立即观看>>",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "glh-814872897",
-      "ts": 1797510624990,
-      "title": "格隆汇12月17日｜据MS NOW，美国财长贝森特一直在致电共和党人，为自己辩护。",
-      "brief": "格隆汇12月17日｜据MS NOW，美国财长贝森特一直在致电共和党人，为自己辩护。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "glh-113109325",
-      "ts": 1797510624990,
-      "title": "格隆汇12月17日｜英国考虑采取措施限制燃气发电厂利润。",
-      "brief": "格隆汇12月17日｜英国考虑采取措施限制燃气发电厂利润。",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958118822",
-      "ts": 1797510620000,
-      "title": "国光电器：公司AI智能硬件业务仍处于发展初期",
-      "brief": "【国光电器：公司AI智能硬件业务仍处于发展初期】国光电器12月17日公告，目前公司AI智能硬件业务的主要产品是搭载AI智能大模型的智能耳机、智能眼镜等。目前该业务仍处于发展初期，2026年前三季度搭载AI智能大模型的产品业务收入占公司整体营业收入比例较小，预计短期内不会对公司经营业绩产生重大影响。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217203001720800",
-      "ts": 1797510601000,
-      "title": "UK Prime Minister Burnham: AI infrastructure spending could ",
-      "brief": "UK Prime Minister Burnham: AI infrastructure spending could count as national security spending.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202958684800",
-      "ts": 1797510598000,
-      "title": "英国首相伯纳姆：人工智能基础设施支出可能计入国家安全支出。",
-      "brief": "英国首相伯纳姆：人工智能基础设施支出可能计入国家安全支出。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "glh-2118072078",
-      "ts": 1797510564990,
-      "title": "美股盘前要点｜Anthropic拟筹资170亿美元买英伟达芯片？美光业绩盘后放榜",
-      "brief": "格隆汇12月17日｜1. 美国三大股指期货齐涨，纳指期货涨2.01%，标普500指数期货涨1.33%，道指期货涨0.78%。 2. 欧股主要指数集体上涨，德国DAX指数涨1.35%，英国富时100指数涨0.79%，法国CAC指数涨0.64%，欧洲斯托克50指数涨1.44%。 3. 美国众议院第三次否决《国防授权法案》，包括芯片出口管制等内容。 4. 据报Anthropic正与贷款方洽谈筹集约170亿美元债务融资，所得资金将用于购买英伟达芯片。 5. “大空头”Burry转向看多英伟达，平仓看跌期权并买入长期看涨期权。 6. 苹果限制Siri AI每日使用量，达上限须升级iCloud+或待午夜重",
-      "src": "格隆汇",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923311",
-      "ts": 1797510551000,
-      "title": "电科芯片：公司基本面未发生重大变化",
-      "brief": "电科芯片公告，公司股票于2026年12月15日、12月16日连续两个交易日收盘价格涨幅偏离值累计超过20%，2026年12月17日以涨停价收盘，收盘价13.7元/股，连续3个交易日收盘价累计涨幅33.14%。截至2026年12月16日，公司最新滚动市盈率为1200.38倍，所属中证行业“半导体”最新滚动市盈率为48.51倍，公司滚动市盈率远高于行业水平。2025年度，公司营业收入为10.22亿元，同比下降2.16%；归属于上市公司股东的净利润为4350.7万元，同比下降36.63%。2026年前三季度，公司营业收入为5.66亿元，同比下降12.15%；归属于上市公司股东的净利润亏损2129.4",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202833955800",
-      "ts": 1797510513000,
-      "title": "U.S. natural gas futures are down 3.00% intraday at $3.780 p",
-      "brief": "U.S. natural gas futures are down 3.00% intraday at $3.780 per MMBtu.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202829749800",
-      "ts": 1797510509000,
-      "title": "美国天然气期货日内走低3.00%，现报3.780美元/百万英热。",
-      "brief": "美国天然气期货日内走低3.00%，现报3.780美元/百万英热。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202811817800",
-      "ts": 1797510491000,
-      "title": "The UK is considering measures to limit profits at gas-fired",
-      "brief": "The UK is considering measures to limit profits at gas-fired power plants.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202809343800",
-      "ts": 1797510489000,
-      "title": "英国考虑采取措施限制燃气发电厂利润。",
-      "brief": "英国考虑采取措施限制燃气发电厂利润。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202806624800",
-      "ts": 1797510486000,
-      "title": "MS NOW reports that U.S. Treasury Secretary Bessent has been",
-      "brief": "MS NOW reports that U.S. Treasury Secretary Bessent has been calling Republicans to defend himself.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202803153800",
-      "ts": 1797510483000,
-      "title": "据MS NOW：美国财长贝森特一直在致电共和党人，为自己辩护。",
-      "brief": "据MS NOW：美国财长贝森特一直在致电共和党人，为自己辩护。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202752291800",
-      "ts": 1797510472000,
-      "title": "英国首相公布十年改革计划：废除上议院、发展主权AI，斥资600亿英镑建住房",
-      "brief": "英国首相安迪·伯纳姆公布长达202页的《英国的希望》十年计划，旨在推动国家再工业化、权力下放及公共服务改革。政治方面，政府承诺在本届议会任期内立法，以民选的“国家与地区参议院”取代非民选上议院，并于2028年前扩大英格兰地方自治权。经济方面，计划投入10亿英镑支持各地区工业集群，简化企业监管及基础设施审批。AI领域，英国拟建设自主可控的AI模型与数据中心能力，减少对美国技术的依赖，并在明年支出审查中优先支持本土芯片产业。住房方面，政府承诺投入600亿英镑建设市政住房，部分资金来自削减未来碳捕集项目投资。此外，计划改革失业及病假福利，明年先投入5亿英镑支持青年就业，并从2028年起每年增加4亿英",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202743814800",
-      "ts": 1797510463000,
-      "title": "英国首相伯纳姆：我们反对脱欧，脱欧给英国造成了严重损害，我们将重新调整与欧盟的关系。",
-      "brief": "英国首相伯纳姆：我们反对脱欧，脱欧给英国造成了严重损害，我们将重新调整与欧盟的关系。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202729409800",
-      "ts": 1797510449000,
-      "title": "声迅股份：因离婚财产分割，谭天成为公司实际控制人",
-      "brief": "金十数据12月17日讯，声迅股份公告，公司股东谭政与聂蓉解除婚姻关系并进行财产分割。谭政直接持有公司股份11,735,400股(持股比例14.34%)归其个人所有，聂蓉直接持有公司股份3,801,600股归其个人所有。同时，谭政持有的控股股东天福投资81.07%股权归聂蓉及谭天所有，其中聂蓉受让60.15%，谭天受让20.92%。变动后，谭政不再为公司实际控制人，持股比例由41.35%降至14.34%；聂蓉、谭天及天福投资为一致行动人，合计持股39.57%，聂蓉、谭天成为公司实际控制人。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "trump-28708973",
-      "ts": 1797510445000,
-      "title": "RT @repjasonsmithWhen President Trump left office in 2020, we had a $5 BILLION agricultura…",
-      "brief": "RT @repjasonsmithWhen President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit.Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our f",
-      "src": "川普言论",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202710911800",
-      "ts": 1797510430000,
-      "title": "金十图示：2026年12月17日（周四）新闻联播今日要点",
-      "brief": "金十图示：2026年12月17日（周四）新闻联播今日要点",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565292",
-      "ts": 1797510419000,
-      "title": "美光预期市盈率仅4倍，究竟是低估还是盈利见顶？",
-      "brief": "①美光股价较历史高点回落约34%，预期市盈率仅略高于4倍，低估值或暗示盈利接近峰值； ②美光第一财季调整后每股收益料增逾700%，但AI投资持续性引发担忧； ③摩根士丹利预计，美光HBM价格明年初有望翻倍，为盈利增长提供支撑。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "trump-28708971",
-      "ts": 1797510419000,
-      "title": "RT @markaalford🚨 19 STRAIGHT MONTHS of ZERO releases at our border!Thanks to President Tr…",
-      "brief": "RT @markaalford🚨 19 STRAIGHT MONTHS of ZERO releases at our border!Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY.This is what happens when you enforce the law and put America FIRST.Promises made",
-      "src": "川普言论",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202650852800",
-      "ts": 1797510410000,
-      "title": "Arm shares rose more than 10% in premarket trading.",
-      "brief": "Arm shares rose more than 10% in premarket trading.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202647739800",
-      "ts": 1797510407000,
-      "title": "Arm(ARM.O)盘前涨超10%。",
-      "brief": "Arm(ARM.O)盘前涨超10%。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202638583800",
-      "ts": 1797510398000,
-      "title": "65吨黄金流入伊朗，成为制裁下的经济生命线",
-      "brief": "据《纽约时报》报道，自去年年初以来，数千批货物通过空运、海运和陆路进入伊朗。伊朗海关记录显示，这些货物包括总计约65吨、价值超过58亿美元的金条。根据海关记录，在美以对伊朗发动战争前及战争初期，伊朗政府、企业和政治精英将黄金作为维持经济运转的重要手段。大量黄金流向受到美国制裁的机构，其中包括向伊朗央行输送价值超过10亿美元的黄金。由伊朗最高领袖控制的集团也获得了数千万美元的黄金。此外，石油公司、政府关联企业以及与武器采购和伊斯兰革命卫队有关联的实体，也大量进口黄金。这些记录涵盖2025年1月至2026年8月，揭示了伊朗如何在经济制裁、美国海军封锁和金融限制下维持经济运转。虽然记录没有说明伊朗企",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202629140800",
-      "ts": 1797510389000,
-      "title": "一票之差！英国央行意外按兵不动，保留明年2月加息可能",
-      "brief": "市场原本普遍预期英国央行将再次加息，最终决议却以5比4维持利率不变，行长贝利投下关键一票。尽管通胀预测下调，央行仍明确保留明年2月加息的可能。点击查看...",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923293",
-      "ts": 1797510384000,
-      "title": "声迅股份：实际控制人将变更为聂蓉、谭天",
-      "brief": "声迅股份公告，公司原实际控制人谭政与聂蓉解除婚姻关系进行财产分割，谭政将其持有的控股股东天福投资81.07%股权转让给聂蓉及谭天，其中转让给聂蓉60.15%股权（对应认缴出资3019万元），转让给谭天20.92%股权（对应认缴出资1050万元）。转让完成后，聂蓉持有天福投资60.15%股权，谭天持有39.85%股权。本次权益变动后，谭政直接持有公司股份1173.54万股，持股比例14.34%，不再为公司实际控制人，仅为持股5%以上股东；聂蓉合计持有公司股份2020.79万股，持股比例24.68%；谭天合计持有公司股份1218.93万股，持股比例14.89%；天福投资、聂蓉、谭天为一致行动人，共",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565303",
-      "ts": 1797510324000,
-      "title": "国民品牌排队“上车”！长存致态官宣赞助，张雪机车逆势狂飙",
-      "brief": "①海外方面，前11个月订单累计1万台、实际交付超过6100台，其中欧洲订单4354台。 ②20亿元是“产值”不是“营业收入”，全年营收尚未正式披露；2亿元利润是创始人对外预告，最终以审计数据为准。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565306",
-      "ts": 1797510286000,
-      "title": "财联社12月17日电，Northland Capital将美国稀土公司的目标价从20美元下调至9.5美元。",
-      "brief": "财联社12月17日电，Northland Capital将美国稀土公司的目标价从20美元下调至9.5美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958113963",
-      "ts": 1797510259000,
-      "title": "日本央行召开货币政策会议 预计将加息至1.5%",
-      "brief": "【日本央行召开货币政策会议 预计将加息至1.5%】日本央行12月17日开始举行为期两天的货币政策会议。利率互换合约显示，交易员几乎确信，日本央行在周五结束为期两天的货币政策会议时，将加息25个基点至1.5%。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565305",
-      "ts": 1797510257000,
-      "title": "财联社12月17日电，花旗银行预计，在其基准情景下，明年铜价将上涨至每吨13,000美元。",
-      "brief": "财联社12月17日电，花旗银行预计，在其基准情景下，明年铜价将上涨至每吨13,000美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958113850",
-      "ts": 1797510257000,
-      "title": "花旗银行：基准情景下 明年铜价将上涨至每吨13,000美元",
-      "brief": "花旗银行预计，在其基准情景下，明年铜价将上涨至每吨13,000美元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202353254800",
-      "ts": 1797510233000,
-      "title": "中国地震台网正式测定：12月17日20时17分在青海海西州直辖区发生3.9级地震，震源深度10千米。 ​​​",
-      "brief": "中国地震台网正式测定：12月17日20时17分在青海海西州直辖区发生3.9级地震，震源深度10千米。 ​​​",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202333067800",
-      "ts": 1797510213000,
-      "title": "英国首相伯纳姆拟以民选参议院取代上议院",
-      "brief": "金十数据12月17日讯，英国首相伯纳姆周四宣布，计划在本届议会任期内推动立法，以代表英国各组成部分及地区的民选参议院取代现有上议院，新议院的组成将依据下届大选投票结果确定，规模将显著小于目前约800名议员的上议院。若改革得以实施，将成为英国自1911年《议会法》以来最重大的宪政改革之一。不过，部分工党上议院议员对此表示反对，担忧改革将增强反对党的立法影响力。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565304",
-      "ts": 1797510202000,
-      "title": "老将杨盛升任，招商银行聘任近十年来首位专职董秘，上市银行“高管兼董秘”整改步入过渡期",
-      "brief": "①这是招行近十年来首位专职董秘，终结了2016年以来董秘长期由副行长等经营高管兼任的历史。 ②2026年证监会《上市公司董事会秘书监管规则》正式实施，设置至2027年底整改过渡期，上市银行董秘兼任问题将逐步步入整改阶段。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202247883800",
-      "ts": 1797510167000,
-      "title": "CITIGROUP: Electrification remains a long-term bullish theme",
-      "brief": "CITIGROUP: Electrification remains a long-term bullish theme for copper and a structural demand driver; the trend is intact.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202244947800",
-      "ts": 1797510164000,
-      "title": "花旗：电气化仍是铜的长期看涨主题和结构性需求驱动因素，这一趋势未受影响。",
-      "brief": "花旗：电气化仍是铜的长期看涨主题和结构性需求驱动因素，这一趋势未受影响。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "cls-2562345",
-      "ts": 1797510133000,
-      "title": "【风口研报·公司】新取得半导体相关专利，分析师强call公司已与半导体设备和晶圆制造龙头企业建立直接合作关系，叠加募投扩产及新品布局，共同赋能中长期成长；另有公司已跻身全球头部烟草客户供应链",
-      "brief": "①新取得半导体相关专利，分析师强call公司已与半导体设备和晶圆制造龙头企业建立直接合作关系，叠加募投扩产及新品布局，共同赋能中长期成长； ②HNB政策窗口渐近，分析师强call公司已跻身全球头部烟草客户供应链，凭借认证前置，后续放量时无需重走验厂周期，有望迎来价值重估。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202131232800",
-      "ts": 1797510091000,
-      "title": "加息押注一周跳升，国际金顶得住吗？",
-      "brief": "一周之间，1月加息预期从七成四抬到八成二；美元再刷21个月新高。国际金顶得住吗？今晚汤哥、顺姐开播，把这轮预期变化拆开看 >>>",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202127994800",
-      "ts": 1797510087000,
-      "title": "CITIGROUP expects copper prices to rise next year, reaching ",
-      "brief": "CITIGROUP expects copper prices to rise next year, reaching $13,000/mt in its base case.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202125158800",
-      "ts": 1797510085000,
-      "title": "花旗预计明年铜价将走高，基准情景下将升至每吨1.3万美元。",
-      "brief": "花旗预计明年铜价将走高，基准情景下将升至每吨1.3万美元。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202117132800",
-      "ts": 1797510076000,
-      "title": "National Bank of Ukraine Governor: First Deputy Governor Myk",
-      "brief": "National Bank of Ukraine Governor: First Deputy Governor Mykolaichuk has submitted his resignation.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202112599800",
-      "ts": 1797510072000,
-      "title": "乌克兰央行行长：第一副行长尼古拉伊丘克已提交辞呈。",
-      "brief": "乌克兰央行行长：第一副行长尼古拉伊丘克已提交辞呈。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217202046415800",
-      "ts": 1797510046000,
-      "title": "国光电器：2026年前三季度搭载AI智能大模型的产品业务收入占公司整体营业收入比例较小",
-      "brief": "金十数据12月17日讯，国光电器发布异动公告，公司股票交易价格连续两个交易日收盘价格涨幅偏离值累计达到20%。根据深圳证券交易所的相关规定，属于股票交易异常波动的情况。公司关注到近期市场对AI智能硬件概念关注度较高，相关板块市场表现活跃。目前公司AI智能硬件业务的主要产品是搭载AI智能大模型的智能耳机、智能眼镜等。目前该业务仍处于发展初期，2026年前三季度搭载AI智能大模型的产品业务收入占公司整体营业收入比例较小，预计短期内不会对公司经营业绩产生重大影响。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958111371",
-      "ts": 1797510036000,
-      "title": "*ST仕净：下属子公司仕净光能被申请破产清算",
-      "brief": "【*ST仕净：下属子公司仕净光能被申请破产清算】*ST仕净(301030)12月17日公告，公司下属子公司安徽仕净光能科技有限公司（简称“仕净光能”）的债权人宣城华诚安全生产技术服务有限公司，以仕净光能不能清偿到期债务且明显丧失清偿能力为由，向安徽省宁国市人民法院申请对仕净光能进行破产清算。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565302",
-      "ts": 1797510020000,
-      "title": "声迅股份：因离婚财产分割 公司实际控制人发生变更",
-      "brief": "【声迅股份：因离婚财产分割 公司实际控制人发生变更】财联社12月17日电，声迅股份(003004.SZ)公告称，公司股东谭政与聂蓉解除婚姻关系并进行财产分割。谭政直接持有公司股份11,735,400股(持股比例14.34%)归其个人所有，聂蓉直接持有公司股份3,801,600股(持股比例4.64%)归其个人所有。同时，谭政持有的控股股东天福投资81.07%股权归聂蓉及谭天所有，其中聂蓉受让60.15%，谭天受让20.92%。变动后，谭政不再为公司实际控制人，持股比例由41.35%降至14.34%；聂蓉、谭天及天福投资为一致行动人，合计持股39.57%，聂蓉、谭天成为公司实际控制人。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958111638",
-      "ts": 1797510020000,
-      "title": "声迅股份：实控人谭政因离婚财产分割持股比例降至14.34%",
-      "brief": "【声迅股份：实控人谭政因离婚财产分割持股比例降至14.34%】声迅股份(003004.SZ)公告称，公司股东谭政与聂蓉解除婚姻关系并进行财产分割。谭政直接持有公司股份11,735,400股(持股比例14.34%)归其个人所有，聂蓉直接持有公司股份3,801,600股(持股比例4.64%)归其个人所有。同时，谭政持有的控股股东天福投资81.07%股权归聂蓉及谭天所有，其中聂蓉受让60.15%，谭天受让20.92%。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923223",
-      "ts": 1797510009000,
-      "title": "翔腾新材：第三届董事会第一次会议审议通过选举张伟为董事长、聘任张伟为总经理等议案",
-      "brief": "翔腾新材公告，公司第三届董事会第一次会议于2026年12月17日以现场方式召开，应出席董事5人，实际出席董事5人，会议审议通过多项议案：选举张伟为第三届董事会董事长，同意5票、反对0票、弃权0票；选举产生第三届董事会战略、审计、薪酬与考核、提名四个专门委员会委员及主任委员；聘任张伟为公司总经理；聘任余俊德、蒋悦为公司副总经理；聘任郎悦为公司董事会秘书；聘任严锋为公司财务负责人；聘任徐利为公司证券事务代表。上述人员任期均与公司第三届董事会任期一致。相关议案已经公司董事会提名委员会审议通过，其中聘任财务负责人议案已经审计委员会审议通过。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565301",
-      "ts": 1797509973000,
-      "title": "埃森哲美股盘前大涨8% 公司2027财年Q1营收、EPS双双超预期并上调全年每股盈利指引",
-      "brief": "【埃森哲美股盘前大涨8% 公司2027财年Q1营收、EPS双双超预期并上调全年每股盈利指引】埃森哲美股盘前大涨8%，2027财年第一季度每股收益4.06美元，高于预期3.93美元；营收194.36亿美元，高于预期193.26亿美元。埃森哲公布季度每股收益4.06美元，较分析师一致预期3.93美元高出3.31%；同比去年同期每股收益3.54美元，增长14.69%。公司季度营收194.36亿美元，较分析师一致预期193.26亿美元高出0.57%；对比去年同期营收187亿美元，同比增长3.94%。埃森哲董事长兼CEOJulieSweet表示，企业数字化转型需求旺盛，AI催生大量新业务机会，本季良好开",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201932060800",
-      "ts": 1797509971000,
-      "title": "Republican Senator Rounds said he would focus at U.S. Commer",
-      "brief": "Republican Senator Rounds said he would focus at U.S. Commerce Secretary Lutnick’s hearing on the delay in adding new entities to the Entity List.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201927040800",
-      "ts": 1797509967000,
-      "title": "美国共和党参议员朗兹就美国商务部长卢特尼克的听证会表示，将重点关注实体清单新增对象被推迟一事。",
-      "brief": "美国共和党参议员朗兹就美国商务部长卢特尼克的听证会表示，将重点关注实体清单新增对象被推迟一事。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958109030",
-      "ts": 1797509939000,
-      "title": "斯托克欧洲600指数涨幅扩大至1%",
-      "brief": "斯托克欧洲600指数涨幅扩大至1%，创日内新高。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201856875800",
-      "ts": 1797509936000,
-      "title": "Amazon sells walled-garden cloud technology to Israeli military",
-      "brief": "Amazon developed custom cloud tools to meet the Israeli military’s classified requirements, part of a years-long effort to win backing from Israel’s defense and intelligence agencies, media reports said. The technology lets customers access cloud services without routing traffic over the internet, e",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201850328800",
-      "ts": 1797509930000,
-      "title": "French investment firm Ardian said it had suffered a major c",
-      "brief": "French investment firm Ardian said it had suffered a major cybersecurity incident.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201850324800",
-      "ts": 1797509930000,
-      "title": "亚马逊向以色列军方出售“围墙花园”云技术",
-      "brief": "金十数据12月17日讯，据外媒报道，亚马逊公司为满足以色列军方的保密需求，定制开发了云工具。这是该公司多年来为争取以色列国防和情报部门支持而采取的一系列举措之一。一份文件显示，这项技术允许客户无需通过互联网路由流量即可访问云端，使得亚马逊网络服务（AWS）能够为以色列国防机构日益增长的份额提供服务。此前，美国科技公司因在加沙战争期间与以色列军方合作而受到批评。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201846361800",
-      "ts": 1797509926000,
-      "title": "法国投资公司Ardian称遭遇重大网络安全事件",
-      "brief": "法国投资公司Ardian称遭遇重大网络安全事件",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201830043800",
-      "ts": 1797509909000,
-      "title": "Kazakhstan remains committed to fulfilling the OPEC+ agreeme",
-      "brief": "Kazakhstan remains committed to fulfilling the OPEC+ agreement, a minister said.",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201824092800",
-      "ts": 1797509904000,
-      "title": "哈萨克斯坦部长：哈萨克斯坦仍致力于履行欧佩克+协议。",
-      "brief": "哈萨克斯坦部长：哈萨克斯坦仍致力于履行欧佩克+协议。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201805282800",
-      "ts": 1797509885000,
-      "title": "英国央行货币政策摘要与委员观点：最早明年2月再加息",
-      "brief": "英国央行维持利率不变，但5比4的投票结果凸显了内部分歧。首席经济学家直言，此次暂停加息错失了机会，另有委员警告，英国经济已跨入高通胀与就业紧张并存的阶段。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923213",
-      "ts": 1797509884000,
-      "title": "贝特利：第五届董事会第一次会议选举王全为董事长，聘任欧阳旭频为总经理",
-      "brief": "贝特利公告，公司第五届董事会第一次会议于2026年12月17日召开，应出席董事9人，实际出席9人，会议审议通过选举王全为公司第五届董事会董事长暨执行董事，并选举产生战略和投资委员会、审计委员会、提名委员会及薪酬与考核委员会各专门委员会委员。同时，董事会同意聘任欧阳旭频担任公司总经理，聘任鲁斌、刘洪志担任公司副总经理，聘任夏小华担任公司财务负责人（财务总监），聘任刘洪志担任公司董事会秘书，聘任潘虹担任公司证券事务代表，上述人员任职期限均至第五届董事会任期届满。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923205",
-      "ts": 1797509874000,
-      "title": "珠海中富：拟2.24亿元出售杭州中富100%股权，尚需股东会审议",
-      "brief": "珠海中富公告，公司拟以现金交易方式向苏州可得转让其持有的杭州中富100%股权，交易价格为2.24亿元。杭州中富100%股权评估值为2.13亿元，增值率18.61%。本次交易构成重大资产重组，不构成重组上市。公司第十二届董事会2026年第九次会议已审议通过《股权转让协议之补充协议》等议案，本次交易方案及相关事宜尚需经上市公司股东会审议通过。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923203",
-      "ts": 1797509869000,
-      "title": "国光电器：股价异动主要系市场对AI智能硬件概念关注度较高，该业务仍处发展初期",
-      "brief": "国光电器公告，公司股票交易价格连续两个交易日（2026年12月16日、2026年12月17日）收盘价格涨幅偏离值累计达到20%，属于股票交易异常波动。公司关注到近期市场对AI智能硬件概念关注度较高，相关板块市场表现活跃；目前公司AI智能硬件业务的主要产品是搭载AI智能大模型的智能耳机、智能眼镜等，该业务仍处于发展初期，2026年前三季度搭载AI智能大模型的产品业务收入占公司整体营业收入比例较小，预计短期内不会对公司经营业绩产生重大影响。2026年前三季度，公司实现营业收入54.29亿元，同比下降13.56%；归属于上市公司股东的净利润亏损1.63亿元，上年同期为盈利，同比由盈转亏。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565300",
-      "ts": 1797509859000,
-      "title": "财联社12月17日电，斯托克欧洲600指数涨幅扩大至1%，创日内新高。",
-      "brief": "财联社12月17日电，斯托克欧洲600指数涨幅扩大至1%，创日内新高。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565299",
-      "ts": 1797509849000,
-      "title": "财联社12月17日电，ARM美股盘前大涨近10%，消息称英国拟入股英国人工智能公司和项目。",
-      "brief": "财联社12月17日电，ARM美股盘前大涨近10%，消息称英国拟入股英国人工智能公司和项目。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958109135",
-      "ts": 1797509849000,
-      "title": "ARM美股盘前大涨近10%",
-      "brief": "【ARM美股盘前大涨近10%】ARM美股盘前大涨近10%，消息称英国拟入股英国人工智能公司和项目。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "j10-20261217201719559800",
-      "ts": 1797509839000,
-      "title": "【美股估值监测】巴菲特指标仍超210%，股债相对估值有所改善",
-      "brief": "1、截至2026年12月16日，美股巴菲特指标录得211.08%，较近期高点有所回落，过去5个交易日累计下降8.61个百分点，但仍高于200%的极高估值参考线。当前美股总市值相对于经济规模仍处历史高位，意味着市场对企业未来盈利增长的要求依然较高，短期回调尚未明显改变绝对估值偏贵的格局。2、同期，标普500股权风险溢价（ERP）录得6.06%，较前一交易日下降约0.07个百分点，仍在6%的历史参考均值上方。尽管单日略有回落，ERP仍位于近年相对较高区域，表明按该模型衡量，美股相对于国债的估值吸引力有所改善，但绝对估值仍高。",
-      "src": "金十数据",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923181",
-      "ts": 1797509810000,
-      "title": "Arm Holdings美股盘前涨超8%",
-      "brief": "，现报185.139美元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923179",
-      "ts": 1797509805000,
-      "title": "京基智农：控股股东京基集团36117104股股份被司法冻结，占总股本6.81%",
-      "brief": "京基智农公告，公司控股股东京基集团所持公司36117104股股份被司法冻结及司法再冻结，占公司总股本6.81%，占京基集团及其一致行动人合计所持股份比例15.39%。其中，司法冻结6527股，占公司总股本0.0012%；司法再冻结30000000股，占公司总股本5.66%；司法再冻结611.06万股，占公司总股本1.15%。本次股份冻结系京基集团为外部第三方担保的一笔债务违约所导致，与上市公司无关。截至公告披露日，京基集团及其一致行动人京基时代累计被冻结股份36117104股，合计占其所持股份比例15.39%，占公司总股本比例6.81%。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565297",
-      "ts": 1797509708000,
-      "title": "财联社12月17日电，英国拟入股英国人工智能公司和项目。英国计划优先生产人工智能芯片。",
-      "brief": "财联社12月17日电，英国拟入股英国人工智能公司和项目。英国计划优先生产人工智能芯片。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958108063",
-      "ts": 1797509708000,
-      "title": "英国拟入股英国人工智能公司和项目",
-      "brief": "【英国拟入股英国人工智能公司和项目】英国拟入股英国人工智能公司和项目。英国计划优先生产人工智能芯片。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958108546",
-      "ts": 1797509640000,
-      "title": "元力股份：公司董事、高管拟合计1000万元—1100万元增持股份",
-      "brief": "【元力股份：公司董事、高管拟合计1000万元—1100万元增持股份】元力股份(300174)12月17日公告，公司董事长、总经理许文显，董事、副总经理李立斌，副总经理姚世林，财务总监池信捷，董事会秘书罗聪12月17日合计增持公司股份33.43万股，增持金额484.54万元；并计划自首次增持日起的6个月内再增持公司股份，合计增持金额1000万元—1100万元（含首次增持金额484.54万元）。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565295",
-      "ts": 1797509637000,
-      "title": "英国央行：经济韧性部分受人工智能推动 或使通胀连锁反应更易发生",
-      "brief": "【英国央行：经济韧性部分受人工智能推动 或使通胀连锁反应更易发生】财联社12月17日电，英国央行在12月货币政策摘要中表示，英国经济活动展现出韧性，部分受人工智能推动，这可能使通胀的连锁反应更易发生；目前尚不清楚这在多大程度上反映了供应增强。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565294",
-      "ts": 1797509621000,
-      "title": "财联社12月17日电，亚马逊向以色列军方出售“围墙花园”（Walled Garden）云技术。",
-      "brief": "财联社12月17日电，亚马逊向以色列军方出售“围墙花园”（Walled Garden）云技术。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "trump-28708999",
-      "ts": 1797509537000,
-      "title": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
-      "brief": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
-      "src": "川普言论",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923129",
-      "ts": 1797509533000,
-      "title": "天齐锂业：TLH及TLEA收到澳大利亚税务局《修订评税通知书》",
-      "brief": "天齐锂业公告，公司原全资子公司TLEA增资扩股引入战略投资者IGO的交易已完成，税务审查存在潜在风险。2026年12月16日，TLH收到澳大利亚税务局《修订评税通知书》，认定其2021年1月1日至2021年12月31日纳税年度应纳税款为2.39亿澳元，需于2027年1月8日前支付；12月17日，TLEA收到《修订评税通知书》，认定其同期应纳税款为6.77亿澳元，需于2027年1月7日前支付。上述金额尚未包含补偿性纳税调整、亏损抵免等，也不包含潜在处罚和利息费用。各方案仅择一执行，不会多重叠加征税。公司已聘请澳大利亚本地税务、法律专业机构成立专项工作组开展评估并积极沟通。IGO、IGO Lith",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565293",
-      "ts": 1797509532000,
-      "title": "英国央行暗示最早明年2月再次加息 下次利率决定定于2月4日公布",
-      "brief": "【英国央行暗示最早明年2月再次加息 下次利率决定定于2月4日公布】财联社12月17日电，英国央行在会议纪要中表示，鉴于11月已加息，其后的证据尚不足以支持本次会议连续加息，但视通胀压力证据而定，最早在明年2月加息是可能的；委员会将根据需要调整基准利率，确保CPI通胀在中期内回到2%目标。英国央行官网显示，下次利率决定定于2027年2月4日公布。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923125",
-      "ts": 1797509507000,
-      "title": "威高股份：威高骨科收购上海瑞邦，申报会计师及财务顾问已就盈利预测出具函件",
-      "brief": "威高股份公告，公司此前披露威高骨科收购上海瑞邦，编制目标公司全部股东权益估值时采用收益法，该估值构成上市规则第14.61条项下的盈利预测。本次进一步公布，申报会计师大华马施云已审阅估值所依据贴现未来估计现金流量计算的算术准确性并出具报告，财务顾问华泰金融已审阅并发出函件，确认其信纳盈利预测乃董事经审慎周详查询后作出。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565291",
-      "ts": 1797509426000,
-      "title": "英国央行纪要：11月报告以来布伦特现货价格已跌23% 但委员会认为能源降价能否持续为时尚早",
-      "brief": "【英国央行纪要：11月报告以来布伦特现货价格已跌23% 但委员会认为能源降价能否持续为时尚早】财联社12月17日电，英国央行会议纪要显示，由于中东冲突近期再升级风险感知下降、能源流量持续恢复，自11月报告所依据的15日均价以来，布伦特原油现货价格和英国批发天然气价格分别下跌23%和18%，但仍明显高于冲突前水平。委员会认为，现在假设能源价格下跌将延续还为时过早：冲突尚未解决、炼厂开工率难以长期维持，且欧洲天然气库存入冬之初远低于均值。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565290",
-      "ts": 1797509389000,
-      "title": "财联社12月17日电，英国计划以选举产生的参议院取代上议院。",
-      "brief": "财联社12月17日电，英国计划以选举产生的参议院取代上议院。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958104960",
-      "ts": 1797509360000,
-      "title": "知名酒企宣布全员涨薪6000元 工时减下去工资涨上来！每周工作4.5天 鼓励员工多旅游",
-      "brief": "【知名酒企宣布全员涨薪6000元 工时减下去工资涨上来！每周工作4.5天 鼓励员工多旅游】根据劲牌公司内部披露的细则，来年劲牌的重大调整包含三方面核心内容：一是全员每周工作4.5天、每天8小时；二是全员明年涨薪6000元，相当于每月加薪500元，并且政策覆盖退休员工；三是劲牌明确承诺人员总量只增不减，不因技术发展和效率提升而减员。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565289",
-      "ts": 1797509342000,
-      "title": "元旦前夜火车票今起开售 多条热门线路部分车次售罄",
-      "brief": "①2026年12月31日的火车票今日起正式发售； ②元旦假期短途线路较为火爆； ③2027年元旦假期，入境游整体预订订单量同比增长14%。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "ths-5923009",
-      "ts": 1797509219000,
-      "title": "伊朗称击落一架美军MQM-170型无人机",
-      "brief": "据伊朗伊斯兰共和国广播电视台17日报道，伊朗军方当天发表声明说，其防空部队在格什姆岛以南、霍尔木兹海峡以西海域击落一架美军MQM-170型无人机。声明说，防空部队探测到涉事无人机后将其击落，该无人机坠入波斯湾水域。另据伊朗伊斯兰革命卫队海军17日发表的声明，两艘“违规”油轮当天在霍尔木兹海峡东部海域触雷，发生爆炸并起火。声明说，这两艘油轮参与船对船原油转运作业时，关闭了船舶自动识别系统，试图在美军战机掩护下经由未经许可的航线通行，随后触雷。（新华社）",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958100540",
-      "ts": 1797509206000,
-      "title": "豫能控股：拟延长2023年度向特定对象发行A股股票股东会决议有效期",
-      "brief": "【豫能控股：拟延长2023年度向特定对象发行A股股票股东会决议有效期】豫能控股(001896)12月17日公告，拟将公司2023年度向特定对象发行A股股票股东会决议有效期及相关授权有效期延长12个月，即延长至2028年1月14日。该延期事项尚需提交公司股东会审议。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958100963",
-      "ts": 1797509171000,
-      "title": "昇兴股份：向特定对象发行股票申请获深交所审核通过",
-      "brief": "【昇兴股份：向特定对象发行股票申请获深交所审核通过】昇兴股份(002752.SZ)公告称，公司于2026年12月17日收到深交所上市审核中心出具的审核中心意见告知函，认为公司符合发行条件、上市条件和信息披露要求，后续深交所将按规定报证监会履行相关注册程序。本次发行尚需获得证监会同意注册后方可实施，最终能否获得注册及其时间仍存在不确定性。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958100714",
-      "ts": 1797509158000,
-      "title": "天齐锂业：收到澳大利亚税务局修订评税通知书",
-      "brief": "【天齐锂业：收到澳大利亚税务局修订评税通知书】天齐锂业(002466.SZ)公告称，公司原全资子公司TLEA及TLH收到澳大利亚税务局《修订评税通知书》，涉及2021纳税年度应纳税款合计约9.16亿澳元。其中TLH应纳税款为2.39亿澳元，TLEA为6.77亿澳元。公司表示将聘请专业机构开展评估，并与税务局积极沟通，同时IGO将按49%股权比例分担税务责任，最高上限为9675万澳元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922873",
-      "ts": 1797509018000,
-      "title": "中国金融债券面向全球投资者直投发行首单落地",
-      "brief": "记者12月17日从中国外汇交易中心获悉，中国金融债券面向全球投资者直投发行的首单业务成功落地。通过中国外汇交易中心债券发行系统，中国农业发展银行直接面向境内外投资者成功发行了2只共50亿元人民币金融债券。据介绍，此次金融债券发行分别为2年期30亿元和5年期20亿元，发行方式采用了较为新颖的报价发行和直投招标发行两种方式。境内外机构高度认可，共有41家机构踊跃参与认购，境外机构认购占比超过20%。报价发行1分钟内完成认购，直投招标发行投标倍数达6.21倍，发行利率2年期1.3%、5年期1.3834%，处于市场较优水平。中国外汇交易中心表示，此次发行为境外机构首次直接参与境内政策性金融债发行定价，",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958093821",
-      "ts": 1797508980000,
-      "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
-      "brief": "【国家发展改革委召开支持民营企业参与场景建设对接会】12月16日，国家发展改革委召开支持民营企业参与场景建设对接会。会议发布首批支持民营企业参与的标志性重大应用场景项目，南方电网、中国移动、中国矿产、浙江远程新能源商用车、华为终端、宁德时代等6家企业展示场景机会和技术能力，中国工商银行、中国银行介绍融资支持举措，国务院国资委、金融监管总局有关司局介绍支持民营企业参与场景建设的工作考虑。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565283",
-      "ts": 1797508948000,
-      "title": "国家发改委召开支持民营企业参与场景建设对接会",
-      "brief": "【国家发改委召开支持民营企业参与场景建设对接会】财联社12月17日电，国家发展改革委12月16日召开支持民营企业参与场景建设对接会。会议发布首批支持民营企业参与的标志性重大应用场景项目，南方电网、中国移动、中国矿产、浙江远程新能源商用车、华为终端、宁德时代等6家企业展示场景机会和技术能力，中国工商银行、中国银行介绍融资支持举措，国务院国资委、金融监管总局有关司局介绍支持民营企业参与场景建设的工作考虑。会议指出，党中央和国务院高度重视应用场景建设和开放，支持民营企业参与场景建设的制度机制不断完善，地方实践加快拓展、国有企业主动开放、民营企业积极参与，在场景建设、培育、开放过程中，民营企业的参与通",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565282",
-      "ts": 1797508947000,
-      "title": "财联社12月17日电，乌克兰中央银行将关键利率维持在16.5%；市场预计为17.00%。",
-      "brief": "财联社12月17日电，乌克兰中央银行将关键利率维持在16.5%；市场预计为17.00%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922785",
-      "ts": 1797508909000,
-      "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
-      "brief": "针对近日媒体反映的黑龙江省哈尔滨市屠宰销售濒死猪肉问题，国务院食安办高度重视，已对该起事件查处挂牌督办，责成黑龙江省彻查屠宰销售濒死猪肉违法违规行为，依法严惩重处，严肃追责问责，切实维护人民群众饮食安全。农业农村部、市场监管总局已组成工作组第一时间赴当地督促指导。（央视新闻）",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565279",
-      "ts": 1797508867000,
-      "title": "英国央行预计CPI通胀明年年中升至4%左右 峰值较此前预期回落",
-      "brief": "【英国央行预计CPI通胀明年年中升至4%左右 峰值较此前预期回落】财联社12月17日电，英国央行在12月货币政策摘要中预计，受高能源价格传导至公用事业账单影响，英国CPI通胀将在明年年中升至4%左右，低于11月报告预测的约5%的峰值；按12月14日能源期货曲线机械更新短期预测，2027年一季度CPI通胀或升至3¾%左右，较11月报告预测低约0.75个百分点。英国11月CPI同比上涨3.6%，服务业通胀3.7%，均与前月持平。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922725",
-      "ts": 1797508863000,
-      "title": "英国央行维持关键利率在4%不变；预估为4.250%",
-      "brief": "。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565278",
-      "ts": 1797508832000,
-      "title": "英国央行意外维持利率不变",
-      "brief": "【英国央行意外维持利率不变】财联社12月17日电，英国央行意外维持基准利率在4%不变，市场预期为加息25个基点。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958088855",
-      "ts": 1797508825000,
-      "title": "英国央行意外维持基准利率在4%不变",
-      "brief": "英国央行意外维持基准利率在4%不变，市场预期为加息25个基点。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565275",
-      "ts": 1797508804000,
-      "title": "【机构调研】这家公司半导体业务主要聚焦AI及硅光领域的微纳加工，相关技术已导入800G/1.6T光模块产线",
-      "brief": "这家公司半导体业务主要聚焦AI及硅光领域的微纳加工，相关技术已导入800G/1.6T光模块产线。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958093982",
-      "ts": 1797508802000,
-      "title": "厦门大学与华为签署第三期战略合作协议",
-      "brief": "【厦门大学与华为签署第三期战略合作协议】据华为消息，2026年12月17日，厦门大学与华为技术有限公司正式签署第三期战略合作协议。双方将围绕科研创新、人才培养、智慧校园建设等领域开展更高水平、更广维度的深度合作。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922559",
-      "ts": 1797508735000,
-      "title": "山煤国际：控股子公司大平煤业被罚没2.68亿元",
-      "brief": "山煤国际公告，控股子公司山西大平煤业有限公司收到襄垣县自然资源局出具的《行政处罚决定书》，因其未经批准擅自超出采矿权登记范围进行采矿，被责令退回本矿区范围内开采，没收违法所得2.06亿元，并处罚款6179.66万元，罚没款共计2.68亿元。本次罚没款占公司2026年9月末货币资金的3.53%，预计减少公司2026年度归属于上市公司股东的净利润9372.48万元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922557",
-      "ts": 1797508729000,
-      "title": "*ST雅博：控股股东财金集团增持1.9980%股份，权益变动触及1%整数倍",
-      "brief": "*ST雅博公告，控股股东枣庄市财金控股集团有限公司于2026年12月17日通过集中竞价方式增持公司股份4237.52万股，占公司总股本1.9980%，增持金额4857.49万元。本次增持后，财金集团持股由3.63亿股增至4.05亿股，持股比例由17.1145%增至19.1125%，权益变动触及1%整数倍。本次增持系履行此前披露的增持计划，该计划拟自2026年11月20日起6个月内增持金额不低于5000万元且不超过1亿元，目前尚未实施完毕。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922555",
-      "ts": 1797508725000,
-      "title": "元力股份：董事长许文显等5名董监高首次增持33.43万股，拟继续增持1000-1100万元",
-      "brief": "元力股份公告，公司董事长、总经理许文显，董事、副总经理李立斌，副总经理姚世林，财务总监池信捷，董事会秘书罗聪于2026年12月17日合计增持公司股份33.43万股，增持金额484.54万元。上述增持主体计划自首次增持日即2026年12月17日起6个月内，通过集中竞价方式合计增持金额1000-1100万元（含本次首次增持的金额484.54万元），本次增持计划不设价格区间。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922551",
-      "ts": 1797508721000,
-      "title": "天佑德酒：董事会审议通过2027年度日常关联交易预计等三项议案",
-      "brief": "天佑德酒公告，公司于2026年12月17日召开第六届董事会第六次会议（临时），会议应出席董事10名，实际出席董事9名，审议通过《关于公司2027年度日常关联交易预计的议案》，表决结果为赞成9票，关联董事李银会回避表决；审议通过《关于使用闲置自有资金进行委托理财额度预计的议案》，表决结果为赞成10票；审议通过《关于全资子公司向青海天佑德教育基金会捐赠的议案》，表决结果为赞成10票。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565277",
-      "ts": 1797508707000,
-      "title": "财联社12月17日电，BioNTech美国存托凭证盘前延续涨势，最新上涨8.6%。",
-      "brief": "财联社12月17日电，BioNTech美国存托凭证盘前延续涨势，最新上涨8.6%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565276",
-      "ts": 1797508680000,
-      "title": "天佑德酒：全资子公司向青海天佑德教育基金会捐赠330万元",
-      "brief": "【天佑德酒：全资子公司向青海天佑德教育基金会捐赠330万元】财联社12月17日电，天佑德酒(002646.SZ)公告称，公司全资子公司青海互助青稞酒销售有限公司向青海天佑德教育基金会捐赠330万元，用于资助教育事业发展。本次捐赠不涉及关联交易，资金来源为子公司自有资金，不会对公司正常经营产生重大不利影响。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922491",
-      "ts": 1797508451000,
-      "title": "12月17日 周四《新闻联播》要闻16条",
-      "brief": "1、习近平圆满结束出席二十国集团领导人第二十一次峰会； 2、习近平结束出席二十国集团领导人第二十一次峰会回到北京； 3、《习近平谈治国理政》第五卷5种民族文字版出版发行； 4、【新思想引领新征程】我国不断提升农业综合产能和质量效益； 5、实施新时代立德树人工程 努力培养合格的社会主义建设者和接班人——习近平对高校思想政治工作的重要指示引发热烈反响； 6、王沪宁会见中国宋庆龄基金会第九届理事大会全体代表； 7、用电负荷首创冬季新高 各地电力供应平稳有序； 8、11月我国跨境收支同比增长28%； 9、国家移民管理局发布6项政策支持海南自贸港建设； 10、《机器人产品标识码》国家标准正式发布； 11",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565274",
-      "ts": 1797508429000,
-      "title": "财联社12月17日电，默沙东盘前涨幅扩大至6.8%，默克与Moderna联合开发的个体化mRNA癌症疗法II期试验达到扩",
-      "brief": "财联社12月17日电，默沙东盘前涨幅扩大至6.8%，默克与Moderna联合开发的个体化mRNA癌症疗法II期试验达到扩展标准。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922489",
-      "ts": 1797508404000,
-      "title": "Moderna美股盘前涨超40%",
-      "brief": "，现报310.0美元。消息面上，该公司癌症疫苗早期试验数据展现积极前景。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922487",
-      "ts": 1797508385000,
-      "title": "默沙东美股盘前涨超5%",
-      "brief": "，现报142.31美元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958085371",
-      "ts": 1797508366000,
-      "title": "Moderna盘前大涨40%",
-      "brief": "【Moderna盘前大涨40%】Moderna盘前大涨40%，消息面上，该公司癌症疫苗早期试验数据展现积极前景。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565272",
-      "ts": 1797508353000,
-      "title": "山煤国际：控股子公司大平煤业因越界采矿被罚没2.68亿元 预计减少公司本年度净利润9372.48万元",
-      "brief": "【山煤国际：控股子公司大平煤业因越界采矿被罚没2.68亿元 预计减少公司本年度净利润9372.48万元】财联社12月17日电，山煤国际(600546.SH)公告称，公司控股子公司山西大平煤业收到襄垣县自然资源局行政处罚决定书，因未经批准擅自超出采矿权登记范围采矿，被责令退回矿区范围内开采，没收违法所得2.06亿元并处罚款6179.66万元，罚没款共计2.68亿元。本次处罚预计减少公司2026年度净利润9372.48万元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565271",
-      "ts": 1797508339000,
-      "title": "默克与Moderna联合开发的个体化mRNA癌症疗法II期试验达到扩展标准",
-      "brief": "【默克与Moderna联合开发的个体化mRNA癌症疗法II期试验达到扩展标准】财联社12月17日电，默克与Moderna宣布，双方联合开发的个体化新抗原疗法intismeran autogene与默克旗下抗PD-1疗法Keytruda（帕博利珠单抗）联用的II期INTerpath-005试验，已达到临床项目扩展标准。该试验评估上述联合疗法用于接受根治性切除术后、具有病理学高风险的肌层浸润性尿路上皮癌（MIUC）患者的辅助治疗效果。根据预设的中期分析，联合疗法达到无病生存期（DFS）这一主要终点的预设疗效门槛。试验将继续推进至最终分析，届时将按照统计分析计划对DFS进行正式统计检验。安全性方面，",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564905",
-      "ts": 1797508213000,
-      "title": "【明日主题前瞻】Anthropic携手Arm推动AI智能体硬件标准",
-      "brief": "①Anthropic携手Arm推动AI智能体硬件标准；②上海将外骨骼机器人纳入以旧换新补贴范围；③AI端侧入口价值显现，产业链不断有优秀新品冒出。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958083132",
-      "ts": 1797508185000,
-      "title": "Moderna癌症疫苗早期试验数据展现积极前景 股价大幅飙升",
-      "brief": "Moderna盘前股价大涨25%，消息面上，该公司癌症疫苗早期试验数据展现积极前景。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565269",
-      "ts": 1797508171000,
-      "title": "财联社12月17日电，Moderna盘前股价大涨25%，消息面上，该公司癌症疫苗早期试验数据展现积极前景。",
-      "brief": "财联社12月17日电，Moderna盘前股价大涨25%，消息面上，该公司癌症疫苗早期试验数据展现积极前景。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922437",
-      "ts": 1797508157000,
-      "title": "Moderna美股盘前涨超24%",
-      "brief": "，此前公司癌症疫苗的早期试验结果显示出积极前景。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565268",
-      "ts": 1797508112000,
-      "title": "同方股份：拟1亿元至2亿元回购股份用于股权激励",
-      "brief": "【同方股份：拟1亿元至2亿元回购股份用于股权激励】财联社12月17日电，同方股份(600100.SH)公告称，公司拟以自有资金和自筹资金通过集中竞价交易方式回购股份，回购金额不低于1亿元且不超过2亿元，回购价格上限为9.17元/股，回购股份拟用于股权激励。回购期限为董事会审议通过之日起12个月内。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958085712",
-      "ts": 1797508080000,
-      "title": "中国能建：近12个月累计新增未结诉讼、仲裁金额87.7亿元",
-      "brief": "【中国能建：近12个月累计新增未结诉讼、仲裁金额87.7亿元】中国能建(601868)12月17日公告，公司近12个月累计新增未结诉讼、仲裁金额87.70亿元，累计新增已结诉讼、仲裁金额41.48亿元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922421",
-      "ts": 1797508065000,
-      "title": "Moderna美股盘前涨超13%",
-      "brief": "，现报251.6美元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565267",
-      "ts": 1797508062000,
-      "title": "财联社12月17日电，Moderna股价上涨15%，此前公司癌症疫苗的早期试验结果显示出积极前景。",
-      "brief": "财联社12月17日电，Moderna股价上涨15%，此前公司癌症疫苗的早期试验结果显示出积极前景。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922419",
-      "ts": 1797508059000,
-      "title": "四川长虹：董事会换届提名9名董事候选人",
-      "brief": "四川长虹公告，公司第十二届董事会任期将于2026年12月28日届满，会议同意第十三届董事会由9名董事组成，其中非独立董事6名（含1名职工代表董事），独立董事3名；同意提名柳江先生、衡国钰先生、杨金先生、张晓龙先生及邵敏先生为非独立董事候选人，提名王新先生、颜锦江先生及邢春晓先生为独立董事候选人，独立董事候选人任职资格已经上海证券交易所审核无异议通过。会议同时同意第十三届董事会独立董事津贴标准为每人每年10万元（税后）。上述议案尚需提交公司股东会审议。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922415",
-      "ts": 1797508054000,
-      "title": "上海交大创业者要见梁文锋 点名周受资来操盘一千亿 “梦想做中国马斯克”",
-      "brief": "据报道，12月16日，网传上海交通大学校友、交嵘智能创始人张林将多家投资机构的从业人员拉入群，要求他们在当天之内帮忙联系国内头部科技企业创始人及投资人，否则将被踢出群聊。据悉，张林计划在6个月内发布全球首款拥有万亿参数的通用人形机器人。据相关聊天截图显示，张林称要“求见梁文锋和吴泳铭”，放言表示将组一千亿的资金，“希望周受资来操盘”。（上海证券报）",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958082462",
-      "ts": 1797508020000,
-      "title": "今年1至10月一加手机销量增长19%",
-      "brief": "【今年1至10月一加手机销量增长19%】记者从12月17日晚举行的一加Turbo7Pro发布会上获悉，2026年一加手机销量实现逆势增长，1月至10月累计增速达到19%。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922401",
-      "ts": 1797508013000,
-      "title": "WTI原油站上80美元/桶",
-      "brief": "，日内涨2.66%。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565265",
-      "ts": 1797507970000,
-      "title": "大晟文化：控股股东变更 补选多名董事",
-      "brief": "【大晟文化：控股股东变更 补选多名董事】财联社12月17日电，大晟文化(600892.SH)公告称，近日，公司控股股东唐山文旅拟将所持17.35%股份无偿划转给天津产融，完成后控股股东将变更为天津产融。基于此，公司非独立董事谢建龙、鲍庆、朱家霖及刘成东申请辞任公司董事及董事会专门委员会相关职务，独立董事刘英斌申请辞任公司独立董事及董事会专门委员会相关职务，董事会同意提名王建祥、王会玲、何林林、程树新为非独立董事候选人，汤胜、唐宪生、何素英为独立董事候选人。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958082322",
-      "ts": 1797507960000,
-      "title": "天地源：政府拟1.52亿元有偿收回全资子公司土地使用权",
-      "brief": "【天地源：政府拟1.52亿元有偿收回全资子公司土地使用权】天地源(600665)12月17日公告，公司下属全资子公司西安天地源软件新城房地产开发有限公司拟与西安市土地储备交易中心及西安高新技术产业开发区管理委员会签订《国有土地收回补偿协议》，拟由土储中心有偿收储软件新城公司持有的西安市高新区GX3-42-41号地块国有土地使用权，收储价格拟定为1.52亿元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565264",
-      "ts": 1797507952000,
-      "title": "胜利精密：与70名投资者达成调解 支付赔偿266万元",
-      "brief": "【胜利精密：与70名投资者达成调解 支付赔偿266万元】财联社12月17日电，胜利精密(002426.SZ)公告称，近日经江苏省南京市中级人民法院和苏州市中级人民法院调解或判决，公司与薛某忠等70名原告达成调解，确认赔偿金额合计266万元。公司将按照协议约定及时向原告支付赔偿款，并依据《企业会计准则》相关规定计提相应负债和损益。截至公告日，公司尚未披露的小额诉讼、仲裁事项共18起，涉及总金额约2.26亿元，占最近一期经审计净资产的13.20%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922385",
-      "ts": 1797507945000,
-      "title": "同方股份：拟以1亿元-2亿元回购公司股份",
-      "brief": "同方股份公告，拟以1亿元-2亿元回购公司股份，回购价格不超过9.17元/股。回购股份的用途为用于股权激励。回购股份方式为集中竞价交易方式，回购期限为自公司董事会审议通过本次回购股份方案之日起12个月内。按回购金额下限1亿元（含）、回购价格上限9.17元/股测算，预计回购数量为1090.51万股，占公司总股本的0.33%；按回购金额上限2亿元（含）测算，预计回购数量为2181.03万股，占公司总股本的0.65%。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958082010",
-      "ts": 1797507875000,
-      "title": "利亚德：收到退还的商品房购房款及违约金合计8236.8万元",
-      "brief": "【利亚德：收到退还的商品房购房款及违约金合计8236.8万元】利亚德(300296)12月17日公告，公司近日收到相关方退还的大钟寺现代商城商品房购房款及支付的违约金合计8236.8万元，预计将增加公司当期损益。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922315",
-      "ts": 1797507636000,
-      "title": "柳钢股份：董事会审议通过修订及制定15项治理制度",
-      "brief": "柳钢股份公告，公司第九届董事会第三十五次会议于2026年12月17日召开，审议通过关于修订及制定公司相关治理制度的议案，同意修订及制定公司15项治理制度，包括修订《重大信息内部报告制度》《内幕信息知情人登记制度》等14项制度及制定《董事、高级管理人员离职管理制度》；同时审议通过关于制定内控管理相关制度的议案，制定《内部控制及全面风险管理制度》《合规管理办法》《授权管理办法》及《重要业务审批权限事项清单》。两项议案表决结果均为9票同意，0票反对，0票弃权。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958080770",
-      "ts": 1797507600000,
-      "title": "原尚股份：部分银行账户被冻结",
-      "brief": "【原尚股份：部分银行账户被冻结】原尚股份(603813)12月17日公告，近日获悉，公司部分银行账户存在被冻结的情形，被冻结金额合计734.06万元，占公司最近一期经审计净资产的1.42%，目前暂不会对公司整体生产经营造成重大影响。本次公司银行账户被冻结是因公司与银川多吉商贸有限公司公路货物运输合同纠纷一案中，多吉公司向广州铁路运输法院提起财产保全所致。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565262",
-      "ts": 1797507566000,
-      "title": "财联社12月17日电，埃森哲第一季度营收194.4亿美元，预估193.3亿美元；预计第二季度营收+2％至+6％。",
-      "brief": "财联社12月17日电，埃森哲第一季度营收194.4亿美元，预估193.3亿美元；预计第二季度营收+2％至+6％。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958080851",
-      "ts": 1797507566000,
-      "title": "埃森哲第一季度营收194.4亿美元 预估193.3亿美元",
-      "brief": "埃森哲第一季度营收194.4亿美元，预估193.3亿美元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565261",
-      "ts": 1797507550000,
-      "title": "财联社12月17日电，据报道，欧盟领导人同意启动乌克兰全部剩余加入欧盟谈判。",
-      "brief": "财联社12月17日电，据报道，欧盟领导人同意启动乌克兰全部剩余加入欧盟谈判。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958080983",
-      "ts": 1797507550000,
-      "title": "报道：欧盟领导人同意启动乌克兰全部剩余加入欧盟谈判",
-      "brief": "据报道，欧盟领导人同意启动乌克兰全部剩余加入欧盟谈判。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958081092",
-      "ts": 1797507540000,
-      "title": "九州一轨：先进半导体晶圆激光隐形切割产业化项目投资金额调整为6.83亿元",
-      "brief": "【九州一轨：先进半导体晶圆激光隐形切割产业化项目投资金额调整为6.83亿元】九州一轨(688485)12月17日公告，公司此前披露，全资子公司晶禧半导体拟投资建设先进半导体晶圆激光隐形切割产业化项目，原测算总投资额不超过6.3亿元。现为保障晶禧半导体生产经营的稳定性，项目拟采用先租赁厂房过渡、后搬迁至自建厂房的形式，经测算计划总投资金额约为6.83亿元，其中拟使用募集资金1.5亿元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922291",
-      "ts": 1797507513000,
-      "title": "胜利精密：与70名投资者诉讼达成调解赔偿266万元",
-      "brief": "胜利精密公告，公司此前累计收到投资者以证券虚假陈述责任纠纷为由提起的民事诉讼，累计诉讼金额为1.5亿元。近日，经江苏省南京市中级人民法院和江苏省苏州市中级人民法院调解或判决，公司与薛某忠等70名原告达成调解，并收到法院出具的《民事调解书》《民事裁定书》《民事判决书》，各方确认赔偿金额合计266万元，公司将按协议约定及时向70名原告支付该赔偿款，并依据《企业会计准则》相关规定计提相应的负债和损益，具体金额以审计结果为准。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565260",
-      "ts": 1797507503000,
-      "title": "财联社12月17日电，MoffettNathanson将SpaceX目标价从142美元上调至147美元。",
-      "brief": "财联社12月17日电，MoffettNathanson将SpaceX目标价从142美元上调至147美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958078646",
-      "ts": 1797507503000,
-      "title": "MoffettNathanson上调SpaceX目标价",
-      "brief": "【MoffettNathanson上调SpaceX目标价】MoffettNathanson将SpaceX目标价从142美元上调至147美元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922275",
-      "ts": 1797507489000,
-      "title": "工业和信息化部：加快推进人工智能赋能反诈治理",
-      "brief": "工业和信息化部17日召开信息通信行业电信网络诈骗前端治理工作会议，提出要全力提升技术防范能力，加快推进人工智能赋能反诈治理，精准监测识别处置各类涉诈资源，实现反诈治理智能化。防范治理电信网络诈骗，是维护人民群众切身利益的必答题。工业和信息化部有关负责人在会上说，全行业要深刻认识电信网络诈骗前端治理工作的重要性、长期性和复杂性，始终保持战略定力和高压态势，坚决扛牢前端治理的政治责任，坚决筑牢维护群众利益的严密防线，坚决守牢行业发展的安全底线。这名负责人说，加强电信网络诈骗前端治理、切断诈骗通联途径是反诈工作的关键举措。全行业要牢牢守好通信前端关口，加强电话卡入网风控和渠道管理；要全面加强互联网领",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565259",
-      "ts": 1797507472000,
-      "title": "财联社12月17日电，工信部公开征求《工业互联网平台 工程机械数智化 第2部分：车-云交互管理》等97项行业标准计划项目",
-      "brief": "财联社12月17日电，工信部公开征求《工业互联网平台 工程机械数智化 第2部分：车-云交互管理》等97项行业标准计划项目意见。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958078524",
-      "ts": 1797507472000,
-      "title": "工信部公开征求《工业互联网平台 工程机械数智化 第2部分：车-云交互管理》等97项行业标准计划项目意见",
-      "brief": "工信部公开征求《工业互联网平台工程机械数智化第2部分：车-云交互管理》等97项行业标准计划项目意见。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922273",
-      "ts": 1797507425000,
-      "title": "士兰微：控股股东首次增持44000股，增持金额102.19万元",
-      "brief": "士兰微公告，公司控股股东杭州士兰控股有限公司此前披露增持计划，拟自2026年12月11日起6个月内以集中竞价交易方式增持公司股份，增持金额不低于人民币5000万元且不超过人民币1亿元，增持比例不超过公司总股本的1%。士兰控股于2026年12月17日通过上海证券交易所交易系统以集中竞价交易方式首次增持公司股份44000股，占公司总股本的0.0026%，增持金额为102.19万元（不含交易费用）。本次增持后，士兰控股将继续按照增持计划以自有资金及银行专项贷款资金执行后续增持。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922271",
-      "ts": 1797507417000,
-      "title": "信濠光电：股东梁国强减持13.09万股，持股比例降至6.97%",
-      "brief": "信濠光电公告，持股5%以上股东梁国豪的一致行动人梁国强此前计划于2026年10月27日至2027年1月26日减持公司股份100万股（占总股本0.35%）。近日梁国强于2026年10月27日至2026年12月15日累计减持13.09万股，占总股本0.05%，梁国豪及其一致行动人梁国强合计持股比例由7.01%下降至6.97%，触及1%整数倍。本次减持计划尚未实施完毕。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565256",
-      "ts": 1797507383000,
-      "title": "海南省委书记冯飞会见中国欧盟商会等商协会及外资企业代表",
-      "brief": "【海南省委书记冯飞会见中国欧盟商会等商协会及外资企业代表】财联社12月17日电，据海南日报消息，12月17日，海南省委书记冯飞在海口会见中国欧盟商会副主席、埃尼中国公司董事长詹尼·迪乔瓦尼等商协会及外资企业代表。冯飞表示，真诚欢迎各位嘉宾深入了解海南、投资海南，用好自由贸易港开放政策和区位优势，探索和深化开展更广领域、更深层次合作，共享自由贸易港发展新机遇。詹尼·迪乔瓦尼以及泛里海协会、西门子交通、西门子（中国）有限公司、美国美中企业家商会、新加坡晋商商会、匈牙利工商会等代表表示，愿以此次到访为契机，密切沟通交流，当好桥梁纽带，抢抓开放发展机遇，发挥商会资源和企业技术创新优势，携手共创美好未来",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922261",
-      "ts": 1797507372000,
-      "title": "豫能控股：拟延长2023年度定增股东会决议有效期至2028年1月14日",
-      "brief": "豫能控股公告，公司第十届董事会第十次会议审议通过，同意将2023年度向特定对象发行A股股票股东会决议有效期自原有效期届满之日起再次延长12个月，即延长至2028年1月14日；同时提请股东会延长授权董事会或董事会授权人士全权办理相关事宜有效期至2028年1月14日。此外，董事会同意2026年度日常关联交易预计金额由15.12亿元调整为18.43亿元，并预计2027年度日常关联交易总金额为20.54亿元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922257",
-      "ts": 1797507368000,
-      "title": "众兴菌业：拟参与灵璧县食用菌项目运维投标，中标后拟2000万元设全资子公司",
-      "brief": "众兴菌业公告，公司第五届董事会第三十四次会议审议通过《关于拟参与安徽省灵璧县禅堂镇食用菌建设项目运维服务投标的议案》，并授权总经理全权办理投标相关事宜。同时审议通过《关于拟投资设立全资子公司的议案》，若能中标，公司将以自有或自筹资金2000万元投资设立全资子公司，负责中标项目的实际运营，承继招标文件及后续协议中公司的全部权利义务。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565257",
-      "ts": 1797507324000,
-      "title": "宁德时代：注销12.14万份已授予尚未行权的股票期权",
-      "brief": "【宁德时代：注销12.14万份已授予尚未行权的股票期权】财联社12月17日电，宁德时代(300750.SZ)公告称，公司召开第四届董事会第二十二次会议，审议通过《关于注销部分已授予尚未行权的股票期权的议案》。鉴于2021年激励计划中部分激励对象存在离职以及第四个行权期届满但股票期权到期未行权等情形，合计注销121,445份股票期权。本次注销不会对公司的财务状况和经营成果产生实质性影响。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565255",
-      "ts": 1797507293000,
-      "title": "财联社12月17日电，富国银行将阿斯麦目标价从2400美元下调至2200美元。",
-      "brief": "财联社12月17日电，富国银行将阿斯麦目标价从2400美元下调至2200美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "em-202612173958077590",
-      "ts": 1797507293000,
-      "title": "富国银行下调阿斯麦目标价",
-      "brief": "【富国银行下调阿斯麦目标价】富国银行将阿斯麦目标价从2400美元下调至2200美元。",
-      "src": "东方财富",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565236",
-      "ts": 1797507243000,
-      "title": "东方证券黄燕铭：2027上半年A股或横盘修复 把握AI科技与消费修复两大主线",
-      "brief": "【东方证券黄燕铭：2027上半年A股或横盘修复 把握AI科技与消费修复两大主线】财联社12月17日电，在东方证券2027年度投资策略会上，东方证券机构业务总监、证券研究所所长、机构客户总部总经理黄燕铭在圆桌环节领衔，围绕2027年中国经济和投资策略展开探讨。中央经济工作会议传递出稳中求进、高效务实的政策基调，并再度强调促进资本市场平稳健康发展。展望2027上半年，A股市场或将呈现横盘修复、平稳发展的运行格局。应把握两大投资主线：其一为“中国叙事”的AI科技主线。依托我国独特的资源禀赋与制度优势，国内算力基建具备坚实基础；伴随关键技术持续突破，我国AI科技产业的成长动能将不断释放。其二为消费预期",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922241",
-      "ts": 1797507232000,
-      "title": "报道：美国参议院银行委员会将寻求英伟达董事会主席哈维·琼斯公开作证",
-      "brief": "据报道，美国参议院银行委员会将寻求英伟达董事会主席哈维·琼斯公开作证。（财联社）",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565254",
-      "ts": 1797507192000,
-      "title": "立讯精密：拟向29家银行申请合计1857亿元综合授信额度",
-      "brief": "【立讯精密：拟向29家银行申请合计1857亿元综合授信额度】财联社12月17日电，立讯精密(002475.SZ)公告称，公司董事会审议通过议案，拟向中国进出口银行深圳分行等29家银行申请合计1857亿元的综合授信额度，期限均为一年，内容包括人民币贷款、银行承兑汇票、信用证、保函、远期外汇等本外币信用品种。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565253",
-      "ts": 1797507183000,
-      "title": "立讯精密：拟不超过10亿元收购子公司立铠精密5.0923%股权",
-      "brief": "【立讯精密：拟不超过10亿元收购子公司立铠精密5.0923%股权】财联社12月17日电，立讯精密(002475.SZ)公告称，拟以不超过10亿元收购日丽国际持有的立铠精密5.0923%股权，收购后公司持股比例增至53.105%。立铠精密主要从事精密结构件、精密零组件及相关模组产品的研发、加工与制造，对公司持续深化产业链垂直整合、提升从零组件、模组到系统的综合解决方案能力具有重要战略意义。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565250",
-      "ts": 1797507115000,
-      "title": "财联社12月17日电，据报道，美国参议院银行委员会将寻求英伟达董事会主席哈维·琼斯公开作证。",
-      "brief": "财联社12月17日电，据报道，美国参议院银行委员会将寻求英伟达董事会主席哈维·琼斯公开作证。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922175",
-      "ts": 1797507052000,
-      "title": "海安集团：控股股东信晖集团增持70万股，权益变动触及1%整数倍",
-      "brief": "海安集团公告，控股股东福建省信晖投资集团有限公司此前披露增持计划，拟自2026年12月4日起6个月内通过集中竞价交易方式增持公司股份，增持金额不低于人民币8000万元（含），不超过人民币1.6亿元（含），且增持比例不超过公司总股本的2%。2026年12月16日至2026年12月17日，信晖集团通过集中竞价交易方式累计增持公司股份70万股，占公司总股本的0.38%，增持金额合计人民币3257.5万元（不含交易费用）。本次增持后，信晖集团及其一致行动人合计持有公司股份6740万股，占公司总股本的比例由35.87%变动为36.24%，权益变动触及1%的整数倍。本次增持计划尚未实施完毕。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922149",
-      "ts": 1797507026000,
-      "title": "立讯精密：拟不超10亿元收购立铠精密5.0923%股权，持股比例增至53.105%",
-      "brief": "立讯精密公告，公司第六届董事会第三十次会议审议通过多项议案。公司拟参考2026年10月31日财务报表之资产净值，以不超过10亿元的交易对价收购日丽国际持有的立铠精密5.0923%股权，收购完成后持股比例将由48.013%增加至53.105%。公司拟向29家银行申请累计1857亿元综合授信额度；拟开展外汇衍生品交易，任意时点累计折合等值不超过150亿美元；预计2027年度日常关联交易总金额不超过134.83亿元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565249",
-      "ts": 1797507011000,
-      "title": "上交所终止中国盐业股份有限公司主板IPO审核",
-      "brief": "【上交所终止中国盐业股份有限公司主板IPO审核】财联社12月17日电，据上交所网站披露，因中国盐业股份有限公司及其保荐人撤回发行上市申请，上交所决定终止其首次公开发行股票并在沪市主板上市的审核。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922097",
-      "ts": 1797506948000,
-      "title": "天地源：拟1.52亿元有偿交回高新区一地块土地使用权",
-      "brief": "天地源公告，公司第十一届董事会第二十七次会议审议通过两项议案。一是同意控股子公司宝鸡市融兴置业有限公司以停业清算方式注销，其开发的“宝鸡九悦香都”项目已于2021年12月全面交付，截至2026年10月除剩余部分可售车位及储藏间外均已售罄。二是同意全资子公司西安天地源软件新城房地产开发有限公司与西安市土地储备交易中心及西安高新技术产业开发区管理委员会签订《国有土地收回补偿协议》，由土储中心有偿收储其持有的西安市高新区GX3-42-41号地块国有土地使用权，收储价格拟定为1.52亿元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922093",
-      "ts": 1797506917000,
-      "title": "*ST皇庭：股东梁春燕豁免公司债务，2026年度归母净资产预计增加4.42亿元",
-      "brief": "*ST皇庭公告，公司股东梁春燕与公司签订《债务豁免协议》，无偿、不可撤销地豁免公司及案涉义务人在标的债权项下的全部未履行债务及相应清偿、担保责任，豁免金额共三笔，分别为5752.89万元、7425.98万元、本金1.97亿元以及该本金对应的全部相关权益。本次债务豁免系公司单方面获益，不附带任何义务的交易，不构成重大资产重组。经初步测算，本次债务豁免作为资本金投入后，公司2026年度资本公积预计增加4.46亿元，归母净资产预计增加4.42亿元。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565237",
-      "ts": 1797506905000,
-      "title": "东方证券：2027年或呈“中国企稳、全球承压”分化态势 中国韧性凸显",
-      "brief": "【东方证券：2027年或呈“中国企稳、全球承压”分化态势 中国韧性凸显】财联社12月17日电，东方证券2027年度投资策略会12月17日在上海举行，东方证券研究所副所长、总量负责人、宏观与战略首席分析师孙金霞与研究所所长助理、政治经济研究院院长曹靖楠分析地缘政治形势，展望其对世界经济发展和国际竞争格局的影响，预测2027年或呈现“中国企稳、全球承压”的分化态势。相较于外部环境的不确定性持续上升，中国凭借稳定的制度环境、扎实的产业基础和持续积累的发展动能，展现出较强韧性。同时，随着美国科技叙事的边际退潮，全球科技竞争或将迎来新的调整，中国在产业体系、技术积累和长期发展方面的基础优势值得进一步关注",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922091",
-      "ts": 1797506900000,
-      "title": "阳光乳业：第七届董事会完成换届，选举胡霄云为董事长",
-      "brief": "阳光乳业公告，公司第七届董事会第一次会议于2026年12月17日召开，审议通过选举胡霄云为公司第七届董事会董事长；选举陈明坤、顾兴斌、周永兵为审计委员会委员，陈明坤任主任委员；聘任高道平为总经理，徐其华、杨发兴、侯鹏为副总经理，艾剑波为财务负责人，杨发兴为董事会秘书，涂建琴为证券事务代表，徐亮亮为审计部负责人，任期均与第七届董事会任期相同。各项议案均获7票同意。",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565244",
-      "ts": 1797506894000,
-      "title": "卡位新能源汽车与新能源发电增量市场 时代电气上调株洲功率器件项目投资额至69.77亿元",
-      "brief": "①控股子公司株洲中车时代半导体上调株洲功率器件项目投资额由人民币52.93亿元上调至69.77亿元，增幅约31.82%； ②目建成达产后，株洲子项目将形成年产36万片8英寸新一代中低压组件基材的生产能力，其中18万片为外延工序自制能力。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "ths-5922083",
-      "ts": 1797506827000,
-      "title": "德明利：控股股东李虎持股比例因回购注销及期权行权被动稀释至34.77256%",
-      "brief": "德明利公告，本次权益变动属于公司控股股东、实际控制人因公司回购注销2023年和2024年限制性股票激励计划部分限制性股票、2025年股票期权激励计划首次授予股票期权第一个行权期行权而导致持股比例合计被动稀释并触及1%及5%整数倍。本次权益变动后，公司控股股东、实际控制人李虎先生持股比例由35.00624%被动稀释至34.77256%，其持股比例触及1%及5%的整数倍；田华女士通过金程源、银程源间接持有公司股份，未控制金程源、银程源，故田华女士持股比例被动稀释变动对本次权益变动不产生影响。公司于2026年8月6日完成回购注销2023年和2024年限制性股票激励计划部分限制性股票共计2788股，于",
-      "src": "同花顺",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565247",
-      "ts": 1797506823000,
-      "title": "财联社12月17日电，摩根士丹利将Salesforce的目标价从235美元下调至185美元。",
-      "brief": "财联社12月17日电，摩根士丹利将Salesforce的目标价从235美元下调至185美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565246",
-      "ts": 1797506802000,
-      "title": "全国铁路今年发送旅游旅客14.4亿人次",
-      "brief": "【全国铁路今年发送旅游旅客14.4亿人次】财联社12月17日电，据中国国家铁路集团有限公司消息，今年以来全国铁路累计开行旅游列车3526列，同比增长23.8%，发送以旅游为主要目的的旅客14.4亿人次，占全国铁路总客流的34.3%。 （新华社）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565243",
-      "ts": 1797506592000,
-      "title": "财联社12月17日电，富国银行将安森美目标价从90美元下调至85美元。",
-      "brief": "财联社12月17日电，富国银行将安森美目标价从90美元下调至85美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565242",
-      "ts": 1797506561000,
-      "title": "财联社12月17日电，富国银行将英特尔的目标价从80美元下调至50美元。",
-      "brief": "财联社12月17日电，富国银行将英特尔的目标价从80美元下调至50美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565241",
-      "ts": 1797506555000,
-      "title": "海兰信：在并购事项中漏报内幕信息知情人 公司被出具警示函",
-      "brief": "【海兰信：在并购事项中漏报内幕信息知情人 公司被出具警示函】财联社12月17日电，海兰信(300065.SZ)公告称，公司收到北京证监局出具的警示函，在并购海南海兰寰宇海洋信息科技有限公司事项中，公司未按规定办理内幕信息登记，存在漏报内幕信息知情人等情形。公司时任董事长申万秋、董事会秘书杨晔对违规行为负有责任。北京证监局决定对公司及相关责任人采取出具警示函的行政监管措施，并记入证券期货市场诚信档案。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565239",
-      "ts": 1797506535000,
-      "title": "财联社12月17日电，富国银行将闪迪目标价从163美元下调至100美元；将英伟达的目标价从250美元下调至200美元。",
-      "brief": "财联社12月17日电，富国银行将闪迪目标价从163美元下调至100美元；将英伟达的目标价从250美元下调至200美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565238",
-      "ts": 1797506528000,
-      "title": "发力私募生态搭建，银河证券刘冰：这关乎财富管理转型的纵深，也关乎买方投顾时代的站位",
-      "brief": "①券商对私募业态的布局正从被动响应需求“转向主动共建生态”，财富管理转型下买方投顾成为各家争夺的新战场； ②银河证券称，私募生态大会将作为公司财富品牌矩阵活动持续举办； ③银河证券各业务部门、多家分支机构、营业部一线骨干均到现场参会，如此人员规模在业内并不多见。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565234",
-      "ts": 1797506313000,
-      "title": "伊朗军队称击落一架MQM-170无人机",
-      "brief": "【伊朗军队称击落一架MQM-170无人机】财联社12月17日电，伊朗军队当地时间17日表示，在经过探测与识别后，一架美制MQM-170无人机在格什姆岛以南、霍尔木兹海峡以西区域被击落。 （央视新闻）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565233",
-      "ts": 1797506281000,
-      "title": "国际原油期货延续上行 美油布油均涨超2%",
-      "brief": "【国际原油期货延续上行 美油布油均涨超2%】财联社12月17日电，国际原油期货延续上行，WTI原油期货价格涨2.5%，报79.862美元/桶；布伦特原油期货价格涨2.29%，报88.154美元/桶。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565221",
-      "ts": 1797506166000,
-      "title": "MIT研究：AI代写正让简历“失灵” 美国企业招聘更多依靠线下面试和内推",
-      "brief": "①MIT研究称，AI代写让简历和求职信的参考价值下降，招聘成本随之上升； ②企业更看重资历、熟人推荐和线下面试，谷歌、欧莱雅等已加强线下面试； ③MIT研究认为，2023年以来，美国职场新人的招聘放缓更明显，AI代写简历是原因之一。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565225",
-      "ts": 1797505880000,
-      "title": "财联社12月17日电，美国50ETF易方达(513850)将于2026年12月18日开市起至当日10:30停牌。",
-      "brief": "财联社12月17日电，美国50ETF易方达(513850)将于2026年12月18日开市起至当日10:30停牌。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565223",
-      "ts": 1797505868000,
-      "title": "财联社12月17日电，纳斯达克ETF华夏(513300)将于2026年12月18日开市起至当日10:30停牌。",
-      "brief": "财联社12月17日电，纳斯达克ETF华夏(513300)将于2026年12月18日开市起至当日10:30停牌。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565224",
-      "ts": 1797505865000,
-      "title": "财联社12月17日电，标普500ETF博时(513500)将于2026年12月18日开市起至当日10:30停牌。",
-      "brief": "财联社12月17日电，标普500ETF博时(513500)将于2026年12月18日开市起至当日10:30停牌。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565226",
-      "ts": 1797505861000,
-      "title": "财联社12月17日电，标普500ETF南方(513650)将于2026年12月18日开市起至当日10:30停牌。",
-      "brief": "财联社12月17日电，标普500ETF南方(513650)将于2026年12月18日开市起至当日10:30停牌。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565227",
-      "ts": 1797505858000,
-      "title": "财联社12月17日电，全球芯片LOF(501225)将于2026年12月18日开市起至当日10:30停牌。",
-      "brief": "财联社12月17日电，全球芯片LOF(501225)将于2026年12月18日开市起至当日10:30停牌。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565222",
-      "ts": 1797505854000,
-      "title": "财联社12月17日电，纳指ETF国泰(513100)将于2026年12月18日开市起至当日10:30停牌。",
-      "brief": "财联社12月17日电，纳指ETF国泰(513100)将于2026年12月18日开市起至当日10:30停牌。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565220",
-      "ts": 1797505676000,
-      "title": "港股IPO承销1/5是中金，超越原股东大摩，登顶中企股权融资",
-      "brief": "①在港股IPO保荐承销榜上，中金公司以37家保荐项目、884.57亿港元的承销规模强势领跑； ②在A股IPO承销榜上，中金762.06亿元的承销规模同样高居榜首； ③2026年中金在中国企业离岸股权发行安排中强势登顶，超越了摩根士丹利与高盛。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565219",
-      "ts": 1797505524000,
-      "title": "财联社12月17日电，花旗将Cloudflare目标价从400美元上调至450美元。",
-      "brief": "财联社12月17日电，花旗将Cloudflare目标价从400美元上调至450美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565214",
-      "ts": 1797505185000,
-      "title": "财联社12月17日电，硅谷风投机构a16z合伙人认为，让模型学会调度人类工作，是2027年AI应用最重要的攻关方向。",
-      "brief": "财联社12月17日电，硅谷风投机构a16z合伙人认为，让模型学会调度人类工作，是2027年AI应用最重要的攻关方向。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565211",
-      "ts": 1797504714000,
-      "title": "香港证监会：过去三年在香港注册成立的零售基金数目上升25%至1147只",
-      "brief": "【香港证监会：过去三年在香港注册成立的零售基金数目上升25%至1147只】财联社12月17日电，香港证监会数据显示，过去三年间，在香港注册成立的零售基金数目大增233只（上升25%）至1,147只，而今年前十个月期间，该等基金录得1,590亿港元（200亿美元）的资金净流入，管理资产增长4%至2.4万亿港元（3,050亿美元）。交易所买卖产品（ETP）的数目增加22%至279只，涵盖多元资产类别及市场，而该等产品的日均成交额亦上升26%，占主板总成交额的18%（五年前的占比为5%）。香港证监会认可代币化产品的数目倍增至18只，而该等产品的代币化类别股份的管理资产于今年首十个月期间亦增长24%至",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565210",
-      "ts": 1797504684000,
-      "title": "天津签发北方首张无目的地海上游出入境通行证",
-      "brief": "【天津签发北方首张无目的地海上游出入境通行证】财联社12月17日电，天津市公安局出入境管理总队签发北方首张“无目的地海上游”出入境通行证，标志着天津市无目的地海上游出入境领域配套便民政策落地见效，邮轮休闲旅游迎来新突破。无目的地海上游，是邮轮从国内母港出发、在公海巡游、不挂靠境外港口、原港返程的特色旅游新业态，满足群众短途海上度假需求。结合该 特点，天津市公安局出入境管理总队积极争取国家移民管理局政策支持，推出“无目的地海上游”出入境通行证。此类出入境通行证为一次出入境有效，专门适配“无目的地”海上游行程，没有护照的内地游客可以凭身份证及旅行社出具的组团证明申办。以往参与这类海上游，游客需要准",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565208",
-      "ts": 1797504628000,
-      "title": "2连板千里科技：“WA‑JEPA”相关研究尚处于初步探索阶段 尚未落地应用于具体车型",
-      "brief": "【2连板千里科技：“WA‑JEPA”相关研究尚处于初步探索阶段 尚未落地应用于具体车型】财联社12月17日电，千里科技(601777.SH)发布异动公告，公司关注到近期市场对“JEPA”（Joint-Embedding Predictive Architecture）模型关注度较高。“WA‑JEPA”系将视频自监督学习模型V‑JEPA改造为面向自动驾驶规划的世界-动作模型，属于世界模型与智能驾驶规划研究的一种技术路径，多家汽车企业均围绕该技术路线开展研发探索。公司子公司亦开展相关研究，但仅属于公司智能驾驶主营业务下的前沿技术学习与探索方向。截至本公告披露日，公司相关研究尚处于初步探索阶段，尚未",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565184",
-      "ts": 1797504540000,
-      "title": "【机构龙虎榜解读】端侧AI+机器人，推出基于高通高算力芯片的端侧AI解决方案及具身智能机器人开发平台Fibot，并与行业头部AR眼镜企业XREAL达成战略合作，机构大额净买入这家公司",
-      "brief": "①端侧AI+机器人，推出基于高通高算力芯片的端侧AI解决方案及具身智能机器人开发平台Fibot，并与行业头部AR眼镜企业XREAL达成战略合作，机构大额净买入这家公司；②AI物联网+算力调度+AI大模型，持股企业世界模型在WorldArena 2.0全球终榜Track 1视频质量赛道获得全球第二，同时自研大模型通过国家网信办双备案，这家公司获净买入。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565206",
-      "ts": 1797504462000,
-      "title": "财联社12月17日电，乌克兰称其击中了俄罗斯梁赞炼油厂。",
-      "brief": "财联社12月17日电，乌克兰称其击中了俄罗斯梁赞炼油厂。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565205",
-      "ts": 1797504390000,
-      "title": "上海首次实现机器人雨中带电作业",
-      "brief": "【上海首次实现机器人雨中带电作业】财联社12月17日电，浦东新区航头地区一条10千伏架空线路旁，一台经专项改造的双臂带电作业机器人伸出两条机械臂，依次完成三相导线的识别、剥线和引线搭接。作业人员站在地面远程操控，全程人机分离，三相引线搭接一次到位，接触状况良好。这是上海首次由双臂带电作业机器人在降雨实况条件下完成10千伏带电作业。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565135",
-      "ts": 1797504374000,
-      "title": "被列为紧缺人才！信托公司年末“抢人”，标品投研等成“香饽饽”",
-      "brief": "①信托人才入选紧缺目录与行业转型密切相关。 ②信托招聘结构直指“数字化+标品化+财富管理化”转型主线，人才争夺战折射出行业能力重构的紧迫性。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565204",
-      "ts": 1797504313000,
-      "title": "ST万邦：石杉碱甲控释片用于治疗轻、中度阿尔茨海默病型痴呆的II/III期关键注册临床试验完成300例受试者入组",
-      "brief": "【ST万邦：石杉碱甲控释片用于治疗轻、中度阿尔茨海默病型痴呆的II/III期关键注册临床试验完成300例受试者入组】财联社12月17日电，ST万邦(002082.SZ)公告称，公司全资子公司万邦德制药集团的2.2类新药石杉碱甲控释片用于治疗轻、中度阿尔茨海默病型痴呆的II/III期关键注册临床试验，近日完成300例受试者入组。该药品通过控释技术平缓药物释放峰谷曲线，延长药物体内释放时间，从而减少不良反应，提升给药剂量，实现药物更好的临床价值。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565101",
-      "ts": 1797504162000,
-      "title": "纯北交所打新产品备案收紧！理财年化收益降至1.98%，打新转为组合\"子策略\"",
-      "brief": "①近日纯北交所打新导向产品备案已收紧，新增产品转人工审核，须承诺不做单一北交所打新策略； ②2026年1—10月北交所整体年化收益率由4.24%降至1.98%。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565191",
-      "ts": 1797503787000,
-      "title": "警方通报荣梓杉案",
-      "brief": "【警方通报荣梓杉案】财联社12月17日电，今天，北京昌平公安分局发布警情通报：近期，一女子报警称被强奸。经公安机关侦查，已将犯罪嫌疑人荣某某(男，20岁)、周某某(男，20岁)抓获，并依法予以刑事拘留。目前，案件正在进一步侦办中。 （澎湃新闻）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565179",
-      "ts": 1797503682000,
-      "title": "独家|长安汽车或主动暂缓阿维塔10%股权转让项目 拟延期至2027年交易",
-      "brief": "【独家|长安汽车或主动暂缓阿维塔10%股权转让项目 拟延期至2027年交易】财联社12月17日电，财联社记者独家记者获悉，长安汽车公开挂牌转让阿维塔10%股权项目，双方交易细节已经基本确认，但意向投资⼈的内部合规流程仍需进一步完善。“考虑到年底时间节点紧张，及其他战略考量，长安汽车与意向投资⼈协商拟延后至2027年交易。” （财联社记者 刘阳）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565170",
-      "ts": 1797503659000,
-      "title": "独家|成都银行今起调降三年期、五年期定存利率15个BP",
-      "brief": "【独家|成都银行今起调降三年期、五年期定存利率15个BP】财联社12月17日电，近日有市场传闻称，成都地区部分银行将今日起下调部分存款产品利率。财联社记者今日分别向成都银行和成都农商银行营业网点求证。成都银行工作人员证实，该行自今日起将三年期、五年期存款利率均由1.85%下调至1.7%，下调15个BP；成都农商银行网点人员则表示，目前尚未收到利率调降通知。总部在成都的其他法人银行官方APP信息显示，目前对应产品利率暂未调整。 （财联社记者 郭子硕）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565187",
-      "ts": 1797503624000,
-      "title": "摩根大通策略师预计季末投资组合再平衡料带来1400亿美元股票买盘",
-      "brief": "【摩根大通策略师预计季末投资组合再平衡料带来1400亿美元股票买盘】财联社12月17日电，随着基金经理在本季度最后几天调整投资组合，全球股市有望在最后关头获得推动年末反弹的动力。摩根大通策略师估计，这一轮潜在的投资组合再平衡将带来约1400亿美元的股票买盘及债券抛售，较他们仅一周前预测的1000亿美元大幅增加。Nikolaos Panigirtzoglou领导的团队表示，这一预测涵盖美国固定收益型养老基金、平衡型共同基金，以及挪威央行、日本政府养老投资基金和瑞士央行预计进行的季度投资组合再平衡。他们预计，大部分尚待进行的调整将在下周末前完成。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565182",
-      "ts": 1797503559000,
-      "title": "工信部召开信息通信行业电信网络诈骗前端治理工作会议 要求加快推进AI赋能反诈治理，精准监测识别处置各类涉诈资源",
-      "brief": "【工信部召开信息通信行业电信网络诈骗前端治理工作会议 要求加快推进AI赋能反诈治理，精准监测识别处置各类涉诈资源】财联社12月17日电，工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议，动员部署全行业扎实推进电信网络诈骗源头治理和综合治理工作。工业和信息化部党组成员、副部长余晓晖出席会议并讲话。会议强调，加强电信网络诈骗前端治理、切断诈骗通联途径是反诈工作的关键举措。全行业要牢牢守好通信前端关口，加强电话卡入网风控和渠道管理，扎实推进电信业务、产品涉诈风险防范，夯实安全责任。要全面加强互联网领域治理，清理涉诈高风险网络账号，扎实推进APP、云服务监管，强化终端反诈防护能力。要全力提升",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565183",
-      "ts": 1797503537000,
-      "title": "红相股份：涉嫌欺诈发行证券罪或违规披露重要信息罪 公司及时任董事长等4名被告被提起公诉",
-      "brief": "【红相股份：涉嫌欺诈发行证券罪或违规披露重要信息罪 公司及时任董事长等4名被告被提起公诉】财联社12月17日电，红相股份(300427.SZ)公告称，公司收到福建省厦门市人民检察院《起诉书》，公司及杨成（时任公司董事长、总经理）、吴章坤（时任公司采购部经理）、马露萍（时任公司物流总监）、何东武（时任原子公司卧龙电气银川变压器有限公司总经理）被提起公诉。公诉机关认为，公司连续六年提供含虚假财务报告的年报，其中四个年度虚增或虚减利润达当期披露利润总额30%以上，公司在发行文件中编造重大虚假内容，发行股票、公司债券，数额巨大，涉嫌欺诈发行证券罪及违规披露重要信息罪。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565181",
-      "ts": 1797503450000,
-      "title": "世纪鼎利：拟收购深圳腾盛51%股权 向光电测试装备领域延伸",
-      "brief": "【世纪鼎利：拟收购深圳腾盛51%股权 向光电测试装备领域延伸】财联社12月17日电，世纪鼎利(300050.SZ)公告称，公司筹划以现金收购深圳市腾盛自动化设备有限公司51%股权，预计转让价款不高于1.28亿元，标的公司整体估值不高于2.5亿元。本次交易预计构成重大资产重组。标的公司主营显示光学测试设备、车载显示贴合设备等，本次交易系公司向光电测试装备领域延伸的战略布局。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565180",
-      "ts": 1797503258000,
-      "title": "财联社12月17日电，富国银行将美光科技评级从超配评级下调至持股观望，目标价从1400美元下调至860美元。",
-      "brief": "财联社12月17日电，富国银行将美光科技评级从超配评级下调至持股观望，目标价从1400美元下调至860美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565072",
-      "ts": 1797503169000,
-      "title": "硅谷风投a16z发布46项2027年预测：AI或将反过来调度人类工作",
-      "brief": "①美国风投机构a16z发布年度展望《Big Ideas 2027》，提出46项预测； ②a16z合伙人认为，让模型学会调度人类工作，是2027年AI应用最重要的攻关方向； ③另有a16z合伙人预计，2027年，没有收入的创业公司将更难拿到种子轮融资。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565178",
-      "ts": 1797503157000,
-      "title": "财联社12月17日电，巴基斯坦本田阿特拉斯公司将于12月21日至1月3日期间关闭工厂。",
-      "brief": "财联社12月17日电，巴基斯坦本田阿特拉斯公司将于12月21日至1月3日期间关闭工厂。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565177",
-      "ts": 1797503045000,
-      "title": "财联社12月17日电，印度甘蔗协会寻求与甘蔗挂钩的食糖最低限价。",
-      "brief": "财联社12月17日电，印度甘蔗协会寻求与甘蔗挂钩的食糖最低限价。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565175",
-      "ts": 1797502975000,
-      "title": "财联社12月17日电，哈萨克斯坦预计2026年石油产量将达到9500万吨。",
-      "brief": "财联社12月17日电，哈萨克斯坦预计2026年石油产量将达到9500万吨。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565168",
-      "ts": 1797502967000,
-      "title": "时近年末又见地方银行存款降息！成都部分银行今起调降三年期、五年期定存利率15个BP",
-      "brief": "①成都银行工作人员证实，该行自今日起将三年期、五年期存款利率均由1.85%下调至1.7%，下调15个BP； ②公开数据显示，近期已有多地中小银行下调中长期存款利率； ③长端利率下调，某种程度上是在给过热的长期存款降温。既减轻息差负担，也引导资金向短期限流动。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565105",
-      "ts": 1797502793000,
-      "title": "中东冲突意外推高全球煤炭需求！IEA：今年将创历史新高，天然气价格成关键推手",
-      "brief": "①中东冲突引发能源供应危机，预计今年全球煤炭需求将连续第六年创下历史新高； ②2026年全球煤炭需求预计达到89亿吨，较上年增长0.3%； ③IEA预计如果到2028年初LNG价格恢复至冲突前水平，到2031年降至86.4亿吨。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565152",
-      "ts": 1797502722000,
-      "title": "财联社12月17日电，纳指ETF广发(159941)将于2026年12月18日开市起停牌，自2026年12月18日10:",
-      "brief": "财联社12月17日电，纳指ETF广发(159941)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565151",
-      "ts": 1797502719000,
-      "title": "财联社12月17日电，纳斯达克ETF华安(159632)将于2026年12月18日开市起停牌，自2026年12月18日1",
-      "brief": "财联社12月17日电，纳斯达克ETF华安(159632)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565166",
-      "ts": 1797502715000,
-      "title": "财联社12月17日电，美国50ETF汇添富(159577)将于2026年12月18日开市起停牌，自2026年12月18日",
-      "brief": "财联社12月17日电，美国50ETF汇添富(159577)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565159",
-      "ts": 1797502712000,
-      "title": "财联社12月17日电，纳指ETF易方达(159696)将于2026年12月18日开市起停牌，自2026年12月18日10",
-      "brief": "财联社12月17日电，纳指ETF易方达(159696)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565165",
-      "ts": 1797502706000,
-      "title": "财联社12月17日电，纳指ETF汇添富(159660)将于2026年12月18日开市起停牌，自2026年12月18日10",
-      "brief": "财联社12月17日电，纳指ETF汇添富(159660)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565163",
-      "ts": 1797502702000,
-      "title": "财联社12月17日电，标普500ETF国泰(159612)将于2026年12月18日开市起停牌，自2026年12月18日",
-      "brief": "财联社12月17日电，标普500ETF国泰(159612)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565154",
-      "ts": 1797502699000,
-      "title": "财联社12月17日电，纳斯达克100ETF招商(159659)将于2026年12月18日开市起停牌，自2026年12月1",
-      "brief": "财联社12月17日电，纳斯达克100ETF招商(159659)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565158",
-      "ts": 1797502695000,
-      "title": "财联社12月17日电，纳指科技ETF景顺(159509)将于2026年12月18日开市起停牌，自2026年12月18日1",
-      "brief": "财联社12月17日电，纳指科技ETF景顺(159509)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565161",
-      "ts": 1797502688000,
-      "title": "财联社12月17日电，标普500ETF华夏(159655)将于2026年12月18日开市起停牌，自2026年12月18日",
-      "brief": "财联社12月17日电，标普500ETF华夏(159655)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565153",
-      "ts": 1797502685000,
-      "title": "财联社12月17日电，纳指ETF嘉实(159501)将于2026年12月18日开市起停牌，自2026年12月18日10:",
-      "brief": "财联社12月17日电，纳指ETF嘉实(159501)将于2026年12月18日开市起停牌，自2026年12月18日10:30起复牌，停牌期间赎回业务照常办理。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565167",
-      "ts": 1797502684000,
-      "title": "财联社12月17日电，中兴通讯启动终端业务架构调整，旗下上海申启纪元智能终端有限责任公司将独立经营、市场化运作，作为集团",
-      "brief": "财联社12月17日电，中兴通讯启动终端业务架构调整，旗下上海申启纪元智能终端有限责任公司将独立经营、市场化运作，作为集团统一终端运作平台，承载AI终端软硬件研发、品牌运营，统筹中兴手机、努比亚、红魔三大品牌。 根据调整安排，面向B端市场的移动互联与云电脑业务及相关团队将整合至股份公司；面向C端市场的手机产品、境内个人移动互联业务及对应团队划入申启纪元。该公司成立于2025年3月，目标打造原生智能体终端生态。 此次调整旨在落实中兴“连接+算力”战略，完善“网算端”布局，通过专业化分工，推动网络、智算基础设施与AI终端业务协同发展。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565164",
-      "ts": 1797502630000,
-      "title": "财联社12月17日电，伊朗称两艘参与石油转运的油轮在霍尔木兹海峡触雷。",
-      "brief": "财联社12月17日电，伊朗称两艘参与石油转运的油轮在霍尔木兹海峡触雷。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565132",
-      "ts": 1797502598000,
-      "title": "加沙地带入冬以来强降雨天气已致逾18人死亡",
-      "brief": "【加沙地带入冬以来强降雨天气已致逾18人死亡】财联社12月17日电，加沙地带媒体办公室当地时间17日发表声明说，自今年11月进入冬季雨季以来，受持续强降雨和严寒等恶劣天气影响，加沙地带已有超过18名流离失所民众和当地居民因严寒及受损建筑倒塌死亡，超过50万流离失所民众受灾。声明说，截至目前，恶劣天气已导致加沙地带超过16万顶流离失所民众帐篷和1600多处避难场所被雨水淹没或损毁，逾12万个家庭受到直接影响，并发生约77起建筑或墙体倒塌事件。此前还有4名流离失所民众在加沙中部代尔拜拉赫因沙坡坍塌身亡。声明呼吁联合国及国际社会立即采取行动，推动开放所有过境点，紧急向加沙运入活动板房、防雨防寒帐篷、",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565155",
-      "ts": 1797502448000,
-      "title": "ST诺泰：申请撤销公司股票其他风险警示",
-      "brief": "【ST诺泰：申请撤销公司股票其他风险警示】财联社12月17日电，ST诺泰(688076.SH)公告称，公司触及的其他风险警示情形已消除，满足申请撤销条件，董事会审议通过相关议案，同意向上交所申请撤销对公司股票实施的其他风险警示。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565149",
-      "ts": 1797502334000,
-      "title": "上海国际能源交易中心：对部分客户采取限制开仓监管措施",
-      "brief": "【上海国际能源交易中心：对部分客户采取限制开仓监管措施】财联社12月17日电，上海国际能源交易中心发布关于对部分客户采取限制开仓监管措施的公告。公告称，2026年12月17日，3组实际控制关系账户在相关合约上账户组日内开仓交易量超限达到上海国际能源交易中心处理标准。上述客户交易行为违反《上海国际能源交易中心异常交易行为管理细则》第16条之规定，上海国际能源交易中心决定对相关客户在相应品种上采取限制开仓的监管措施。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565147",
-      "ts": 1797502309000,
-      "title": "北京证监局对毕马威华振及4名注册会计师出具警示函",
-      "brief": "【北京证监局对毕马威华振及4名注册会计师出具警示函】财联社12月17日电，北京证监局决定对毕马威华振会计师事务所（特殊普通合伙）及王璞、张雪、马宏超、乔莎莎采取出具警示函的监督管理措施，并记入证券期货市场诚信档案。经查，毕马威华振在部分项目执业中存在财务报表整体重要性确定不恰当、部分营业收入审计程序执行不到位、第三方回款异常情形审计程序不到位、生物资产盘点程序执行不到位，以及部分审计底稿记录错误或归档不完整等问题。其中，王璞、张雪为北京昭衍新药2025年年报审计项目签字注册会计师，马宏超、乔莎莎为易点天下2025年年报审计项目签字注册会计师，对相关项目问题承担主要责任。北京证监局要求毕马威华振",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565148",
-      "ts": 1797502266000,
-      "title": "德银：联邦快递具备稀缺独立盈利逻辑 维持“买入”评级",
-      "brief": "【德银：联邦快递具备稀缺独立盈利逻辑 维持“买入”评级】财联社12月17日电，德意志银行发布研报，维持联邦快递“买入”评级，目标价386美元。该行表示，在本轮美股调整行情中，交通运输板块遭到市场无差别抛售，但部分标的具备独立于货运行业大周期的盈利增长路径，而联邦快递正是其中代表。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565146",
-      "ts": 1797502097000,
-      "title": "浙江全社会用电负荷创冬季历史新高",
-      "brief": "【浙江全社会用电负荷创冬季历史新高】财联社12月17日电，记者从国网浙江省电力有限公司获悉，12月17日11时许，浙江全社会用电负荷达1.11亿千瓦，创浙江冬季用电负荷历史新高。目前，全省电力供应平稳有序。受冷空气影响，近日浙江多地出现明显降温，取暖用电需求集中释放，推高全社会用电负荷。伴随持续低温天气，预计用电需求仍将进一步走高。据国网浙江电力预测，今冬浙江全社会最高用电负荷或将达到1.2亿至1.22亿千瓦，同比增长8.7%。 （新华社）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565136",
-      "ts": 1797501740000,
-      "title": "财联社12月17日电，欧元区11月CPI同比增长3.7%，预期3.7%，前值3.7%；11月CPI环比下降0.6%，预期",
-      "brief": "财联社12月17日电，欧元区11月CPI同比增长3.7%，预期3.7%，前值3.7%；11月CPI环比下降0.6%，预期下降0.6%，前值下降0.6%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565133",
-      "ts": 1797501649000,
-      "title": "市场监管总局依法处罚快手4.17亿元",
-      "brief": "【市场监管总局依法处罚快手4.17亿元】财联社12月17日电，市场监管总局近期对快手平台未履行入网食品经营者资质审查义务的行为依法组织开展调查。经查，快手平台对3740家入网餐饮店铺未依法履行资质审查义务，平台企业法定代表人和食品安全总监未全面履行有关食品安全管理职责。上述行为违反了《中华人民共和国食品安全法》《中华人民共和国食品安全法实施条例》《网络餐饮服务经营者落实食品安全主体责任监督管理规定》有关规定。 依据《中华人民共和国食品安全法》第一百三十一条及《中华人民共和国食品安全法实施条例》第七十五条等规定，市场监管总局组织对快手平台和相关责任人依法实施行政处罚。其中，对快手平台责令暂停新增",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565125",
-      "ts": 1797501646000,
-      "title": "以发展实绩稳预期、强信心——科创板三季报业绩说明会传递三大积极信号",
-      "brief": "①科创板重点产业领域呈现出明显的结构性复苏特征，龙头公司凭借技术壁垒与客户资源优势，展现出较强的经营韧性； ②本轮三季报业绩说明会上，现金流管理、股份回购、现金分红等关乎股东回报的话题被频繁提及。科创板公司回馈投资者的意识明显增强，成为稳定市场预期的重要支撑。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565129",
-      "ts": 1797501440000,
-      "title": "博敏电子：拟追加新一代电子信息产业投资扩建项目投资额度",
-      "brief": "【博敏电子：拟追加新一代电子信息产业投资扩建项目投资额度】财联社12月17日电，博敏电子(603936.SH)公告称，公司拟向博敏电子新一代电子信息产业投资扩建项目（二期）追加不超过6亿元投资额度，用于二期厂房基建装修及购买设备等。截至公告披露日，博敏电子新一代电子信息产业投资扩建项目（一期）已经建设完成，达到了预计可使用状态。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565116",
-      "ts": 1797501400000,
-      "title": "空客：未来20年中国市场的全货机机队规模将增长超过一倍",
-      "brief": "【空客：未来20年中国市场的全货机机队规模将增长超过一倍】财联社12月17日电，财联社记者今日从空中客车获悉，预计未来20年，中国市场的航空货运周转量将增长近一倍，全货机机队规模也将增加一倍以上，到2045年增至735架。中国将需要620架全货机用于替换老旧机型，并满足航线网络增长对机队扩张的需求，其中包括310架小型货机、190架中型货机和120架大型货机。未来20年，全球近四分之一的新交付货机将加入中国货运航司，截至2025年底，中国在役的全货机机队规模约占全球的12%，2045年将增至21%。 （财联社记者 胡皓琼）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565123",
-      "ts": 1797501340000,
-      "title": "青海春天：公司股票交易明显高于同期A股指数走势 可能存在短期内下跌风险",
-      "brief": "【青海春天：公司股票交易明显高于同期A股指数走势 可能存在短期内下跌风险】财联社12月17日电，青海春天(600381.SH)发布股票交易风险提示的公告称，公司股票于2026年12月17日涨停。公司股票自2026年11月26日以来持续上涨，截至12月17日收盘价格涨幅偏离值累计达到39.49%。公司股票交易明显高于同期A股指数走势，可能存在短期内下跌的风险。截至本公告披露日，除公司已披露事项外，不存在其它应披露而未披露的重大事项。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565122",
-      "ts": 1797501327000,
-      "title": "飞南资源：补缴税款及滞纳金合计约7976.68万元",
-      "brief": "【飞南资源：补缴税款及滞纳金合计约7976.68万元】财联社12月17日电，飞南资源(301500.SZ)公告称，公司根据国家税收法律法规要求对涉税事项进行自查，本年度累计补缴税款约4814.75万元，滞纳金约3161.93万元，合计约7976.68万元。截至公告披露日，上述款项已缴纳完毕，不涉及行政处罚。该事项不属于前期会计差错，不涉及前期财务数据追溯调整，款项计入2026年度当期损益，具体影响以经审计的财务报表为准。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565121",
-      "ts": 1797501306000,
-      "title": "财联社12月17日电，美商务部长卢特尼克听证会在即，白宫告诫其别让风波蔓延。",
-      "brief": "财联社12月17日电，美商务部长卢特尼克听证会在即，白宫告诫其别让风波蔓延。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565119",
-      "ts": 1797501221000,
-      "title": "韩国明年将在5至6座城市投入3000辆汽车开展自动驾驶测试",
-      "brief": "【韩国明年将在5至6座城市投入3000辆汽车开展自动驾驶测试】财联社12月17日电，韩国国土交通部12月17日发布“自动驾驶人工智能技术测试及商用化路线图”，计划明年将自动驾驶测试城市扩至5至6座，并投入约3000辆汽车开展测试。韩国国土部当天同韩国交通安全公团、现代汽车·起亚、三星火灾保险公司等参与测试的企业，以及当地出租车行业劳资双方代表等共14家机构签署合作协议，以推动测试工作顺利进行。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565112",
-      "ts": 1797501200000,
-      "title": "火山引擎全面渗透汽车业 华为车BU迎来最强对手？",
-      "brief": "①12月16日，火山引擎在其FORCE原动力大会上发布豆包座舱助手双擎版，并通过AIVA与东风奕派等品牌“组合拳”，试图在新能源汽车市场继续撕开一道缺口。 ②是日，火山引擎和赛力斯投资的赛豆科技AIVA联合首发豆包座舱助手双擎版，在AIVAME7车型上完整落地。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565114",
-      "ts": 1797500781000,
-      "title": "财联社12月17日电，英伟达事件引发调查，美众议院关键民主党议员对FBI和美司法部展开审查。",
-      "brief": "财联社12月17日电，英伟达事件引发调查，美众议院关键民主党议员对FBI和美司法部展开审查。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565113",
-      "ts": 1797500772000,
-      "title": "亨通股份：拟3.4亿元向控股股东及其关联方转让财通基金9.9%股权",
-      "brief": "【亨通股份：拟3.4亿元向控股股东及其关联方转让财通基金9.9%股权】财联社12月17日电，亨通股份(600226.SH)公告称，公司拟将所持财通基金9.9%股权分别以1.7亿元转让给控股股东亨通集团及亨通投资，合计交易金额3.4亿元。本次交易构成关联交易，尚需提交股东会审议。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565110",
-      "ts": 1797500711000,
-      "title": "财联社12月17日电，克里姆林宫称，假日停战条款未提及黑海。",
-      "brief": "财联社12月17日电，克里姆林宫称，假日停战条款未提及黑海。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565104",
-      "ts": 1797500570000,
-      "title": "前11月天津市规模以上工业增加值同比增长4.0% 工业机器人产量增长22.6%",
-      "brief": "【前11月天津市规模以上工业增加值同比增长4.0% 工业机器人产量增长22.6%】财联社12月17日电，据天津市统计局消息，1—11月份，规模以上工业增加值同比增长4.0%。其中，高技术制造业增加值增长8.0%，快于规模以上工业4.0个百分点。分三大门类看，采矿业增加值增长8.0%，制造业增长2.7%，电力、热力、燃气及水生产和供应业下降0.8%。重点行业中，石油和天然气开采业增加值增长8.8%，专用设备制造业增长20.3%，通用设备制造业增长13.2%，电气机械和器材制造业增长9.7%，计算机、通信和其他电子设备制造业增长8.7%。重点产品中，原油、天然气产量分别增长2.6%和9.9%，锂离",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565087",
-      "ts": 1797500545000,
-      "title": "中山农商行及10家支行合计被罚595万元，11名责任人被追责",
-      "brief": "①中山农村商业银行及其10家下属支行及相关责任人因票据业务办理不合规等被处罚；②合计罚款595万元。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565103",
-      "ts": 1797500500000,
-      "title": "国家统计局发布2026年11月份分年龄组失业率数据",
-      "brief": "【国家统计局发布2026年11月份分年龄组失业率数据】财联社12月17日电，国家统计局发布2026年11月份分年龄组失业率数据。11月份，全国城镇调查失业率5.1%，全国城镇16-24岁劳动力失业率为16.7%，25-29岁劳动力失业率为7.4%，30-59岁劳动力失业率为3.9%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565102",
-      "ts": 1797500465000,
-      "title": "中国电建：控股股东获不超6.3亿元增持专项贷款支持",
-      "brief": "【中国电建：控股股东获不超6.3亿元增持专项贷款支持】财联社12月17日电，中国电建(601669.SH)公告称，公司控股股东电建集团为响应监管部门支持股票增持的政策工具，已与工商银行达成合作意向，工商银行北京市分行已出具《贷款承诺函》，承诺提供不超过6.3亿元且不高于实际增持交易价款90%的股票增持专项贷款，用于增持公司股票。本次增持计划资金来源为电建集团自有资金及金融机构借款。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565098",
-      "ts": 1797500400000,
-      "title": "南向资金今日净买入超22亿港元 建设银行获买入居前",
-      "brief": "【南向资金今日净买入超22亿港元 建设银行获买入居前】财联社12月17日电，南向资金今日净买入22.35亿港元。建设银行、长飞光纤光缆分别获净买入约11.88亿港元、5.07亿港元；盈富基金遭净卖出17.72亿港元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565100",
-      "ts": 1797500395000,
-      "title": "美股科技股盘前强势反弹 纳指100期货涨2% 英伟达涨5%",
-      "brief": "【美股科技股盘前强势反弹 纳指100期货涨2% 英伟达涨5%】财联社12月17日电，美股科技股盘前集体走强，纳斯达克100指数期货涨2%，报27042.25点。大型科技股方面，英伟达涨5.00%，苹果涨0.54%，谷歌涨2.15%，微软涨1.89%，亚马逊涨1.56%，Meta涨1.82%，台积电涨2.91%，博通涨1.89%。AI及半导体产业链表现活跃，Arm涨5.05%，闪迪涨5.15%，泛林集团涨4.66%，西部数据涨4.48%，AMD涨4.32%，应用材料涨4.26%，希捷科技涨4.23%，迈威尔科技涨4.05%，美光科技涨3.65%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565097",
-      "ts": 1797500316000,
-      "title": "财联社12月17日电，德国2年期国债收益率上升6个基点至2.97%。",
-      "brief": "财联社12月17日电，德国2年期国债收益率上升6个基点至2.97%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565096",
-      "ts": 1797500301000,
-      "title": "【数据看盘】多路资金联手抢筹襄阳轴承，江苏路席位1.12亿元买入广和通",
-      "brief": "①机器人概念股襄阳轴承强势涨停，获国泰海通证券上海江苏路营业部买入8042万，开源证券西安西大街营业部买入7400万，同时深股通买入1893万。 ②端侧AI概念股广和通20CM涨停，获国泰海通证券上海江苏路营业部买入1.12亿。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565091",
-      "ts": 1797500020000,
-      "title": "英伟达盘前涨超5% “大空头”迈克尔·伯里买入英伟达长期看涨期权",
-      "brief": "【英伟达盘前涨超5% “大空头”迈克尔·伯里买入英伟达长期看涨期权】财联社12月17日电，因精准预测2008年美国房地产市场危机而闻名的“大空头”投资者迈克尔·伯里表示，已平掉最后一笔英伟达看跌期权，并转而买入英伟达长期看涨期权（LEAPS）。伯里称，此次买入主要是为了对冲AI相关股票可能出现的大幅反弹，并非转为看好AI行业长期前景。他认为，当前看涨期权隐含波动率较低，具有一定对冲价值，同时警告AI行业仍可能面临持续时间较长的熊市。受此消息及市场情绪影响，英伟达股价走高，盘前报129.48美元，上涨5.03%；上一交易日收涨3.41%，报123.28美元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565075",
-      "ts": 1797499974000,
-      "title": "年内发行破1760亿创新高 单日6单齐发 不良ABS年末开启冲量模式",
-      "brief": "①12月17日银行不良ABS实现单日6单齐发，正式启动发行流程； ②截至12月17日，2026年全市场不良ABS发行规模已突破1760亿元，创下历史年度新高； ③《金融资产管理公司不良资产业务管理办法》明确鼓励AMC采用资产证券化等市场化方式处置不良资产。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564949",
-      "ts": 1797499967000,
-      "title": "11月房企债券融资同比降54%至285.5亿元，公司债新规有助缓解募投压力",
-      "brief": "①11月房地产行业债券融资总额为285.5亿元，同比下降54%，环比下降36.2%； ②沪深北三大交易所同步发布房企公司债发行新规，住宅开发企业可通过发债为符合条件的住宅项目筹集建设、收购资金； ③今年前11个月，房企债券融资总额为5083.1亿元，同比下降9.2%。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565022",
-      "ts": 1797499961000,
-      "title": "债市收盘| 中段收益率强势，10年国债回到1.50%下方",
-      "brief": "业内人士指出，当前可以做一些部分止盈，或缩短一些久期",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565088",
-      "ts": 1797499922000,
-      "title": "“大空头”伯里买入英伟达看涨期权",
-      "brief": "【“大空头”伯里买入英伟达看涨期权】财联社12月17日电，“大空头”伯里12月16日在Substack平台上发帖称，他已于前一日晚些时候平仓了其持有的英伟达看跌期权，并转而建立看涨头寸，买入期限较长的虚值看涨期权。他还强调，他买入英伟达看涨期权主要是为了防范AI股出现强劲的熊市反弹，而并非对其长期基本面的认可。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565076",
-      "ts": 1797499918000,
-      "title": "【焦点复盘】沪指三连跌险守30日线，端侧AI概念持续活跃，华为算力链低迷依旧",
-      "brief": "①连板晋级率升至四成，但昨日连板股仍仅有2只晋级，高位股表现分化，华为算力概念荣联科技3连跌停；“羊字辈”股海洋王、三羊马双双涨停； ②今日午后部分宽基ETF显著放量，表明市场下档承接依旧积极，短期指数或延续上下两难横盘震荡。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565086",
-      "ts": 1797499862000,
-      "title": "财联社12月17日电，中国11月份精炼铜产量121.9万吨，同比下降1.9%。",
-      "brief": "财联社12月17日电，中国11月份精炼铜产量121.9万吨，同比下降1.9%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565085",
-      "ts": 1797499680000,
-      "title": "财联社12月17日电，香港交易所信息显示，瑞银集团在名创优品H股的持股比例于12月11日从7.97%升至8.14%。",
-      "brief": "财联社12月17日电，香港交易所信息显示，瑞银集团在名创优品H股的持股比例于12月11日从7.97%升至8.14%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565083",
-      "ts": 1797499674000,
-      "title": "财联社12月17日电，克里姆林宫据悉对允许银行出售俄罗斯业务部门持更开放态度。",
-      "brief": "财联社12月17日电，克里姆林宫据悉对允许银行出售俄罗斯业务部门持更开放态度。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565082",
-      "ts": 1797499635000,
-      "title": "财联社12月17日电，以色列新任总理艾森科特将于美东时间12月22日下午4时在美国佛州会见特朗普。",
-      "brief": "财联社12月17日电，以色列新任总理艾森科特将于美东时间12月22日下午4时在美国佛州会见特朗普。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564473",
-      "ts": 1797499550000,
-      "title": "【风口研报·公司】人形机器人放量抬升传动需求，这家公司布局关节模组和灵巧手拓展产品边界，增加单机配套环节；寒潮推升电力负荷，冬季用煤需求不可低估，这家拥有煤、油、气资源的能源企业有望迈向千亿市值目标",
-      "brief": "①人形机器人放量抬升传动需求，这家公司布局关节模组和灵巧手拓展产品边界，可提供从核心传动件到关节驱动方案的产品、增加单机配套环节；②寒潮推升电力负荷，冬季用煤需求不可低估，分析师看好这家同时拥有煤、油、气资源的民营能源企业有望迈向千亿市值目标。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565026",
-      "ts": 1797499416000,
-      "title": "SK海力士完成年内第二轮股票回购 今年累计投入60万亿韩元",
-      "brief": "①SK海力士已完成第二轮股票回购，总额达20万亿韩元； ②该公司今年累计回购了价值60万亿韩元的自家股票； ③新韩证券判断，SK海力士可能在明年年初发布其年报业绩前后，才会出台新一轮回购方案。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565079",
-      "ts": 1797499371000,
-      "title": "高盛下调甲骨文目标价至184美元 仍看好约70%上涨空间",
-      "brief": "【高盛下调甲骨文目标价至184美元 仍看好约70%上涨空间】当地时间12月16日，高盛发布研报，将甲骨文未来12个月目标价从206美元下调至184美元，维持“买入”评级，较12月15日收盘价仍有约70%的上涨空间。此次调整主要源于可比公司估值回落。高盛指出，受益于算力提前交付，甲骨文2027财年第二季度云基础设施业务营收同比增长146%，较市场预期高出12%。与此同时，公司已落实约1100亿美元的资金支持安排，管理层重申，截至2030财年的投资计划已有充足资金保障。高盛认为，随着云基础设施业务毛利润加速增长，自由现金流有望在约12个月后转正，公司未来一年的盈利预期和估值倍数均有望显著提升。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "kzg-640968492605552",
-      "ts": 1797499200000,
-      "title": "日本央行12月18日议息在即必定来到1.50%了…",
-      "brief": "日本央行定于12月18日公布年内压轴利率决议，路透最新调查显示全部70位受访经济学家罕见达成100%共识，一致押注政策利率将上调25个基点至1.50%水平。 货币市场定价已将本次加息概率推升至97%，同时经济学家将2027年底日本政策利率中值预期从1.75%上调至2.00%，表明全球最后1个超低利率锚正在加速归位。 回溯10月会议，日本央行虽以8比1维持利率在1.25%不变，但自2013年确立2%通胀目标以来首次正式承认潜在通胀已触及目标区间，并明确警示物价风险偏向上行。 汇率与债市提前剧烈反应，美元兑日元在161.9附近高位反复试探干预红线，日本20年期国债拍卖认购需求弱于过去12个月均值，",
-      "src": "口罩哥KZG",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565069",
-      "ts": 1797499160000,
-      "title": "高盛：明年三星HBM均价料大涨163% 2028年或转跌",
-      "brief": "【高盛：明年三星HBM均价料大涨163% 2028年或转跌】12月15日，高盛发布高带宽内存（HBM）月度追踪报告，预计2027年三星电子和SK海力士的HBM平均售价将分别同比上涨163%和87%。过去一个月，市场对三星2027年HBM均价涨幅的一致预期上调5.2个百分点，对SK海力士的预期则下调3.9个百分点。高盛对两家公司明年HBM平均售价的预测分别较市场一致预期高16%和低13%。不过，随着供应缺口收窄，高盛预计2028年三星和SK海力士的HBM平均售价将分别同比下降17%和10%，至每Gb 3.5美元和2.6美元，较该行此前预测分别下调19%和13%。相比之下，市场目前仍预计两家公司2",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565071",
-      "ts": 1797499154000,
-      "title": "吉林证监局：对吉林省创投基金管理有限公司出具警示函",
-      "brief": "【吉林证监局：对吉林省创投基金管理有限公司出具警示函】财联社12月17日电，吉林证监局网站消息，经查，吉林证监局发现吉林省创投基金管理有限公司存在以下行为：一、未履行基金合同约定的有关职责。二、未建立私募基金关联交易管理制度，未按规定履行关联交易决策程序并披露关联交易相关信息。三、未向投资者披露基金投资等相关信息。四、未对私募基金进行风险评级。五、未及时填报并定期更新管理人及其从业人员的有关信息、所管理私募基金的投资运作情况，保证所填报内容真实、准确、完整。六、募集过程中未按规定了解投资者收入来源和数额、资产、债务等财务状况。吉林证监局决定对吉林省创投基金管理有限公司采取出具警示函的监督管理措",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565065",
-      "ts": 1797499082000,
-      "title": "财联社12月17日电，泡泡玛特于12月17日回购价值3880万港元的股份。",
-      "brief": "财联社12月17日电，泡泡玛特于12月17日回购价值3880万港元的股份。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565062",
-      "ts": 1797499031000,
-      "title": "美股科技股盘前普涨 芯片股延续反弹 英伟达涨超4%",
-      "brief": "【美股科技股盘前普涨 芯片股延续反弹 英伟达涨超4%】财联社12月17日电，美股科技股盘前普遍走高，纳斯达克100指数期货涨1.60%，标普500指数期货涨1.00%，道指期货涨0.45%。大型科技股方面，英伟达涨4.45%，台积电涨2.67%，谷歌涨1.97%，微软涨1.66%，Meta涨1.49%，亚马逊涨1.29%，苹果涨0.55%。半导体及AI产业链个股同步走强，Arm涨4.22%，闪迪涨3.97%，Lumentum和Coherent均涨3.90%，西部数据涨3.61%，希捷科技涨3.60%，AMD涨3.32%，美光科技涨2.93%，英特尔涨2.80%。此外，Anthropic盘前涨3",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "kzg-640979486674968",
-      "ts": 1797499020000,
-      "title": "美参议院全票通过法案禁售中国汽车16年直至2042年…",
-      "brief": "当地时间12月16日美国参议院以全票一致通过重大法案，计划全面禁止中国汽车在美国市场销售直至2042年，成为过去数十年美国汽车贸易立法中锁定期最长的排他性条款。 法案波及面直指跨国股权结构，据披露梅赛德斯奔驰目前有略低于20%的中资持股（北汽集团与吉利李书福各自持股接近10%），而该车企在多方博弈下最终表态支持该法案。 12月17日中国外交部发言人郭嘉昆在例行记者会上强硬回应，敦促美方尊重市场经济规律、停止泛化国家安全概念，并强调中方将密切关注后续动向采取措施维护企业权益。 此前中国有关部门已就相关立法约谈通用汽车等美资车企并要求其维护全球供应链稳定，需要留意的是特朗普曾在9月表态不反对中国车",
-      "src": "口罩哥KZG",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565061",
-      "ts": 1797498941000,
-      "title": "农业银行助力阿布扎比第一银行发行首单熊猫债",
-      "brief": "【农业银行助力阿布扎比第一银行发行首单熊猫债】财联社12月17日电，农业银行担任联席簿记管理人及联席主承销商，助力阿布扎比第一银行在中国银行间债券市场完成首单熊猫债发行。本期债券为3年期品种，发行规模30亿元，票面利率1.73%。本期债券是全国首只中东地区商业银行熊猫债项目。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565057",
-      "ts": 1797498781000,
-      "title": "财联社12月17日电，币安正在向新指定的钱包转移资金。",
-      "brief": "财联社12月17日电，币安正在向新指定的钱包转移资金。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565056",
-      "ts": 1797498778000,
-      "title": "泰国前三季度外国买家公寓过户量下降12.7%",
-      "brief": "【泰国前三季度外国买家公寓过户量下降12.7%】财联社12月17日电，据泰国政府住房银行房地产信息中心（REIC）发布的数据，2026年前三季度，外国买家在泰国购买公寓的过户量为9618套，同比下降12.7%；过户总额为424.73亿泰铢，同比下降3.7%。其中，第三季度外国买家公寓过户量为3085套，同比下降19.7%；过户总额为142.06亿泰铢，同比下降7.6%。中国买家仍是泰国公寓市场最大的外国买家群体，第三季度购买805套，占外国买家过户总量的26.1%，较上年同期的1335套下降39.7%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565053",
-      "ts": 1797498749000,
-      "title": "财联社12月17日电，标普500指数期货延续涨势，升至盘中高点，上涨1%。纳斯达克100指数期货涨1.61%，道琼斯指数",
-      "brief": "财联社12月17日电，标普500指数期货延续涨势，升至盘中高点，上涨1%。纳斯达克100指数期货涨1.61%，道琼斯指数期货涨0.46%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565048",
-      "ts": 1797498511000,
-      "title": "五粮液原董事长李曙光一审获刑14年 被罚1200万元",
-      "brief": "【五粮液原董事长李曙光一审获刑14年 被罚1200万元】财联社12月17日电，四川省南充市中级人民法院一审公开宣判四川省人大经济委员会原副主任委员李曙光受贿、为亲友非法牟利案，对被告人李曙光以受贿罪判处有期徒刑十年六个月，并处罚金人民币三百万元；以为亲友非法牟利罪判处有期徒刑五年六个月，并处罚金人民币九百万元，决定执行有期徒刑十四年，并处罚金人民币一千二百万元；对扣押在案的犯罪所得财物依法上缴国库或者返还被害单位，不足部分继续追缴。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2565035",
-      "ts": 1797498398000,
-      "title": "连续5个跌停板！股价仅剩0.43元，面值退市警报拉响，17股已低于1元红线",
-      "brief": "①今日，多只ST股跌停，*ST发展连续跌停6次，*ST启环、*ST华西则连续跌停5次。 ②17只个股今日的收盘价不足1元，非ST的个股共有5只。 ③年内A股已有29只个股完成摘牌，另有*ST瑞茂、*ST东珠收到终止上市事先告知书并停牌，合计31只，超过2025年全年的29只。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565030",
-      "ts": 1797498231000,
-      "title": "财联社12月17日电，挪威央行表示，有必要或提高政策利率。",
-      "brief": "财联社12月17日电，挪威央行表示，有必要或提高政策利率。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565009",
-      "ts": 1797498205000,
-      "title": "沪市ETF年内累计分红达285亿元",
-      "brief": "【沪市ETF年内累计分红达285亿元】截至12月16日，沪市ETF年内累计分红达285亿元，占境内ETF分红总额的95%。其中，债券ETF年内分红26亿元，同比增长超60%；红利ETF年内分红48亿元，同比增长超30%。单只产品中，华泰柏瑞沪深300ETF年内分红超98亿元，创下单只ETF分红规模新高。同时，红利工具供给持续扩容，年内沪市新上市红利ETF共16只，沪市红利ETF最新总规模达1758亿元。此外，首批红利质量 ETF已上市交易，首批红利增长ETF获批发行，境内首批18只主动ETF中有3只聚焦红利策略。 （财联社记者 王彦琳）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565023",
-      "ts": 1797498105000,
-      "title": "财联社12月17日电，德国明年将发行创纪录的5960亿欧元联邦债券。",
-      "brief": "财联社12月17日电，德国明年将发行创纪录的5960亿欧元联邦债券。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565021",
-      "ts": 1797498091000,
-      "title": "财联社12月17日电，德国12月企业信心指数报90.7，预估90.8。",
-      "brief": "财联社12月17日电，德国12月企业信心指数报90.7，预估90.8。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565020",
-      "ts": 1797498085000,
-      "title": "华润双鹤：收购利尔化学股权案获反垄断审查不予禁止",
-      "brief": "【华润双鹤：收购利尔化学股权案获反垄断审查不予禁止】财联社12月17日电，华润双鹤(600062.SH)公告称，公司拟以现金收购四川久远投资控股集团、四川化材科技合计持有的利尔化学1.88亿股股份(占总股本23.50%)。公司已收到国家市场监督管理总局出具的《经营者集中反垄断审查不予禁止决定书》，决定对此次收购不予禁止，即日起可实施集中。本次交易尚需履行其他审批程序，公司将及时披露进展。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565016",
-      "ts": 1797498040000,
-      "title": "财联社12月17日电，挪威央行维持基准利率在4.50%不变，符合市场预期。",
-      "brief": "财联社12月17日电，挪威央行维持基准利率在4.50%不变，符合市场预期。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565012",
-      "ts": 1797498025000,
-      "title": "财联社12月17日电，中国台湾地区预计，受AI等新兴科技应用需求持续增长带动，2027年经济将保持强劲增长。",
-      "brief": "财联社12月17日电，中国台湾地区预计，受AI等新兴科技应用需求持续增长带动，2027年经济将保持强劲增长。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565014",
-      "ts": 1797498003000,
-      "title": "财联社12月17日电，微软表示，正在调查一个可能导致用户无法访问或登录多个Microsoft 365应用的问题。",
-      "brief": "财联社12月17日电，微软表示，正在调查一个可能导致用户无法访问或登录多个Microsoft 365应用的问题。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564976",
-      "ts": 1797497978000,
-      "title": "海外研选日报1217 | 高盛：明年三星HBM均价料大涨163%，2028年或转跌",
-      "brief": "①瑞银：2027年AI投资面临七大悖论，技术进步未必带来超额回报； ②高盛上调台积电目标价，预计仍有75%上涨空间； ③高盛：五年两次供应冲击，全球能源投资或迎三大转向； ④ING：明年全球GLP-1药物市场规模料达千亿美元。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565011",
-      "ts": 1797497977000,
-      "title": "菲律宾副总统莎拉被弹劾",
-      "brief": "【菲律宾副总统莎拉被弹劾】财联社12月17日电，菲律宾参议院17日投票表决结果显示，副总统莎拉·杜特尔特被弹劾。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565002",
-      "ts": 1797497772000,
-      "title": "吉星航天科技获哥伦比亚卫星发射许可证 拟扩展至阿根廷、巴西等市场",
-      "brief": "【吉星航天科技获哥伦比亚卫星发射许可证 拟扩展至阿根廷、巴西等市场】财联社12月17日电，哥伦比亚媒体12月16日报道称，中国吉利汽车旗下商业卫星与航空航天技术子公司吉星航天科技通过当地合作伙伴Bansat在哥获得其南美洲首个卫星许可证，并计划扩展至阿根廷、巴西、秘鲁和智利等市场。报道称，Bansat已获哥通信部为期20年的许可证，可使用无线电频谱提供卫星通信服务。Bansat将利用吉星航天科技低地球轨道卫星星座开展物联网应用。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2565000",
-      "ts": 1797497661000,
-      "title": "泰国批准对金属废料征50%出口税 保障国内原料供应",
-      "brief": "【泰国批准对金属废料征50%出口税 保障国内原料供应】财联社12月17日电，泰国内阁批准财政部的一项提案，决定对钢铁、铜和铝废料征收50%的出口关税，旨在遏制污染并保障国内原材料供应。泰国海关总署署长潘通17日说，这项关税将在《皇家公报》上公布的次日起正式生效，为期一年。不锈钢及其他类型的金属废料不在征税范围内。他说，提高废金属出口成本可减少废料外流，鼓励国内回收再利用，并提升泰国工业的长期竞争力。这项出口税也旨在防止业者利用泰国作为加工不合格金属废料的基地，并降低工业废弃物被倾倒在当地的风险。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564982",
-      "ts": 1797497631000,
-      "title": "以史为鉴：英伟达腰斩后终将再创新高 “大空头”已出手买入看涨期权",
-      "brief": "①历史经验表明，此前每一轮幅度达50%的暴跌后，英伟达股价最终都创下新的高位；不过，历次复苏所需的时间差异巨大； ②“大空头”投资者迈克尔·伯里已平仓其持有的英伟达看跌期权，并转而建立看涨头寸，买入期限较长的虚值看涨期权。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564998",
-      "ts": 1797497618000,
-      "title": "财联社12月17日电，中国台湾地区预测2026年GDP增长率为13.50%，预测2027年GDP增长率为7.08%。受益",
-      "brief": "财联社12月17日电，中国台湾地区预测2026年GDP增长率为13.50%，预测2027年GDP增长率为7.08%。受益于AI等新兴科技应用商机扩展，出口大幅增长，民间投资热络，消费持续增长。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564995",
-      "ts": 1797497575000,
-      "title": "财联社12月17日电，中国台湾地区上调基准利率至2.125%，预估为2.125%，符合市场预期。",
-      "brief": "财联社12月17日电，中国台湾地区上调基准利率至2.125%，预估为2.125%，符合市场预期。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564994",
-      "ts": 1797497360000,
-      "title": "财联社12月17日电，诺基亚股价扩大涨幅，现上涨5%。",
-      "brief": "财联社12月17日电，诺基亚股价扩大涨幅，现上涨5%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564992",
-      "ts": 1797497330000,
-      "title": "国家发改委、国家能源局：在全国范围核发核电零碳电力证书",
-      "brief": "【国家发改委、国家能源局：在全国范围核发核电零碳电力证书】财联社12月17日电，国家发展改革委、国家能源局印发《关于核发核电零碳电力证书的通知》，在全国范围核发核电零碳电力证书。核电零碳电力证书是体现核能发电环境属性的证明，是核电生产与消费的基础凭证，可用于非化石能源电力消费声明（认证）、各类产品碳足迹管理等。现阶段核电零碳电力证书与可再生能源绿色电力证书独立核发管理、分开统计。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564986",
-      "ts": 1797497329000,
-      "title": "【每日收评】三大指数缩量震荡涨跌不一，机器人产业链持续活跃，网络安全概念股集体反弹",
-      "brief": "①今日市场延续缩量震荡走势，三大指数冲高回落涨跌不一，两市成交额再度萎缩至1.35万亿； ②盘面上，短线情绪有所回暖，机器人概念股持续走强，网络安全概念震荡反弹，消费电子板块反复活跃。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564993",
-      "ts": 1797497328000,
-      "title": "信科移动：调整向特定对象发行A股股票方案 募资上限降至62亿元",
-      "brief": "【信科移动：调整向特定对象发行A股股票方案 募资上限降至62亿元】财联社12月17日电，信科移动(688387.SH)公告称，公司调整2026年度向特定对象发行A股股票方案，募集资金总额上限由70亿元调整为62亿元。调整后，6G研发项目拟使用募集资金由18.5亿元降至10.5亿元，其余项目保持不变。本次发行方案调整在股东会授权范围内，无需提交股东会审议。该事项尚需上交所审核通过及证监会同意注册后方可实施。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564989",
-      "ts": 1797497263000,
-      "title": "大众汽车集团监事会批准奥迪在美国建厂 计划投资40亿美元",
-      "brief": "【大众汽车集团监事会批准奥迪在美国建厂 计划投资40亿美元】财联社12月17日电，大众汽车集团监事会于12月16日一致批准奥迪在美国佐治亚州建设首座美国汽车制造工厂的计划。奥迪拟投资约40亿美元，预计创造约4500个就业岗位，工厂年产能约20万辆，前期准备工作将很快启动，计划于2030年代初投产。奥迪目前在美国销售的车辆全部依赖进口，每年面临约10亿欧元关税负担。大众表示，美国本土生产有助于缩短运输距离、增强区域供应链布局，并降低贸易、汇率及物流风险。该项目是大众集团“Future Plan 2030”北美战略的一部分。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564970",
-      "ts": 1797497234000,
-      "title": "【VIP日报】网络安全概念反复活跃 栏目追踪腾讯云动态并解读 提及焦点公司触及20cm涨停",
-      "brief": "①栏目追踪腾讯云动态，指出机构称AI+网安产业进入加速布局阶段，焦点公司触及20cm涨停； ②机器人板块持续走强，栏目解读海外大事件，提及多家公司大涨； ③这家AIoT SoC芯片龙头通过多措保供、战略备货，推动业绩保持高速增长趋势，今日触及涨停。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564987",
-      "ts": 1797497197000,
-      "title": "财联社12月17日电，中国投资者据悉于近月买入法国国债，此前法国债市遭遇抛售。",
-      "brief": "财联社12月17日电，中国投资者据悉于近月买入法国国债，此前法国债市遭遇抛售。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564983",
-      "ts": 1797497043000,
-      "title": "印度继续对涉华铝箔征收反倾销税",
-      "brief": "【印度继续对涉华铝箔征收反倾销税】财联社12月17日电，据中国贸易救济信息网，12月11日，印度财政部税收局发布第34/2026-Customs(ADD)号通报称，接受印度商工部于2026年9月14日对原产于或进口自中国、印度尼西亚、马来西亚和泰国的厚度小于等于80微米的铝箔作出的第一次反倾销日落复审肯定性终裁建议，决定继续征收为期5年的反倾销税。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564981",
-      "ts": 1797496997000,
-      "title": "印度对原产于或进口自中国的铜缆征收反倾销税",
-      "brief": "【印度对原产于或进口自中国的铜缆征收反倾销税】财联社12月17日电，据中国贸易救济信息网，印度财政部税收局发布第35/2026-Customs(ADD)号通报称，接受印度商工部于2026年9月16日对原产于或进口自中国的铜缆作出的反倾销肯定性终裁建议，决定征收为期5年的反倾销税。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564979",
-      "ts": 1797496966000,
-      "title": "财联社12月17日电，欧元/美元扩大涨幅，上涨0.3%至1.0701，创日内新高。",
-      "brief": "财联社12月17日电，欧元/美元扩大涨幅，上涨0.3%至1.0701，创日内新高。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564965",
-      "ts": 1797496913000,
-      "title": "全球首款卷轴屏手机准备就绪？三星悄悄在多个市场注册新商标",
-      "brief": "①三星最早可能在明年推出一款采用可卷曲屏幕的全新智能手机，有望成为全球首款商用卷轴屏智能手机； ②三星据悉已经在韩国提交了Z Flex的商标申请，随后还在英国、欧盟和澳大利亚提交了商标申请； ③业内认为，Z Flex将被用于卷轴屏手机，且其有望在明年下半年发布。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "kzg-640959239221296",
-      "ts": 1797496800000,
-      "title": "布鲁了，德勤测算2026年香港140只新股募资4200亿港元同比增47%稳居全球第2..",
-      "brief": "12月17日德勤中国资本市场服务部发布2026年IPO回顾与2027年展望报告，预计2026年香港市场全年录得140只新股，总募资额飙升至约4200亿港元，以绝对优势稳居全球新股融资排行榜第2名。仅次于克劳德+Spacex的纳斯达克… 同比数据展现出港股一级市场的全面复苏态势，较2025年的114只新股及2859亿港元集资额，2026年香港新股发行宗数大增23%，募资总额更是同比猛增47%，彻底甩开过去几年的流动性冰封阴霾。 头部巨无霸效应成为拉动4200亿港元规模的核心引擎，年内10只超大型新股与20只大型新股合计贡献了全年近70%的集资总额，意味着国际主权基金与长线外资正在大举回流港股核心",
-      "src": "口罩哥KZG",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564972",
-      "ts": 1797496667000,
-      "title": "中国贸促会组织企业家代表团访问埃及",
-      "brief": "【中国贸促会组织企业家代表团访问埃及】财联社12月17日电，中国贸促会13日至15日组织企业家代表团访问埃及开罗、亚历山大等地，以中埃建交70周年为契机，进一步落实两国元首重要共识，支持双方工商界高质量共建“一带一路”，深化贸易、投资等领域务实合作。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564967",
-      "ts": 1797496511000,
-      "title": "财联社12月17日电，香港贵金属协会将于明年投入运营。",
-      "brief": "财联社12月17日电，香港贵金属协会将于明年投入运营。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564966",
-      "ts": 1797496502000,
-      "title": "AAAI大会投稿超5万篇 拟推投稿收费并用大模型辅助评审",
-      "brief": "【AAAI大会投稿超5万篇 拟推投稿收费并用大模型辅助评审】财联社12月17日电，国际人工智能协会（AAAI）披露旗下国际人工智能大会投稿规模暴涨，投稿数量已超5万篇，因评审体系承压，计划未来转向投稿收费模式，并使用大模型工具辅助审查。 （澎湃新闻）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564963",
-      "ts": 1797496237000,
-      "title": "财联社12月17日电，在岸人民币兑美元收盘报6.71230，较上一交易日上涨25点。",
-      "brief": "财联社12月17日电，在岸人民币兑美元收盘报6.71230，较上一交易日上涨25点。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564962",
-      "ts": 1797496212000,
-      "title": "陕西、甘肃加入地方政府提前还债队伍",
-      "brief": "【陕西、甘肃加入地方政府提前还债队伍】财联社12月17日电，越来越多的地方政府正尝试提前偿还部分政府债务。根据山西省财政厅公开信息，山西计划提前偿还总额约1.77亿元地方政府专项债券，12月17日通过竞争性招标方式来确定提前偿还价格。甘肃省财政厅也计划提前偿还0.8亿元地方政府专项债券，将于22日通过竞争性招标方式确定提前偿还价格。至此，中国提前偿债的省份扩围至6个，分别是北京、陕西、天津、安徽、山西和甘肃。 （第一财经）",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564960",
-      "ts": 1797496143000,
-      "title": "华秦科技：签订1.56亿元航空发动机用特种功能材料销售合同",
-      "brief": "【华秦科技：签订1.56亿元航空发动机用特种功能材料销售合同】财联社12月17日电，华秦科技(688281.SH)公告称，公司近日与某客户签订日常经营销售合同，合同金额合计为1.56亿元(含税)，合同标的为航空发动机用特种功能材料产品。合同有效期至2028年5月24日。本次交易属于公司日常经营销售合同，若顺利履行将对公司经营业绩产生积极影响。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564956",
-      "ts": 1797495980000,
-      "title": "龙虎榜|二六三今日涨10.04% 1家机构专用席位净买入6375.27万元",
-      "brief": "【龙虎榜|二六三今日涨10.04% 1家机构专用席位净买入6375.27万元】财联社12月17日电，二六三今日涨10.04%，成交额28.89亿元，换手率29.31%，盘后龙虎榜数据显示，深股通专用席位买入6983.02万元并卖出4579.12万元，1家机构专用席位净买入6375.27万元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564955",
-      "ts": 1797495965000,
-      "title": "财联社12月17日电，LSEG数据显示，法国次日基荷电价下挫8.48%，报156.5欧元/兆瓦时。",
-      "brief": "财联社12月17日电，LSEG数据显示，法国次日基荷电价下挫8.48%，报156.5欧元/兆瓦时。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564953",
-      "ts": 1797495937000,
-      "title": "寒武纪：公司相关芯片支持超节点技术",
-      "brief": "【寒武纪：公司相关芯片支持超节点技术】财联社12月17日电，寒武纪在互动平台表示，公司相关芯片支持超节点技术。公司围绕面向大模型的芯片平台项目、面向大模型的软件平台项目等重点方向，保持高质量研发投入，持续推动智能芯片产品、基础系统软件平台的迭代升级与优化，深化软硬件协同优化能力，巩固并扩大公司在人工智能算力领域的技术领先优势。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564952",
-      "ts": 1797495903000,
-      "title": "深圳证监局对广东省中源九峰材料科技股份有限公司及方海洪采取出具警示函措施",
-      "brief": "【深圳证监局对广东省中源九峰材料科技股份有限公司及方海洪采取出具警示函措施】财联社12月17日电，深圳证监局公告，广东省中源九峰材料科技股份有限公司、方海洪未按期披露2025年年度报告、2026年半年度报告，违反了《非上市公众公司信息披露管理办法》（证监会令第227号，下同）第十一条第一款、第十二条等相关规定。时任董事长（兼任总经理、财务负责人、董事会秘书）方海洪未按照《非上市公众公司信息披露管理办法》第五条的规定忠实、勤勉地履行职责，对公司上述违规行为负有主要责任。根据《非上市公众公司信息披露管理办法》第四十五条的规定，深圳证监局决定对你广东省中源九峰材料科技股份有限公司及方海洪采取出具警示",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564947",
-      "ts": 1797495737000,
-      "title": "海底捞给员工发近亿元黄金奖励，30年司龄金币价值约5.5万元",
-      "brief": "①12月起，海底捞陆续向近万名服务员、上菜员、门迎、中后台等岗位员工发放奖励，今年整体投入近亿元； ②这项员工黄金奖励在今年正式命名为“长期服务奖”，奖励实物是刻有员工姓名、司龄的定制金币。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564948",
-      "ts": 1797495694000,
-      "title": "财联社12月17日电，英伟达股价延续涨势，一度上涨4.1%。",
-      "brief": "财联社12月17日电，英伟达股价延续涨势，一度上涨4.1%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564946",
-      "ts": 1797495547000,
-      "title": "天津发布重污染天气橙色预警 19日18时启动Ⅱ级响应",
-      "brief": "【天津发布重污染天气橙色预警 19日18时启动Ⅱ级响应】财联社12月17日电，根据空气质量会商结果，预计天津市将出现一次污染过程。按照《天津市重污染天气应对预案》（津政办发〔2026〕30号）有关规定，经市人民政府批准，现发布重污染天气橙色预警，从12月19日18时起启动Ⅱ级应对响应。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564945",
-      "ts": 1797495433000,
-      "title": "上期所发布瓦楞原纸期货合约上市挂牌基准价",
-      "brief": "【上期所发布瓦楞原纸期货合约上市挂牌基准价】财联社12月17日电，根据《上海期货交易所交易规则》等有关规定，现将瓦楞原纸期货合约上市挂牌基准价通知如下：CM2705、CM2706、CM2707、CM2708、CM2709、CM2710、CM2711、CM2712合约的挂牌基准价为2580元/吨。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564944",
-      "ts": 1797495349000,
-      "title": "Humain计划2027年一季度启用大型AI集群",
-      "brief": "【Humain计划2027年一季度启用大型AI集群】财联社12月17日电，Humain首席执行官塔里克·阿明在接受采访时表示，公司正准备从基础设施建设阶段转入商业化运营，首个大型AI集群定于2027年一季度上线。Humain目前正在利雅得的该集群开展基础设施测试，服务客户包括亚马逊、SpaceX、xAI以及Luma。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564942",
-      "ts": 1797495094000,
-      "title": "欧洲半导体股多数上涨",
-      "brief": "【欧洲半导体股多数上涨】财联社12月17日电，欧洲半导体股BESI、阿斯麦、意法半导体、X-Fab及Soitec涨幅在3.5%至5.3%之间。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564939",
-      "ts": 1797495004000,
-      "title": "香港恒生指数收跌0.38% 恒生科技指数跌0.08%",
-      "brief": "【香港恒生指数收跌0.38% 恒生科技指数跌0.08%】财联社12月17日电，香港恒生指数收跌0.38%，恒生科技指数跌0.08%。大模型概念股走高，智谱涨超7%，MINIMAX-W涨超5%；黄金股走强，万国黄金集团涨近6%，灵宝黄金涨超4%，赤峰黄金涨超4%。汽车板块下挫，长城汽车、蔚来跌近3%，吉利汽车跌超2%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564938",
-      "ts": 1797494988000,
-      "title": "宁德时代、国家核电等在湛江成立第二核能公司",
-      "brief": "【宁德时代、国家核电等在湛江成立第二核能公司】财联社12月17日电，国核（湛江）第二核能有限公司成立，经营范围包含：储能技术服务；热力生产和供应；核电设备成套及工程技术研发；特种设备出租等。企查查股权穿透显示，该公司由国家核电技术有限公司旗下国核湛江核电有限公司、宁德时代全资子公司宁德时代（肇庆）新能源科技有限公司等共同持股。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564878",
-      "ts": 1797494981000,
-      "title": "AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线",
-      "brief": "①三星预测，2030年AI推理KV Cache需求或将超越当前全球DRAM与NAND总产量； ②业界均在开发各种技术转移KV Cache的缓存容量，SSD有望承接。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564937",
-      "ts": 1797494918000,
-      "title": "利通电子：境外转租业务正常履约中",
-      "brief": "【利通电子：境外转租业务正常履约中】财联社12月17日电，有投资者问，公司境外转租业务相关的预付、预收款项，目前合同履行和交付进度如何，是否存在无法交付、退回或计提减值的风险？目前是否涉及被境外监管机构调查或问询？利通电子及境外子公司目前是否被列入任何境外制裁或限制清单？利通电子在互动平台表示，公司及子公司经营正常，境外转租业务正常履约中。后续如发生重大变化，公司将及时履行信息披露义务，请以公告为准。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564936",
-      "ts": 1797494899000,
-      "title": "SK创新将以6.8亿美元出售SK仁川石化50%的股份",
-      "brief": "【SK创新将以6.8亿美元出售SK仁川石化50%的股份】财联社12月17日电，SK创新（SK Innovation）将以6.8亿美元的价格，出售其全资子公司SK仁川石化（SK Incheon Petrochem）50%的股份，旨在引入联合管理合作伙伴并改善自身的财务稳健性。交易预计将于3月31日完成。SK创新将保留该石化公司剩余50%的股份。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564932",
-      "ts": 1797494712000,
-      "title": "安徽省15部门联合印发新能源重卡规模化应用工作方案",
-      "brief": "【安徽省15部门联合印发新能源重卡规模化应用工作方案】财联社12月17日电，安徽省交通运输厅等15部门已联合印发《安徽省推动新能源重卡规模化应用工作方案》，于2026年12月17日对外公布政策解读。内容指出，到2030年，新能源重卡渗透率达到40%，力争全省保有量突破6.5万辆；打造高速公路零碳运输示范通道2000公里以上，高速公路新能源重卡货运量占比达到18%。产业端，到2030年底全省新能源重卡年产量3万辆以上，培育2—3家全国领先的新能源重卡企业，建成智能网联重卡应用示范场景超10个。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564930",
-      "ts": 1797494623000,
-      "title": "财联社12月17日电，欧洲股市普遍高开。泛欧斯托克600指数上涨0.55%，英国富时100指数上涨0.22%，法国CAC",
-      "brief": "财联社12月17日电，欧洲股市普遍高开。泛欧斯托克600指数上涨0.55%，英国富时100指数上涨0.22%，法国CAC40指数上涨0.43%，德国DAX指数上涨1.14%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564928",
-      "ts": 1797494491000,
-      "title": "AI催生的论文通胀冲击同行评审 多家期刊被迫暂停投稿",
-      "brief": "【AI催生的论文通胀冲击同行评审 多家期刊被迫暂停投稿】财联社12月17日电，AI驱动的论文投稿浪潮给传统同行评审正带来前所未有的压力。多家期刊近期宣布暂时关闭投稿，顶会考虑投稿收费、设置投稿上限。而投稿过载背后，既有AI技术带来的生产力变革，也折射出学术评价体系的深层矛盾。成立于1979年的国际人工智能协会（AAAI）是人工智能领域的全球性学术共同体，旗下国际人工智能大会是机器学习领域的顶级会议之一。12月15日，AAAI披露大会投稿规模暴涨，投稿数量已超5万篇，因评审体系承压，计划未来转向投稿收费模式，并使用大模型工具辅助审查。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564785",
-      "ts": 1797494441000,
-      "title": "科创半导体ETF华夏在A股掀起“举牌潮” 重点持股曝光",
-      "brief": "根据基金合同，科创半导体ETF华夏投资于标的指数成份股和备选成份股的比例不低于基金资产净值的90%，这意味着，只要有资金继续流入，该ETF还将继续被动买入成份股。",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564923",
-      "ts": 1797494379000,
-      "title": "山东聚焦6个重点领域 加快打造现代海洋经济发展高地",
-      "brief": "【山东聚焦6个重点领域 加快打造现代海洋经济发展高地】财联社12月17日电，山东省人民政府新闻办公室举行“开局起步‘十五五’”主题系列新闻发布会，邀请省发展改革委主要负责同志等介绍“十五五”时期山东加快推动海洋经济高质量发展情况。立足山东资源禀赋和特色优势，山东省发展改革委和省海洋局深入研判分析未来一个时期海洋经济发展面临的新形势、新任务，进一步明晰突破路径、细化攻坚抓手，研究编制了全省“十五五”海洋经济发展专项规划。总体谋划上，该专项规划与国家海洋专项规划、省“十五五”规划《纲要》紧密结合，锚定“加快打造现代海洋经济发展高地”这个目标定位，聚焦建设现代海洋产业体系、强化科技创新引领、拓展海洋",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564912",
-      "ts": 1797494173000,
-      "title": "北京延庆新城宅地4.35亿元底价成交",
-      "brief": "【北京延庆新城宅地4.35亿元底价成交】财联社12月17日电，北京延庆新城1宗宅地出让，土地出让面积20008.76㎡（合30.01亩），规划建筑面积30013.14㎡，容积率1.5，起始价4.35亿元，起始楼面价14494元/㎡。最终中建方程以总价4.35亿元竞得该地块，成交楼面价14494元/㎡。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "clsd-2564899",
-      "ts": 1797494139000,
-      "title": "美通过法案将禁止中国汽车输美直至2042年，中方：密切关注事态后续发展",
-      "brief": "",
-      "src": "财联社深度",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564907",
-      "ts": 1797494099000,
-      "title": "沪市ETF年内累计分红已达285亿元",
-      "brief": "【沪市ETF年内累计分红已达285亿元】财联社12月17日电，截至12月16日，沪市ETF年内累计分红达285亿元。其中，华泰柏瑞沪深300ETF年内分红超98亿元，创下单只ETF分红规模新高。分投资标的看，债券ETF分红26亿元，同比增长超60%；红利ETF分红48亿元，同比增长超30%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564902",
-      "ts": 1797494002000,
-      "title": "财联社12月17日电，广期所品种仓单及变化如下：碳酸锂期货仓单9992手，环比上个交易日减少415手；多晶硅期货仓单11",
-      "brief": "财联社12月17日电，广期所品种仓单及变化如下：碳酸锂期货仓单9992手，环比上个交易日减少415手；多晶硅期货仓单11280手，环比上个交易日持平；工业硅期货仓单3973手，环比上个交易日减少4手。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564895",
-      "ts": 1797493836000,
-      "title": "二连浩特口岸年验放出入境人员首次突破300万人次 创历史新高",
-      "brief": "【二连浩特口岸年验放出入境人员首次突破300万人次 创历史新高】财联社12月17日电，据内蒙古出入境边防检查总站二连出入境边防检查站统计，截至12月17日，该站今年累计验放出入境人员300万人次、交通运输工具86.8万辆（列、架）次，同比分别增长10.7%和19.1%，双双创下历史最高纪录。其中，出入境人员年验放量首次突破300万人次，口岸呈现高效畅通、繁荣活跃的良好发展态势。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564892",
-      "ts": 1797493758000,
-      "title": "SK海力士完成20万亿韩元第二轮股票回购",
-      "brief": "【SK海力士完成20万亿韩元第二轮股票回购】财联社12月17日电，据报道，SK海力士已完成第二轮20万亿韩元（约合150亿美元）的股票回购计划。公司于10月29日至12月16日累计回购1631.19万股，耗资20.0077万亿韩元，平均回购价格为每股122.7万韩元。SK海力士今年8月以来累计回购股票约4000万股，规模达60万亿韩元。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564883",
-      "ts": 1797493609000,
-      "title": "财联社12月17日电，法国12月INSEE制造业信心指数105，预期104，前值104。",
-      "brief": "财联社12月17日电，法国12月INSEE制造业信心指数105，预期104，前值104。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564880",
-      "ts": 1797493489000,
-      "title": "中原内配：获国际客户发动机钢活塞项目定点及订单",
-      "brief": "【中原内配：获国际客户发动机钢活塞项目定点及订单】财联社12月17日电，中原内配(002448.SZ)公告称，公司下属孙公司泰国公司收到某国际著名发动机与动力设备企业定点意向书，获得某型发动机钢活塞项目定点，预计2028年1月量产，年销售额约5000万元；全资子公司中内凯思收到该客户正式采购订单，2027年交付，销售额约1700万元。本次为公司钢活塞产品首次实现海外主机厂配套突破。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564879",
-      "ts": 1797493326000,
-      "title": "博迈科：签订18-23亿元FPSO上部模块建造合同",
-      "brief": "【博迈科：签订18-23亿元FPSO上部模块建造合同】财联社12月17日电，博迈科(603727.SH)公告称，公司与SingleBuoyMooringsInc.签署海上浮式生产储卸油船(FPSO)上部模块建造合同，合同金额约18-23亿元，涵盖设计、材料采购及建造等工作。合同以SBM取得项目授标并出具书面启动通知为生效前提。公司表示，该合同将有力保障工作量，对当期及未来年度业绩产生积极影响，但具体财务影响尚无法测算。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564877",
-      "ts": 1797493010000,
-      "title": "日本交易所集团考虑成立委员会讨论延长交易时间",
-      "brief": "【日本交易所集团考虑成立委员会讨论延长交易时间】财联社12月17日电，日本交易所集团首席执行官山道裕己周四在例行记者会上表示，集团正考虑成立委员会，讨论延长交易时间的可能性，但具体细节尚未确定。委员会的成立日期和成员组成均尚未确定。如果延长交易时间，包括延长至晚间，有助于提高日本股票投资者的交易便利性，日本交易所集团将考虑并讨论这一方案。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564875",
-      "ts": 1797492992000,
-      "title": "阿根廷经济连续两季度萎缩",
-      "brief": "【阿根廷经济连续两季度萎缩】财联社12月17日电，阿根廷官方16日发布的经济数据显示，2026年三季度，阿根廷经济连续第二个季度出现负增长，已陷入技术性衰退。阿根廷国家统计与人口普查研究所数据显示，经季节性调整，阿根廷三季度国内生产总值（GDP）较二季度萎缩1.6%，二季度GDP相较一季度萎缩1%。",
-      "src": "财联社",
-      "supplement": true
-    },
-    {
-      "id": "cls-2564871",
-      "ts": 1797492840000,
-      "title": "外交部：敦促日方停止在台湾问题上挑衅越线",
-      "brief": "【外交部：敦促日方停止在台湾问题上挑衅越线】财联社12月17日电，外交部发言人郭嘉昆17日在例行记者会上答问时表示，中方坚决反对建交国与中国台湾地区商签任何具有主权意涵和官方性质的协定，已向日方提出严正交涉。中方敦促日方恪守一个中国原则和中日四个政治文件精神，停止在台湾问题上挑衅越线。民进党当局打着经贸合作的幌子搞“倚外谋独”注定失败。 （央视新闻）",
       "src": "财联社",
       "supplement": true
     }
