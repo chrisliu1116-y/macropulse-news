@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-20 07:40:53",
+  "generated": "2026-12-20 15:35:53",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 1526,
-    "generated": "2026-12-19 23:35:50"
+    "n_48h": 1341,
+    "generated": "2026-12-20 07:30:57"
   },
   "candidates": [
     {
       "id": "31552",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 982685,
+      "vol24h": 582759,
       "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 689,
+      "days_left": 688,
       "distant": true,
       "n_markets": 128,
       "category": "policy",
@@ -29,33 +29,12 @@
       "matched_card": null
     },
     {
-      "id": "31875",
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 549010,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 689,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Republican"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
       "id": "73130",
       "title": "Will the U.S. invade Iran before 2027?",
       "slug": "will-the-us-invade-iran-before-2027",
-      "vol24h": 506693,
+      "vol24h": 488686,
       "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 12,
+      "days_left": 11,
       "distant": false,
       "n_markets": 1,
       "category": "geo_energy",
@@ -71,6 +50,27 @@
       },
       "existing": true,
       "matched_card": "iran:iran"
+    },
+    {
+      "id": "31875",
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 418092,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 688,
+      "distant": true,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Republican"
+        ],
+        "hits": []
+      },
+      "existing": false,
+      "matched_card": null
     }
   ],
   "existing_cards": [
@@ -87,10 +87,6 @@
       "title": ""
     },
     {
-      "id": "apec",
-      "title": ""
-    },
-    {
       "id": "huang",
       "title": ""
     },
@@ -101,154 +97,130 @@
   ],
   "below_threshold": [
     {
-      "title": "What price will Bitcoin hit December 14-20?",
-      "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
-      "vol24h": 392100,
-      "endDate": "2026-12-21T05:00:00Z",
-      "gap_usd": 7900
-    },
-    {
-      "title": "NBA: 2027 Champion",
-      "slug": "nba-2027-champion",
-      "vol24h": 378798,
-      "endDate": "2027-07-01T03:59:00Z",
-      "gap_usd": 21202
-    },
-    {
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 373291,
+      "vol24h": 395802,
       "endDate": "2027-01-28T04:59:00Z",
-      "gap_usd": 26709
+      "gap_usd": 4198
     },
     {
-      "title": "Will the US confirm that aliens exist by...?",
-      "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
-      "vol24h": 373130,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 26870
-    },
-    {
-      "title": "What price will Bitcoin hit on December 19?",
-      "slug": "what-price-will-bitcoin-hit-on-december-19-2026",
-      "vol24h": 361332,
-      "endDate": "2026-12-20T05:00:00Z",
-      "gap_usd": 38668
+      "title": "What price will Bitcoin hit December 14-20?",
+      "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+      "vol24h": 365108,
+      "endDate": "2026-12-21T05:00:00Z",
+      "gap_usd": 34892
     },
     {
       "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
       "slug": "avengers-doomsday-opening-weekend-box-office",
-      "vol24h": 355221,
+      "vol24h": 357872,
       "endDate": "2026-12-20T12:00:00Z",
-      "gap_usd": 44779
-    },
-    {
-      "title": "French Presidential Election Winner",
-      "slug": "next-french-presidential-election",
-      "vol24h": 353027,
-      "endDate": "2027-04-19T03:59:00Z",
-      "gap_usd": 46973
-    },
-    {
-      "title": "Bulls vs. Mavericks",
-      "slug": "nba-chi-dal-2026-12-19",
-      "vol24h": 334336,
-      "endDate": "2026-12-20T01:00:00Z",
-      "gap_usd": 65664
-    },
-    {
-      "title": "South Dakota vs. South Dakota State",
-      "slug": "cfb-sdak-sdkst-2026-12-19",
-      "vol24h": 321668,
-      "endDate": "2026-12-19T21:00:00Z",
-      "gap_usd": 78332
+      "gap_usd": 42128
     },
     {
       "title": "FC Basel 1893 vs. FC Zurich",
       "slug": "sui-fcb-fcz-2026-12-19",
-      "vol24h": 300967,
+      "vol24h": 318156,
       "endDate": "2026-12-19T19:30:00Z",
-      "gap_usd": 99033
+      "gap_usd": 81844
+    },
+    {
+      "title": "French Presidential Election Winner",
+      "slug": "next-french-presidential-election",
+      "vol24h": 311968,
+      "endDate": "2027-04-19T03:59:00Z",
+      "gap_usd": 88032
+    },
+    {
+      "title": "Who will leave Trump Administration before 2027?",
+      "slug": "who-will-leave-trump-administration-before-2027",
+      "vol24h": 311083,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 88917
+    },
+    {
+      "title": "Will Russia announce a new forced mobilization by...?",
+      "slug": "will-russia-announce-a-new-forced-mobilization-byptptpt",
+      "vol24h": 307679,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 92321
+    },
+    {
+      "title": "Bengals vs. Panthers",
+      "slug": "nfl-cin-car-2026-12-20",
+      "vol24h": 292192,
+      "endDate": "2026-12-20T18:00:00Z",
+      "gap_usd": 107808
+    },
+    {
+      "title": "Bitcoin above ___ on December 20?",
+      "slug": "bitcoin-above-on-december-20-2026",
+      "vol24h": 289102,
+      "endDate": "2026-12-20T17:00:00Z",
+      "gap_usd": 110898
+    },
+    {
+      "title": "Which characters will appear in Avengers: Doomsday?",
+      "slug": "which-characters-will-appear-in-avengers-doomsday",
+      "vol24h": 265911,
+      "endDate": "2027-07-01T03:59:00Z",
+      "gap_usd": 134089
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Seahawks vs. Eagles",
-      "vol24h": 4801850,
+      "title": "Texas Tech vs. Miami (FL)",
+      "vol24h": 2413719,
       "days_left": -1,
-      "slug": "nfl-sea-phi-2026-12-19"
+      "slug": "cfb-txtech-mia-2026-12-19"
     },
     {
-      "title": "Boise State vs. Texas",
-      "vol24h": 1663283,
-      "days_left": -1,
-      "slug": "cfb-boise-tx-2026-12-19"
-    },
-    {
-      "title": "Trail Blazers vs. Hornets",
-      "vol24h": 1488397,
-      "days_left": -1,
-      "slug": "nba-por-cha-2026-12-19"
-    },
-    {
-      "title": "Bears vs. Bills",
-      "vol24h": 1406337,
+      "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+      "vol24h": 1052162,
       "days_left": 0,
-      "slug": "nfl-chi-buf-2026-12-20"
-    },
-    {
-      "title": "Magic vs. Hawks",
-      "vol24h": 1046650,
-      "days_left": 0,
-      "slug": "nba-orl-atl-2026-12-19"
-    },
-    {
-      "title": "Which characters will appear in Avengers: Doomsday?",
-      "vol24h": 816861,
-      "days_left": 193,
-      "slug": "which-characters-will-appear-in-avengers-doomsday"
-    },
-    {
-      "title": "Lakers vs. Nuggets",
-      "vol24h": 777107,
-      "days_left": 0,
-      "slug": "nba-lal-den-2026-12-19"
-    },
-    {
-      "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 766798,
-      "days_left": 12,
-      "slug": "what-price-will-bitcoin-hit-before-2027"
+      "slug": "cs2-fly-bcg-2026-12-20"
     },
     {
       "title": "EPL: 2027 Champion",
-      "vol24h": 712385,
-      "days_left": 177,
+      "vol24h": 725304,
+      "days_left": 176,
       "slug": "epl-2027-champion-20260701200428749"
     },
     {
-      "title": "What price will Bitcoin hit in December?",
-      "vol24h": 664554,
-      "days_left": 12,
-      "slug": "what-price-will-bitcoin-hit-in-december-2026"
+      "title": "What price will Bitcoin hit in 2026?",
+      "vol24h": 716961,
+      "days_left": 11,
+      "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
       "title": "Which AI companies default before 2028?",
-      "vol24h": 557283,
-      "days_left": 407,
+      "vol24h": 581163,
+      "days_left": 406,
       "slug": "which-ai-companies-default-before-2028"
     },
     {
-      "title": "Texas Tech vs. Miami (FL)",
-      "vol24h": 511279,
-      "days_left": 0,
-      "slug": "cfb-txtech-mia-2026-12-19"
+      "title": "NBA: 2027 Champion",
+      "vol24h": 498432,
+      "days_left": 192,
+      "slug": "nba-2027-champion"
+    },
+    {
+      "title": "What price will Bitcoin hit in December?",
+      "vol24h": 482224,
+      "days_left": 11,
+      "slug": "what-price-will-bitcoin-hit-in-december-2026"
+    },
+    {
+      "title": "FC Basel 1893 vs. FC Zurich - More Markets",
+      "vol24h": 433823,
+      "days_left": -1,
+      "slug": "sui-fcb-fcz-2026-12-19-more-markets"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 16,
+    "poly_ge_threshold": 11,
     "after_whitelist": 3,
     "after_cf": 0,
     "distant_flagged": 2,

@@ -8209,5 +8209,171 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-20 15:35:53",
+  "week": "2026-W51",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 11,
+   "after_whitelist": 3,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1341,
+  "existing_cards": 5,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Fed Decision in January?",
+    "slug": "fed-decision-in-january-20260729233815502",
+    "vol24h": 395802,
+    "endDate": "2027-01-28T04:59:00Z",
+    "gap_usd": 4198
+   },
+   {
+    "title": "What price will Bitcoin hit December 14-20?",
+    "slug": "what-price-will-bitcoin-hit-december-14-20-2026",
+    "vol24h": 365108,
+    "endDate": "2026-12-21T05:00:00Z",
+    "gap_usd": 34892
+   },
+   {
+    "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+    "slug": "avengers-doomsday-opening-weekend-box-office",
+    "vol24h": 357872,
+    "endDate": "2026-12-20T12:00:00Z",
+    "gap_usd": 42128
+   },
+   {
+    "title": "FC Basel 1893 vs. FC Zurich",
+    "slug": "sui-fcb-fcz-2026-12-19",
+    "vol24h": 318156,
+    "endDate": "2026-12-19T19:30:00Z",
+    "gap_usd": 81844
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "slug": "next-french-presidential-election",
+    "vol24h": 311968,
+    "endDate": "2027-04-19T03:59:00Z",
+    "gap_usd": 88032
+   },
+   {
+    "title": "Who will leave Trump Administration before 2027?",
+    "slug": "who-will-leave-trump-administration-before-2027",
+    "vol24h": 311083,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 88917
+   },
+   {
+    "title": "Will Russia announce a new forced mobilization by...?",
+    "slug": "will-russia-announce-a-new-forced-mobilization-byptptpt",
+    "vol24h": 307679,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 92321
+   },
+   {
+    "title": "Bengals vs. Panthers",
+    "slug": "nfl-cin-car-2026-12-20",
+    "vol24h": 292192,
+    "endDate": "2026-12-20T18:00:00Z",
+    "gap_usd": 107808
+   },
+   {
+    "title": "Bitcoin above ___ on December 20?",
+    "slug": "bitcoin-above-on-december-20-2026",
+    "vol24h": 289102,
+    "endDate": "2026-12-20T17:00:00Z",
+    "gap_usd": 110898
+   },
+   {
+    "title": "Which characters will appear in Avengers: Doomsday?",
+    "slug": "which-characters-will-appear-in-avengers-doomsday",
+    "vol24h": 265911,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 134089
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Texas Tech vs. Miami (FL)",
+    "vol24h": 2413719,
+    "days_left": -1,
+    "slug": "cfb-txtech-mia-2026-12-19"
+   },
+   {
+    "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+    "vol24h": 1052162,
+    "days_left": 0,
+    "slug": "cs2-fly-bcg-2026-12-20"
+   },
+   {
+    "title": "EPL: 2027 Champion",
+    "vol24h": 725304,
+    "days_left": 176,
+    "slug": "epl-2027-champion-20260701200428749"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 716961,
+    "days_left": 11,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "vol24h": 581163,
+    "days_left": 406,
+    "slug": "which-ai-companies-default-before-2028"
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "vol24h": 498432,
+    "days_left": 192,
+    "slug": "nba-2027-champion"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 482224,
+    "days_left": 11,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "FC Basel 1893 vs. FC Zurich - More Markets",
+    "vol24h": 433823,
+    "days_left": -1,
+    "slug": "sui-fcb-fcz-2026-12-19-more-markets"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 582759,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Will the U.S. invade Iran before 2027?",
+    "vol24h": 488686,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 418092,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Will the U.S. invade Iran before 2027?",
+    "vol24h": 488686,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
