@@ -8876,5 +8876,148 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-21 20:54:57",
+  "week": "2026-W52",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 7,
+   "after_whitelist": 2,
+   "after_cf": 0,
+   "distant_flagged": 1,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1421,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Bitcoin above ___ on December 21?",
+    "slug": "bitcoin-above-on-december-21-2026",
+    "vol24h": 390897,
+    "endDate": "2026-12-21T17:00:00Z",
+    "gap_usd": 9103
+   },
+   {
+    "title": "Chelsea FC vs. Aston Villa FC",
+    "slug": "epl-che-ast-2026-12-21",
+    "vol24h": 375713,
+    "endDate": "2026-12-21T20:00:00Z",
+    "gap_usd": 24287
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 361532,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 38468
+   },
+   {
+    "title": "Dota 2: CyberHero vs V (BO3) - EPL Masters Group A",
+    "slug": "dota2-ch1-v2-2026-12-21",
+    "vol24h": 356331,
+    "endDate": "2026-12-21T16:00:00Z",
+    "gap_usd": 43669
+   },
+   {
+    "title": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Playoffs",
+    "slug": "cs2-glt-navij1-2026-12-21",
+    "vol24h": 342029,
+    "endDate": "2026-12-21T17:30:00Z",
+    "gap_usd": 57971
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 338775,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 61225
+   },
+   {
+    "title": "Elon Musk # tweets December 19 - December 21, 2026?",
+    "slug": "elon-musk-of-tweets-december-19-december-21-2026",
+    "vol24h": 320817,
+    "endDate": "2026-12-21T17:00:00Z",
+    "gap_usd": 79183
+   },
+   {
+    "title": "Big Bash League: Melbourne Stars vs Brisbane Heat",
+    "slug": "cricbbl-mst-brh-2026-12-21",
+    "vol24h": 282870,
+    "endDate": "2026-12-28T08:15:00Z",
+    "gap_usd": 117130
+   },
+   {
+    "title": "Fed Decision in January?",
+    "slug": "fed-decision-in-january-20260729233815502",
+    "vol24h": 278152,
+    "endDate": "2027-01-28T04:59:00Z",
+    "gap_usd": 121848
+   },
+   {
+    "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+    "slug": "elon-musk-of-tweets-december-15-december-22-2026",
+    "vol24h": 269305,
+    "endDate": "2026-12-22T17:00:00Z",
+    "gap_usd": 130695
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 732546,
+    "days_left": 375,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 582090,
+    "days_left": 10,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Patriots vs. Chiefs",
+    "vol24h": 575532,
+    "days_left": 0,
+    "slug": "nfl-ne-kc-2026-12-22"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 568347,
+    "days_left": 10,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "vol24h": 482799,
+    "days_left": 405,
+    "slug": "which-ai-companies-default-before-2028"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 496799,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Will Russia announce a new forced mobilization by...?",
+    "vol24h": 457445,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Will Russia announce a new forced mobilization by...?",
+    "vol24h": 457445,
+    "matched": "ukraine:russia"
+   }
+  ],
+  "llm_reject": []
  }
 ]
