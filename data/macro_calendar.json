@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-22T13:21:56Z",
+  "events": [
+    {
+      "title_en": "Core PCE Price Index m/m",
+      "title_zh": "核心PCE物价指数(月率)",
+      "country": "USD",
+      "impact": "High",
+      "ts_ms": 1798032600000,
+      "bjt_label": "12-23 21:30 北京时间",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "title_en": "Final GDP q/q",
+      "title_zh": "美国GDP终值(季率)",
+      "country": "USD",
+      "impact": "High",
+      "ts_ms": 1798032600000,
+      "bjt_label": "12-23 21:30 北京时间",
+      "forecast": "4.3%",
+      "previous": "4.3%"
+    }
+  ]
+}
