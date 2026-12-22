@@ -86,25 +86,43 @@ def fetch_fred(
     fetcher: Callable[..., Tuple[int, str, str]] = _http_get,
     now_utc: Optional[datetime] = None,
 ) -> Dict[str, Any]:
-    """逐个拉取 FRED 单序列 CSV（避免混合频率触发 ZIP 打包），单条约 300 字节。"""
+    """逐个拉取 FRED 单序列（避免混合频率触发 ZIP 打包），单条约 300 字节。
+
+    v_key1：有 FRED_API_KEY（环境变量）时改走官方 key 化 JSON 端点
+    api.stlouisfed.org——对数据中心/云出口 IP 友好（fredgraph.csv 反爬会拒
+    Azure/GHA runner）；无 key 时保持原 fredgraph CSV 路径（行为不变）。
+    两条路径产出完全相同的 rows 结构，下游解析与降级逻辑共用。
+    """
     now = now_utc or datetime.now(timezone.utc)
     cosd = (now - timedelta(days=lookback_days)).strftime("%Y-%m-%d")
     results: Dict[str, Any] = {}
     errors: List[str] = []
+    fred_key = (os.environ.get("FRED_API_KEY") or "").strip()
 
     for series_id, label, unit in FRED_SERIES:
-        url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={cosd}"
+        if fred_key:
+            url = (f"https://api.stlouisfed.org/fred/series/observations"
+                   f"?series_id={series_id}&api_key={fred_key}&file_type=json"
+                   f"&observation_start={cosd}")
+        else:
+            url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={cosd}"
         try:
             _, _, body = fetcher(url, timeout=timeout)
             rows: List[Tuple[str, float]] = []
-            reader = csv.reader(io.StringIO(body))
-            next(reader, None)  # skip header
-            for row in reader:
-                if len(row) < 2:
-                    continue
-                v = _parse_float(row[1])
-                if v is not None:
-                    rows.append((row[0].strip(), v))
+            if fred_key:
+                for obs in (json.loads(body) or {}).get("observations", []):
+                    v = _parse_float(obs.get("value"))
+                    if v is not None:  # "." = 缺失值，跳过
+                        rows.append((str(obs.get("date", "")).strip(), v))
+            else:
+                reader = csv.reader(io.StringIO(body))
+                next(reader, None)  # skip header
+                for row in reader:
+                    if len(row) < 2:
+                        continue
+                    v = _parse_float(row[1])
+                    if v is not None:
+                        rows.append((row[0].strip(), v))
             if not rows:
                 errors.append(f"{series_id}:empty")
                 continue
