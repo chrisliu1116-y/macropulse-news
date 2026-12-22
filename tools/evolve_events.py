@@ -157,6 +157,53 @@ def _scope_from_card(cid, card):
     }
 
 
+# ---- v_macro1 宏观量化锚点（可选增强源 · best-effort · 绝不阻塞主流程） ----
+# ENABLE_MACRO_SIGNALS 环境变量开关（默认 "true"；设 "false" 完全跳过采集与拼接，
+# 回退到与改动前逐字节一致的原逻辑）。任何异常/全部源失败 → 注入空字符串。
+_MACRO_BLOCK_CACHE = {'done': False, 'block': '', 'info': ''}
+
+def _macro_prompt_block():
+    """采集宏观量化锚点并返回可拼入 Prompt 的参考段落文本；失败/关闭返回 ''。
+
+    采集成功（sources_ok 非空）时落盘 data/macro_signals.json（与 news_supplement.json
+    同风格的运行期数据文件，由 workflow 每班一并 git add 提交）。进程内缓存一次采集
+    结果（三班 LLM 卡片逐张 evolve 复用同一份，避免 4 源 × N 卡重复请求）。
+    """
+    _flag = os.environ.get('ENABLE_MACRO_SIGNALS', 'true').strip().lower()
+    if _flag in ('0', 'false', 'off', 'no'):
+        _MACRO_BLOCK_CACHE['done'] = True
+        _MACRO_BLOCK_CACHE['info'] = 'disabled'
+        return ''
+    if _MACRO_BLOCK_CACHE['done']:
+        return _MACRO_BLOCK_CACHE['block']
+    _MACRO_BLOCK_CACHE['done'] = True
+    try:
+        from macro_signals import collect_macro_signals
+    except Exception as _e:
+        _MACRO_BLOCK_CACHE['info'] = f'import failed: {type(_e).__name__}: {_e}'
+        print(f"[macro_signals] degraded: import failed ({type(_e).__name__})")
+        return ''
+    try:
+        res = collect_macro_signals(timeout=8.0, cache_path='data/macro_signals.json')
+        ok = res.get('sources_ok') or []
+        failed = res.get('sources_failed') or {}
+        block = str(res.get('prompt_block') or '')
+        if ok:
+            try:
+                os.makedirs('data', exist_ok=True)
+                with open('data/macro_signals.json', 'w', encoding='utf-8') as f:
+                    json.dump(res, f, ensure_ascii=False, indent=2)
+            except Exception:
+                pass  # 落盘失败不影响 Prompt 注入
+        print(f"[macro_signals] ok={ok} failed={failed} chars={len(block)}")
+        _MACRO_BLOCK_CACHE['block'] = block
+        _MACRO_BLOCK_CACHE['info'] = f'ok={ok} failed={failed} chars={len(block)}'
+        return block
+    except Exception as _e:
+        print(f"[macro_signals] degraded: {type(_e).__name__}: {_e}")
+        _MACRO_BLOCK_CACHE['info'] = f'degraded: {type(_e).__name__}'
+        return ''
+
 def build_user_prompt(card, facts_text, odds_text, yesterday):
     sc = SCOPES[card]
     # 不再把 odds 传给 LLM——小字不写数字，赔率交给前端实时块；
@@ -226,6 +273,13 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
     news = [n for n in news if not any(re.search(p, n, re.I) for p in _drop_pats)] if _drop_pats else news
     facts_text = '\n'.join('- ' + n for n in news[:30]) if news else '（今日无关联新闻）'
     prompt = build_user_prompt(card, facts_text, odds, yesterday)
+    # v_macro1 宏观量化锚点：作为独立参考段落拼入（best-effort，空串则完全回退原逻辑）
+    _mb = _macro_prompt_block()
+    if _mb:
+        prompt += ('\n\n【宏观量化锚点（客观公开数据：利率/信用/通胀预期/VIX/议息与衰退概率/'
+                   '本周宏观日历/加密情绪）】\n' + _mb
+                   + '\n注意：以上仅用于交叉验证与补充宏观前瞻背景，不要为了凑数强行新建事件卡，'
+                     '也不要编造锚点中未出现的数据。')
     # v472【保留旧状态】fallback 必须沿用上一轮真实状态，严禁硬编码"进行中/archived=false"
     # 强行覆盖——否则已结束/已归档的事件会被重新激活。
     _prev = prev_card if isinstance(prev_card, dict) else None

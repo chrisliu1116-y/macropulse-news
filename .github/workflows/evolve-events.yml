@@ -227,10 +227,10 @@ jobs:
           # v668【锁文件必须提交】原判定/提交只覆盖 events_daily.json。但
           # evolve_events.py 的「锁自愈」会往 data/event_locks.json 写新归档卡的锁，
           # 不提交就丢 → 下轮锁缺失 → 归档卡失去最后一道防复活闸（huang 复活事故同源）。
-          if [ -z "$(git status --porcelain -- data/events_daily.json data/event_locks.json)" ]; then
-            echo "事件卡/锁无变化，跳过提交"
-          else
-            git add data/events_daily.json data/event_locks.json
+          if [ -z "$(git status --porcelain -- data/events_daily.json data/event_locks.json data/macro_signals.json)" ]; then
+            echo "事件卡/锁/宏观锚点无变化，跳过提交"
+          else
+            git add data/events_daily.json data/event_locks.json data/macro_signals.json 2>/dev/null || git add data/events_daily.json data/event_locks.json
             # v501修复: 先rebase再commit(原顺序commit后pull因unstaged改动冲突);
             # 只暂存目标文件避免把build_news_map导出的json一起带进来。
             git -c user.name="evolve-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
