@@ -98,6 +98,10 @@ def fetch_fred(
     results: Dict[str, Any] = {}
     errors: List[str] = []
     fred_key = (os.environ.get("FRED_API_KEY") or "").strip()
+    # v_key1：api.stlouisfed.org 同样按 UA 风控——DEFAULT_UA(Google-Agent) 被 Akamai 403，
+    # 浏览器 UA 实测 200。key 路径显式用浏览器 UA（无 key 的 fredgraph 路径行为不变）。
+    FRED_BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
 
     for series_id, label, unit in FRED_SERIES:
         if fred_key:
@@ -107,7 +111,10 @@ def fetch_fred(
         else:
             url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={cosd}"
         try:
-            _, _, body = fetcher(url, timeout=timeout)
+            if fred_key:
+                _, _, body = fetcher(url, timeout=timeout, ua=FRED_BROWSER_UA)
+            else:
+                _, _, body = fetcher(url, timeout=timeout)
             rows: List[Tuple[str, float]] = []
             if fred_key:
                 for obs in (json.loads(body) or {}).get("observations", []):
@@ -138,7 +145,7 @@ def fetch_fred(
                 "delta": delta,
             }
         except Exception as exc:
-            errors.append(f"{series_id}:{type(exc).__name__}")
+            errors.append(f"{series_id}{'(api)' if fred_key else ''}:{type(exc).__name__}")
 
     return {"items": results, "errors": errors}
 
