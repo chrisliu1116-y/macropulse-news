@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-22T07:30:55Z",
+  "sources_ok": [
+    "kalshi",
+    "calendar",
+    "crypto_fng"
+  ],
+  "sources_failed": {
+    "fred": "T10Y2Y:HTTPError,BAMLH0A0HYM2:HTTPError,T10YIE:HTTPError,VIXCLS:HTTPError,EFFR:HTTPError"
+  },
+  "fred": null,
+  "kalshi": {
+    "fed_decision": {
+      "event_ticker": "KXFEDDECISION-27JAN",
+      "title": "Fed decision in Jan 2027?",
+      "sub_title": "On Jan 27, 2027",
+      "outcomes": [
+        {
+          "label": "Hike 25bps",
+          "prob_pct": 83.5,
+          "volume": 1926922.9
+        },
+        {
+          "label": "Fed maintains rate",
+          "prob_pct": 15.5,
+          "volume": 1474079.7
+        },
+        {
+          "label": "Hike >25bps",
+          "prob_pct": 1.5,
+          "volume": 624736.33
+        }
+      ]
+    },
+    "recession": [
+      {
+        "event_ticker": "KXRECSSNBER-26",
+        "title": "Recession this year?",
+        "prob_pct": 0.5
+      },
+      {
+        "event_ticker": "KXRECSSNBER-27",
+        "title": "Recession in 2027?",
+        "prob_pct": 26.5
+      }
+    ],
+    "errors": []
+  },
+  "calendar": {
+    "events": [
+      {
+        "country": "USD",
+        "impact": "Medium",
+        "title": "CB Consumer Confidence",
+        "date_utc": "2026-12-22 15:00 UTC",
+        "forecast": "101.6",
+        "previous": "103.3"
+      },
+      {
+        "country": "USD",
+        "impact": "High",
+        "title": "Core PCE Price Index m/m",
+        "date_utc": "2026-12-23 13:30 UTC",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "country": "USD",
+        "impact": "High",
+        "title": "Final GDP q/q",
+        "date_utc": "2026-12-23 13:30 UTC",
+        "forecast": "4.3%",
+        "previous": "4.3%"
+      },
+      {
+        "country": "USD",
+        "impact": "Medium",
+        "title": "Final GDP Price Index q/q",
+        "date_utc": "2026-12-23 13:30 UTC",
+        "forecast": "1.9%",
+        "previous": "1.9%"
+      },
+      {
+        "country": "JPY",
+        "impact": "High",
+        "title": "BOJ Gov Ueda Speaks",
+        "date_utc": "2026-12-24 01:05 UTC",
+        "forecast": "",
+        "previous": ""
+      }
+    ],
+    "total_raw": 50
+  },
+  "sentiment": {
+    "value": 12,
+    "classification": "Extreme Fear",
+    "prev_1d": 14,
+    "prev_7d": 6,
+    "delta_1d": -2,
+    "delta_7d": 6
+  },
+  "prompt_block": "【客观宏观量化锚点 | 生成于 2026-12-22T07:30:55Z，仅供交叉验证，勿编造未提及数据】\n- 美联储下一次议息定价(Kalshi On Jan 27, 2027): Hike 25bps 83.5% / Fed maintains rate 15.5% / Hike >25bps 1.5%\n- 美国衰退定价(Kalshi): Recession this year? 0.5%；Recession in 2027? 26.5%\n- 高Beta风险偏好(Crypto F&G): 12/100 [Extreme Fear]（较昨日-2, 较7日前+6）\n- 近期重点宏观日历(未来72h): [USD|Medium] CB Consumer Confidence(预期101.6, 前值103.3) @ 2026-12-22 15:00 UTC；[USD|High] Core PCE Price Index m/m(预期0.2%, 前值0.3%) @ 2026-12-23 13:30 UTC；[USD|High] Final GDP q/q(预期4.3%, 前值4.3%) @ 2026-12-23 13:30 UTC；[USD|Medium] Final GDP Price Index q/q(预期1.9%, 前值1.9%) @ 2026-12-23 13:30 UTC；[JPY|High] BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC"
+}
