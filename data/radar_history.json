@@ -9885,5 +9885,181 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-22 20:55:18",
+  "week": "2026-W52",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 13,
+   "after_whitelist": 5,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2207,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Next Prime Minister of Serbia?",
+    "slug": "next-prime-minister-of-serbia-20260629223938642",
+    "vol24h": 348482,
+    "endDate": "2028-07-01T03:59:00Z",
+    "gap_usd": 51518
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "slug": "venezuela-leader-end-of-2026",
+    "vol24h": 347137,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 52863
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 300954,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 99046
+   },
+   {
+    "title": "Which AI labs will be acquired or acquihired before 2028?",
+    "slug": "which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+    "vol24h": 299383,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 100617
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 290690,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 109310
+   },
+   {
+    "title": "Big Bash League: Sydney Sixers vs Melbourne Renegades",
+    "slug": "cricbbl-sys-mre-2026-12-22",
+    "vol24h": 287112,
+    "endDate": "2026-12-29T08:15:00Z",
+    "gap_usd": 112888
+   },
+   {
+    "title": "Seoul Thunders vs. Mobis Phoebus",
+    "slug": "bkkbl-seo2-mob-2026-12-22",
+    "vol24h": 281771,
+    "endDate": "2026-12-29T10:00:00Z",
+    "gap_usd": 118229
+   },
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+    "vol24h": 257064,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 142936
+   },
+   {
+    "title": "Who will die in Avengers: Doomsday?",
+    "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+    "vol24h": 251854,
+    "endDate": "2026-12-19T04:59:00Z",
+    "gap_usd": 148146
+   },
+   {
+    "title": "What price will Bitcoin hit December 21-27?",
+    "slug": "what-price-will-bitcoin-hit-december-21-27-2026",
+    "vol24h": 231228,
+    "endDate": "2026-12-28T05:00:00Z",
+    "gap_usd": 168772
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Which AI companies default before 2028?",
+    "vol24h": 715813,
+    "days_left": 404,
+    "slug": "which-ai-companies-default-before-2028"
+   },
+   {
+    "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+    "vol24h": 704032,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-15-december-22-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 669160,
+    "days_left": 9,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "vol24h": 592170,
+    "days_left": 9,
+    "slug": "which-company-has-best-ai-model-end-of-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 565246,
+    "days_left": 9,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+    "vol24h": 512828,
+    "days_left": 2,
+    "slug": "boxing-paul-doumbe-2026-12-24"
+   },
+   {
+    "title": "Bitcoin above ___ on December 22?",
+    "vol24h": 463731,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-22-2026"
+   },
+   {
+    "title": "New Zealand Breakers vs. Brisbane Bullets",
+    "vol24h": 402656,
+    "days_left": 6,
+    "slug": "bknbl-new-bri-2026-12-22"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 807200,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "vol24h": 668603,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 613421,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Trump out as President before 2027?",
+    "vol24h": 555112,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 548914,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 613421,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
