@@ -102,6 +102,7 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY || '' }}
           CARD: ${{ inputs.card }}
         run: |
+          echo "FRED_API_KEY set: $(if [ -n \"$FRED_API_KEY\" ]; then echo yes-len-$\{#FRED_API_KEY\}; else echo no; fi)"
           python3 tools/evolve_events.py \
             --card "$CARD" \
             --news data/events_news_today.json \
