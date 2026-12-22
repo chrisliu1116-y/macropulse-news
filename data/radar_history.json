@@ -9538,5 +9538,170 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-22 16:14:55",
+  "week": "2026-W52",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 11,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 1,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1983,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "vol24h": 394159,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 5841
+   },
+   {
+    "title": "Bitcoin above ___ on December 22?",
+    "slug": "bitcoin-above-on-december-22-2026",
+    "vol24h": 327875,
+    "endDate": "2026-12-22T17:00:00Z",
+    "gap_usd": 72125
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 317932,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 82068
+   },
+   {
+    "title": "H100 average rental price in January 2027?",
+    "slug": "h100-average-rental-price-in-january-2027",
+    "vol24h": 307394,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 92606
+   },
+   {
+    "title": "Which AI labs will be acquired or acquihired before 2028?",
+    "slug": "which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+    "vol24h": 306150,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 93850
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 295960,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 104040
+   },
+   {
+    "title": "Next Prime Minister of Serbia?",
+    "slug": "next-prime-minister-of-serbia-20260629223938642",
+    "vol24h": 279048,
+    "endDate": "2028-07-01T03:59:00Z",
+    "gap_usd": 120952
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 259253,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 140747
+   },
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+    "vol24h": 248198,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 151802
+   },
+   {
+    "title": "New Zealand Breakers vs. Brisbane Bullets",
+    "slug": "bknbl-new-bri-2026-12-22",
+    "vol24h": 247486,
+    "endDate": "2026-12-29T06:30:00Z",
+    "gap_usd": 152514
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Which AI companies default before 2028?",
+    "vol24h": 773377,
+    "days_left": 404,
+    "slug": "which-ai-companies-default-before-2028"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 690744,
+    "days_left": 9,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 632751,
+    "days_left": 9,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+    "vol24h": 614171,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-15-december-22-2026"
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "vol24h": 554505,
+    "days_left": 9,
+    "slug": "which-company-has-best-ai-model-end-of-2026"
+   },
+   {
+    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+    "vol24h": 478156,
+    "days_left": 2,
+    "slug": "boxing-paul-doumbe-2026-12-24"
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "vol24h": 408554,
+    "days_left": 9,
+    "slug": "venezuela-leader-end-of-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "French Presidential Election Winner",
+    "vol24h": 674001,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 623458,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 593708,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Trump out as President before 2027?",
+    "vol24h": 464605,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 623458,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
