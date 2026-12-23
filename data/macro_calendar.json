@@ -1,26 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T12:50:52Z",
+  "generated_at": "2026-12-23T13:51:11Z",
   "events": [
     {
-      "title_en": "Core PCE Price Index m/m",
-      "title_zh": "核心PCE物价指数(月率)",
-      "country": "USD",
+      "title_en": "BOJ Gov Ueda Speaks",
+      "title_zh": "日本央行行长植田讲话",
+      "country": "JPY",
       "impact": "High",
-      "ts_ms": 1798032600000,
-      "bjt_label": "12-23 21:30 北京时间",
-      "forecast": "0.2%",
-      "previous": "0.3%"
-    },
-    {
-      "title_en": "Final GDP q/q",
-      "title_zh": "美国GDP终值(季率)",
-      "country": "USD",
-      "impact": "High",
-      "ts_ms": 1798032600000,
-      "bjt_label": "12-23 21:30 北京时间",
-      "forecast": "4.3%",
-      "previous": "4.3%"
+      "ts_ms": 1798074300000,
+      "bjt_label": "12-24 09:05 北京时间",
+      "forecast": "",
+      "previous": ""
     }
   ]
 }
