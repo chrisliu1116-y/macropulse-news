@@ -10443,5 +10443,182 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-23 20:54:59",
+  "week": "2026-W52",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 15,
+   "after_whitelist": 7,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 2,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2636,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Big Bash League: Adelaide Strikers vs Sydney Thunder",
+    "slug": "cricbbl-ads-sth-2026-12-23",
+    "vol24h": 338146,
+    "endDate": "2026-12-30T08:15:00Z",
+    "gap_usd": 61854
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 318590,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 81410
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "slug": "which-company-has-best-ai-model-end-of-2026",
+    "vol24h": 310881,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 89119
+   },
+   {
+    "title": "Putin out as President of Russia by...?",
+    "slug": "putin-out-before-2027",
+    "vol24h": 265578,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 134422
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "slug": "which-ai-companies-default-before-2028",
+    "vol24h": 237261,
+    "endDate": "2028-01-31T04:59:00Z",
+    "gap_usd": 162739
+   },
+   {
+    "title": "Next Prime Minister of Serbia?",
+    "slug": "next-prime-minister-of-serbia-20260629223938642",
+    "vol24h": 230720,
+    "endDate": "2028-07-01T03:59:00Z",
+    "gap_usd": 169280
+   },
+   {
+    "title": "Will China invade Taiwan by end of 2026?",
+    "slug": "will-china-invade-taiwan-before-2027",
+    "vol24h": 222864,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 177136
+   },
+   {
+    "title": "Elon Musk # tweets December 22 - December 29, 2026?",
+    "slug": "elon-musk-of-tweets-december-22-december-29-2026",
+    "vol24h": 222667,
+    "endDate": "2026-12-29T17:00:00Z",
+    "gap_usd": 177333
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 1234849,
+    "days_left": 8,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
+    "vol24h": 1037226,
+    "days_left": 0,
+    "slug": "cs2-ff-navij1-2026-12-23"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 830330,
+    "days_left": 8,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
+    "vol24h": 633270,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-21-december-23-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 21-27?",
+    "vol24h": 556678,
+    "days_left": 4,
+    "slug": "what-price-will-bitcoin-hit-december-21-27-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+    "vol24h": 507025,
+    "days_left": 2,
+    "slug": "elon-musk-of-tweets-december-18-december-25-2026"
+   },
+   {
+    "title": "Bitcoin above ___ on December 23?",
+    "vol24h": 502496,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-december-23-2026"
+   },
+   {
+    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+    "vol24h": 478250,
+    "days_left": 1,
+    "slug": "boxing-paul-doumbe-2026-12-24"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 863017,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Cloudflare CEO's encryption warning: what was found?",
+    "vol24h": 787466,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "vol24h": 555215,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Trump out as President before 2027?",
+    "vol24h": 544202,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 515953,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "vol24h": 441004,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 430205,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "vol24h": 555215,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 430205,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
