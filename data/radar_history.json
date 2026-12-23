@@ -10276,5 +10276,172 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-23 15:35:06",
+  "week": "2026-W52",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 14,
+   "after_whitelist": 6,
+   "after_cf": 0,
+   "distant_flagged": 3,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2618,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Fed Decision in January?",
+    "slug": "fed-decision-in-january-20260729233815502",
+    "vol24h": 394952,
+    "endDate": "2027-01-28T04:59:00Z",
+    "gap_usd": 5048
+   },
+   {
+    "title": "Bitcoin above ___ on December 23?",
+    "slug": "bitcoin-above-on-december-23-2026",
+    "vol24h": 372422,
+    "endDate": "2026-12-23T17:00:00Z",
+    "gap_usd": 27578
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "slug": "which-company-has-best-ai-model-end-of-2026",
+    "vol24h": 316382,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 83618
+   },
+   {
+    "title": "Next Prime Minister of Serbia?",
+    "slug": "next-prime-minister-of-serbia-20260629223938642",
+    "vol24h": 299782,
+    "endDate": "2028-07-01T03:59:00Z",
+    "gap_usd": 100218
+   },
+   {
+    "title": "Putin out as President of Russia by...?",
+    "slug": "putin-out-before-2027",
+    "vol24h": 275315,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 124685
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 236346,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 163654
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "slug": "will-satoshi-move-any-bitcoin-in-2026",
+    "vol24h": 223317,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 176683
+   },
+   {
+    "title": "Will China invade Taiwan by end of 2026?",
+    "slug": "will-china-invade-taiwan-before-2027",
+    "vol24h": 215666,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 184334
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Arizona State vs. Washington",
+    "vol24h": 1106149,
+    "days_left": -1,
+    "slug": "cfb-arzst-wash-2026-12-22"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 975733,
+    "days_left": 8,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 851599,
+    "days_left": 8,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "What price will Bitcoin hit December 21-27?",
+    "vol24h": 561303,
+    "days_left": 4,
+    "slug": "what-price-will-bitcoin-hit-december-21-27-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
+    "vol24h": 560624,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-21-december-23-2026"
+   },
+   {
+    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+    "vol24h": 493654,
+    "days_left": 2,
+    "slug": "elon-musk-of-tweets-december-18-december-25-2026"
+   },
+   {
+    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+    "vol24h": 440611,
+    "days_left": 1,
+    "slug": "boxing-paul-doumbe-2026-12-24"
+   },
+   {
+    "title": "Which AI companies default before 2028?",
+    "vol24h": 434478,
+    "days_left": 403,
+    "slug": "which-ai-companies-default-before-2028"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 677884,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "vol24h": 564308,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 536973,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Trump out as President before 2027?",
+    "vol24h": 450869,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 437379,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "vol24h": 408450,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "vol24h": 564308,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": []
  }
 ]
