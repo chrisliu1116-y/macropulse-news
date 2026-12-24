@@ -1,17 +1,39 @@
 {
-  "generated": "2026-12-24 20:54:42",
+  "generated": "2026-12-25 07:40:13",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2539,
-    "generated": "2026-12-24 12:50:46"
+    "n_48h": 2404,
+    "generated": "2026-12-24 23:35:45"
   },
   "candidates": [
+    {
+      "id": "73969",
+      "title": "Trump out as President before 2027?",
+      "slug": "trump-out-as-president-before-2027",
+      "vol24h": 591343,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 7,
+      "distant": false,
+      "n_markets": 1,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Trump",
+          "trump"
+        ],
+        "hits": []
+      },
+      "existing": false,
+      "matched_card": null
+    },
     {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1387403,
+      "vol24h": 566486,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 34,
       "distant": false,
@@ -28,48 +50,6 @@
       },
       "existing": true,
       "matched_card": "fed:fed"
-    },
-    {
-      "id": "31552",
-      "title": "Presidential Election Winner 2028",
-      "slug": "presidential-election-winner-2028",
-      "vol24h": 566127,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 684,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Winner"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
-      "id": "30829",
-      "title": "Democratic Presidential Nominee 2028",
-      "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 551603,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 684,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Democratic"
-        ],
-        "hits": []
-      },
-      "existing": false,
-      "matched_card": null
     }
   ],
   "existing_cards": [
@@ -100,133 +80,139 @@
   ],
   "below_threshold": [
     {
-      "title": "Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage",
-      "slug": "dota2-spirit1-4p-2026-12-24",
-      "vol24h": 384610,
-      "endDate": "2026-12-24T14:00:00Z",
-      "gap_usd": 15390
+      "title": "Who will die in Avengers: Doomsday?",
+      "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+      "vol24h": 369061,
+      "endDate": "2026-12-19T04:59:00Z",
+      "gap_usd": 30939
     },
     {
-      "title": "Will Variational launch a token by ___ ?",
-      "slug": "will-variational-launch-a-token-in-2025",
-      "vol24h": 376304,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 23696
-    },
-    {
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 340924,
-      "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 59076
-    },
-    {
-      "title": "Big Bash League: Melbourne Renegades vs Hobart Hurricanes",
-      "slug": "cricbbl-mre-hhu-2026-12-24",
-      "vol24h": 296375,
-      "endDate": "2026-12-31T08:15:00Z",
-      "gap_usd": 103625
+      "title": "Variational FDV above ___ one day after launch?",
+      "slug": "variational-fdv-above-one-day-after-launch",
+      "vol24h": 342214,
+      "endDate": "2028-01-01T05:00:00Z",
+      "gap_usd": 57786
     },
     {
       "title": "What price will Bitcoin hit December 21-27?",
       "slug": "what-price-will-bitcoin-hit-december-21-27-2026",
-      "vol24h": 273920,
+      "vol24h": 336215,
       "endDate": "2026-12-28T05:00:00Z",
-      "gap_usd": 126080
+      "gap_usd": 63785
+    },
+    {
+      "title": "Will Satoshi move any Bitcoin by...?",
+      "slug": "will-satoshi-move-any-bitcoin-in-2026",
+      "vol24h": 333427,
+      "endDate": "2028-01-01T04:59:00Z",
+      "gap_usd": 66573
+    },
+    {
+      "title": "Democratic Presidential Nominee 2028",
+      "slug": "democratic-presidential-nominee-2028",
+      "vol24h": 286273,
+      "endDate": "2028-11-08T04:59:00Z",
+      "gap_usd": 113727
     },
     {
       "title": "French Presidential Election Winner",
       "slug": "next-french-presidential-election",
-      "vol24h": 261518,
+      "vol24h": 279548,
       "endDate": "2027-04-19T03:59:00Z",
-      "gap_usd": 138482
+      "gap_usd": 120452
     },
     {
-      "title": "Who will die in Avengers: Doomsday?",
-      "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
-      "vol24h": 235433,
-      "endDate": "2026-12-19T04:59:00Z",
-      "gap_usd": 164567
-    },
-    {
-      "title": "US military action against Cuba by...?",
-      "slug": "us-strike-on-cuba-by",
-      "vol24h": 228331,
+      "title": "Venezuela leader end of 2026?",
+      "slug": "venezuela-leader-end-of-2026",
+      "vol24h": 259924,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 171669
+      "gap_usd": 140076
     },
     {
-      "title": "Will the U.S. invade Iran before 2027?",
-      "slug": "will-the-us-invade-iran-before-2027",
-      "vol24h": 218147,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 181853
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 259208,
+      "endDate": "2028-11-08T04:59:00Z",
+      "gap_usd": 140792
     },
     {
-      "title": "Will Jesus Christ return before 2027?",
-      "slug": "will-jesus-christ-return-before-2027",
-      "vol24h": 217087,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 182913
+      "title": "How many gifts will Santa deliver in 2026?",
+      "slug": "how-many-gifts-will-santa-deliver-in-2026",
+      "vol24h": 248847,
+      "endDate": "2026-12-26T04:59:00Z",
+      "gap_usd": 151153
+    },
+    {
+      "title": "What price will Ethereum hit in December?",
+      "slug": "what-price-will-ethereum-hit-in-december-2026",
+      "vol24h": 241544,
+      "endDate": "2027-01-01T05:00:00Z",
+      "gap_usd": 158456
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Hornets vs. Magic",
-      "vol24h": 1598680,
-      "days_left": -1,
-      "slug": "nba-cha-orl-2026-12-23"
-    },
-    {
       "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-      "vol24h": 1085870,
+      "vol24h": 6458770,
       "days_left": 0,
       "slug": "boxing-paul-doumbe-2026-12-24"
     },
     {
+      "title": "Wyoming vs. Tulane",
+      "vol24h": 1804278,
+      "days_left": -1,
+      "slug": "cfb-wyom-tulane-2026-12-24"
+    },
+    {
       "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 975406,
+      "vol24h": 1189249,
       "days_left": 7,
       "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
-      "title": "Venezuela leader end of 2026?",
-      "vol24h": 488686,
+      "title": "Will Variational launch a token by ___ ?",
+      "vol24h": 1010666,
       "days_left": 7,
-      "slug": "venezuela-leader-end-of-2026"
+      "slug": "will-variational-launch-a-token-in-2025"
     },
     {
       "title": "What price will Bitcoin hit in December?",
-      "vol24h": 438367,
+      "vol24h": 897759,
       "days_left": 7,
       "slug": "what-price-will-bitcoin-hit-in-december-2026"
     },
     {
-      "title": "Dota 2: RISE vs V (BO3) - EPL Masters Playoffs",
-      "vol24h": 431098,
+      "title": "San Diego State vs. UNLV",
+      "vol24h": 663210,
       "days_left": 0,
-      "slug": "dota2-rise1-v2-2026-12-24"
+      "slug": "cfb-sdst-unlv-2026-12-24"
+    },
+    {
+      "title": "Texans vs. Eagles",
+      "vol24h": 660801,
+      "days_left": 0,
+      "slug": "nfl-hou-phi-2026-12-25"
+    },
+    {
+      "title": "What price will Bitcoin hit on December 24?",
+      "vol24h": 505454,
+      "days_left": 0,
+      "slug": "what-price-will-bitcoin-hit-on-december-24-2026"
     },
     {
       "title": "Elon Musk # tweets December 18 - December 25, 2026?",
-      "vol24h": 418124,
-      "days_left": 1,
-      "slug": "elon-musk-of-tweets-december-18-december-25-2026"
-    },
-    {
-      "title": "Bitcoin above ___ on December 24?",
-      "vol24h": 401973,
+      "vol24h": 470504,
       "days_left": 0,
-      "slug": "bitcoin-above-on-december-24-2026"
+      "slug": "elon-musk-of-tweets-december-18-december-25-2026"
     }
   ],
   "llm_channels": {},
   "genuine_new": [],
   "stats": {
     "poly_ge_threshold": 11,
-    "after_whitelist": 3,
+    "after_whitelist": 2,
     "after_cf": 0,
-    "distant_flagged": 2,
+    "distant_flagged": 0,
     "llm_keep": 0,
     "existing_skipped": 1,
     "genuine_new": 0
