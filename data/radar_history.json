@@ -10814,5 +10814,157 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-24 15:35:06",
+  "week": "2026-W52",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 10,
+   "after_whitelist": 4,
+   "after_cf": 0,
+   "distant_flagged": 2,
+   "llm_keep": 0,
+   "existing_skipped": 1,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 2712,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+    "slug": "elon-musk-of-tweets-december-18-december-25-2026",
+    "vol24h": 375987,
+    "endDate": "2026-12-25T17:00:00Z",
+    "gap_usd": 24013
+   },
+   {
+    "title": "Will Variational launch a token by ___ ?",
+    "slug": "will-variational-launch-a-token-in-2025",
+    "vol24h": 367369,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 32631
+   },
+   {
+    "title": "Trump out as President before 2027?",
+    "slug": "trump-out-as-president-before-2027",
+    "vol24h": 352306,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 47694
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "slug": "what-price-will-bitcoin-hit-in-december-2026",
+    "vol24h": 323981,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 76019
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 293672,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 106328
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "slug": "next-french-presidential-election",
+    "vol24h": 285905,
+    "endDate": "2027-04-19T03:59:00Z",
+    "gap_usd": 114095
+   },
+   {
+    "title": "Bitcoin above ___ on December 24?",
+    "slug": "bitcoin-above-on-december-24-2026",
+    "vol24h": 280452,
+    "endDate": "2026-12-24T17:00:00Z",
+    "gap_usd": 119548
+   },
+   {
+    "title": "What price will Bitcoin hit December 21-27?",
+    "slug": "what-price-will-bitcoin-hit-december-21-27-2026",
+    "vol24h": 230788,
+    "endDate": "2026-12-28T05:00:00Z",
+    "gap_usd": 169212
+   },
+   {
+    "title": "Will Jesus Christ return before 2027?",
+    "slug": "will-jesus-christ-return-before-2027",
+    "vol24h": 218867,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 181133
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Trail Blazers vs. Celtics",
+    "vol24h": 1812288,
+    "days_left": -1,
+    "slug": "nba-por-bos-2026-12-23"
+   },
+   {
+    "title": "Hornets vs. Magic",
+    "vol24h": 1627105,
+    "days_left": -1,
+    "slug": "nba-cha-orl-2026-12-23"
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 976853,
+    "days_left": 7,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+    "vol24h": 863626,
+    "days_left": 0,
+    "slug": "boxing-paul-doumbe-2026-12-24"
+   },
+   {
+    "title": "Liberty vs. New Mexico",
+    "vol24h": 739676,
+    "days_left": -1,
+    "slug": "cfb-librty-nmx-2026-12-23"
+   },
+   {
+    "title": "Venezuela leader end of 2026?",
+    "vol24h": 463654,
+    "days_left": 7,
+    "slug": "venezuela-leader-end-of-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1256342,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 1001635,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Cloudflare CEO's encryption warning: what was found?",
+    "vol24h": 689157,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "vol24h": 645348,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1256342,
+    "matched": "fed:fed"
+   }
+  ],
+  "llm_reject": []
  }
 ]
