@@ -1,31 +1,30 @@
 {
-  "generated": "2026-12-26 20:55",
+  "generated": "2026-12-27 07:42",
   "cards": {
     "iran": {
-      "status": "冲突升级",
-      "progress_line": "霍尔木兹海峡通航安全严重恶化，伊朗军方证实多艘油轮触雷起火。",
-      "lead": "霍尔木兹海峡海上冲突剧烈升级，伊朗军方证实周六有四艘油轮在海峡附近触雷起火。",
-      "rest": "此次袭击导致海峡东西两侧均发生爆炸，通航安全受到严重威胁。目前美伊双方仍无实质性沟通渠道，伊朗方面重申不存在严肃谈判轨道，并指责违规油轮关闭导航导致事故，海峡封锁风险持续处于高位。",
+      "status": "封锁风险高企",
+      "progress_line": "当前态势：海峡通航受阻，美伊双方仍无实质沟通。",
+      "lead": "霍尔木兹海峡封锁风险持续高企，美伊双方目前仍无实质性沟通渠道，通航安全受严重威胁。",
+      "rest": "继周六四艘油轮触雷起火后，海峡东西两侧通航环境恶化。伊朗方面重申不存在严肃谈判轨道，并指责违规油轮关闭导航导致事故。目前双方立场僵持，外部斡旋尚未取得突破性进展，海峡通航仍处于高度不确定状态。",
       "facts": [
-        "伊朗军方证实12月26日有四艘油轮在霍尔木兹海峡附近触雷后起火",
-        "伊朗方面称海峡以西发生两起油轮爆炸，以东海域亦有一艘油轮起火",
-        "伊朗外长重申美伊目前无实质性沟通渠道，不存在严肃谈判轨道"
+        "伊朗军方证实周六有四艘油轮在海峡附近触雷起火，导致海峡东西两侧发生爆炸。",
+        "伊朗方面重申不存在严肃谈判轨道，并指责事故系油轮关闭导航所致。"
       ],
       "noisy_dropped": [
-        "胡塞武装袭击沙特利雅得发电站",
-        "伊拉克“真主旅”成员在巴格达被捕",
-        "以色列防长要求调查内塔尼亚胡"
+        "国际油价暗盘急跌，WTI原油暗盘跌破81美元",
+        "以色列军方：在真主党参谋长遭暗杀后，已做好应对任何情况的准备",
+        "以色列总理艾森科特：将担任所有以色列人的总理"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-26 20:51",
+      "updated": "2026-12-27 07:36",
       "_lead_truncated": false,
-      "summary": "霍尔木兹海峡海上冲突剧烈升级，伊朗军方证实周六有四艘油轮在海峡附近触雷起火。此次袭击导致海峡东西两侧均发生爆炸，通航安全受到严重威胁。目前美伊双方仍无实质性沟通渠道，伊朗方面重申不存在严肃谈判轨道，并指责违规油轮关闭导航导致事故，海峡封锁风险持续处于高位。",
-      "_summary_len": 128,
-      "_first_sent_len": 37,
+      "summary": "霍尔木兹海峡封锁风险持续高企，美伊双方目前仍无实质性沟通渠道，通航安全受严重威胁。继周六四艘油轮触雷起火后，海峡东西两侧通航环境恶化。伊朗方面重申不存在严肃谈判轨道，并指责违规油轮关闭导航导致事故。目前双方立场僵持，外部斡旋尚未取得突破性进展，海峡通航仍处于高度不确定状态。",
+      "_summary_len": 137,
+      "_first_sent_len": 40,
       "metrics_plan": {
-        "plan_at": "2026-12-21 07:40",
-        "plan_status": "冲突升级",
+        "plan_at": "2026-12-27 07:41",
+        "plan_status": "封锁风险高企",
         "items": [
           {
             "type": "asset",
@@ -41,30 +40,30 @@
           },
           {
             "type": "pred",
-            "name": "12月22日前美伊维持停火概率",
-            "note": "反映短期军事冲突升级风险",
+            "name": "1月31日前海峡日均通航达4艘概率",
+            "note": "反映通航能力基本锁定情况",
             "pred": {
-              "q": "us-iran effective ceasefire continues th",
-              "event": "US-Iran effective ceasefire continues through...?",
-              "market": "US x Iran effective ceasefire continues through December 22, 2026?",
+              "q": "hormuz",
+              "event": "Highest 7-day average ship traffic through the Strait of Hormuz by January 31?",
+              "market": "Will the 7-day average ship traffic through the Strait of Hormuz reach 4+ by January 31?",
               "outcome": "Yes",
-              "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-              "market_id": "7503886",
-              "market_slug": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130"
+              "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-january-31",
+              "market_id": "7342209",
+              "market_slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-reach-4-by-january-31"
             }
           },
           {
             "type": "pred",
-            "name": "12月25日前美伊维持停火概率",
-            "note": "反映短期军事冲突升级风险",
+            "name": "1月31日前海峡日均通航达6艘概率",
+            "note": "反映通航效率恢复预期",
             "pred": {
-              "q": "us-iran effective ceasefire continues th",
-              "event": "US-Iran effective ceasefire continues through...?",
-              "market": "US x Iran effective ceasefire continues through December 25, 2026?",
+              "q": "hormuz",
+              "event": "Highest 7-day average ship traffic through the Strait of Hormuz by January 31?",
+              "market": "Will the 7-day average ship traffic through the Strait of Hormuz reach 6+ by January 31?",
               "outcome": "Yes",
-              "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-              "market_id": "7745903",
-              "market_slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
+              "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-january-31",
+              "market_id": "7342210",
+              "market_slug": "will-the-7-day-average-ship-traffic-through-the-strait-of-hormuz-reach-6-by-january-31"
             }
           },
           {
@@ -88,33 +87,33 @@
         ],
         "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       },
-      "status_cls": "live",
+      "status_cls": "warn",
       "dormant": false,
       "_warn": "summary 119 chars, first sentence 46 chars (target 80-200, first<=45)"
     },
     "fed": {
-      "status": "加息预期升温",
-      "progress_line": "博弈阶段：市场定价2027年1月加息可能，机构对下半年转向降息存在显著分歧。",
-      "lead": "市场定价美联储或于2027年1月迎来21年来首次加息，政策框架面临变革，机构对利率路径分歧显著。",
-      "rest": "法兴银行预计2027年上半年核心通胀将维持在3%附近，强化了加息预期。而花旗预测AI投资放缓或促使美联储在2027年下半年开启三次25个基点的降息。随着年终临近，美联储即将迎来票委大洗牌，政策走向更具不确定性。",
+      "status": "紧盯纪要",
+      "progress_line": "当前态势：加息预期升温，下周FOMC会议纪要成为年度收官焦点",
+      "lead": "市场定价美联储或于2027年1月加息，下周公布的FOMC会议纪要将成政策路径关键指引。",
+      "rest": "法兴银行预计2027年上半年核心通胀维持在3%附近，强化了紧缩预期。然而，花旗认为AI投资放缓或促使2027年下半年转向降息。随着年终票委大洗牌，2027年政策走向仍存在显著分歧。",
       "facts": [
-        "市场定价显示美联储可能在2027年1月进行21年来首次加息",
-        "法兴银行预计2027年上半年美国核心通胀率将维持在3%左右",
-        "花旗银行预测美联储或因AI投资放缓在2027年6月、9月和11月各降息25个基点",
-        "美联储即将进入政策变革期，且面临鹰派票委大洗牌"
+        "市场定价显示美联储可能在2027年1月迎来21年来首次加息",
+        "下周将公布美联储会议纪要，市场将其视为年度收官的最核心指引",
+        "法兴银行预测2027年上半年美国核心通胀率将维持在3%左右",
+        "美联储即将迎来年度票委轮换，政策连续性面临不确定性"
       ],
       "noisy_dropped": [
-        "日本东京通胀率超过3% 日本央行料继续沿加息轨道前行",
-        "央行今日进行180亿元人民币隔夜逆回购操作",
-        "存款争夺战正酣 大行非银存款单月流失约1.1万亿"
+        "存款争夺战正酣 大行非银存款单月流失约1.1万亿",
+        "DeepTalk：华盛顿强美元战略背后还有一场中东博弈",
+        "经济学家：美联储的鹰派立场限制了金价短期上涨空间"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-26 20:52",
-      "_lead_truncated": true,
-      "summary": "市场定价美联储或于2027年1月迎来21年来首次加息。而花旗预测AI投资放缓或促使美联储在2027年下半年开启三次25个基点的降息。随着年终临近，美联储即将迎来票委大洗牌，政策走向更具不确定性。",
-      "_summary_len": 97,
-      "_first_sent_len": 26,
+      "updated": "2026-12-27 07:37",
+      "_lead_truncated": false,
+      "summary": "市场定价美联储或于2027年1月加息，下周公布的FOMC会议纪要将成政策路径关键指引。法兴银行预计2027年上半年核心通胀维持在3%附近，强化了紧缩预期。然而，花旗认为AI投资放缓或促使2027年下半年转向降息。随着年终票委大洗牌，2027年政策走向仍存在显著分歧。",
+      "_summary_len": 133,
+      "_first_sent_len": 42,
       "metrics_plan": {
         "plan_at": "2026-12-23 21:53",
         "plan_status": "加息预期稳固",
@@ -188,30 +187,30 @@
       "_warn": "summary 115 chars, first sentence 46 chars (target 80-200, first<=45)"
     },
     "ukraine": {
-      "status": "谈判停滞",
-      "progress_line": "当前态势：停火结束。最新核心动作：俄军恢复大规模集群打击，乌方指责俄方否定外交努力。",
-      "lead": "48小时临时停火协议正式结束，俄军恢复对乌能源及军工设施的集群打击，谈判进程陷入停滞。",
-      "rest": "泽连斯基指责俄方通过袭击否定外交努力，乌方统计称俄军在停火期间违规逾7000次。目前，关于下轮阿布扎比会谈的排期、地点及欧洲国家参与等核心议题仍存严重分歧，双方尚未就后续对话达成任何实质性共识。",
+      "status": "谈判陷入停滞",
+      "progress_line": "当前态势：谈判停滞。俄军恢复全境打击，双方未就下轮会谈排期达成共识。",
+      "lead": "阿布扎比会谈进程因停火协议结束及俄军恢复大规模袭击而陷入停滞，双方尚未达成后续共识。",
+      "rest": "目前俄乌双方在下轮会谈的排期、地点以及欧洲国家是否参与等核心议题上仍存在严重分歧。泽连斯基指责俄方通过今日对基辅发电厂等地的袭击否定了此前的外交努力，而俄方在停火结束后已恢复对乌能源及军工设施的集群打击，谈判氛围因军事行动升级而持续恶化。",
       "facts": [
-        "48小时临时停火期满结束，俄军对基辅热电厂及能源基础设施恢复集群打击。",
-        "乌方指责俄方在停火期间违规7383次，并称其行动旨在破坏外交努力。",
-        "下轮阿布扎比会谈的地点、时间及欧洲参与方等关键议题目前仍无实质进展。"
+        "48小时临时停火协议正式结束，俄军恢复对乌克兰能源及军工设施的集群打击",
+        "泽连斯基指责俄方通过今日对基辅发电厂等地的袭击否定了此前的外交努力",
+        "双方目前仍未就下轮阿布扎比会谈的排期、地点及欧洲国家参与等核心议题达成一致"
       ],
       "noisy_dropped": [
-        "普京总结俄全年社会经济发展成果",
-        "俄罗斯发射“联盟-2.1b”运载火箭",
-        "乌克兰外长称愿向芬兰提供防空援助"
+        "英国首相伯纳姆：2027年的决议必须是没收俄罗斯的数十亿资金",
+        "俄罗斯LNG船赶在欧盟进口禁令生效前加紧运抵欧洲",
+        "美国财长贝森特：2018年总统特朗普曾多次警告欧洲领导人不要依赖俄罗斯能源"
       ],
       "archived": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "updated": "2026-12-26 20:53",
+      "updated": "2026-12-27 07:38",
       "_lead_truncated": false,
-      "summary": "48小时临时停火协议正式结束，俄军恢复对乌能源及军工设施的集群打击，谈判进程陷入停滞。泽连斯基指责俄方通过袭击否定外交努力，乌方统计称俄军在停火期间违规逾7000次。目前，关于下轮阿布扎比会谈的排期、地点及欧洲国家参与等核心议题仍存严重分歧，双方尚未就后续对话达成任何实质性共识。",
-      "_summary_len": 140,
-      "_first_sent_len": 42,
+      "summary": "阿布扎比会谈进程因停火协议结束及俄军恢复大规模袭击而陷入停滞，双方尚未达成后续共识。目前俄乌双方在下轮会谈的排期、地点以及欧洲国家是否参与等核心议题上仍存在严重分歧。泽连斯基指责俄方通过今日对基辅发电厂等地的袭击否定了此前的外交努力，而俄方在停火结束后已恢复对乌能源及军工设施的集群打击，谈判氛围因军事行动升级而持续恶化。",
+      "_summary_len": 161,
+      "_first_sent_len": 41,
       "metrics_plan": {
-        "plan_at": "2026-12-21 07:42",
-        "plan_status": "谈判停滞",
+        "plan_at": "2026-12-27 07:42",
+        "plan_status": "谈判陷入停滞",
         "items": [
           {
             "type": "asset",
@@ -249,17 +248,6 @@
           },
           {
             "type": "fact",
-            "name": "俄罗斯第三季度GDP增速",
-            "value": 1.0,
-            "unit": "%",
-            "max": 10.0,
-            "src_quote": "俄罗斯第三季度GDP初步同比增长1.0%",
-            "asof": "2026-12-12",
-            "ttl_days": 14,
-            "note": "截至 12-12 · 经济增速符合市场预期"
-          },
-          {
-            "type": "fact",
             "name": "大敖德萨港口停运外汇损失",
             "value": 85.0,
             "unit": "亿美元",
@@ -284,33 +272,33 @@
     },
     "huang": {
       "status": "监管博弈",
-      "progress_line": "当前态势：监管调查持续，出口管制损失与合规压力制约管理层调整。",
+      "progress_line": "监管博弈持续：美商务部长披露出口限制致损400亿美元，合规调查阻碍管理层调整",
       "lead": "监管博弈持续，美商务部长披露出口限制致英伟达损失400亿美元，合规调查仍制约管理层调整。",
-      "rest": "目前参议员对合规性的质疑及税务、销售环节的调查，仍是董事会启动紧急接班机制的主要阻碍。黄仁勋重申公司将向前沿AI模型转型，以应对出口管制带来的业务挑战。美商务部预告将推行芯片自毁新规，进一步加剧了政策不确定性，核心人才流失风险依然存在。",
+      "rest": "参议院对税务及销售环节的合规性调查，仍是董事会启动紧急接班机制的主要阻碍。黄仁勋重申公司将向AI模型转型以应对管制，但美商务部预告的“芯片自毁”新规及核心人才流失风险，令管理层动向持续承压。",
       "facts": [
-        "美商务部长雷蒙多称出口限制已导致英伟达损失400亿美元，并预告将推行芯片自毁新规。",
-        "参议院针对税务、销售及合规性的调查仍在进行，直接影响董事会的人才留任与接班安排。",
-        "黄仁勋明确英伟达战略转型方向，计划将其打造为一家前沿AI模型公司。"
+        "美商务部长在国会披露H200许可限制导致英伟达损失400亿美元，并预告将推行芯片自毁新规",
+        "参议院针对税务与销售环节的合规调查持续，导致董事会紧急接班机制因合规性质疑受阻",
+        "黄仁勋公开表态英伟达将转型为前沿AI模型公司，试图通过业务转型对冲出口管制风险"
       ],
       "noisy_dropped": [
-        "英伟达开源新AI智能体 可将代码转化为可编辑的3D场景",
-        "英伟达或于明年1月CES发布RTX 60系列",
-        "散户大举抄底英伟达，Robinhood首席投资官更看好美光",
+        "方舟旗舰基金ARKK大砍英伟达46.2%改为台积电",
+        "英伟达开源新AI智能体可将代码转化为可编辑的3D场景",
+        "英伟达或于明年1月CES发布RTX 60系列显卡",
         "数据：散户第四季度净买入英伟达占比达36%，Robinhood投资团队却转向美光",
         "“最坚定的AI多头之一”重新买入英伟达",
         "英伟达与SpaceX加入前沿模型论坛 八大AI巨头共建事故上报框架"
       ],
       "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(heavy-reparse-ok)",
       "_lead_truncated": false,
-      "summary": "监管博弈持续，美商务部长披露出口限制致英伟达损失400亿美元，合规调查仍制约管理层调整。目前参议员对合规性的质疑及税务、销售环节的调查，仍是董事会启动紧急接班机制的主要阻碍。黄仁勋重申公司将向前沿AI模型转型，以应对出口管制带来的业务挑战。美商务部预告将推行芯片自毁新规，进一步加剧了政策不确定性，核心人才流失风险依然存在。",
-      "_summary_len": 162,
+      "summary": "监管博弈持续，美商务部长披露出口限制致英伟达损失400亿美元，合规调查仍制约管理层调整。参议院对税务及销售环节的合规性调查，仍是董事会启动紧急接班机制的主要阻碍。黄仁勋重申公司将向AI模型转型以应对管制，但美商务部预告的“芯片自毁”新规及核心人才流失风险，令管理层动向持续承压。",
+      "_summary_len": 139,
       "_first_sent_len": 43,
       "revived_at": "2026-12-08 23:18",
       "revived_by": "manual",
       "revive_reason": "Polymarket 离职概率上升，事件重新活跃",
       "status_cls": "warn",
-      "updated": "2026-12-26 20:54",
+      "updated": "2026-12-27 07:39",
       "dormant": false,
       "metrics_plan": {
         "plan_at": "2026-12-21 07:43",
@@ -3890,10 +3878,50 @@
       "decision": "rejected",
       "reason": "JSON解析失败",
       "channel": "gemini/gemini-flash-lite-latest"
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "科技股",
+      "n_candidates": 6,
+      "decision": "rejected",
+      "reason": "属现有监管博弈/技术迭代范畴，无独立突发事件主体",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "俄乌",
+      "n_candidates": 11,
+      "decision": "rejected",
+      "reason": "属于现有'谈判陷入停滞'卡的冲突升级进展",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "伊朗/中东",
+      "n_candidates": 28,
+      "decision": "rejected",
+      "reason": "无Polymarket活跃合约(严格模式拒绝建卡)",
+      "channel": "gemini/gemini-flash-lite-latest(no-poly-contract)"
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "贵金属",
+      "n_candidates": 5,
+      "decision": "rejected",
+      "reason": "纯行情波动播报，无新重大事件驱动",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-26",
+      "theme": "原油/能源",
+      "n_candidates": 7,
+      "decision": "rejected",
+      "reason": "输入快讯包含多个独立地缘与能源事件，分属于中东局势与俄乌冲突现有框架，不构成单一集中新事件。",
+      "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-26 20:55",
+    "generated": "2026-12-27 07:42",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
