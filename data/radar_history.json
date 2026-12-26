@@ -11753,5 +11753,142 @@
   ],
   "dup": [],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-26 15:34:59",
+  "week": "2026-W52",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 7,
+   "after_whitelist": 2,
+   "after_cf": 0,
+   "distant_flagged": 0,
+   "llm_keep": 0,
+   "existing_skipped": 0,
+   "genuine_new": 0
+  },
+  "llm_channels": {},
+  "cf_n_48h": 1771,
+  "existing_cards": 6,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "Elon Musk # tweets December 24 - December 26, 2026?",
+    "slug": "elon-musk-of-tweets-december-24-december-26-2026",
+    "vol24h": 395679,
+    "endDate": "2026-12-26T17:00:00Z",
+    "gap_usd": 4321
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 364643,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 35357
+   },
+   {
+    "title": "Bitcoin above ___ on December 26?",
+    "slug": "bitcoin-above-on-december-26-2026",
+    "vol24h": 301768,
+    "endDate": "2026-12-26T17:00:00Z",
+    "gap_usd": 98232
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+    "vol24h": 271884,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 128116
+   },
+   {
+    "title": "What price will Bitcoin hit December 21-27?",
+    "slug": "what-price-will-bitcoin-hit-december-21-27-2026",
+    "vol24h": 271583,
+    "endDate": "2026-12-28T05:00:00Z",
+    "gap_usd": 128417
+   },
+   {
+    "title": "Will China invade Taiwan by end of 2026?",
+    "slug": "will-china-invade-taiwan-before-2027",
+    "vol24h": 249471,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 150529
+   },
+   {
+    "title": "Pro Football: 2027 Champion",
+    "slug": "pro-football-2027-champion-20260729185915366",
+    "vol24h": 242755,
+    "endDate": "2027-04-01T03:59:00Z",
+    "gap_usd": 157245
+   },
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+    "vol24h": 238912,
+    "endDate": "2027-02-01T04:59:00Z",
+    "gap_usd": 161088
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "slug": "presidential-election-winner-2028",
+    "vol24h": 225290,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 174710
+   },
+   {
+    "title": "Elon Musk # tweets December 22 - December 29, 2026?",
+    "slug": "elon-musk-of-tweets-december-22-december-29-2026",
+    "vol24h": 201969,
+    "endDate": "2026-12-29T17:00:00Z",
+    "gap_usd": 198031
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "vol24h": 623596,
+    "days_left": 5,
+    "slug": "what-price-will-bitcoin-hit-before-2027"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 596912,
+    "days_left": 5,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Hull City AFC vs. Liverpool FC",
+    "vol24h": 573370,
+    "days_left": 0,
+    "slug": "epl-hul-liv-2026-12-26"
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 559608,
+    "days_left": 370,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Will the U.S. invade Cuba in 2026?",
+    "vol24h": 428359,
+    "days_left": 5,
+    "slug": "will-the-us-invade-cuba-in-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "French Presidential Election Winner",
+    "vol24h": 896282,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   },
+   {
+    "title": "US strike on Cuba by...?",
+    "vol24h": 525021,
+    "reason": "CF48h具体实体命中0条(需>=2)"
+   }
+  ],
+  "dup": [],
+  "llm_reject": []
  }
 ]
