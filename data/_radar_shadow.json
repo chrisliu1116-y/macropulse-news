@@ -1,26 +1,97 @@
 {
-  "generated": "2026-12-28 20:54:38",
+  "generated": "2026-12-29 07:40:09",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 1535,
-    "generated": "2026-12-28 12:50:48"
+    "n_48h": 1745,
+    "generated": "2026-12-28 23:35:43"
   },
   "llm_fallback": {
-    "targets": 5,
-    "cache_hits": 0,
-    "missing": 5,
-    "llm_batch_calls": 1,
-    "llm_hits": 5,
+    "targets": 4,
+    "cache_hits": 4,
+    "missing": 0,
+    "llm_batch_calls": 0,
+    "llm_hits": 0,
     "failed": false,
-    "applied": 5
+    "applied": 4
   },
   "candidates": [
+    {
+      "id": "143691",
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "slug": "will-the-us-invade-cuba-in-2026",
+      "vol24h": 2384146,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 3,
+      "distant": false,
+      "n_markets": 1,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中215条(需>=2)",
+        "entities": [
+          "invade",
+          "Cuba",
+          "u.s."
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "美国能源部长赖特：美国总统特朗普的果断行动传递出明确信号，美国安全不容威胁",
+            "ts": 1798481138000,
+            "matched": [
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美联储：12月23日当周，美国未经季节调整的外国金融商业票据未偿余额减少86亿美元",
+            "ts": 1798480862000,
+            "matched": [
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美联储数据显示，截至12月23日当周，美国经季节性调整的商业票据未偿余额减少266亿美元",
+            "ts": 1798480850000,
+            "matched": [
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美多名前官员认为古巴并非美国安全威胁",
+            "ts": 1798477930000,
+            "matched": [
+              "Cuba",
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "格隆汇12月29日｜伊朗外交部发言人巴加埃：记住美国对古巴的侵略及其对联合国宪章和国际法的践踏。也要记住，欧洲和国际机构的沉默、冷漠与政治算计。",
+            "ts": 1798477450000,
+            "matched": [
+              "Cuba",
+              "u.s."
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "cuba:cuba",
+      "llm": {
+        "keep": false,
+        "reason": "无现实催化的极端地缘猜测，缺乏宏观价值。",
+        "channel": "gemini/gemini-flash-lite-latest"
+      }
+    },
     {
       "id": "79987",
       "title": "French Presidential Election Winner",
       "slug": "next-french-presidential-election",
-      "vol24h": 2069643,
+      "vol24h": 2166803,
       "endDate": "2027-04-19T03:59:00Z",
       "days_left": 111,
       "distant": false,
@@ -28,7 +99,7 @@
       "category": "policy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中3条(需>=2)",
+        "reason": "CF48h具体实体命中2条(需>=2)",
         "entities": [
           "French",
           "Winner"
@@ -49,14 +120,6 @@
             "matched": [
               "法国"
             ]
-          },
-          {
-            "level": "B",
-            "title": "古巴驻法国大使：（谈及美国总统特朗普）别干涉古巴，我们有权选择自己的命运",
-            "ts": 1798300428000,
-            "matched": [
-              "法国"
-            ]
           }
         ],
         "llm_kw": [
@@ -71,7 +134,7 @@
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1991352,
+      "vol24h": 1771451,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 30,
       "distant": false,
@@ -79,12 +142,28 @@
       "category": "macro_central",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中8条(需>=2)",
+        "reason": "CF48h具体实体命中9条(需>=2)",
         "entities": [
           "January",
           "fed"
         ],
         "hits": [
+          {
+            "level": "B",
+            "title": "美联储：12月23日当周，美国未经季节调整的外国金融商业票据未偿余额减少86亿美元",
+            "ts": 1798480862000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美联储数据显示，截至12月23日当周，美国经季节性调整的商业票据未偿余额减少266亿美元",
+            "ts": 1798480850000,
+            "matched": [
+              "fed"
+            ]
+          },
           {
             "level": "B",
             "title": "“新美联储通讯社”警告：美国通胀风险源头生变 产品市场取代劳动力市场成主忧",
@@ -108,22 +187,6 @@
             "matched": [
               "fed"
             ]
-          },
-          {
-            "level": "B",
-            "title": "中金财富期货：央行购金尚无法显著对冲市场投机资金撤离的影响 美联储紧缩预期是黄金最大的压力",
-            "ts": 1798420490279,
-            "matched": [
-              "fed"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "“炮轰”力度升级！特朗普：美联储是美国“最大且最危险的敌人”",
-            "ts": 1798419536000,
-            "matched": [
-              "fed"
-            ]
           }
         ]
       },
@@ -131,68 +194,67 @@
       "matched_card": "fed:fed",
       "llm": {
         "keep": true,
-        "reason": "美联储利率决策，核心宏观与央行议题",
+        "reason": "美联储宏观央行决策，密切影响市场。",
         "channel": "gemini/gemini-flash-lite-latest"
       }
     },
     {
-      "id": "143691",
-      "title": "Will the U.S. invade Cuba in 2026?",
-      "slug": "will-the-us-invade-cuba-in-2026",
-      "vol24h": 1687578,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 3,
-      "distant": false,
-      "n_markets": 1,
+      "id": "259355",
+      "title": "Cuban regime falls by...?",
+      "slug": "cuban-regime-falls-in-2026",
+      "vol24h": 1238866,
+      "endDate": "2028-01-01T04:59:00Z",
+      "days_left": 368,
+      "distant": true,
+      "n_markets": 5,
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中109条(需>=2)",
+        "reason": "CF48h具体实体命中160条(需>=2)",
         "entities": [
-          "invade",
-          "Cuba",
-          "u.s."
+          "Cuban",
+          "regime",
+          "falls"
         ],
         "hits": [
           {
             "level": "B",
-            "title": "【古巴宣布将予以军事回应】据总台记者了解到的最新消息，古巴宣布将予以军事回应",
-            "ts": 1798457958100,
+            "title": "美多名前官员认为古巴并非美国安全威胁",
+            "ts": 1798477930000,
             "matched": [
-              "Cuba"
+              "Cuban"
             ]
           },
           {
             "level": "B",
-            "title": "古巴宣布将进行军事回应。",
-            "ts": 1798457847000,
+            "title": "格隆汇12月29日｜伊朗外交部发言人巴加埃：记住美国对古巴的侵略及其对联合国宪章和国际法的践踏。也要记住，欧洲和国际机构的沉默、冷漠与政治算计。",
+            "ts": 1798477450000,
             "matched": [
-              "Cuba"
+              "Cuban"
             ]
           },
           {
             "level": "B",
-            "title": "伊朗称“美国是对国际和平与安全的迫在眉睫的威胁”",
-            "ts": 1798457644000,
+            "title": "国际邮轮协会声明：（关于美国对古巴的打击行动）各邮轮公司正密切关注其运营地区的事态发展",
+            "ts": 1798475619000,
             "matched": [
-              "u.s."
+              "Cuban"
             ]
           },
           {
             "level": "B",
-            "title": "古巴国家主席说没有采购或研发用于攻击美国领土的进攻性武器",
-            "ts": 1798456997000,
+            "title": "特朗普称在军事打击古巴前已联系美国国会议员",
+            "ts": 1798475247312,
             "matched": [
-              "Cuba",
-              "u.s."
+              "Cuban"
             ]
           },
           {
             "level": "B",
-            "title": "古巴国家主席说古巴武装力量已做好充分战斗准备",
-            "ts": 1798456856000,
+            "title": "美国总统特朗普：我们不能允许古巴拥有那些武器，因此我们摧毁了它们，行动取得了完全成功",
+            "ts": 1798474630000,
             "matched": [
-              "Cuba"
+              "Cuban"
             ]
           }
         ]
@@ -200,16 +262,16 @@
       "existing": true,
       "matched_card": "cuba:cuba",
       "llm": {
-        "keep": true,
-        "reason": "地缘冲突升级，军事备战",
-        "channel": "groq/qwen3.8-27b"
+        "keep": false,
+        "reason": "超半年远期且缺乏持续宏观催化",
+        "channel": "gemini/gemini-flash-lite-latest"
       }
     },
     {
       "id": "30829",
       "title": "Democratic Presidential Nominee 2028",
       "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 918821,
+      "vol24h": 1189401,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 680,
       "distant": true,
@@ -217,11 +279,35 @@
       "category": "policy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中3条(需>=2)",
+        "reason": "CF48h具体实体命中5条(需>=2)",
         "entities": [
           "Democratic"
         ],
         "hits": [
+          {
+            "level": "B",
+            "title": "财联社12月28日电，美国众议院民主党领袖杰弗里斯表示，没有证据证明对古巴发动军事打击是正当的",
+            "ts": 1798467958000,
+            "matched": [
+              "民主党"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美国众议院民主党领袖：特朗普的战争机器缺乏公信力",
+            "ts": 1798466962000,
+            "matched": [
+              "民主党"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "财联社12月28日电，美国国会参议院民主党领袖舒默表示，特朗普未出示证据证明对古巴发动军事打击的合理性",
+            "ts": 1798463567000,
+            "matched": [
+              "民主党"
+            ]
+          },
           {
             "level": "B",
             "title": "美国民主党参议员批评特朗普对古巴动武：美国人民不想再打海外战争",
@@ -237,14 +323,6 @@
             "matched": [
               "民主党"
             ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗议会议长卡利巴夫：美国民主党和共和党都仍致力于推翻伊朗，但已得出结论，军事对抗无法实现这一目标，转而寻求经济和政治施",
-            "ts": 1798302347000,
-            "matched": [
-              "民主党"
-            ]
           }
         ],
         "llm_kw": [
@@ -257,79 +335,45 @@
       "matched_card": null
     },
     {
-      "id": "259355",
-      "title": "Cuban regime falls by...?",
-      "slug": "cuban-regime-falls-in-2026",
-      "vol24h": 806206,
-      "endDate": "2028-01-01T04:59:00Z",
-      "days_left": 368,
+      "id": "31875",
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 720927,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 680,
       "distant": true,
-      "n_markets": 5,
-      "category": "geo_energy",
+      "n_markets": 128,
+      "category": "policy",
       "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中81条(需>=2)",
+        "pass": false,
+        "reason": "CF48h具体实体命中1条(需>=2)",
         "entities": [
-          "Cuban",
-          "regime",
-          "falls"
+          "Republican"
         ],
         "hits": [
           {
             "level": "B",
-            "title": "【古巴宣布将予以军事回应】据总台记者了解到的最新消息，古巴宣布将予以军事回应",
-            "ts": 1798457958100,
+            "title": "特朗普长子公开批评伊朗战争：违背竞选承诺，拖累共和党中期选举",
+            "ts": 1798420713000,
             "matched": [
-              "Cuban"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "古巴宣布将进行军事回应。",
-            "ts": 1798457847000,
-            "matched": [
-              "Cuban"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "古巴国家主席说没有采购或研发用于攻击美国领土的进攻性武器",
-            "ts": 1798456997000,
-            "matched": [
-              "Cuban"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "古巴国家主席说古巴武装力量已做好充分战斗准备",
-            "ts": 1798456856000,
-            "matched": [
-              "Cuban"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "梅德韦杰夫：伊朗战事失利后 特朗普试图在古巴扳回一局",
-            "ts": 1798456812792,
-            "matched": [
-              "Cuban"
+              "共和党"
             ]
           }
-        ]
+        ],
+        "llm_kw": [
+          "共和党",
+          "2028"
+        ],
+        "llm_fallback": true
       },
-      "existing": true,
-      "matched_card": "cuba:cuba",
-      "llm": {
-        "keep": true,
-        "reason": "涉及美古地缘政治冲突，有实体新闻催化",
-        "channel": "gemini/gemini-flash-lite-latest"
-      }
+      "existing": false,
+      "matched_card": null
     },
     {
       "id": "1487271",
       "title": "Israel military action against Lebanon on...?",
       "slug": "israel-military-action-against-lebanon-on-december-2026",
-      "vol24h": 692895,
+      "vol24h": 698853,
       "endDate": "2027-01-01T04:59:00Z",
       "days_left": 3,
       "distant": false,
@@ -337,7 +381,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中4条(需>=2)",
+        "reason": "CF48h具体实体命中3条(需>=2)",
         "entities": [
           "Israel",
           "military",
@@ -369,14 +413,6 @@
             "matched": [
               "以色列"
             ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗议长卡利巴夫：美国和以色列在军事和政治两个领域均告失败",
-            "ts": 1798301128000,
-            "matched": [
-              "以色列"
-            ]
           }
         ],
         "llm_kw": [
@@ -389,35 +425,10 @@
       "matched_card": "iran:israel"
     },
     {
-      "id": "31552",
-      "title": "Presidential Election Winner 2028",
-      "slug": "presidential-election-winner-2028",
-      "vol24h": 476904,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 680,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Winner"
-        ],
-        "hits": [],
-        "llm_kw": [
-          "2028"
-        ],
-        "llm_fallback": true
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
       "id": "51456",
       "title": "How many Fed rate cuts in 2026?",
       "slug": "how-many-fed-rate-cuts-in-2026",
-      "vol24h": 449831,
+      "vol24h": 492290,
       "endDate": "2027-01-01T04:59:00Z",
       "days_left": 3,
       "distant": false,
@@ -425,13 +436,29 @@
       "category": "macro_central",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中8条(需>=2)",
+        "reason": "CF48h具体实体命中9条(需>=2)",
         "entities": [
           "many",
           "cuts",
           "fed"
         ],
         "hits": [
+          {
+            "level": "B",
+            "title": "美联储：12月23日当周，美国未经季节调整的外国金融商业票据未偿余额减少86亿美元",
+            "ts": 1798480862000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美联储数据显示，截至12月23日当周，美国经季节性调整的商业票据未偿余额减少266亿美元",
+            "ts": 1798480850000,
+            "matched": [
+              "fed"
+            ]
+          },
           {
             "level": "B",
             "title": "“新美联储通讯社”警告：美国通胀风险源头生变 产品市场取代劳动力市场成主忧",
@@ -455,75 +482,164 @@
             "matched": [
               "fed"
             ]
-          },
-          {
-            "level": "B",
-            "title": "中金财富期货：央行购金尚无法显著对冲市场投机资金撤离的影响 美联储紧缩预期是黄金最大的压力",
-            "ts": 1798420490279,
-            "matched": [
-              "fed"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "“炮轰”力度升级！特朗普：美联储是美国“最大且最危险的敌人”",
-            "ts": 1798419536000,
-            "matched": [
-              "fed"
-            ]
           }
         ]
       },
       "existing": true,
       "matched_card": "fed:fed",
       "llm": {
-        "keep": true,
-        "reason": "央行决策且有近期新闻佐证",
-        "channel": "groq/qwen3.8-27b"
+        "keep": false,
+        "reason": "属于远期宏观利率预测，缺乏近期实质性降息催化",
+        "channel": "gemini/gemini-flash-lite-latest"
       }
     },
     {
-      "id": "31875",
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 446407,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 680,
+      "id": "496496",
+      "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
+      "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
+      "vol24h": 478532,
+      "endDate": "2028-01-01T04:59:00Z",
+      "days_left": 368,
       "distant": true,
-      "n_markets": 128,
-      "category": "policy",
+      "n_markets": 5,
+      "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中2条(需>=2)",
+        "reason": "CF48h具体实体命中160条(需>=2)",
         "entities": [
-          "Republican"
+          "Cuba",
+          "leader",
+          "Miguel",
+          "Diaz",
+          "Canel",
+          "custody",
+          "us"
         ],
         "hits": [
           {
             "level": "B",
-            "title": "特朗普长子公开批评伊朗战争：违背竞选承诺，拖累共和党中期选举",
-            "ts": 1798420713000,
+            "title": "美多名前官员认为古巴并非美国安全威胁",
+            "ts": 1798477930000,
             "matched": [
-              "共和党"
+              "Cuba",
+              "us"
             ]
           },
           {
             "level": "B",
-            "title": "伊朗议会议长卡利巴夫：美国民主党和共和党都仍致力于推翻伊朗，但已得出结论，军事对抗无法实现这一目标，转而寻求经济和政治施",
-            "ts": 1798302347000,
+            "title": "格隆汇12月29日｜伊朗外交部发言人巴加埃：记住美国对古巴的侵略及其对联合国宪章和国际法的践踏。也要记住，欧洲和国际机构的沉默、冷漠与政治算计。",
+            "ts": 1798477450000,
             "matched": [
-              "共和党"
+              "Cuba",
+              "us"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "国际邮轮协会声明：（关于美国对古巴的打击行动）各邮轮公司正密切关注其运营地区的事态发展",
+            "ts": 1798475619000,
+            "matched": [
+              "Cuba",
+              "us"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "特朗普称在军事打击古巴前已联系美国国会议员",
+            "ts": 1798475247312,
+            "matched": [
+              "Cuba",
+              "us"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美国总统特朗普：我们不能允许古巴拥有那些武器，因此我们摧毁了它们，行动取得了完全成功",
+            "ts": 1798474630000,
+            "matched": [
+              "Cuba",
+              "us"
             ]
           }
-        ],
-        "llm_kw": [
-          "共和党",
-          "2028"
-        ],
-        "llm_fallback": true
+        ]
       },
-      "existing": false,
-      "matched_card": null
+      "existing": true,
+      "matched_card": "cuba:cuba",
+      "llm": {
+        "keep": true,
+        "reason": "地缘冲突，有近期重磅军事行动催化",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "143567",
+      "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
+      "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+      "vol24h": 431488,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 3,
+      "distant": false,
+      "n_markets": 5,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中160条(需>=2)",
+        "entities": [
+          "Miguel",
+          "Canel",
+          "leader",
+          "Cuba"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "美多名前官员认为古巴并非美国安全威胁",
+            "ts": 1798477930000,
+            "matched": [
+              "Cuba"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "格隆汇12月29日｜伊朗外交部发言人巴加埃：记住美国对古巴的侵略及其对联合国宪章和国际法的践踏。也要记住，欧洲和国际机构的沉默、冷漠与政治算计。",
+            "ts": 1798477450000,
+            "matched": [
+              "Cuba"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "国际邮轮协会声明：（关于美国对古巴的打击行动）各邮轮公司正密切关注其运营地区的事态发展",
+            "ts": 1798475619000,
+            "matched": [
+              "Cuba"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "特朗普称在军事打击古巴前已联系美国国会议员",
+            "ts": 1798475247312,
+            "matched": [
+              "Cuba"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美国总统特朗普：我们不能允许古巴拥有那些武器，因此我们摧毁了它们，行动取得了完全成功",
+            "ts": 1798474630000,
+            "matched": [
+              "Cuba"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "cuba:cuba",
+      "llm": {
+        "keep": true,
+        "reason": "涉及古巴政权更迭与美军打击的地缘重大危机",
+        "channel": "gemini/gemini-flash-lite-latest"
+      }
     }
   ],
   "existing_cards": [
@@ -558,120 +674,144 @@
   ],
   "below_threshold": [
     {
-      "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
-      "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
-      "vol24h": 358220,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 41780
-    },
-    {
-      "title": "Will the U.S. invade Iran before 2027?",
-      "slug": "will-the-us-invade-iran-before-2027",
-      "vol24h": 357652,
+      "title": "Will China invade Taiwan by end of 2026?",
+      "slug": "will-china-invade-taiwan-before-2027",
+      "vol24h": 393597,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 42348
+      "gap_usd": 6403
     },
     {
       "title": "Will Satoshi move any Bitcoin by...?",
       "slug": "will-satoshi-move-any-bitcoin-in-2026",
-      "vol24h": 351941,
+      "vol24h": 388121,
       "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 48059
+      "gap_usd": 11879
+    },
+    {
+      "title": "Presidential Election Winner 2028",
+      "slug": "presidential-election-winner-2028",
+      "vol24h": 384680,
+      "endDate": "2028-11-08T04:59:00Z",
+      "gap_usd": 15320
     },
     {
       "title": "Elon Musk # tweets December 22 - December 29, 2026?",
       "slug": "elon-musk-of-tweets-december-22-december-29-2026",
-      "vol24h": 322913,
+      "vol24h": 380316,
       "endDate": "2026-12-29T17:00:00Z",
-      "gap_usd": 77087
+      "gap_usd": 19684
     },
     {
-      "title": "US-Iran effective ceasefire continues through...?",
-      "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-      "vol24h": 297181,
-      "endDate": "2027-02-01T04:59:00Z",
-      "gap_usd": 102819
+      "title": "Warriors vs. Suns",
+      "slug": "nba-gsw-phx-2026-12-28",
+      "vol24h": 355051,
+      "endDate": "2026-12-29T02:00:00Z",
+      "gap_usd": 44949
     },
     {
-      "title": "Will the Iranian regime fall before 2027?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "vol24h": 282115,
+      "title": "Israel x Iran ceasefire continues through...?",
+      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "vol24h": 341166,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 117885
+      "gap_usd": 58834
     },
     {
-      "title": "Elon Musk # tweets December 26 - December 28, 2026?",
-      "slug": "elon-musk-of-tweets-december-26-december-28-2026",
-      "vol24h": 280343,
-      "endDate": "2026-12-28T17:00:00Z",
-      "gap_usd": 119657
-    },
-    {
-      "title": "Big Bash League: Brisbane Heat vs Adelaide Strikers",
-      "slug": "cricbbl-brh-ads-2026-12-28",
-      "vol24h": 280221,
-      "endDate": "2027-01-04T08:15:00Z",
-      "gap_usd": 119779
+      "title": "Pelicans vs. Raptors",
+      "slug": "nba-nop-tor-2026-12-28",
+      "vol24h": 322524,
+      "endDate": "2026-12-29T00:30:00Z",
+      "gap_usd": 77476
     },
     {
       "title": "Which company has best AI model end of 2026?",
       "slug": "which-company-has-best-ai-model-end-of-2026",
-      "vol24h": 279504,
+      "vol24h": 316557,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 120496
+      "gap_usd": 83443
     },
     {
-      "title": "Will Sheikh Hasina return to Bangladesh by...?",
-      "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-17",
-      "vol24h": 276205,
-      "endDate": "2027-04-01T03:59:00Z",
-      "gap_usd": 123795
+      "title": "Will China invade Taiwan by December 31, 2027?",
+      "slug": "will-china-invade-taiwan-by-december-31-2027",
+      "vol24h": 309793,
+      "endDate": "2028-01-01T04:59:00Z",
+      "gap_usd": 90207
+    },
+    {
+      "title": "Timberwolves vs. Nuggets",
+      "slug": "nba-min-den-2026-12-28",
+      "vol24h": 283457,
+      "endDate": "2026-12-29T03:30:00Z",
+      "gap_usd": 116543
     }
   ],
   "whitelist_rejected": [
     {
+      "title": "Army vs. Virginia Tech",
+      "vol24h": 1968327,
+      "days_left": -1,
+      "slug": "cfb-army-vtech-2026-12-28"
+    },
+    {
+      "title": "FC Porto vs. CD Nacional - More Markets",
+      "vol24h": 1768917,
+      "days_left": -1,
+      "slug": "por-por-nac-2026-12-28-more-markets"
+    },
+    {
+      "title": "Duke vs. Arizona",
+      "vol24h": 1060978,
+      "days_left": -1,
+      "slug": "cfb-duke-arz-2026-12-28"
+    },
+    {
       "title": "Highest grossing movie in 2026?",
-      "vol24h": 707985,
+      "vol24h": 774983,
       "days_left": 10,
       "slug": "highest-grossing-movie-in-2026"
     },
     {
       "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 600338,
+      "vol24h": 608986,
       "days_left": 3,
       "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
+      "title": "Giants vs. Lions",
+      "vol24h": 598728,
+      "days_left": 0,
+      "slug": "nfl-nyg-det-2026-12-29"
+    },
+    {
+      "title": "Vegas Golden Knights vs. Minnesota Wild",
+      "vol24h": 561918,
+      "days_left": -1,
+      "slug": "nhl-las-min-2026-12-28"
+    },
+    {
       "title": "What price will Bitcoin hit in December?",
-      "vol24h": 472234,
+      "vol24h": 558057,
       "days_left": 3,
       "slug": "what-price-will-bitcoin-hit-in-december-2026"
     },
     {
-      "title": "Bitcoin above ___ on December 28?",
-      "vol24h": 418905,
+      "title": "What price will Bitcoin hit on December 28?",
+      "vol24h": 436079,
       "days_left": 0,
-      "slug": "bitcoin-above-on-december-28-2026"
-    },
-    {
-      "title": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B",
-      "vol24h": 414529,
-      "days_left": -1,
-      "slug": "dota2-pandil-trolld-2026-12-27"
+      "slug": "what-price-will-bitcoin-hit-on-december-28-2026"
     }
   ],
   "llm_channels": {
-    "gemini/gemini-flash-lite-latest": 2,
-    "groq/qwen3.8-27b": 2
+    "gemini/gemini-flash-lite-latest": 5,
+    "groq/qwen3.8-27b": 1
   },
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 14,
-    "after_whitelist": 9,
-    "after_cf": 8,
+    "poly_ge_threshold": 19,
+    "after_whitelist": 10,
+    "after_cf": 9,
     "distant_flagged": 4,
-    "llm_keep": 4,
-    "existing_skipped": 5,
+    "llm_keep": 3,
+    "existing_skipped": 7,
     "genuine_new": 0
   }
 }
