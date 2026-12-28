@@ -237,7 +237,8 @@ jobs:
           python3 tools/newcard_weekly_report.py || echo "::warning::周报生成失败"
           git config user.name "evolve-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/_radar_shadow.json data/radar_history.json docs/reports 2>/dev/null || true
+          # v673：雷达中英实体 LLM 兜底缓存也随本步提交（否则 GHA 每次全新 checkout 缓存丢失）
+          git add data/_radar_shadow.json data/radar_history.json docs/reports data/radar_en_cn_cache.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "雷达产物/周报无变化，跳过提交"
           else

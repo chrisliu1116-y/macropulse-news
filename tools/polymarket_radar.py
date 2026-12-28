@@ -97,11 +97,54 @@ CARD_EN_ALIASES = {
     'huang':    ['huang', 'jensen', 'nvidia', 'rejoins nvidia'],
     'cuba':     ['cuba', 'cuban', 'havana', 'us cuba', 'us strike on cuba'],
 }
-# v672【中英实体别名】Polymarket 标题为英文，CF 新闻池标题为中文；交叉验证时
-# 英文实体须同时匹配其通用中文译名（如 Cuba ↔ 古巴），否则中文快讯永远 0 命中。
-EN_CN_ALIAS = {
+# v673【中英实体别名·两层架构】
+# 第一层：全量静态基础表 data/radar_en_cn_table.json（国家/地区/热点/组织/商品/科技AI/人物，
+#   约 800+ 条英文词形 → 中文别名；零延迟零成本，覆盖 90%+ 场景）。
+# 第二层：静态表未在 CF 48h 池命中时，走轻量 LLM 抽取 2-4 个中文核心实体词并持久化缓存
+#   （data/radar_en_cn_cache.json，LRU 500），见下方 resolve_llm_keywords / apply_llm_fallback。
+_LEGACY_EN_CN_ALIAS = {
     'cuba': ['古巴'], 'cuban': ['古巴'], 'havana': ['哈瓦那'],
 }
+TABLE_PATH = os.path.join(HERE, '..', 'data', 'radar_en_cn_table.json')
+CACHE_PATH = os.environ.get('MP_RADAR_CACHE', '').strip() or os.path.join(
+    HERE, '..', 'data', 'radar_en_cn_cache.json')
+
+
+def load_static_alias_table(path=None):
+    """读取静态基础表 + 内置兜底别名；失败返回内置字典（不抛异常）。"""
+    out = {}
+    p = path or TABLE_PATH
+    try:
+        with open(p, encoding='utf-8') as f:
+            d = json.load(f)
+        al = d.get('aliases') if isinstance(d, dict) else None
+        if isinstance(al, dict):
+            for k, v in al.items():
+                if not isinstance(k, str) or not k.strip():
+                    continue
+                if isinstance(v, str):
+                    v = [v]
+                if not isinstance(v, list):
+                    continue
+                cn = [str(x).strip() for x in v if str(x).strip()]
+                if cn:
+                    out[k.strip().lower()] = cn
+    except Exception as e:
+        print('[radar] 静态中英表加载失败，使用内置兜底: %s' % e)
+    for k, v in _LEGACY_EN_CN_ALIAS.items():
+        lst = out.setdefault(k, [])
+        for x in v:
+            if x not in lst:
+                lst.append(x)
+    return out
+
+
+EN_CN_ALIAS = load_static_alias_table()
+# 供短语/缩写扫描的英文 key（按长度倒序：多词短语优先；不含中文 key）
+_SCAN_KEYS = sorted(
+    [k for k in EN_CN_ALIAS if re.fullmatch(r"[a-z0-9 .'+\-]+", k) and len(k) >= 2],
+    key=lambda x: (-len(x), x)
+)
 
 
 def load_existing_cards():
@@ -245,26 +288,55 @@ def fetch_cf_items(hours=48):
     return recent, gen
 
 
-def cross_validate(ev_title, cf_items, cat):
-    """CF 池 48h 交叉验证 v2（收紧）：只用具体实体词匹配，含 B 级 >=2 条。
+def _aliases_for(term):
+    """英文词形 → 中文别名列表（静态表全量 + 兼容外部扩充 EN_CN_ALIAS）。"""
+    t = str(term or '').strip().lower()
+    if not t:
+        return []
+    vals = []
+    for src in (EN_CN_ALIAS, globals().get('_EXTRA_CN_ALIAS') or {}):
+        for x in (src.get(t) or []):
+            if x and x not in vals:
+                vals.append(x)
+    return vals
 
-    v2 改动：① 删掉「用白名单类别词补充」——它是 president/election/war 假命中的根源
-    （会命中「萨尔瓦多总统/乌克兰总统」等无关新闻）；② 加 GENERIC_STOP 过滤宽泛词；
-    ③ 国家/地区大类词(china/taiwan/russia…)单独命中不算，必须搭配至少一个
-    具体实体（人名/机构/法案），避免「China hog farming」这种假阳性。
-    """
-    # 从事件标题抽实体词：英文>=4字符 / 中文>=2字
+
+def _extract_entities(ev_title):
+    """从英文合约标题抽实体词：英文>=4字符/中文>=2字 + 静态表短语/缩写边界扫描。"""
     words = re.findall(r'[A-Za-z]{4,}|[\u4e00-\u9fff]{2,}', ev_title)
     words = [w for w in words if w.lower() not in GENERIC_STOP]
-    # 补充：标题里的专名白名单词（如 "Fed Decision" 的 fed 只有3字母，正则漏掉）
+    low = (ev_title or '').lower()
+    for k in _SCAN_KEYS:
+        if k not in low:
+            continue
+        if len(k) <= 4 or ' ' in k or '-' in k:
+            if not re.search(r'(?<![a-z0-9])' + re.escape(k) + r'(?![a-z0-9])', low):
+                continue
+        if k not in [w.lower() for w in words]:
+            words.append(k)
     for kw in ENTITY_WHITELIST:
-        if re.search(r'\b' + re.escape(kw) + r'\b', ev_title, re.I) and kw not in words:
+        if re.search(r'\b' + re.escape(kw) + r'\b', ev_title, re.I) and kw not in [w.lower() for w in words]:
             words.append(kw)
-    words = list(dict.fromkeys(words))[:10]
-    if not words:
+    return list(dict.fromkeys(words))[:20]
+
+
+def cross_validate(ev_title, cf_items, cat, extra_cn_keywords=None):
+    """CF 池 48h 交叉验证 v3（分层实体匹配）：只用具体实体词匹配，含 B 级 >=2 条。
+
+    v668（v2）：去掉白名单类别词补充（president/election 假阳性根因）；加 GENERIC_STOP；
+    国家/地区大类词单独命中不算，须搭配至少一个具体实体。
+    v673（v3）：实体抽取接入 data/radar_en_cn_table.json 静态表（短语/缩写/形容词/
+    国家+热点+组织+商品+科技AI+人物），英文实体通过静态表映射中文别名命中中文快讯；
+    extra_cn_keywords 为 LLM 兜底抽取的中文核心实体词（第二层），命中同样计为具体实体。
+    """
+    words = _extract_entities(ev_title)
+    extra_cn = [str(x).strip() for x in (extra_cn_keywords or []) if str(x).strip() and str(x).strip() not in GENERIC_STOP]
+    if not words and not extra_cn:
         return {'pass': False, 'reason': '无具体实体词(已排除宽泛词)', 'hits': [], 'entities': []}
     # 国家/地区大类词：单独命中不算数，需搭配具体实体
-    broad = {'china', 'taiwan', 'russia', 'ukraine', 'israel', 'iran', 'american', 'french'}
+    broad = {'china', 'taiwan', 'russia', 'ukraine', 'israel', 'iran', 'american', 'french',
+             'us', 'usa', 'united states', 'america', 'uk', 'britain', 'united kingdom',
+             'europe', 'european union', 'eu'}
     specific = [w for w in words if w.lower() not in broad]
     hits = []
     for it in cf_items:
@@ -273,15 +345,15 @@ def cross_validate(ev_title, cf_items, cat):
         if it.get('level') not in ('S', 'A', 'B'):
             continue
         matched = [w for w in words if w.lower() in low
-                   or any(a in title for a in EN_CN_ALIAS.get(w.lower(), []))]
-        if not matched:
+                   or any(a in title for a in _aliases_for(w))]
+        extra_hit = [k for k in extra_cn if k in title]
+        if not matched and not extra_hit:
             continue
-        # 若命中的全是 broad 大类词且没有任何 specific 实体命中 → 视为假阳性跳过
-        if not any((w.lower() in low or any(a in title for a in EN_CN_ALIAS.get(w.lower(), [])))
-                   for w in specific):
+        # 若命中的全是 broad 大类词且没有任何 specific 实体（静态或 LLM 关键词）命中 → 假阳性跳过
+        if not extra_hit and not any((w.lower() in low or any(a in title for a in _aliases_for(w))) for w in specific):
             continue
         hits.append({'level': it.get('level'), 'title': title[:80], 'ts': it.get('ts'),
-                     'matched': matched[:3]})
+                     'matched': (extra_hit or matched)[:3]})
     return {'pass': len(hits) >= 2, 'reason': 'CF48h具体实体命中%d条(需>=2)' % len(hits),
             'entities': words, 'hits': hits[:5]}
 
@@ -313,6 +385,202 @@ def zhipu_review(ev_title, cat, cf_summary, days_left=None):
         return {'keep': None, 'reason': '解析失败:' + text[:60], 'channel': ch}
     except Exception as e:
         return {'keep': None, 'reason': 'LLM复核失败:' + type(e).__name__ + ':' + str(e)[:80]}
+
+
+CACHE_LIMIT = 500
+_CN_GENERIC_KW = {'总统', '选举', '政策', '协议', '决定', '市场', '价格', '事件',
+                  '冲突', '战争', '大选', '是否', '会否', '今年', '明年', '法案',
+                  '政府', '经济', '美元', '美股', '数据', '消息', '报道'}
+
+
+def _cache_key(title):
+    return re.sub(r'\s+', ' ', str(title or '').strip().lower())
+
+
+def load_keyword_cache(path=None):
+    """读持久化缓存；结构 {'entries': {key: {'title','keywords','used_at'}}}。损坏→空。"""
+    p = path or CACHE_PATH
+    try:
+        with open(p, encoding='utf-8') as f:
+            d = json.load(f)
+        ent = d.get('entries') if isinstance(d, dict) and isinstance(d.get('entries'), dict) else {}
+        out = {}
+        for k, v in ent.items():
+            if isinstance(v, dict):
+                kws = v.get('keywords') or []
+                if isinstance(kws, list) and kws:
+                    out[k] = {'title': v.get('title', ''), 'keywords': [str(x) for x in kws][:4],
+                              'used_at': float(v.get('used_at') or 0)}
+        return out
+    except Exception:
+        return {}
+
+
+def save_keyword_cache(entries, path=None, limit=CACHE_LIMIT):
+    """LRU 截断（按 used_at 倒序保留最近 limit 条）并落盘；失败静默不阻断。"""
+    p = path or CACHE_PATH
+    try:
+        items = sorted(entries.items(), key=lambda kv: -(kv[1].get('used_at') or 0))[:max(1, int(limit))]
+        out = {'version': 1, 'updated': bjnow(), 'entries': dict(items)}
+        os.makedirs(os.path.dirname(os.path.abspath(p)), exist_ok=True)
+        with open(p, 'w', encoding='utf-8') as f:
+            json.dump(out, f, ensure_ascii=False, indent=1)
+        return True
+    except Exception:
+        return False
+
+
+def _clean_keywords(raw):
+    out = []
+    if isinstance(raw, str):
+        raw = [x.strip() for x in re.split(r'[、,，;；\s]+', raw) if x.strip()]
+    if not isinstance(raw, list):
+        return []
+    for x in raw:
+        x = str(x).strip().strip('"\'。，,')
+        if not x or len(x) > 16:
+            continue
+        if x in _CN_GENERIC_KW or x.lower() in GENERIC_STOP:
+            continue
+        if x not in out:
+            out.append(x)
+        if len(out) >= 4:
+            break
+    return out
+
+
+def llm_extract_cn_keywords(titles, llm_fn=None):
+    """一次批量轻量 LLM 请求：英文合约标题 → 2-4 个中文核心实体关键词。
+    返回 {cache_key: [kw,...]}；调用/解析失败直接抛异常，由 resolve_llm_keywords 降级兜住。"""
+    titles = [str(t).strip() for t in (titles or []) if str(t).strip()]
+    if not titles:
+        return {}
+    fn = llm_fn or (lambda msgs: chat(msgs, max_tokens=700, timeout=35, verbose=False))
+    lines = '\n'.join('%d. %s' % (i + 1, t[:160]) for i, t in enumerate(titles[:12]))
+    prompt = (
+        '你是中英文新闻实体对齐助手。下面是中国时间窗口内的 Polymarket 英文预测市场标题。\n'
+        '请为每条标题提取 2-4 个最核心的中文实体关键词（国家/地名/人物/公司/机构/法案/事件简称），'
+        '要求这些中文词能在中国财经快讯标题里直接按字面出现，便于中文快讯匹配。\n'
+        '禁止输出泛词（总统/选举/政策/协议/市场/价格/冲突/战争/决定/法案/政府/经济等）或整句。\n'
+        '严格只输出 JSON 数组，不要 markdown 代码块：\n'
+        '[{"title":"原标题","keywords":["中文词1","中文词2"]}]\n'
+        '标题列表：\n' + lines
+    )
+    res = fn([{'role': 'user', 'content': prompt}])
+    if isinstance(res, (tuple, list)):
+        res = res[0] if res else ''
+    text = str(res or '')
+    m = re.search(r'\[[\s\S]*\]', text)
+    if not m:
+        m2 = re.search(r'\{[\s\S]*\}', text)
+        if m2:
+            try:
+                obj = json.loads(m2.group(0))
+                arr = obj.get('items') if isinstance(obj, dict) else None
+            except Exception:
+                arr = None
+        else:
+            arr = None
+    else:
+        try:
+            arr = json.loads(m.group(0))
+        except Exception:
+            arr = None
+    out = {}
+    if isinstance(arr, list):
+        by_key = {_cache_key(t): t for t in titles}
+        for it in arr:
+            if not isinstance(it, dict):
+                continue
+            title = str(it.get('title') or '')
+            k = _cache_key(title)
+            if k not in by_key:
+                # 模型可能改写/截断原标题：按前缀或序号兜底匹配
+                for tk in by_key:
+                    if tk and (tk in k or k in tk or tk[:24] == k[:24]):
+                        k = tk
+                        break
+            if k not in by_key:
+                continue
+            kws = _clean_keywords(it.get('keywords') if it.get('keywords') is not None else it.get('keyword'))
+            if kws:
+                out[k] = kws
+    if not out:
+        raise ValueError('LLM返回无有效中文关键词: ' + text[:80].replace('\n', ' '))
+    return out
+
+
+def resolve_llm_keywords(titles, cache_path=None, llm_fn=None, enable_llm=True, warn=None, limit=CACHE_LIMIT):
+    """第二层解析：先查持久化缓存 → 未命中批量调一次轻量 LLM → 写回 LRU 缓存。
+    任何异常（超时/报错/解析失败）静默降级为仅第一层静态表 + warn，不阻断流程。"""
+    entries = load_keyword_cache(cache_path)
+    now = time.time()
+    uniq, seen = [], set()
+    for t in (titles or []):
+        k = _cache_key(t)
+        if k and k not in seen:
+            seen.add(k)
+            uniq.append((k, str(t)))
+    kw_out = {}
+    cache_hits = 0
+    missing = []
+    for k, t in uniq:
+        e = entries.get(k)
+        if e and e.get('keywords'):
+            kw_out[k] = e['keywords']
+            e['used_at'] = now
+            cache_hits += 1
+        else:
+            missing.append((k, t))
+    stats = {'targets': len(uniq), 'cache_hits': cache_hits, 'missing': len(missing),
+             'llm_batch_calls': 0, 'llm_hits': 0, 'failed': False}
+    if missing and enable_llm:
+        try:
+            got = llm_extract_cn_keywords([t for _, t in missing], llm_fn=llm_fn)
+            stats['llm_batch_calls'] = 1
+            for k, t in missing:
+                kws = got.get(k)
+                if kws:
+                    kw_out[k] = kws
+                    entries[k] = {'title': t, 'keywords': kws, 'used_at': now}
+                    stats['llm_hits'] += 1
+        except Exception as e:
+            stats['failed'] = True
+            msg = 'radar LLM 中英实体兜底失败，降级为仅静态表: %s: %s' % (
+                type(e).__name__, str(e)[:120])
+            if warn:
+                warn(msg)
+    if stats['llm_hits'] > 0:
+        save_keyword_cache(entries, cache_path, limit)
+    return {'kw': kw_out, 'stats': stats}
+
+
+def apply_llm_fallback(records, cf_items, cache_path=None, llm_fn=None, enable_llm=True,
+                       warn=None, limit=CACHE_LIMIT):
+    """对「已通过成交量+白名单、且第一层静态表命中 CF 池 0 条」的候选做 LLM 兜底。
+    records: main() 的候选列表（dict 含 title/category/cf）。就地更新 rec['cf']。
+    返回统计 dict（写进 shadow report 便于周报可观测）。"""
+    targets = [r for r in (records or [])
+               if isinstance(r.get('cf'), dict) and not r['cf'].get('pass')
+               and len(r['cf'].get('hits') or []) == 0]
+    if not targets or not enable_llm:
+        return {'targets': len(targets), 'enabled': bool(enable_llm), 'cache_hits': 0,
+                'llm_batch_calls': 0, 'llm_hits': 0, 'applied': 0, 'failed': False}
+    res = resolve_llm_keywords([r['title'] for r in targets], cache_path=cache_path,
+                               llm_fn=llm_fn, enable_llm=enable_llm, warn=warn, limit=limit)
+    applied = 0
+    for r in targets:
+        kws = res['kw'].get(_cache_key(r['title']))
+        if not kws:
+            continue
+        ncv = cross_validate(r['title'], cf_items, r.get('category', ''), extra_cn_keywords=kws)
+        ncv['llm_kw'] = kws
+        ncv['llm_fallback'] = True
+        r['cf'] = ncv
+        applied += 1
+    st = dict(res['stats'])
+    st['applied'] = applied
+    return st
 
 
 def main():
@@ -363,6 +631,17 @@ def main():
             rec['llm'] = zhipu_review(e['title'], cat, ' / '.join(h['title'] for h in cv['hits']),
                                       e.get('days_left'))
         candidates.append(rec)
+    # v673【第二层：LLM 中文实体兜底 + 持久化缓存】仅对已过成交量+白名单、静态表 CF 命中 0 的候选触发
+    if not a.no_llm:
+        try:
+            fb_stats = apply_llm_fallback(
+                candidates, cf_items, cache_path=CACHE_PATH,
+                warn=lambda m: print('::warning::' + str(m)), enable_llm=True)
+            report['llm_fallback'] = fb_stats
+            print('[radar] LLM兜底:', fb_stats, flush=True)
+        except Exception as e:
+            report['llm_fallback'] = {'failed': True, 'error': type(e).__name__ + ':' + str(e)[:100]}
+            print('::warning::radar LLM 兜底异常，静默降级为静态表: %s' % e, flush=True)
     candidates.sort(key=lambda x: -x['vol24h'])
     report['candidates'] = candidates
     report['existing_cards'] = [{'id': c['id'], 'title': c.get('title', '')} for c in existing_cards]

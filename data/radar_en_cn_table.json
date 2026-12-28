@@ -1,0 +1,2505 @@
+{
+ "version": "v673",
+ "generated": "2026-12-28",
+ "note": "Polymarket 英文标题 ↔ 中文快讯池 静态实体基础表（国家/地区/热点/组织/商品/科技AI/人物）。条目数约500，供 polymarket_radar.py 第一层零延迟匹配；未命中的由 LLM 兜底并写 data/radar_en_cn_cache.json。",
+ "aliases": {
+  "afghanistan": [
+   "阿富汗"
+  ],
+  "afghan": [
+   "阿富汗"
+  ],
+  "albania": [
+   "阿尔巴尼亚"
+  ],
+  "albanian": [
+   "阿尔巴尼亚"
+  ],
+  "algeria": [
+   "阿尔及利亚"
+  ],
+  "algerian": [
+   "阿尔及利亚"
+  ],
+  "andorra": [
+   "安道尔"
+  ],
+  "andorran": [
+   "安道尔"
+  ],
+  "angola": [
+   "安哥拉"
+  ],
+  "angolan": [
+   "安哥拉"
+  ],
+  "antigua and barbuda": [
+   "安提瓜和巴布达"
+  ],
+  "antigua": [
+   "安提瓜和巴布达"
+  ],
+  "antiguan": [
+   "安提瓜和巴布达"
+  ],
+  "argentina": [
+   "阿根廷"
+  ],
+  "argentine": [
+   "阿根廷"
+  ],
+  "argentinian": [
+   "阿根廷"
+  ],
+  "armenia": [
+   "亚美尼亚"
+  ],
+  "armenian": [
+   "亚美尼亚"
+  ],
+  "australia": [
+   "澳大利亚"
+  ],
+  "澳洲": [
+   "澳大利亚"
+  ],
+  "australian": [
+   "澳大利亚"
+  ],
+  "austria": [
+   "奥地利"
+  ],
+  "austrian": [
+   "奥地利"
+  ],
+  "azerbaijan": [
+   "阿塞拜疆"
+  ],
+  "azerbaijani": [
+   "阿塞拜疆"
+  ],
+  "azeri": [
+   "阿塞拜疆"
+  ],
+  "bahamas": [
+   "巴哈马"
+  ],
+  "the bahamas": [
+   "巴哈马"
+  ],
+  "bahamian": [
+   "巴哈马"
+  ],
+  "bahrain": [
+   "巴林"
+  ],
+  "bahraini": [
+   "巴林"
+  ],
+  "bangladesh": [
+   "孟加拉国"
+  ],
+  "bangladeshi": [
+   "孟加拉国"
+  ],
+  "barbados": [
+   "巴巴多斯"
+  ],
+  "barbadian": [
+   "巴巴多斯"
+  ],
+  "belarus": [
+   "白俄罗斯"
+  ],
+  "belarusian": [
+   "白俄罗斯"
+  ],
+  "belgium": [
+   "比利时"
+  ],
+  "belgian": [
+   "比利时"
+  ],
+  "belize": [
+   "伯利兹"
+  ],
+  "belizean": [
+   "伯利兹"
+  ],
+  "benin": [
+   "贝宁"
+  ],
+  "beninese": [
+   "贝宁"
+  ],
+  "bhutan": [
+   "不丹"
+  ],
+  "bhutanese": [
+   "不丹"
+  ],
+  "bolivia": [
+   "玻利维亚"
+  ],
+  "bolivian": [
+   "玻利维亚"
+  ],
+  "bosnia and herzegovina": [
+   "波黑"
+  ],
+  "bosnia": [
+   "波黑"
+  ],
+  "bosnian": [
+   "波黑"
+  ],
+  "botswana": [
+   "博茨瓦纳"
+  ],
+  "botswanan": [
+   "博茨瓦纳"
+  ],
+  "brazil": [
+   "巴西"
+  ],
+  "brazilian": [
+   "巴西"
+  ],
+  "brunei": [
+   "文莱"
+  ],
+  "bruneian": [
+   "文莱"
+  ],
+  "bulgaria": [
+   "保加利亚"
+  ],
+  "bulgarian": [
+   "保加利亚"
+  ],
+  "burkina faso": [
+   "布基纳法索"
+  ],
+  "burkinabe": [
+   "布基纳法索"
+  ],
+  "burundi": [
+   "布隆迪"
+  ],
+  "burundian": [
+   "布隆迪"
+  ],
+  "cabo verde": [
+   "佛得角"
+  ],
+  "cape verde": [
+   "佛得角"
+  ],
+  "cape verdean": [
+   "佛得角"
+  ],
+  "cambodia": [
+   "柬埔寨"
+  ],
+  "cambodian": [
+   "柬埔寨"
+  ],
+  "cameroon": [
+   "喀麦隆"
+  ],
+  "cameroonian": [
+   "喀麦隆"
+  ],
+  "canada": [
+   "加拿大"
+  ],
+  "canadian": [
+   "加拿大"
+  ],
+  "central african republic": [
+   "中非"
+  ],
+  "car": [
+   "中非"
+  ],
+  "central african": [
+   "中非"
+  ],
+  "chad": [
+   "乍得"
+  ],
+  "chadian": [
+   "乍得"
+  ],
+  "chile": [
+   "智利"
+  ],
+  "chilean": [
+   "智利"
+  ],
+  "china": [
+   "中国"
+  ],
+  "prc": [
+   "中国"
+  ],
+  "mainland china": [
+   "中国"
+  ],
+  "chinese": [
+   "中国"
+  ],
+  "colombia": [
+   "哥伦比亚"
+  ],
+  "colombian": [
+   "哥伦比亚"
+  ],
+  "comoros": [
+   "科摩罗"
+  ],
+  "comorian": [
+   "科摩罗"
+  ],
+  "congo": [
+   "刚果（布）"
+  ],
+  "republic of the congo": [
+   "刚果（布）"
+  ],
+  "congolese": [
+   "刚果（布）",
+   "刚果（金）"
+  ],
+  "democratic republic of the congo": [
+   "刚果（金）"
+  ],
+  "dr congo": [
+   "刚果（金）"
+  ],
+  "drc": [
+   "刚果（金）"
+  ],
+  "congo-kinshasa": [
+   "刚果（金）"
+  ],
+  "costa rica": [
+   "哥斯达黎加"
+  ],
+  "costa rican": [
+   "哥斯达黎加"
+  ],
+  "croatia": [
+   "克罗地亚"
+  ],
+  "croatian": [
+   "克罗地亚"
+  ],
+  "cuba": [
+   "古巴"
+  ],
+  "cuban": [
+   "古巴"
+  ],
+  "cyprus": [
+   "塞浦路斯"
+  ],
+  "cypriot": [
+   "塞浦路斯"
+  ],
+  "czechia": [
+   "捷克"
+  ],
+  "czech republic": [
+   "捷克"
+  ],
+  "czech": [
+   "捷克"
+  ],
+  "denmark": [
+   "丹麦"
+  ],
+  "danish": [
+   "丹麦"
+  ],
+  "djibouti": [
+   "吉布提"
+  ],
+  "djiboutian": [
+   "吉布提"
+  ],
+  "dominica": [
+   "多米尼克"
+  ],
+  "dominican": [
+   "多米尼克",
+   "多米尼加"
+  ],
+  "dominican republic": [
+   "多米尼加"
+  ],
+  "ecuador": [
+   "厄瓜多尔"
+  ],
+  "ecuadorian": [
+   "厄瓜多尔"
+  ],
+  "egypt": [
+   "埃及"
+  ],
+  "egyptian": [
+   "埃及"
+  ],
+  "el salvador": [
+   "萨尔瓦多"
+  ],
+  "salvadoran": [
+   "萨尔瓦多"
+  ],
+  "equatorial guinea": [
+   "赤道几内亚"
+  ],
+  "equatorial guinean": [
+   "赤道几内亚"
+  ],
+  "eritrea": [
+   "厄立特里亚"
+  ],
+  "eritrean": [
+   "厄立特里亚"
+  ],
+  "estonia": [
+   "爱沙尼亚"
+  ],
+  "estonian": [
+   "爱沙尼亚"
+  ],
+  "eswatini": [
+   "斯威士兰"
+  ],
+  "swaziland": [
+   "斯威士兰"
+  ],
+  "swazi": [
+   "斯威士兰"
+  ],
+  "ethiopia": [
+   "埃塞俄比亚"
+  ],
+  "ethiopian": [
+   "埃塞俄比亚"
+  ],
+  "fiji": [
+   "斐济"
+  ],
+  "fijian": [
+   "斐济"
+  ],
+  "finland": [
+   "芬兰"
+  ],
+  "finnish": [
+   "芬兰"
+  ],
+  "france": [
+   "法国"
+  ],
+  "french": [
+   "法国"
+  ],
+  "gabon": [
+   "加蓬"
+  ],
+  "gabonese": [
+   "加蓬"
+  ],
+  "gambia": [
+   "冈比亚"
+  ],
+  "the gambia": [
+   "冈比亚"
+  ],
+  "gambian": [
+   "冈比亚"
+  ],
+  "georgia": [
+   "格鲁吉亚"
+  ],
+  "georgian": [
+   "格鲁吉亚"
+  ],
+  "germany": [
+   "德国"
+  ],
+  "german": [
+   "德国"
+  ],
+  "ghana": [
+   "加纳"
+  ],
+  "ghanaian": [
+   "加纳"
+  ],
+  "greece": [
+   "希腊"
+  ],
+  "greek": [
+   "希腊"
+  ],
+  "grenada": [
+   "格林纳达"
+  ],
+  "grenadian": [
+   "格林纳达"
+  ],
+  "guatemala": [
+   "危地马拉"
+  ],
+  "guatemalan": [
+   "危地马拉"
+  ],
+  "guinea": [
+   "几内亚"
+  ],
+  "guinean": [
+   "几内亚"
+  ],
+  "guinea-bissau": [
+   "几内亚比绍"
+  ],
+  "bissau-guinean": [
+   "几内亚比绍"
+  ],
+  "guyana": [
+   "圭亚那"
+  ],
+  "guyanese": [
+   "圭亚那"
+  ],
+  "haiti": [
+   "海地"
+  ],
+  "haitian": [
+   "海地"
+  ],
+  "honduras": [
+   "洪都拉斯"
+  ],
+  "honduran": [
+   "洪都拉斯"
+  ],
+  "hungary": [
+   "匈牙利"
+  ],
+  "hungarian": [
+   "匈牙利"
+  ],
+  "iceland": [
+   "冰岛"
+  ],
+  "icelandic": [
+   "冰岛"
+  ],
+  "india": [
+   "印度"
+  ],
+  "indian": [
+   "印度"
+  ],
+  "indonesia": [
+   "印度尼西亚"
+  ],
+  "印尼": [
+   "印度尼西亚"
+  ],
+  "indonesian": [
+   "印度尼西亚"
+  ],
+  "iran": [
+   "伊朗"
+  ],
+  "iranian": [
+   "伊朗"
+  ],
+  "iraq": [
+   "伊拉克"
+  ],
+  "iraqi": [
+   "伊拉克"
+  ],
+  "ireland": [
+   "爱尔兰"
+  ],
+  "irish": [
+   "爱尔兰"
+  ],
+  "israel": [
+   "以色列"
+  ],
+  "israeli": [
+   "以色列"
+  ],
+  "italy": [
+   "意大利"
+  ],
+  "italian": [
+   "意大利"
+  ],
+  "ivory coast": [
+   "科特迪瓦"
+  ],
+  "cote d'ivoire": [
+   "科特迪瓦"
+  ],
+  "côte d'ivoire": [
+   "科特迪瓦"
+  ],
+  "ivorian": [
+   "科特迪瓦"
+  ],
+  "jamaica": [
+   "牙买加"
+  ],
+  "jamaican": [
+   "牙买加"
+  ],
+  "japan": [
+   "日本"
+  ],
+  "japanese": [
+   "日本"
+  ],
+  "jordan": [
+   "约旦"
+  ],
+  "jordanian": [
+   "约旦"
+  ],
+  "kazakhstan": [
+   "哈萨克斯坦"
+  ],
+  "kazakh": [
+   "哈萨克斯坦"
+  ],
+  "kenya": [
+   "肯尼亚"
+  ],
+  "kenyan": [
+   "肯尼亚"
+  ],
+  "kiribati": [
+   "基里巴斯"
+  ],
+  "i-kiribati": [
+   "基里巴斯"
+  ],
+  "kuwait": [
+   "科威特"
+  ],
+  "kuwaiti": [
+   "科威特"
+  ],
+  "kyrgyzstan": [
+   "吉尔吉斯斯坦"
+  ],
+  "kyrgyz": [
+   "吉尔吉斯斯坦"
+  ],
+  "laos": [
+   "老挝"
+  ],
+  "lao": [
+   "老挝"
+  ],
+  "laotian": [
+   "老挝"
+  ],
+  "latvia": [
+   "拉脱维亚"
+  ],
+  "latvian": [
+   "拉脱维亚"
+  ],
+  "lebanon": [
+   "黎巴嫩"
+  ],
+  "lebanese": [
+   "黎巴嫩"
+  ],
+  "lesotho": [
+   "莱索托"
+  ],
+  "basotho": [
+   "莱索托"
+  ],
+  "liberia": [
+   "利比里亚"
+  ],
+  "liberian": [
+   "利比里亚"
+  ],
+  "libya": [
+   "利比亚"
+  ],
+  "libyan": [
+   "利比亚"
+  ],
+  "liechtenstein": [
+   "列支敦士登"
+  ],
+  "liechtensteiner": [
+   "列支敦士登"
+  ],
+  "lithuania": [
+   "立陶宛"
+  ],
+  "lithuanian": [
+   "立陶宛"
+  ],
+  "luxembourg": [
+   "卢森堡"
+  ],
+  "luxembourgish": [
+   "卢森堡"
+  ],
+  "madagascar": [
+   "马达加斯加"
+  ],
+  "malagasy": [
+   "马达加斯加"
+  ],
+  "malawi": [
+   "马拉维"
+  ],
+  "malawian": [
+   "马拉维"
+  ],
+  "malaysia": [
+   "马来西亚"
+  ],
+  "malaysian": [
+   "马来西亚"
+  ],
+  "maldives": [
+   "马尔代夫"
+  ],
+  "maldivian": [
+   "马尔代夫"
+  ],
+  "mali": [
+   "马里"
+  ],
+  "malian": [
+   "马里"
+  ],
+  "malta": [
+   "马耳他"
+  ],
+  "maltese": [
+   "马耳他"
+  ],
+  "marshall islands": [
+   "马绍尔群岛"
+  ],
+  "marshallese": [
+   "马绍尔群岛"
+  ],
+  "mauritania": [
+   "毛里塔尼亚"
+  ],
+  "mauritanian": [
+   "毛里塔尼亚"
+  ],
+  "mauritius": [
+   "毛里求斯"
+  ],
+  "mauritian": [
+   "毛里求斯"
+  ],
+  "mexico": [
+   "墨西哥"
+  ],
+  "mexican": [
+   "墨西哥"
+  ],
+  "micronesia": [
+   "密克罗尼西亚"
+  ],
+  "micronesian": [
+   "密克罗尼西亚"
+  ],
+  "moldova": [
+   "摩尔多瓦"
+  ],
+  "moldovan": [
+   "摩尔多瓦"
+  ],
+  "monaco": [
+   "摩纳哥"
+  ],
+  "monegasque": [
+   "摩纳哥"
+  ],
+  "mongolia": [
+   "蒙古"
+  ],
+  "mongolian": [
+   "蒙古"
+  ],
+  "montenegro": [
+   "黑山"
+  ],
+  "montenegrin": [
+   "黑山"
+  ],
+  "morocco": [
+   "摩洛哥"
+  ],
+  "moroccan": [
+   "摩洛哥"
+  ],
+  "mozambique": [
+   "莫桑比克"
+  ],
+  "mozambican": [
+   "莫桑比克"
+  ],
+  "myanmar": [
+   "缅甸"
+  ],
+  "burma": [
+   "缅甸"
+  ],
+  "burmese": [
+   "缅甸"
+  ],
+  "namibia": [
+   "纳米比亚"
+  ],
+  "namibian": [
+   "纳米比亚"
+  ],
+  "nauru": [
+   "瑙鲁"
+  ],
+  "nauruan": [
+   "瑙鲁"
+  ],
+  "nepal": [
+   "尼泊尔"
+  ],
+  "nepalese": [
+   "尼泊尔"
+  ],
+  "netherlands": [
+   "荷兰"
+  ],
+  "holland": [
+   "荷兰"
+  ],
+  "dutch": [
+   "荷兰"
+  ],
+  "new zealand": [
+   "新西兰"
+  ],
+  "new zealander": [
+   "新西兰"
+  ],
+  "kiwi": [
+   "新西兰"
+  ],
+  "nicaragua": [
+   "尼加拉瓜"
+  ],
+  "nicaraguan": [
+   "尼加拉瓜"
+  ],
+  "niger": [
+   "尼日尔"
+  ],
+  "nigerien": [
+   "尼日尔"
+  ],
+  "nigeria": [
+   "尼日利亚"
+  ],
+  "nigerian": [
+   "尼日利亚"
+  ],
+  "north korea": [
+   "朝鲜"
+  ],
+  "dprk": [
+   "朝鲜"
+  ],
+  "north korean": [
+   "朝鲜"
+  ],
+  "north macedonia": [
+   "北马其顿"
+  ],
+  "macedonian": [
+   "北马其顿"
+  ],
+  "norway": [
+   "挪威"
+  ],
+  "norwegian": [
+   "挪威"
+  ],
+  "oman": [
+   "阿曼"
+  ],
+  "omani": [
+   "阿曼"
+  ],
+  "pakistan": [
+   "巴基斯坦"
+  ],
+  "pakistani": [
+   "巴基斯坦"
+  ],
+  "palau": [
+   "帕劳"
+  ],
+  "palauan": [
+   "帕劳"
+  ],
+  "palestine": [
+   "巴勒斯坦"
+  ],
+  "palestinian territories": [
+   "巴勒斯坦"
+  ],
+  "palestinian": [
+   "巴勒斯坦"
+  ],
+  "panama": [
+   "巴拿马"
+  ],
+  "panamanian": [
+   "巴拿马"
+  ],
+  "papua new guinea": [
+   "巴布亚新几内亚"
+  ],
+  "png": [
+   "巴布亚新几内亚"
+  ],
+  "papua new guinean": [
+   "巴布亚新几内亚"
+  ],
+  "paraguay": [
+   "巴拉圭"
+  ],
+  "paraguayan": [
+   "巴拉圭"
+  ],
+  "peru": [
+   "秘鲁"
+  ],
+  "peruvian": [
+   "秘鲁"
+  ],
+  "philippines": [
+   "菲律宾"
+  ],
+  "filipino": [
+   "菲律宾"
+  ],
+  "philippine": [
+   "菲律宾"
+  ],
+  "poland": [
+   "波兰"
+  ],
+  "polish": [
+   "波兰"
+  ],
+  "portugal": [
+   "葡萄牙"
+  ],
+  "portuguese": [
+   "葡萄牙"
+  ],
+  "qatar": [
+   "卡塔尔"
+  ],
+  "qatari": [
+   "卡塔尔"
+  ],
+  "romania": [
+   "罗马尼亚"
+  ],
+  "romanian": [
+   "罗马尼亚"
+  ],
+  "russia": [
+   "俄罗斯"
+  ],
+  "russian federation": [
+   "俄罗斯"
+  ],
+  "russian": [
+   "俄罗斯"
+  ],
+  "rwanda": [
+   "卢旺达"
+  ],
+  "rwandan": [
+   "卢旺达"
+  ],
+  "saint kitts and nevis": [
+   "圣基茨和尼维斯"
+  ],
+  "kittitian": [
+   "圣基茨和尼维斯"
+  ],
+  "saint lucia": [
+   "圣卢西亚"
+  ],
+  "saint lucian": [
+   "圣卢西亚"
+  ],
+  "saint vincent and the grenadines": [
+   "圣文森特和格林纳丁斯"
+  ],
+  "vincentian": [
+   "圣文森特和格林纳丁斯"
+  ],
+  "samoa": [
+   "萨摩亚"
+  ],
+  "samoan": [
+   "萨摩亚"
+  ],
+  "san marino": [
+   "圣马力诺"
+  ],
+  "sammarinese": [
+   "圣马力诺"
+  ],
+  "sao tome and principe": [
+   "圣多美和普林西比"
+  ],
+  "sao tomean": [
+   "圣多美和普林西比"
+  ],
+  "saudi arabia": [
+   "沙特阿拉伯"
+  ],
+  "沙特": [
+   "沙特阿拉伯"
+  ],
+  "saudi": [
+   "沙特阿拉伯"
+  ],
+  "senegal": [
+   "塞内加尔"
+  ],
+  "senegalese": [
+   "塞内加尔"
+  ],
+  "serbia": [
+   "塞尔维亚"
+  ],
+  "serbian": [
+   "塞尔维亚"
+  ],
+  "seychelles": [
+   "塞舌尔"
+  ],
+  "seychellois": [
+   "塞舌尔"
+  ],
+  "sierra leone": [
+   "塞拉利昂"
+  ],
+  "sierra leonean": [
+   "塞拉利昂"
+  ],
+  "singapore": [
+   "新加坡"
+  ],
+  "singaporean": [
+   "新加坡"
+  ],
+  "slovakia": [
+   "斯洛伐克"
+  ],
+  "slovak": [
+   "斯洛伐克"
+  ],
+  "slovenia": [
+   "斯洛文尼亚"
+  ],
+  "slovenian": [
+   "斯洛文尼亚"
+  ],
+  "solomon islands": [
+   "所罗门群岛"
+  ],
+  "solomon islander": [
+   "所罗门群岛"
+  ],
+  "somalia": [
+   "索马里"
+  ],
+  "somali": [
+   "索马里"
+  ],
+  "south africa": [
+   "南非"
+  ],
+  "south african": [
+   "南非"
+  ],
+  "south korea": [
+   "韩国"
+  ],
+  "rok": [
+   "韩国"
+  ],
+  "republic of korea": [
+   "韩国"
+  ],
+  "south korean": [
+   "韩国"
+  ],
+  "korean": [
+   "韩国"
+  ],
+  "south sudan": [
+   "南苏丹"
+  ],
+  "south sudanese": [
+   "南苏丹"
+  ],
+  "spain": [
+   "西班牙"
+  ],
+  "spanish": [
+   "西班牙"
+  ],
+  "sri lanka": [
+   "斯里兰卡"
+  ],
+  "sri lankan": [
+   "斯里兰卡"
+  ],
+  "sudan": [
+   "苏丹"
+  ],
+  "sudanese": [
+   "苏丹"
+  ],
+  "suriname": [
+   "苏里南"
+  ],
+  "surinamese": [
+   "苏里南"
+  ],
+  "sweden": [
+   "瑞典"
+  ],
+  "swedish": [
+   "瑞典"
+  ],
+  "switzerland": [
+   "瑞士"
+  ],
+  "swiss": [
+   "瑞士"
+  ],
+  "syria": [
+   "叙利亚"
+  ],
+  "syrian": [
+   "叙利亚"
+  ],
+  "taiwan": [
+   "台湾"
+  ],
+  "taiwanese": [
+   "台湾"
+  ],
+  "tajikistan": [
+   "塔吉克斯坦"
+  ],
+  "tajik": [
+   "塔吉克斯坦"
+  ],
+  "tanzania": [
+   "坦桑尼亚"
+  ],
+  "tanzanian": [
+   "坦桑尼亚"
+  ],
+  "thailand": [
+   "泰国"
+  ],
+  "thai": [
+   "泰国"
+  ],
+  "timor-leste": [
+   "东帝汶"
+  ],
+  "east timor": [
+   "东帝汶"
+  ],
+  "timorese": [
+   "东帝汶"
+  ],
+  "togo": [
+   "多哥"
+  ],
+  "togolese": [
+   "多哥"
+  ],
+  "tonga": [
+   "汤加"
+  ],
+  "tongan": [
+   "汤加"
+  ],
+  "trinidad and tobago": [
+   "特立尼达和多巴哥"
+  ],
+  "trinidad": [
+   "特立尼达和多巴哥"
+  ],
+  "trinidadian": [
+   "特立尼达和多巴哥"
+  ],
+  "tunisia": [
+   "突尼斯"
+  ],
+  "tunisian": [
+   "突尼斯"
+  ],
+  "turkey": [
+   "土耳其"
+  ],
+  "turkiye": [
+   "土耳其"
+  ],
+  "türkiye": [
+   "土耳其"
+  ],
+  "turkish": [
+   "土耳其"
+  ],
+  "turkmenistan": [
+   "土库曼斯坦"
+  ],
+  "turkmen": [
+   "土库曼斯坦"
+  ],
+  "tuvalu": [
+   "图瓦卢"
+  ],
+  "tuvaluan": [
+   "图瓦卢"
+  ],
+  "uganda": [
+   "乌干达"
+  ],
+  "ugandan": [
+   "乌干达"
+  ],
+  "ukraine": [
+   "乌克兰"
+  ],
+  "ukrainian": [
+   "乌克兰"
+  ],
+  "united arab emirates": [
+   "阿联酋"
+  ],
+  "uae": [
+   "阿联酋"
+  ],
+  "emirati": [
+   "阿联酋"
+  ],
+  "united kingdom": [
+   "英国"
+  ],
+  "uk": [
+   "英国"
+  ],
+  "britain": [
+   "英国"
+  ],
+  "great britain": [
+   "英国"
+  ],
+  "british": [
+   "英国"
+  ],
+  "united states": [
+   "美国"
+  ],
+  "us": [
+   "美国"
+  ],
+  "usa": [
+   "美国"
+  ],
+  "america": [
+   "美国"
+  ],
+  "u.s.": [
+   "美国"
+  ],
+  "american": [
+   "美国"
+  ],
+  "uruguay": [
+   "乌拉圭"
+  ],
+  "uruguayan": [
+   "乌拉圭"
+  ],
+  "uzbekistan": [
+   "乌兹别克斯坦"
+  ],
+  "uzbek": [
+   "乌兹别克斯坦"
+  ],
+  "vanuatu": [
+   "瓦努阿图"
+  ],
+  "ni-vanuatu": [
+   "瓦努阿图"
+  ],
+  "vatican city": [
+   "梵蒂冈"
+  ],
+  "vatican": [
+   "梵蒂冈"
+  ],
+  "venezuela": [
+   "委内瑞拉"
+  ],
+  "venezuelan": [
+   "委内瑞拉"
+  ],
+  "vietnam": [
+   "越南"
+  ],
+  "viet nam": [
+   "越南"
+  ],
+  "vietnamese": [
+   "越南"
+  ],
+  "yemen": [
+   "也门"
+  ],
+  "yemeni": [
+   "也门"
+  ],
+  "zambia": [
+   "赞比亚"
+  ],
+  "zambian": [
+   "赞比亚"
+  ],
+  "zimbabwe": [
+   "津巴布韦"
+  ],
+  "zimbabwean": [
+   "津巴布韦"
+  ],
+  "greenland": [
+   "格陵兰",
+   "格陵兰岛"
+  ],
+  "greenlandic": [
+   "格陵兰"
+  ],
+  "puerto rico": [
+   "波多黎各"
+  ],
+  "hong kong": [
+   "香港"
+  ],
+  "macau": [
+   "澳门"
+  ],
+  "macao": [
+   "澳门"
+  ],
+  "kosovo": [
+   "科索沃"
+  ],
+  "western sahara": [
+   "西撒哈拉"
+  ],
+  "falkland islands": [
+   "福克兰群岛",
+   "马尔维纳斯群岛"
+  ],
+  "falklands": [
+   "福克兰群岛"
+  ],
+  "gaza": [
+   "加沙"
+  ],
+  "gaza strip": [
+   "加沙"
+  ],
+  "west bank": [
+   "约旦河西岸"
+  ],
+  "crimea": [
+   "克里米亚"
+  ],
+  "kashmir": [
+   "克什米尔"
+  ],
+  "tibet": [
+   "西藏"
+  ],
+  "xinjiang": [
+   "新疆"
+  ],
+  "catalonia": [
+   "加泰罗尼亚"
+  ],
+  "scotland": [
+   "苏格兰"
+  ],
+  "northern ireland": [
+   "北爱尔兰"
+  ],
+  "wales": [
+   "威尔士"
+  ],
+  "quebec": [
+   "魁北克"
+  ],
+  "texas": [
+   "得州",
+   "得克萨斯"
+  ],
+  "california": [
+   "加州",
+   "加利福尼亚"
+  ],
+  "florida": [
+   "佛罗里达"
+  ],
+  "alaska": [
+   "阿拉斯加"
+  ],
+  "hawaii": [
+   "夏威夷"
+  ],
+  "taiwan strait": [
+   "台湾海峡",
+   "台海"
+  ],
+  "south china sea": [
+   "南海"
+  ],
+  "red sea": [
+   "红海"
+  ],
+  "persian gulf": [
+   "波斯湾"
+  ],
+  "gulf of oman": [
+   "阿曼湾"
+  ],
+  "strait of hormuz": [
+   "霍尔木兹海峡",
+   "霍尔木兹"
+  ],
+  "hormuz": [
+   "霍尔木兹海峡",
+   "霍尔木兹"
+  ],
+  "strait of malacca": [
+   "马六甲海峡"
+  ],
+  "malacca": [
+   "马六甲"
+  ],
+  "suez canal": [
+   "苏伊士运河",
+   "苏伊士"
+  ],
+  "panama canal": [
+   "巴拿马运河"
+  ],
+  "black sea": [
+   "黑海"
+  ],
+  "baltic sea": [
+   "波罗的海"
+  ],
+  "arctic": [
+   "北极"
+  ],
+  "golan heights": [
+   "戈兰高地"
+  ],
+  "guantanamo": [
+   "关塔那摩"
+  ],
+  "guantanamo bay": [
+   "关塔那摩"
+  ],
+  "mediterranean": [
+   "地中海"
+  ],
+  "caribbean": [
+   "加勒比",
+   "加勒比海"
+  ],
+  "latin america": [
+   "拉美",
+   "拉丁美洲"
+  ],
+  "middle east": [
+   "中东"
+  ],
+  "east asia": [
+   "东亚"
+  ],
+  "southeast asia": [
+   "东南亚"
+  ],
+  "europe": [
+   "欧洲"
+  ],
+  "africa": [
+   "非洲"
+  ],
+  "south america": [
+   "南美"
+  ],
+  "north america": [
+   "北美"
+  ],
+  "balkans": [
+   "巴尔干"
+  ],
+  "sahel": [
+   "萨赫勒"
+  ],
+  "horn of africa": [
+   "非洲之角"
+  ],
+  "sinai": [
+   "西奈"
+  ],
+  "donbas": [
+   "顿巴斯"
+  ],
+  "donetsk": [
+   "顿涅茨克"
+  ],
+  "luhansk": [
+   "卢甘斯克"
+  ],
+  "kursk": [
+   "库尔斯克"
+  ],
+  "seoul": [
+   "首尔"
+  ],
+  "tokyo": [
+   "东京"
+  ],
+  "beijing": [
+   "北京"
+  ],
+  "moscow": [
+   "莫斯科"
+  ],
+  "kyiv": [
+   "基辅"
+  ],
+  "kiev": [
+   "基辅"
+  ],
+  "tehran": [
+   "德黑兰"
+  ],
+  "tel aviv": [
+   "特拉维夫"
+  ],
+  "jerusalem": [
+   "耶路撒冷"
+  ],
+  "havana": [
+   "哈瓦那"
+  ],
+  "caracas": [
+   "加拉加斯"
+  ],
+  "washington": [
+   "华盛顿"
+  ],
+  "london": [
+   "伦敦"
+  ],
+  "paris": [
+   "巴黎"
+  ],
+  "berlin": [
+   "柏林"
+  ],
+  "brussels": [
+   "布鲁塞尔"
+  ],
+  "geneva": [
+   "日内瓦"
+  ],
+  "vienna": [
+   "维也纳"
+  ],
+  "rome": [
+   "罗马"
+  ],
+  "madrid": [
+   "马德里"
+  ],
+  "ottawa": [
+   "渥太华"
+  ],
+  "mexico city": [
+   "墨西哥城"
+  ],
+  "buenos aires": [
+   "布宜诺斯艾利斯"
+  ],
+  "brasilia": [
+   "巴西利亚"
+  ],
+  "new delhi": [
+   "新德里"
+  ],
+  "islamabad": [
+   "伊斯兰堡"
+  ],
+  "riyadh": [
+   "利雅得"
+  ],
+  "abu dhabi": [
+   "阿布扎比"
+  ],
+  "doha": [
+   "多哈"
+  ],
+  "dubai": [
+   "迪拜"
+  ],
+  "ankara": [
+   "安卡拉"
+  ],
+  "istanbul": [
+   "伊斯坦布尔"
+  ],
+  "athens": [
+   "雅典"
+  ],
+  "warsaw": [
+   "华沙"
+  ],
+  "prague": [
+   "布拉格"
+  ],
+  "budapest": [
+   "布达佩斯"
+  ],
+  "bucharest": [
+   "布加勒斯特"
+  ],
+  "amsterdam": [
+   "阿姆斯特丹"
+  ],
+  "zurich": [
+   "苏黎世"
+  ],
+  "stockholm": [
+   "斯德哥尔摩"
+  ],
+  "oslo": [
+   "奥斯陆"
+  ],
+  "copenhagen": [
+   "哥本哈根"
+  ],
+  "helsinki": [
+   "赫尔辛基"
+  ],
+  "dublin": [
+   "都柏林"
+  ],
+  "lisbon": [
+   "里斯本"
+  ],
+  "manila": [
+   "马尼拉"
+  ],
+  "jakarta": [
+   "雅加达"
+  ],
+  "bangkok": [
+   "曼谷"
+  ],
+  "hanoi": [
+   "河内"
+  ],
+  "kuala lumpur": [
+   "吉隆坡"
+  ],
+  "pyongyang": [
+   "平壤"
+  ],
+  "taipei": [
+   "台北"
+  ],
+  "nato": [
+   "北约"
+  ],
+  "european union": [
+   "欧盟"
+  ],
+  "eu": [
+   "欧盟"
+  ],
+  "european commission": [
+   "欧盟委员会",
+   "欧委会"
+  ],
+  "european central bank": [
+   "欧洲央行",
+   "欧银"
+  ],
+  "ecb": [
+   "欧洲央行"
+  ],
+  "opec+": [
+   "欧佩克+",
+   "OPEC+"
+  ],
+  "opec": [
+   "欧佩克",
+   "石油输出国组织"
+  ],
+  "united nations": [
+   "联合国"
+  ],
+  "un": [
+   "联合国"
+  ],
+  "un security council": [
+   "联合国安理会",
+   "安理会"
+  ],
+  "security council": [
+   "安理会"
+  ],
+  "iaea": [
+   "国际原子能机构"
+  ],
+  "imf": [
+   "国际货币基金组织",
+   "IMF"
+  ],
+  "world bank": [
+   "世界银行"
+  ],
+  "wto": [
+   "世贸组织",
+   "世界贸易组织"
+  ],
+  "who": [
+   "世卫组织",
+   "世界卫生组织"
+  ],
+  "wef": [
+   "世界经济论坛"
+  ],
+  "g7": [
+   "七国集团",
+   "G7"
+  ],
+  "g20": [
+   "二十国集团",
+   "G20"
+  ],
+  "brics": [
+   "金砖国家",
+   "金砖"
+  ],
+  "asean": [
+   "东盟"
+  ],
+  "african union": [
+   "非盟",
+   "非洲联盟"
+  ],
+  "arab league": [
+   "阿盟",
+   "阿拉伯国家联盟"
+  ],
+  "mercosur": [
+   "南方共同市场",
+   "南共市"
+  ],
+  "european parliament": [
+   "欧洲议会"
+  ],
+  "federal reserve": [
+   "美联储",
+   "联储"
+  ],
+  "fomc": [
+   "美联储",
+   "联储"
+  ],
+  "fed": [
+   "美联储",
+   "联储"
+  ],
+  "bank of japan": [
+   "日本央行",
+   "日银"
+  ],
+  "boj": [
+   "日本央行"
+  ],
+  "bank of england": [
+   "英国央行",
+   "英银"
+  ],
+  "boe": [
+   "英国央行"
+  ],
+  "pboc": [
+   "中国央行",
+   "人民银行",
+   "央行"
+  ],
+  "people's bank of china": [
+   "中国央行",
+   "人民银行"
+  ],
+  "us treasury": [
+   "美国财政部",
+   "美财政部"
+  ],
+  "treasury department": [
+   "美国财政部"
+  ],
+  "white house": [
+   "白宫"
+  ],
+  "pentagon": [
+   "五角大楼",
+   "美国国防部"
+  ],
+  "kremlin": [
+   "克里姆林宫"
+  ],
+  "us congress": [
+   "美国国会",
+   "国会"
+  ],
+  "congress": [
+   "国会"
+  ],
+  "us senate": [
+   "美国参议院",
+   "参议院"
+  ],
+  "senate": [
+   "参议院"
+  ],
+  "house of representatives": [
+   "众议院"
+  ],
+  "supreme court": [
+   "最高法院"
+  ],
+  "state department": [
+   "美国国务院"
+  ],
+  "commerce department": [
+   "美国商务部"
+  ],
+  "us commerce department": [
+   "美国商务部"
+  ],
+  "defense department": [
+   "美国国防部"
+  ],
+  "homeland security": [
+   "国土安全部"
+  ],
+  "ustr": [
+   "美国贸易代表",
+   "贸易代表办公室"
+  ],
+  "sec": [
+   "美国证券交易委员会",
+   "美国证监会"
+  ],
+  "doj": [
+   "美国司法部"
+  ],
+  "fbi": [
+   "联邦调查局"
+  ],
+  "cia": [
+   "中央情报局"
+  ],
+  "nsa": [
+   "国家安全局"
+  ],
+  "nasa": [
+   "美国宇航局",
+   "NASA"
+  ],
+  "cftc": [
+   "美国商品期货交易委员会"
+  ],
+  "fda": [
+   "美国食品药品监督管理局"
+  ],
+  "cdc": [
+   "美国疾病控制与预防中心"
+  ],
+  "epa": [
+   "美国环保署"
+  ],
+  "dhs": [
+   "美国国土安全部"
+  ],
+  "southern command": [
+   "南方司令部"
+  ],
+  "us southern command": [
+   "南方司令部"
+  ],
+  "southcom": [
+   "南方司令部"
+  ],
+  "centcom": [
+   "中央司令部"
+  ],
+  "us central command": [
+   "中央司令部"
+  ],
+  "european council": [
+   "欧洲理事会"
+  ],
+  "ecb governing council": [
+   "欧洲央行"
+  ],
+  "world economic forum": [
+   "世界经济论坛"
+  ],
+  "international energy agency": [
+   "国际能源署"
+  ],
+  "iea": [
+   "国际能源署"
+  ],
+  "bank for international settlements": [
+   "国际清算银行"
+  ],
+  "bis": [
+   "国际清算银行"
+  ],
+  "house financial services committee": [
+   "众议院金融服务委员会"
+  ],
+  "senate banking committee": [
+   "参议院银行委员会"
+  ],
+  "parliament": [
+   "议会"
+  ],
+  "european court of justice": [
+   "欧洲法院"
+  ],
+  "icj": [
+   "国际法院"
+  ],
+  "international criminal court": [
+   "国际刑事法院"
+  ],
+  "icc": [
+   "国际刑事法院"
+  ],
+  "crude oil": [
+   "原油"
+  ],
+  "oil": [
+   "原油",
+   "石油"
+  ],
+  "wti": [
+   "WTI原油",
+   "美油"
+  ],
+  "brent": [
+   "布伦特原油",
+   "布伦特"
+  ],
+  "natural gas": [
+   "天然气"
+  ],
+  "lng": [
+   "液化天然气"
+  ],
+  "gold": [
+   "黄金",
+   "金价"
+  ],
+  "silver": [
+   "白银"
+  ],
+  "copper": [
+   "铜"
+  ],
+  "uranium": [
+   "铀"
+  ],
+  "lithium": [
+   "锂"
+  ],
+  "cobalt": [
+   "钴"
+  ],
+  "nickel": [
+   "镍"
+  ],
+  "aluminum": [
+   "铝"
+  ],
+  "aluminium": [
+   "铝"
+  ],
+  "wheat": [
+   "小麦"
+  ],
+  "corn": [
+   "玉米"
+  ],
+  "soybeans": [
+   "大豆"
+  ],
+  "coffee": [
+   "咖啡"
+  ],
+  "cocoa": [
+   "可可"
+  ],
+  "sugar": [
+   "白糖",
+   "糖"
+  ],
+  "rice": [
+   "大米"
+  ],
+  "cotton": [
+   "棉花"
+  ],
+  "rare earths": [
+   "稀土"
+  ],
+  "rare earth": [
+   "稀土"
+  ],
+  "semiconductors": [
+   "半导体",
+   "芯片"
+  ],
+  "semiconductor": [
+   "半导体",
+   "芯片"
+  ],
+  "chips": [
+   "芯片"
+  ],
+  "tariffs": [
+   "关税"
+  ],
+  "sanctions": [
+   "制裁"
+  ],
+  "inflation": [
+   "通胀",
+   "通货膨胀"
+  ],
+  "cpi": [
+   "CPI",
+   "通胀"
+  ],
+  "pce": [
+   "PCE",
+   "物价"
+  ],
+  "gdp": [
+   "GDP",
+   "经济增速"
+  ],
+  "interest rates": [
+   "利率"
+  ],
+  "rate cut": [
+   "降息"
+  ],
+  "rate hike": [
+   "加息"
+  ],
+  "quantitative easing": [
+   "量化宽松"
+  ],
+  "quantitative tightening": [
+   "量化紧缩"
+  ],
+  "debt ceiling": [
+   "债务上限"
+  ],
+  "government shutdown": [
+   "政府停摆"
+  ],
+  "recession": [
+   "衰退"
+  ],
+  "stimulus": [
+   "刺激"
+  ],
+  "sovereign debt": [
+   "主权债务"
+  ],
+  "bond yields": [
+   "债券收益率",
+   "国债收益率"
+  ],
+  "nvidia": [
+   "英伟达"
+  ],
+  "nvda": [
+   "英伟达"
+  ],
+  "amd": [
+   "AMD",
+   "超威"
+  ],
+  "intel": [
+   "英特尔"
+  ],
+  "tsmc": [
+   "台积电"
+  ],
+  "taiwan semiconductor": [
+   "台积电"
+  ],
+  "samsung": [
+   "三星"
+  ],
+  "apple": [
+   "苹果"
+  ],
+  "aapl": [
+   "苹果"
+  ],
+  "microsoft": [
+   "微软"
+  ],
+  "msft": [
+   "微软"
+  ],
+  "google": [
+   "谷歌"
+  ],
+  "alphabet": [
+   "谷歌"
+  ],
+  "meta": [
+   "Meta",
+   "脸书"
+  ],
+  "facebook": [
+   "脸书"
+  ],
+  "amazon": [
+   "亚马逊"
+  ],
+  "tesla": [
+   "特斯拉"
+  ],
+  "openai": [
+   "OpenAI"
+  ],
+  "anthropic": [
+   "Anthropic"
+  ],
+  "deepseek": [
+   "深度求索",
+   "DeepSeek"
+  ],
+  "xai": [
+   "xAI"
+  ],
+  "spacex": [
+   "SpaceX"
+  ],
+  "starlink": [
+   "星链"
+  ],
+  "boeing": [
+   "波音"
+  ],
+  "airbus": [
+   "空客"
+  ],
+  "palantir": [
+   "Palantir"
+  ],
+  "oracle": [
+   "甲骨文"
+  ],
+  "broadcom": [
+   "博通"
+  ],
+  "asml": [
+   "阿斯麦"
+  ],
+  "micron": [
+   "美光"
+  ],
+  "qualcomm": [
+   "高通"
+  ],
+  "arm": [
+   "ARM"
+  ],
+  "tiktok": [
+   "TikTok",
+   "抖音"
+  ],
+  "bytedance": [
+   "字节跳动"
+  ],
+  "alibaba": [
+   "阿里巴巴",
+   "阿里"
+  ],
+  "tencent": [
+   "腾讯"
+  ],
+  "baidu": [
+   "百度"
+  ],
+  "xiaomi": [
+   "小米"
+  ],
+  "huawei": [
+   "华为"
+  ],
+  "byd": [
+   "比亚迪"
+  ],
+  "catl": [
+   "宁德时代"
+  ],
+  "foxconn": [
+   "富士康"
+  ],
+  "softbank": [
+   "软银"
+  ],
+  "sony": [
+   "索尼"
+  ],
+  "nintendo": [
+   "任天堂"
+  ],
+  "netflix": [
+   "奈飞"
+  ],
+  "uber": [
+   "优步"
+  ],
+  "airbnb": [
+   "爱彼迎"
+  ],
+  "nissan": [
+   "日产"
+  ],
+  "honda": [
+   "本田"
+  ],
+  "toyota": [
+   "丰田"
+  ],
+  "volkswagen": [
+   "大众"
+  ],
+  "mercedes-benz": [
+   "奔驰"
+  ],
+  "bmw": [
+   "宝马"
+  ],
+  "pfizer": [
+   "辉瑞"
+  ],
+  "moderna": [
+   "莫德纳"
+  ],
+  "eli lilly": [
+   "礼来"
+  ],
+  "novo nordisk": [
+   "诺和诺德"
+  ],
+  "jpmorgan": [
+   "摩根大通"
+  ],
+  "goldman sachs": [
+   "高盛"
+  ],
+  "morgan stanley": [
+   "摩根士丹利"
+  ],
+  "blackrock": [
+   "贝莱德"
+  ],
+  "berkshire hathaway": [
+   "伯克希尔"
+  ],
+  "visa": [
+   "Visa"
+  ],
+  "mastercard": [
+   "万事达"
+  ],
+  "starbucks": [
+   "星巴克"
+  ],
+  "walmart": [
+   "沃尔玛"
+  ],
+  "exxon": [
+   "埃克森美孚"
+  ],
+  "exxonmobil": [
+   "埃克森美孚"
+  ],
+  "chevron": [
+   "雪佛龙"
+  ],
+  "shell": [
+   "壳牌"
+  ],
+  "bp": [
+   "英国石油"
+  ],
+  "totalenergies": [
+   "道达尔"
+  ],
+  "saudi aramco": [
+   "沙特阿美"
+  ],
+  "aramco": [
+   "沙特阿美"
+  ],
+  "rtx": [
+   "雷神"
+  ],
+  "raytheon": [
+   "雷神"
+  ],
+  "lockheed martin": [
+   "洛克希德·马丁"
+  ],
+  "northrop grumman": [
+   "诺斯罗普·格鲁曼"
+  ],
+  "mcdonald's": [
+   "麦当劳"
+  ],
+  "coca-cola": [
+   "可口可乐"
+  ],
+  "pepsico": [
+   "百事"
+  ],
+  "trump": [
+   "特朗普",
+   "川普"
+  ],
+  "donald trump": [
+   "特朗普",
+   "川普"
+  ],
+  "biden": [
+   "拜登"
+  ],
+  "powell": [
+   "鲍威尔"
+  ],
+  "jerome powell": [
+   "鲍威尔"
+  ],
+  "putin": [
+   "普京"
+  ],
+  "zelensky": [
+   "泽连斯基"
+  ],
+  "zelenskyy": [
+   "泽连斯基"
+  ],
+  "musk": [
+   "马斯克"
+  ],
+  "elon musk": [
+   "马斯克"
+  ],
+  "jensen huang": [
+   "黄仁勋"
+  ],
+  "huang": [
+   "黄仁勋"
+  ],
+  "lagarde": [
+   "拉加德"
+  ],
+  "christine lagarde": [
+   "拉加德"
+  ],
+  "netanyahu": [
+   "内塔尼亚胡"
+  ],
+  "khamenei": [
+   "哈梅内伊"
+  ],
+  "modi": [
+   "莫迪"
+  ],
+  "macron": [
+   "马克龙"
+  ],
+  "starmer": [
+   "斯塔默"
+  ],
+  "scholz": [
+   "朔尔茨"
+  ],
+  "meloni": [
+   "梅洛尼"
+  ],
+  "erdogan": [
+   "埃尔多安"
+  ],
+  "lula": [
+   "卢拉"
+  ],
+  "milei": [
+   "米莱"
+  ],
+  "maduro": [
+   "马杜罗"
+  ],
+  "sheinbaum": [
+   "辛鲍姆"
+  ],
+  "carney": [
+   "卡尼"
+  ],
+  "poilievre": [
+   "波利耶夫"
+  ],
+  "kallas": [
+   "卡拉斯"
+  ],
+  "orban": [
+   "欧尔班"
+  ],
+  "takaichi": [
+   "高市早苗"
+  ],
+  "ueda": [
+   "植田和男"
+  ],
+  "bessent": [
+   "贝森特"
+  ],
+  "warsh": [
+   "沃什"
+  ],
+  "hassett": [
+   "哈塞特"
+  ],
+  "altman": [
+   "奥尔特曼"
+  ],
+  "sam altman": [
+   "奥尔特曼"
+  ],
+  "clarity act": [
+   "明确法案",
+   "清晰法案"
+  ],
+  "genius act": [
+   "天才法案"
+  ],
+  "bitcoin": [
+   "比特币"
+  ],
+  "ethereum": [
+   "以太坊"
+  ],
+  "crypto": [
+   "加密货币",
+   "加密"
+  ],
+  "stablecoin": [
+   "稳定币"
+  ],
+  "digital dollar": [
+   "数字美元"
+  ],
+  "cbdc": [
+   "央行数字货币",
+   "数字人民币"
+  ],
+  "taiwan invasion": [
+   "台海",
+   "台湾"
+  ],
+  "iran strike": [
+   "伊朗",
+   "打击"
+  ],
+  "nuclear deal": [
+   "核协议"
+  ],
+  "ceasefire": [
+   "停火"
+  ],
+  "peace deal": [
+   "和平协议"
+  ],
+  "annexation": [
+   "吞并"
+  ],
+  "invasion": [
+   "入侵"
+  ]
+ }
+}
