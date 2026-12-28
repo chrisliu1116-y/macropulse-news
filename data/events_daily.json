@@ -17,7 +17,7 @@
     "沙特联军拦截胡塞组织针对利雅得的无人机",
     "特朗普要求以色列推动与叙利亚关系正常化"
    ],
-   "archived": false,
+   "archived": true,
    "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
    "updated": "2026-12-28 07:36",
    "_lead_truncated": false,
@@ -91,8 +91,9 @@
     "items_unchanged": true
    },
    "status_cls": "warn",
-   "dormant": false,
-   "_warn": "summary 119 chars, first sentence 46 chars (target 80-200, first<=45)"
+   "_warn": "summary 119 chars, first sentence 46 chars (target 80-200, first<=45)",
+   "archived_at": "2026-12-28",
+   "archived_by": "manual"
   },
   "fed": {
    "status": "紧缩预期升温",

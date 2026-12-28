@@ -17,5 +17,11 @@
   "dormant": false,
   "locked_at": "2026-12-28 16:27",
   "reason": "APP手动归档(archive按钮)"
+ },
+ "iran": {
+  "archived": true,
+  "dormant": false,
+  "locked_at": "2026-12-28 16:27",
+  "reason": "APP手动归档(archive按钮)"
  }
 }
