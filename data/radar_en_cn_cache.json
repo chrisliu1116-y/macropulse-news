@@ -1,5 +1,44 @@
 {
  "version": 1,
- "updated": "2026-12-28 18:30:54",
- "entries": {}
+ "updated": "2026-12-28 20:54:43",
+ "entries": {
+  "french presidential election winner": {
+   "title": "French Presidential Election Winner",
+   "keywords": [
+    "法国"
+   ],
+   "used_at": 1798462482.623257
+  },
+  "democratic presidential nominee 2028": {
+   "title": "Democratic Presidential Nominee 2028",
+   "keywords": [
+    "民主党",
+    "2028"
+   ],
+   "used_at": 1798462482.623257
+  },
+  "israel military action against lebanon on...?": {
+   "title": "Israel military action against Lebanon on...?",
+   "keywords": [
+    "以色列",
+    "黎巴嫩"
+   ],
+   "used_at": 1798462482.623257
+  },
+  "presidential election winner 2028": {
+   "title": "Presidential Election Winner 2028",
+   "keywords": [
+    "2028"
+   ],
+   "used_at": 1798462482.623257
+  },
+  "republican presidential nominee 2028": {
+   "title": "Republican Presidential Nominee 2028",
+   "keywords": [
+    "共和党",
+    "2028"
+   ],
+   "used_at": 1798462482.623257
+  }
+ }
 }
