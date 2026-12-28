@@ -192,38 +192,11 @@ jobs:
         if: inputs.mode != 'dry'
         run: |
           set -euo pipefail
-          python3 - <<'PY'
-          import json
-          d=json.load(open('data/events_daily.json',encoding='utf-8'))
-          cards=d.get('cards',{})
-          assert len(cards)>=4, '卡片数不足4'
-          for cid,c in cards.items():
-              s=c.get('summary','')
-              # v579：用户拍板活跃卡摘要 80~200 字；归档/休眠卡仍只要求有简介(≥8字)。
-              # 首句48字护栏不变（代码层首句目标≤45，48是提交硬上限）。
-              minlen = 8 if (c.get('archived') or c.get('dormant')) else 80
-              assert minlen<=len(s)<=200, '%s 字数异常 %d'%(cid,len(s))
-              first=s.split('。')[0]
-              assert len(first)<=48, '%s 首句超45字铁律 %d'%(cid,len(first))
-              assert c.get('status'), '%s 无气泡'%cid
-              # v660 指标方案护栏：条数/类型/静态事实必须有原文引用
-              _mp = c.get('metrics_plan') or {}
-              _its = _mp.get('items') or []
-              assert len(_its) <= 6, '%s 指标超6项' % cid
-              for _it in _its:
-                  assert _it.get('type') in ('pred','asset','fact','countdown','since'), '%s 指标类型非法' % cid
-                  if _it.get('type') == 'fact':
-                      assert _it.get('src_quote'), '%s 静态指标缺原文引用' % cid
-              # v660 角标 2~6 字：只约束按新规则产出的卡(带 status_cls)；旧卡/单卡模式沿用的其它卡不拦
-              if c.get('status_cls'):
-                  assert 2 <= len(str(c.get('status',''))) <= 6, '%s 角标需2~6字: %s' % (cid, c.get('status'))
-          # v672【护栏口径修正】原断言把已归档/休眠卡也算进「活跃卡」上限：
-          # 归档卡归档后仍留在 cards 字典里，任何新卡一入队就 7>6 触发 assert，
-          # 导致整轮提交失败（2026-12-28 15:30 班 美古新卡因此未落地）。
-          active_cards=[cid for cid,c in cards.items() if not c.get('archived') and not c.get('dormant')]
-          assert len(active_cards)<=6, '活跃卡超上限6张: %s'%','.join(active_cards)
-          print('护栏通过: 活跃%d张 / 总%d张(含归档/休眠状态)'%(len(active_cards),len(cards)))
-          PY
+          # v673【护栏重构·2026-12-28 15:30 fed 63字事故】旧版整批 assert 写在 git add/commit 之前，
+          # 任何单卡字数不合规（fed 63<80）就 abort 整班提交，连带丢弃 huang/iran/ukraine 正常更新。
+          # 改为 tools/card_guard_repair.py：逐卡校验，单卡不合规→该卡回退上一版并告警；
+          # 活跃卡超6张→只拒收本班新增卡，绝不阻断既有卡日常更新（修复后仍会打 ::warning::）。
+          python3 tools/card_guard_repair.py data/events_daily.json
           git config user.name "evolve-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # v465：滚动池已由上面「立即持久化补抓池」步骤(if:always)独立提交，

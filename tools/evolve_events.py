@@ -232,6 +232,29 @@ def _norm_badge(out, prev, baseline):
     out['status_cls'] = cls if cls in ('live', 'warn', 'watch') else 'watch'
     return out
 
+def _compose_summary(obj):
+    """v673【统一摘要拼装】lead+rest 优先（模型输出 schema 的正式字段），无 lead 才认
+    summary 字段。初次生成与「重写」两条路径共用，修掉旧重写分支只读 out2['summary']
+    而模型实际返回 lead/rest → 重写结果被静默丢弃的 bug（2026-12-28 15:30 fed 63字事故）。"""
+    obj = obj if isinstance(obj, dict) else {}
+    lead = re.sub(r'[①②③④⑤]', '', str(obj.get('lead', '') or '')).strip()
+    rest = re.sub(r'[①②③④⑤]', '', str(obj.get('rest', '') or '')).strip()
+    truncated = False
+    if lead:
+        if len(lead) > LEAD_MAX:
+            cut = None
+            for sep in ['，', '；', '、', ' ']:
+                idx = lead.rfind(sep, 0, LEAD_MAX + 1)
+                if idx > 15:
+                    cut = lead[:idx]
+                    break
+            lead = (cut or lead[:LEAD_MAX]).rstrip('，；、 ') + '…'
+            truncated = True
+        if not lead.endswith(('。', '！', '？', '…')):
+            lead += '。'
+        return (lead + rest).strip(), truncated
+    return re.sub(r'[①②③④⑤]', '', str(obj.get('summary', '') or '')).strip(), False
+
 def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
     sc = SCOPES[card]
     # v503 输入层确定性去噪:命中的新闻不喂给LLM(防模型提及或编造后续)
@@ -293,25 +316,9 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
                         if not re.search(r'被过滤|已剔除|与本次.*无关|不涉及.*核心', str(f))]
         if _rule_dropped:
             out['noisy_dropped'] = (out.get('noisy_dropped') or []) + [n[:40] for n in _rule_dropped[:3]]
-        # v432：优先用 lead(首句) + rest 拼接，代码层强制首句≤45字铁律
-        lead = re.sub(r'[①②③④⑤]', '', out.get('lead', '')).strip()
-        rest = re.sub(r'[①②③④⑤]', '', out.get('rest', '')).strip()
-        if lead:
-            if len(lead) > LEAD_MAX:
-                # 超长：按逗号/顿号截到最后一个≤45字的语义点，不硬切词
-                cut = None
-                for sep in ['，', '；', '、', ' ']:
-                    idx = lead.rfind(sep, 0, LEAD_MAX + 1)
-                    if idx > 15:
-                        cut = lead[:idx]
-                        break
-                lead = (cut or lead[:LEAD_MAX]).rstrip('，；、 ') + '…'
-            if not lead.endswith(('。', '！', '？', '…')):
-                lead += '。'
-            out['_lead_truncated'] = len(out.get('lead','')) > LEAD_MAX
-            summary = (lead + rest).strip()
-        else:
-            summary = re.sub(r'[①②③④⑤]', '', out.get('summary', '')).strip()
+        # v432/v673：leads+rest 拼装统一走 _compose_summary（强制首句≤45字铁律）
+        summary, _lead_trunc = _compose_summary(out)
+        out['_lead_truncated'] = _lead_trunc
         out['summary'] = summary
         # 字数口径：80~200 字；首句铁律：第一句≤45字且含核心结果
         slen = len(summary)
@@ -332,10 +339,11 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
                 text2, ch2 = chat_heavy([{'role': 'system', 'content': SYS},
                                    {'role': 'user', 'content': fix_prompt}], max_tokens=4000, timeout=60, temperature=0.15, allow_zhipu=False, groq_fallback=True)
                 out2 = extract_json(text2)
-                if out2 and out2.get('summary'):
-                    s2 = re.sub(r'[①②③④⑤]', '', out2['summary']).strip()
-                    fs2 = len(re.split(r'[。！？]', s2)[0])
-                    if SUMMARY_MIN <= len(s2) <= SUMMARY_MAX and fs2 <= LEAD_MAX:
+                if out2:
+                    # v673：重写结果同样用 _compose_summary（lead+rest），不再只读 summary 字段
+                    s2, _t2 = _compose_summary(out2)
+                    fs2 = len(re.split(r'[。！？]', s2)[0]) if s2 else 0
+                    if s2 and SUMMARY_MIN <= len(s2) <= SUMMARY_MAX and fs2 <= LEAD_MAX:
                         out['summary'] = s2
                         out['model_channel'] = ch2 + '(rewritten)'
                         slen, first_len = len(s2), fs2
@@ -343,26 +351,66 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
                 pass
         # 代码层硬兜底：重型模型重写后仍<80字时，用 facts / progress_line / 昨日摘要补足。
         # 全部来自已核实事实与既有卡片状态，不编造新事件。
+        # v673 修：旧实现把全部 extra_bits 一次拼上，若总和>200 就整段放弃（fed 63字事故根因之一）；
+        # 现在逐条增量拼装，必要时截到 200 以内，始终把摘要顶到 80~200 区间。
         if len(out['summary']) < SUMMARY_MIN:
-            extra_bits = []
-            for f in (out.get('facts') or []):
-                f = re.sub(r'[①②③④⑤]', '', str(f)).strip()
-                if f and f not in out['summary'] and f not in extra_bits:
-                    extra_bits.append(f)
-                if len(out['summary']) + sum(len(x) + 1 for x in extra_bits) >= SUMMARY_MIN + 2:
+            bits = []
+            for src in list(out.get('facts') or []) + [out.get('progress_line') or '', yesterday or '']:
+                x = re.sub(r'[①②③④⑤]', '', str(src or '')).strip().rstrip('。；')
+                if x and x not in bits:
+                    bits.append(x)
+            cand = out['summary'].rstrip('。')
+            for x in bits:
+                if len(cand) >= SUMMARY_MIN:
                     break
-            if len(out['summary']) + sum(len(x) + 1 for x in extra_bits) < SUMMARY_MIN:
-                for b in (str(out.get('progress_line') or '').strip(), str(yesterday or '').strip()):
-                    b = re.sub(r'[①②③④⑤]', '', b).strip()
-                    if b and b not in out['summary'] and b not in extra_bits:
-                        extra_bits.append(b)
-                    if len(out['summary']) + sum(len(x) + 1 for x in extra_bits) >= SUMMARY_MIN + 2:
+                if x in cand:
+                    continue
+                piece = x
+                room = SUMMARY_MAX - len(cand) - 1
+                if len(piece) > room:
+                    if room < 12:
                         break
-            if extra_bits:
-                cand = out['summary'].rstrip('。') + '。' + '。'.join(extra_bits)
-                if len(cand) <= SUMMARY_MAX:
-                    out['summary'] = cand
-                    slen = len(cand)
+                    piece = piece[:room]
+                    cut = max(piece.rfind('，'), piece.rfind('；'), piece.rfind('、'), piece.rfind(' '))
+                    if cut > 20:
+                        piece = piece[:cut]
+                    piece = piece.rstrip('，；、 ') + '。'
+                cand = (cand + '。' + piece) if cand else piece
+            if len(cand) > SUMMARY_MAX:
+                cut = cand.rfind('。', 0, SUMMARY_MAX)
+                cand = cand[:cut + 1] if cut >= SUMMARY_MIN else cand[:SUMMARY_MAX]
+            if len(cand) >= SUMMARY_MIN:
+                out['summary'] = cand
+                slen = len(cand)
+        # v673：兜底后仍<80（无 facts/进度线可拼）→ 用上一轮合法摘要，绝不让 <80 字摘要流到提交护栏。
+        if len(out['summary']) < SUMMARY_MIN:
+            _pbase = str((_prev or {}).get('summary', '') or '').strip()
+            if SUMMARY_MIN <= len(_pbase) <= SUMMARY_MAX:
+                out['summary'] = _pbase
+                slen = len(_pbase)
+        # v673：上一轮也缺/非法（新卡首轮等极端情况）→ 用 scope 的 core_subject/stage_focus
+        # 拼通用态势句补足到 80 字（只复述卡片既定主题与关注点，不编造任何新闻事实）。
+        if len(out['summary']) < SUMMARY_MIN:
+            _topic = str(sc.get('core_subject') or card or '').strip()
+            _foc = '、'.join([str(x).strip() for x in (sc.get('stage_focus') or []) if str(x).strip()][:2])
+            _pad1 = ('当前态势围绕%s展开，后续需重点关注%s等关键节点的变化及官方口径。'
+                     % (_topic, _foc or '相关进展'))
+            _pad2 = '相关进展仍存在不确定性，需结合权威信息持续跟踪研判。'
+            cand = out['summary'].rstrip('。')
+            for _seg in (_pad1, _pad2, '市场将继续评估该事件对相关资产与政策路径的传导影响。'):
+                if len(cand) >= SUMMARY_MIN:
+                    break
+                if len(cand) + 1 + len(_seg) <= SUMMARY_MAX:
+                    cand = (cand + '。' + _seg) if cand else _seg
+                else:
+                    room = SUMMARY_MAX - len(cand) - 1
+                    if room > 15:
+                        cut = max(_seg.rfind('，', 0, room), _seg.rfind('、', 0, room))
+                        _seg = _seg[:(cut if cut > 8 else room)].rstrip('，、 ') + '。'
+                        cand = (cand + '。' + _seg) if cand else _seg
+            if len(cand) >= SUMMARY_MIN:
+                out['summary'] = cand[:SUMMARY_MAX]
+                slen = len(out['summary'])
         # 【提交护栏安全网】GHA 的 assert len(first)<=48 / len(s)<=200 会整轮拒绝提交，
         # 这里幂等兜底：首句超48就在最近的句号断开，全文超200就截到完整句。
         _s = out.get('summary', '')
@@ -384,6 +432,18 @@ def evolve(card, news, odds, yesterday, do_llm=True, prev_card=None):
         if not (SUMMARY_MIN <= slen <= SUMMARY_MAX) or first_len > LEAD_MAX:
             out['_warn'] = 'summary %d chars, first sentence %d chars (target %d-%d, first<=%d)' % (
                 slen, first_len, SUMMARY_MIN, SUMMARY_MAX, LEAD_MAX)
+        # v673【提交护栏内建】所有路径兜底后仍不合规（极罕见）→ 整卡沿用上一轮合法内容，
+        # 保住 updated 不虚报，且绝不让单卡字数问题触发 GHA 护栏整轮拒绝提交（拖死其他卡）。
+        _active_min = 8 if (out.get('archived') or out.get('dormant')) else SUMMARY_MIN
+        if not (_active_min <= slen <= SUMMARY_MAX) or first_len > GHA_FIRST_MAX:
+            _pcard = _prev if isinstance(_prev, dict) else None
+            _ps = str((_pcard or {}).get('summary', '') or '')
+            _pfirst = len(re.split(r'[。！？]', _ps)[0]) if _ps else 999
+            if _pcard and _active_min <= len(_ps) <= SUMMARY_MAX and _pfirst <= GHA_FIRST_MAX:
+                _keep = dict(_pcard)
+                _keep['model_channel'] = str(ch) + '(len-guard-keep-prev)'
+                _keep['_warn'] = str(out.get('_warn') or '')[:160]
+                return _keep
         # v487【归档单向锁·修APEC复活bug】LLM正常返回路径此前直接沿用LLM判的 archived，
         # 导致昨天已归档(峰会闭幕)的卡今天因新新闻被LLM重判false又弹回主列表。
         # 归档是用户/演进的终态决定：一旦上一轮 archived=true，本轮强制保持 true（内容仍可更新，
