@@ -11,5 +11,11 @@
   "pinned_active": true,
   "locked_at": "2026-12-08 23:19",
   "reason": "用户 12-08 手动复活（Polymarket 离职概率上升），保持活跃直至用户再次归档"
+ },
+ "ukraine": {
+  "archived": true,
+  "dormant": false,
+  "locked_at": "2026-12-28 16:27",
+  "reason": "APP手动归档(archive按钮)"
  }
 }
