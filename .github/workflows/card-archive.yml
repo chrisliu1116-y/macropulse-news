@@ -115,9 +115,17 @@ jobs:
               _rc = d.get('revive_candidates')
               if isinstance(_rc, list):
                   d['revive_candidates'] = [x for x in _rc if not (isinstance(x, dict) and x.get('card') == card)]
-          d['generated'] = now
+          # v672【generated 严格递增】原实现只精确到分钟：同一分钟内连续归档两张卡
+          # （如 16:27 先 ukraine 后 iran）两次 generated 相同，前端 applyCardData 幂等
+          # 闸门 gen<=已加载 会把第二次归档直接跳过（美伊归档首次不生效的根因）。
+          # 若当前分钟 <= 上一版 generated，则追加秒级时间戳确保严格前进。
+          _prev_gen = str(d.get('generated') or '')
+          _gen = now
+          if _gen <= _prev_gen:/n              _gen = datetime.datetime.now(tz8).strftime('%Y-%m-%d %H:%M:%S')
+              if _gen <= _prev_gen:/n                  _gen = datetime.datetime.now(tz8).strftime('%Y-%m-%d %H:%M:%S.%f')[:-3]
+          d['generated'] = _gen
           json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-          print('generated ->', now)
+          print('generated ->', _gen)
           PY
 
       - name: 提交

@@ -217,8 +217,12 @@ jobs:
               # v660 角标 2~6 字：只约束按新规则产出的卡(带 status_cls)；旧卡/单卡模式沿用的其它卡不拦
               if c.get('status_cls'):
                   assert 2 <= len(str(c.get('status',''))) <= 6, '%s 角标需2~6字: %s' % (cid, c.get('status'))
-          assert len(cards)<=6, '活跃卡超上限6张'
-          print('护栏通过: %d张卡(含归档/休眠状态)'%len(cards))
+          # v672【护栏口径修正】原断言把已归档/休眠卡也算进「活跃卡」上限：
+          # 归档卡归档后仍留在 cards 字典里，任何新卡一入队就 7>6 触发 assert，
+          # 导致整轮提交失败（2026-12-28 15:30 班 美古新卡因此未落地）。
+          active_cards=[cid for cid,c in cards.items() if not c.get('archived') and not c.get('dormant')]
+          assert len(active_cards)<=6, '活跃卡超上限6张: %s'%','.join(active_cards)
+          print('护栏通过: 活跃%d张 / 总%d张(含归档/休眠状态)'%(len(active_cards),len(cards)))
           PY
           git config user.name "evolve-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

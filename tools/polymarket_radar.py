@@ -43,6 +43,7 @@ ENTITY_WHITELIST = {
     'fomc', 'fed', 'powell', 'nvidia', 'tesla', 'openai', 'microsoft', 'apple', 'google',
     'iran', 'israel', 'ukraine', 'russia', 'taiwan', 'china', 'opec', 'hormuz',
     'clarity act', 'jensen', 'huang', 'musk', 'trump', 'putin', 'zelensky',
+    'cuba', 'cuban', 'havana',
 }
 
 # 四大财经白名单（中英双语关键词）——事件驱动型盘口才放行
@@ -56,7 +57,7 @@ _WL = {
         'war', 'ceasefire', 'conflict', 'invasion', 'strike', 'sanction', 'blockade',
         'strait', 'oil', 'opec', 'iran', 'israel', 'russia', 'ukraine', 'china', 'taiwan',
         '战争', '停火', '冲突', '制裁', '封锁', '海峡', '能源', '原油', '石油', '地缘',
-        '伊朗', '以色列', '俄乌', '台海',
+        '伊朗', '以色列', '俄乌', '台海', 'invade', 'invasion', 'cuba', 'cuban', '古巴',
     ],
     'tech_major': [     # 科技巨头重大变故
         'ceo', 'resign', 'step down', 'appoint', 'merger', 'acquisition', 'antitrust',
@@ -94,6 +95,12 @@ CARD_EN_ALIASES = {
     'ukraine':  ['ukraine', 'russia', 'putin', 'zelensky', 'ukrainian', 'russian'],
     'apec':     ['apec', 'asia pacific', '领导人会议'],
     'huang':    ['huang', 'jensen', 'nvidia', 'rejoins nvidia'],
+    'cuba':     ['cuba', 'cuban', 'havana', 'us cuba', 'us strike on cuba'],
+}
+# v672【中英实体别名】Polymarket 标题为英文，CF 新闻池标题为中文；交叉验证时
+# 英文实体须同时匹配其通用中文译名（如 Cuba ↔ 古巴），否则中文快讯永远 0 命中。
+EN_CN_ALIAS = {
+    'cuba': ['古巴'], 'cuban': ['古巴'], 'havana': ['哈瓦那'],
 }
 
 
@@ -265,11 +272,13 @@ def cross_validate(ev_title, cf_items, cat):
         low = title.lower()
         if it.get('level') not in ('S', 'A', 'B'):
             continue
-        matched = [w for w in words if w.lower() in low]
+        matched = [w for w in words if w.lower() in low
+                   or any(a in title for a in EN_CN_ALIAS.get(w.lower(), []))]
         if not matched:
             continue
         # 若命中的全是 broad 大类词且没有任何 specific 实体命中 → 视为假阳性跳过
-        if not any(w.lower() in low for w in specific):
+        if not any((w.lower() in low or any(a in title for a in EN_CN_ALIAS.get(w.lower(), [])))
+                   for w in specific):
             continue
         hits.append({'level': it.get('level'), 'title': title[:80], 'ts': it.get('ts'),
                      'matched': matched[:3]})
