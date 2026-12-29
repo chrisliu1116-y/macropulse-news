@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 07:40",
+  "generated": "2026-12-29 15:36",
   "cards": {
     "iran": {
       "status": "冲突升级",
@@ -97,23 +97,26 @@
       "_auto_archived": true
     },
     "fed": {
-      "status": "紧缩僵持",
-      "progress_line": "当前态势：政策博弈升级。美联储面临通胀源头转向与特朗普政治抨击的双重压力。",
-      "lead": "美联储面临通胀源头转向与政治压力升级的双重挑战，特朗普公开指责其为“最危险敌人”。",
-      "rest": "权威报道指出美国通胀风险已由劳动力市场转向产品市场，企业涨价惯性使美联储陷入维持紧缩与应对政治抨击的两难境地。市场正密切关注下周公布的12月会议纪要，以研判2027年政策路径及票委轮换后的立场分歧。",
+      "status": "等待纪要",
+      "progress_line": "当前态势：等待纪要 + 明年1月加息25基点概率升至82.7%",
+      "lead": "市场关注12月FOMC纪要，最新显示明年1月加息25基点概率高达82.7%。",
+      "rest": "与此同时，美联储周一逆回购使用规模为8.5亿美元，表明流动性需求仍在加大，政策走向仍需关注纪要细节。",
       "facts": [
-        "“新美联储通讯社”警告通胀风险源头已由劳动力市场转向产品市场，企业涨价惯性增加政策难度",
-        "特朗普升级对美联储的抨击，公开称其为美国“最大且最危险的敌人”",
-        "市场焦点转向下周公布的12月FOMC会议纪要，以寻求2027年利率路径及票委立场细节"
+        "美联储明年1月加息25个基点的概率为82.7%",
+        "美联储周一逆回购协议（RRP）使用规模为8.5亿美元"
       ],
-      "noisy_dropped": [],
+      "noisy_dropped": [
+        "高盛：预计美联储明年将加息两次 明年底前释出即将降息的讯号",
+        "AI现金流危机+加息冲击？大摩：美股明年面临双重考验",
+        "2027年黄金能否重启牛市？专家：美联储加息空间有限，新涨势正充能！"
+      ],
       "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(parse-failed)",
-      "updated": "2026-12-28 20:51",
+      "model_channel": "groq/openai/gpt-oss-120b(heavy-fallback)(heavy-reparse-ok)",
+      "updated": "2026-12-29 15:32",
       "_lead_truncated": false,
-      "summary": "美联储面临通胀源头转向与政治压力升级的双重挑战，特朗普公开指责其为“最危险敌人”。权威报道指出美国通胀风险已由劳动力市场转向产品市场，企业涨价惯性使美联储陷入维持紧缩与应对政治抨击的两难境地。市场正密切关注下周公布的12月会议纪要，以研判2027年政策路径及票委轮换后的立场分歧。",
-      "_summary_len": 140,
-      "_first_sent_len": 40,
+      "summary": "市场关注12月FOMC纪要，最新显示明年1月加息25基点概率高达82.7%。与此同时，美联储周一逆回购使用规模为8.5亿美元，表明流动性需求仍在加大，政策走向仍需关注纪要细节。",
+      "_summary_len": 88,
+      "_first_sent_len": 37,
       "metrics_plan": {
         "plan_at": "2026-12-28 07:41",
         "plan_status": "紧缩预期升温",
@@ -183,7 +186,7 @@
         "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
         "items_unchanged": true
       },
-      "status_cls": "warn",
+      "status_cls": "watch",
       "dormant": false,
       "_warn": "summary 115 chars, first sentence 46 chars (target 80-200, first<=45)"
     },
@@ -290,31 +293,31 @@
     },
     "huang": {
       "status": "调查僵持",
-      "progress_line": "当前态势：调查陷入僵持，黄仁勋大额捐赠股票并推进内部重组",
-      "lead": "参议院合规调查仍陷僵持，黄仁勋近期向名下基金会捐赠逾93万股股票，公司内部重组持续。",
-      "rest": "此次大额捐赠正值税务及销售环节调查未结之际，引发外界对其个人资产规划的关注。与此同时，英伟达正对AI芯片测试核心部门进行架构调整，以应对设计复杂化挑战。尽管管理层试图通过重组缓解压力，但董事会接班程序仍因调查受阻，核心人才流失与外部合规风险尚未消除。",
+      "progress_line": "当前态势：合规调查陷入僵持，黄仁勋完成大额股票捐赠，内部重组持续推进。",
+      "lead": "参议院合规调查仍陷僵持，黄仁勋向名下基金会捐赠逾93万股股票，公司内部重组持续。",
+      "rest": "此次捐赠正值税务及销售环节调查未结之际，引发对其个人资产规划的关注。英伟达正对AI芯片测试核心部门进行架构调整，以应对设计复杂化挑战。尽管管理层试图通过重组缓解压力，但董事会接班程序仍因调查受阻，核心人才流失与外部合规风险尚未消除。",
       "facts": [
         "黄仁勋于12月22日向其与妻子名下的基金会捐赠了93.3万股英伟达股票",
-        "英伟达正对负责测试人工智能芯片的核心部门进行组织架构调整",
-        "参议院合规调查及新加坡涉嫌非法转移芯片的刑事诉讼目前仍未结案"
+        "英伟达正重组AI芯片测试工程团队，以应对日益复杂的芯片设计挑战",
+        "参议院合规调查仍处于僵持状态，导致董事会接班程序受阻"
       ],
       "noisy_dropped": [
-        "英伟达(NVDA.O)股价下跌近3%",
-        "美军对古巴发动精确打击",
+        "英伟达正研发2万亿参数旗舰级Nemotron模型 预计2027年发布",
+        "美股三大指数集体低开，英伟达跌近3%",
         "台积电2027年先进制程涨价5-10%",
-        "英伟达重组AI芯片测试部门，以应对GPU设计复杂度不断提升"
+        "马斯克回应SpaceX采购约2500亿美元英伟达芯片：与其他客户同价"
       ],
       "archived": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(heavy-reparse-ok)",
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
       "_lead_truncated": false,
-      "summary": "参议院合规调查仍陷僵持，黄仁勋近期向名下基金会捐赠逾93万股股票，公司内部重组持续。此次大额捐赠正值税务及销售环节调查未结之际，引发外界对其个人资产规划的关注。与此同时，英伟达正对AI芯片测试核心部门进行架构调整，以应对设计复杂化挑战。尽管管理层试图通过重组缓解压力，但董事会接班程序仍因调查受阻，核心人才流失与外部合规风险尚未消除。",
-      "_summary_len": 167,
-      "_first_sent_len": 41,
+      "summary": "参议院合规调查仍陷僵持，黄仁勋向名下基金会捐赠逾93万股股票，公司内部重组持续。此次捐赠正值税务及销售环节调查未结之际，引发对其个人资产规划的关注。英伟达正对AI芯片测试核心部门进行架构调整，以应对设计复杂化挑战。尽管管理层试图通过重组缓解压力，但董事会接班程序仍因调查受阻，核心人才流失与外部合规风险尚未消除。",
+      "_summary_len": 156,
+      "_first_sent_len": 39,
       "revived_at": "2026-12-08 23:18",
       "revived_by": "manual",
       "revive_reason": "Polymarket 离职概率上升，事件重新活跃",
       "status_cls": "warn",
-      "updated": "2026-12-29 07:38",
+      "updated": "2026-12-29 15:33",
       "dormant": false,
       "metrics_plan": {
         "plan_at": "2026-12-28 07:43",
@@ -507,7 +510,7 @@
       "icon": "⚔️",
       "title": "美古冲突",
       "cat": "事件跟踪",
-      "status": "冲突升级",
+      "status": "军事打击持续",
       "status_cls": "live",
       "hot": 3,
       "scope": {
@@ -555,16 +558,16 @@
         "url": "https://polymarket.com/event/us-strike-on-cuba-by",
         "matched_at": "2026-12-28 16:39"
       },
-      "summary": "古巴宣布与美国断交并进入全面战备状态，特朗普警告美方可能扩大军事行动，加勒比局势急剧恶化。联合国秘书长及巴西、澳大利亚等国对美方空袭表示谴责或关切，巴西呼吁安理会紧急开会。英国已发布赴古旅行禁令，美方虽暂未撤离外交人员但已制定预案。此外，专家对美方此前公布的威胁证据提出质疑，民调显示过半数美国受访者反对此次打击。",
-      "lead": "古巴宣布与美国断交并进入全面战备状态，特朗普警告美方可能扩大军事行动，加勒比局势急剧恶化。",
-      "rest": "联合国秘书长及巴西、澳大利亚等国对美方空袭表示谴责或关切，巴西呼吁安理会紧急开会。英国已发布赴古旅行禁令，美方虽暂未撤离外交人员但已制定预案。此外，专家对美方此前公布的威胁证据提出质疑，民调显示过半数美国受访者反对此次打击。",
+      "summary": "美军持续在古巴周边开展空中行动，中国及多国要求美方立即停火，加勒比局势维持高度紧张。实时数据显示美军无人机及多架军机在古巴西部及附近海域活动。目前白宫尚未明确具体胜利标准，且面临国内外关于行动合法性的严厉质疑。美国务院已确认驻古使馆人员安全，并敦促公民重新考虑赴古旅行。",
+      "lead": "美军持续在古巴周边开展空中行动，中国及多国要求美方立即停火，加勒比局势维持高度紧张。",
+      "rest": "实时数据显示美军无人机及多架军机在古巴西部及附近海域活动。目前白宫尚未明确具体胜利标准，且面临国内外关于行动合法性的严厉质疑。美国务院已确认驻古使馆人员安全，并敦促公民重新考虑赴古旅行。",
       "facts": [
-        "古巴宣布与美国断交，全国进入“全面战备状态”以应对军事袭击。",
-        "特朗普警告古巴称美国可能“一路干到底”，暗示军事打击范围或进一步扩大。",
-        "联合国秘书长及巴西总统卢拉谴责美方行动，巴西呼吁安理会紧急开会。",
-        "英国外交部建议民众不要前往古巴，美国国务院已制定外交人员撤离预案。"
+        "实时数据显示美军多架军机及无人机在古巴西部萨瓜拉格兰德及附近海域上空活动",
+        "中国外交部多次表态，要求美方立即停止对古巴的军事行动及一切形式的胁迫施压",
+        "美国民主党议员及部分欧洲盟友对此次打击的国会授权及国际法合法性提出质疑",
+        "美国国务院确认驻古巴大使馆工作人员目前安全，并发布旅行警告敦促公民重新考虑赴古行程"
       ],
-      "progress_line": "当前态势：局势急剧恶化，古巴宣布断交并备战，美方威胁扩大行动。",
+      "progress_line": "当前态势：军事行动推进，美军机在古巴周边活动频繁，国际停火呼声高涨。",
       "auto_created": true,
       "_radar_pending": false,
       "confirmed_at": "2026-12-28 16:39",
@@ -573,16 +576,16 @@
       "dormant": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
       "noisy_dropped": [
-        "AI巨头被曝压缩安全测试",
-        "佛州古巴裔市长：美国袭击古巴令当地民众“深受触动”"
+        "Polymarket又现“内幕神操作”：61个可疑新号精准押注美国打古巴",
+        "古巴这一仗 特朗普急需一场“胜利” 白宫说不清怎样才算赢 美军只能倒推“胜利”标准"
       ],
-      "updated": "2026-12-29 07:39",
+      "updated": "2026-12-29 15:34",
       "_lead_truncated": false,
-      "_summary_len": 157,
-      "_first_sent_len": 44,
+      "_summary_len": 135,
+      "_first_sent_len": 41,
       "metrics_plan": {
-        "plan_at": "2026-12-28 16:42",
-        "plan_status": "军事打击",
+        "plan_at": "2026-12-29 15:35",
+        "plan_status": "军事打击持续",
         "items": [
           {
             "type": "asset",
@@ -604,30 +607,30 @@
           },
           {
             "type": "pred",
-            "name": "美国2026年入侵古巴概率",
+            "name": "12月29日前美古持续停火概率",
             "note": "Polymarket 实时预测",
             "pred": {
-              "q": "will the u.s. invade cuba in 2026?",
-              "event": "Will the U.S. invade Cuba in 2026?",
-              "market": "Will the U.S. invade Cuba in 2026?",
+              "q": "us-cuba effective ceasefire continues th",
+              "event": "US-Cuba effective ceasefire continues through...?",
+              "market": "US x Cuba effective ceasefire continues through December 29, 2026?",
               "outcome": "Yes",
-              "slug": "will-the-us-invade-cuba-in-2026",
-              "market_id": "1107878",
-              "market_slug": "will-the-us-invade-cuba-in-2026"
+              "slug": "us-cuba-effective-ceasefire-continues-through",
+              "market_id": "8102652",
+              "market_slug": "us-x-cuba-effective-ceasefire-continues-through-december-29-2026"
             }
           },
           {
             "type": "pred",
-            "name": "2027年中前古巴政权倒台概率",
+            "name": "12月30日前美古持续停火概率",
             "note": "Polymarket 实时预测",
             "pred": {
-              "q": "cuban regime falls by...?",
-              "event": "Cuban regime falls by...?",
-              "market": "Cuban regime falls by June 30, 2027?",
+              "q": "us-cuba effective ceasefire continues th",
+              "event": "US-Cuba effective ceasefire continues through...?",
+              "market": "US x Cuba effective ceasefire continues through December 30, 2026?",
               "outcome": "Yes",
-              "slug": "cuban-regime-falls-in-2026",
-              "market_id": "7155684",
-              "market_slug": "cuban-regime-falls-by-june-30-2027"
+              "slug": "us-cuba-effective-ceasefire-continues-through",
+              "market_id": "8102653",
+              "market_slug": "us-x-cuba-effective-ceasefire-continues-through-december-30-2026"
             }
           },
           {
@@ -4339,10 +4342,64 @@
       "decision": "rejected",
       "reason": "无Polymarket活跃合约(严格模式拒绝建卡)",
       "channel": "gemini/gemini-flash-lite-latest(no-poly-contract)"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "原油/能源",
+      "n_candidates": 24,
+      "decision": "rejected",
+      "reason": "纯行情波动及现有事件延续，无新主体",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "贵金属",
+      "n_candidates": 11,
+      "decision": "rejected",
+      "reason": "纯市场行情播报与观点汇总，无新事件驱动",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "伊朗/中东",
+      "n_candidates": 42,
+      "decision": "rejected",
+      "reason": "命中已归档卡主题关键词(伊朗,霍尔木兹)：归档即终态，禁止同题复活"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "科技股",
+      "n_candidates": 27,
+      "decision": "rejected",
+      "reason": "多为散乱芯片行情与技术新闻，无统一重大持续事件主体",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "俄乌",
+      "n_candidates": 12,
+      "decision": "rejected",
+      "reason": "命中已归档卡主题关键词(俄乌,普京)：归档即终态，禁止同题复活"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "美联储/利率",
+      "n_candidates": 6,
+      "decision": "rejected",
+      "reason": "内容分散无统一重大事件主体，多为日常流水或纯行情，不建卡。",
+      "channel": "groq/qwen3.8-27b"
+    },
+    {
+      "date": "2026-12-29",
+      "theme": "关税/贸易",
+      "n_candidates": 3,
+      "decision": "rejected",
+      "reason": "零散的政策异动与市场行情播报，不构成独立且具有持续进展的重大追踪事件。",
+      "channel": "gemini/gemini-flash-lite-latest"
     }
   ],
   "radar_publish": {
-    "generated": "2026-12-29 07:40",
+    "generated": "2026-12-29 15:36",
     "skeleton_added": 0,
     "gemini_completed": 0,
     "archive_candidates": [],
