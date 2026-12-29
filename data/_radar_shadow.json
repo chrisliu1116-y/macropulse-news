@@ -1,96 +1,26 @@
 {
-  "generated": "2026-12-29 15:36:07",
+  "generated": "2026-12-29 20:55:03",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 1880,
-    "generated": "2026-12-29 07:30:54"
+    "n_48h": 2090,
+    "generated": "2026-12-29 12:51:09"
   },
   "llm_fallback": {
     "targets": 4,
-    "cache_hits": 4,
-    "missing": 0,
-    "llm_batch_calls": 0,
-    "llm_hits": 0,
+    "cache_hits": 3,
+    "missing": 1,
+    "llm_batch_calls": 1,
+    "llm_hits": 1,
     "failed": false,
     "applied": 4
   },
   "candidates": [
     {
-      "id": "143691",
-      "title": "Will the U.S. invade Cuba in 2026?",
-      "slug": "will-the-us-invade-cuba-in-2026",
-      "vol24h": 2235511,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 2,
-      "distant": false,
-      "n_markets": 1,
-      "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中231条(需>=2)",
-        "entities": [
-          "invade",
-          "Cuba",
-          "u.s."
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "美军空袭古巴引发盟友分歧：欧洲质疑合法性，拉美立场分化",
-            "ts": 1798528023000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "美民主党议员：特朗普打击古巴未获国会授权 违反国际法和宪法",
-            "ts": 1798526972000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "古巴这一仗 特朗普急需一场“胜利” 白宫说不清怎样才算赢 美军只能倒推“胜利”标准",
-            "ts": 1798526927000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗议会议长卡利巴夫：美国袭击古巴，是为了掩盖其在对伊朗战略较量中的失败",
-            "ts": 1798525220000,
-            "matched": [
-              "Cuba",
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "美军突袭古巴后 一家能源勘探公司股价飙升333% 最新回应：在古巴第9区块拥有权益",
-            "ts": 1798522274000,
-            "matched": [
-              "Cuba"
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "cuba:cuba",
-      "llm": {
-        "keep": true,
-        "reason": "美军袭击古巴引发重大地缘军事冲突",
-        "channel": "gemini/gemini-flash-lite-latest"
-      }
-    },
-    {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1978360,
+      "vol24h": 1799279,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 29,
       "distant": false,
@@ -150,35 +80,52 @@
       "matched_card": "fed:fed",
       "llm": {
         "keep": true,
-        "reason": "央行决策且近期有密集新闻催化",
+        "reason": "央行决策且临近落地",
         "channel": "groq/qwen3.8-27b"
       }
     },
     {
-      "id": "259355",
-      "title": "Cuban regime falls by...?",
-      "slug": "cuban-regime-falls-in-2026",
-      "vol24h": 1308726,
-      "endDate": "2028-01-01T04:59:00Z",
-      "days_left": 367,
-      "distant": true,
-      "n_markets": 5,
+      "id": "143691",
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "slug": "will-the-us-invade-cuba-in-2026",
+      "vol24h": 1390505,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 2,
+      "distant": false,
+      "n_markets": 1,
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中175条(需>=2)",
+        "reason": "CF48h具体实体命中234条(需>=2)",
         "entities": [
-          "Cuban",
-          "regime",
-          "falls"
+          "invade",
+          "Cuba",
+          "u.s."
         ],
         "hits": [
+          {
+            "level": "B",
+            "title": "克里姆林宫：美国总统特朗普未向俄罗斯总统普京通报袭击古巴的计划",
+            "ts": 1798536030000,
+            "matched": [
+              "Cuba",
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "财联社12月29日电，美国国债价格延续跌势，10年期美债收益率上升6个基点至5.08%",
+            "ts": 1798532296000,
+            "matched": [
+              "u.s."
+            ]
+          },
           {
             "level": "B",
             "title": "美军空袭古巴引发盟友分歧：欧洲质疑合法性，拉美立场分化",
             "ts": 1798528023000,
             "matched": [
-              "Cuban"
+              "Cuba"
             ]
           },
           {
@@ -186,7 +133,7 @@
             "title": "美民主党议员：特朗普打击古巴未获国会授权 违反国际法和宪法",
             "ts": 1798526972000,
             "matched": [
-              "Cuban"
+              "Cuba"
             ]
           },
           {
@@ -194,23 +141,7 @@
             "title": "古巴这一仗 特朗普急需一场“胜利” 白宫说不清怎样才算赢 美军只能倒推“胜利”标准",
             "ts": 1798526927000,
             "matched": [
-              "Cuban"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗议会议长卡利巴夫：美国袭击古巴，是为了掩盖其在对伊朗战略较量中的失败",
-            "ts": 1798525220000,
-            "matched": [
-              "Cuban"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "美军突袭古巴后 一家能源勘探公司股价飙升333% 最新回应：在古巴第9区块拥有权益",
-            "ts": 1798522274000,
-            "matched": [
-              "Cuban"
+              "Cuba"
             ]
           }
         ]
@@ -219,7 +150,7 @@
       "matched_card": "cuba:cuba",
       "llm": {
         "keep": true,
-        "reason": "地缘冲突持续，具重大催化",
+        "reason": "地缘冲突升级，持续新闻催化",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -227,7 +158,7 @@
       "id": "30829",
       "title": "Democratic Presidential Nominee 2028",
       "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 1289881,
+      "vol24h": 1232177,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 679,
       "distant": true,
@@ -291,10 +222,114 @@
       "matched_card": null
     },
     {
+      "id": "259355",
+      "title": "Cuban regime falls by...?",
+      "slug": "cuban-regime-falls-in-2026",
+      "vol24h": 964306,
+      "endDate": "2028-01-01T04:59:00Z",
+      "days_left": 367,
+      "distant": true,
+      "n_markets": 5,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中177条(需>=2)",
+        "entities": [
+          "Cuban",
+          "regime",
+          "falls"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "克里姆林宫：美国总统特朗普未向俄罗斯总统普京通报袭击古巴的计划",
+            "ts": 1798536030000,
+            "matched": [
+              "Cuban"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美军空袭古巴引发盟友分歧：欧洲质疑合法性，拉美立场分化",
+            "ts": 1798528023000,
+            "matched": [
+              "Cuban"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美民主党议员：特朗普打击古巴未获国会授权 违反国际法和宪法",
+            "ts": 1798526972000,
+            "matched": [
+              "Cuban"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "古巴这一仗 特朗普急需一场“胜利” 白宫说不清怎样才算赢 美军只能倒推“胜利”标准",
+            "ts": 1798526927000,
+            "matched": [
+              "Cuban"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗议会议长卡利巴夫：美国袭击古巴，是为了掩盖其在对伊朗战略较量中的失败",
+            "ts": 1798525220000,
+            "matched": [
+              "Cuban"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "cuba:cuba",
+      "llm": {
+        "keep": true,
+        "reason": "地缘冲突重大变故且有近期催化",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "31875",
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 641261,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 679,
+      "distant": true,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中1条(需>=2)",
+        "entities": [
+          "Republican"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "特朗普长子公开批评伊朗战争：违背竞选承诺，拖累共和党中期选举",
+            "ts": 1798420713000,
+            "matched": [
+              "共和党"
+            ]
+          }
+        ],
+        "llm_kw": [
+          "共和党",
+          "2028"
+        ],
+        "llm_fallback": true
+      },
+      "existing": false,
+      "matched_card": null
+    },
+    {
       "id": "79987",
       "title": "French Presidential Election Winner",
       "slug": "next-french-presidential-election",
-      "vol24h": 729017,
+      "vol24h": 481716,
       "endDate": "2027-04-19T03:59:00Z",
       "days_left": 110,
       "distant": false,
@@ -337,7 +372,7 @@
       "id": "496496",
       "title": "Cuba leader Miguel Diaz-Canel in US custody by...?",
       "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-june-30",
-      "vol24h": 713261,
+      "vol24h": 476416,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 367,
       "distant": true,
@@ -345,7 +380,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中175条(需>=2)",
+        "reason": "CF48h具体实体命中177条(需>=2)",
         "entities": [
           "Cuba",
           "leader",
@@ -356,6 +391,15 @@
           "us"
         ],
         "hits": [
+          {
+            "level": "B",
+            "title": "克里姆林宫：美国总统特朗普未向俄罗斯总统普京通报袭击古巴的计划",
+            "ts": 1798536030000,
+            "matched": [
+              "Cuba",
+              "us"
+            ]
+          },
           {
             "level": "B",
             "title": "美军空袭古巴引发盟友分歧：欧洲质疑合法性，拉美立场分化",
@@ -388,14 +432,6 @@
               "Cuba",
               "us"
             ]
-          },
-          {
-            "level": "B",
-            "title": "美军突袭古巴后 一家能源勘探公司股价飙升333% 最新回应：在古巴第9区块拥有权益",
-            "ts": 1798522274000,
-            "matched": [
-              "Cuba"
-            ]
           }
         ]
       },
@@ -403,169 +439,46 @@
       "matched_card": "cuba:cuba",
       "llm": {
         "keep": true,
-        "reason": "涉及美古地缘冲突与军事行动，属重大地缘政治事件。",
-        "channel": "gemini/gemini-flash-lite-latest"
+        "reason": "地缘突发及国内新闻佐证多",
+        "channel": "groq/qwen3.8-27b"
       }
     },
     {
-      "id": "1487271",
-      "title": "Israel military action against Lebanon on...?",
-      "slug": "israel-military-action-against-lebanon-on-december-2026",
-      "vol24h": 700613,
+      "id": "34044",
+      "title": "Will China invade Taiwan by end of 2026?",
+      "slug": "will-china-invade-taiwan-before-2027",
+      "vol24h": 403442,
       "endDate": "2027-01-01T04:59:00Z",
       "days_left": 2,
       "distant": false,
-      "n_markets": 31,
+      "n_markets": 1,
       "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中3条(需>=2)",
-        "entities": [
-          "Israel",
-          "military",
-          "action",
-          "against",
-          "Lebanon"
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "伊朗外交部发言人巴加埃：美国和以色列针对伊朗的行动并未停止，只是改变了方式",
-            "ts": 1798450945000,
-            "matched": [
-              "以色列"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "特朗普回应以色列打击黎真主党武装参谋长：事先已被告知此次行动",
-            "ts": 1798420404000,
-            "matched": [
-              "以色列"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "以色列击杀真主党高级军事指挥官 中东紧张局势加剧",
-            "ts": 1798417174620,
-            "matched": [
-              "以色列"
-            ]
-          }
-        ],
-        "llm_kw": [
-          "以色列",
-          "黎巴嫩"
-        ],
-        "llm_fallback": true
-      },
-      "existing": true,
-      "matched_card": "iran:israel"
-    },
-    {
-      "id": "31875",
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 613942,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 679,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
       "cf": {
         "pass": false,
         "reason": "CF48h具体实体命中1条(需>=2)",
         "entities": [
-          "Republican"
+          "China",
+          "invade",
+          "Taiwan"
         ],
         "hits": [
           {
             "level": "B",
-            "title": "特朗普长子公开批评伊朗战争：违背竞选承诺，拖累共和党中期选举",
-            "ts": 1798420713000,
+            "title": "小特朗普罕见反思：中国在考虑100年后的目标 美国政客却为了赢得选举采取一些极其愚蠢的政策",
+            "ts": 1798420808000,
             "matched": [
-              "共和党"
+              "中国"
             ]
           }
         ],
         "llm_kw": [
-          "共和党",
-          "2028"
+          "中国",
+          "台湾"
         ],
         "llm_fallback": true
       },
       "existing": false,
       "matched_card": null
-    },
-    {
-      "id": "143567",
-      "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
-      "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
-      "vol24h": 484955,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 2,
-      "distant": false,
-      "n_markets": 5,
-      "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中175条(需>=2)",
-        "entities": [
-          "Miguel",
-          "Canel",
-          "leader",
-          "Cuba"
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "美军空袭古巴引发盟友分歧：欧洲质疑合法性，拉美立场分化",
-            "ts": 1798528023000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "美民主党议员：特朗普打击古巴未获国会授权 违反国际法和宪法",
-            "ts": 1798526972000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "古巴这一仗 特朗普急需一场“胜利” 白宫说不清怎样才算赢 美军只能倒推“胜利”标准",
-            "ts": 1798526927000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗议会议长卡利巴夫：美国袭击古巴，是为了掩盖其在对伊朗战略较量中的失败",
-            "ts": 1798525220000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "美军突袭古巴后 一家能源勘探公司股价飙升333% 最新回应：在古巴第9区块拥有权益",
-            "ts": 1798522274000,
-            "matched": [
-              "Cuba"
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "cuba:cuba",
-      "llm": {
-        "keep": true,
-        "reason": "地缘冲突及政权变动",
-        "channel": "groq/qwen3.8-27b"
-      }
     }
   ],
   "existing_cards": [
@@ -602,124 +515,122 @@
     {
       "title": "Will Satoshi move any Bitcoin by...?",
       "slug": "will-satoshi-move-any-bitcoin-in-2026",
-      "vol24h": 383488,
+      "vol24h": 396809,
       "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 16512
+      "gap_usd": 3191
     },
     {
       "title": "Which company has best AI model end of 2026?",
       "slug": "which-company-has-best-ai-model-end-of-2026",
-      "vol24h": 381455,
+      "vol24h": 391081,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 18545
-    },
-    {
-      "title": "Will China invade Taiwan by end of 2026?",
-      "slug": "will-china-invade-taiwan-before-2027",
-      "vol24h": 378457,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 21543
-    },
-    {
-      "title": "Presidential Election Winner 2028",
-      "slug": "presidential-election-winner-2028",
-      "vol24h": 320231,
-      "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 79769
-    },
-    {
-      "title": "Will China invade Taiwan by December 31, 2027?",
-      "slug": "will-china-invade-taiwan-by-december-31-2027",
-      "vol24h": 318564,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 81436
+      "gap_usd": 8919
     },
     {
       "title": "US-Cuba effective ceasefire continues through...?",
       "slug": "us-cuba-effective-ceasefire-continues-through",
-      "vol24h": 271392,
+      "vol24h": 382194,
       "endDate": "2027-02-01T04:59:00Z",
-      "gap_usd": 128608
+      "gap_usd": 17806
     },
     {
-      "title": "Hull City AFC vs. Leeds United FC",
-      "slug": "epl-hul-lee-2026-12-29",
-      "vol24h": 262362,
-      "endDate": "2026-12-29T19:30:00Z",
-      "gap_usd": 137638
+      "title": "W15 Monastir: Ksenia Laskutova vs Yoana Moneva",
+      "slug": "itf-laskut1-moneva1-2026-12-29",
+      "vol24h": 378263,
+      "endDate": "2027-01-05T09:30:00Z",
+      "gap_usd": 21737
     },
     {
-      "title": "Israel x Iran ceasefire continues through...?",
-      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-      "vol24h": 261913,
+      "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
+      "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+      "vol24h": 371310,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 138087
+      "gap_usd": 28690
     },
     {
       "title": "Bitcoin above ___ on December 29?",
       "slug": "bitcoin-above-on-december-29-2026",
-      "vol24h": 255394,
+      "vol24h": 345957,
       "endDate": "2026-12-29T17:00:00Z",
-      "gap_usd": 144606
+      "gap_usd": 54043
     },
     {
-      "title": "Will the Iranian regime fall before 2027?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "vol24h": 240195,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 159805
+      "title": "Big Bash League: Hobart Hurricanes vs Melbourne Stars",
+      "slug": "cricbbl-hhu-mst-2026-12-29",
+      "vol24h": 271591,
+      "endDate": "2027-01-05T08:15:00Z",
+      "gap_usd": 128409
+    },
+    {
+      "title": "Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs",
+      "slug": "dota2-z10-legend1-2026-12-29",
+      "vol24h": 257785,
+      "endDate": "2026-12-29T18:00:00Z",
+      "gap_usd": 142215
+    },
+    {
+      "title": "US-Iran effective ceasefire continues through...?",
+      "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+      "vol24h": 219217,
+      "endDate": "2027-02-01T04:59:00Z",
+      "gap_usd": 180783
     }
   ],
   "whitelist_rejected": [
     {
       "title": "Pelicans vs. Raptors",
-      "vol24h": 1937168,
+      "vol24h": 1922002,
       "days_left": -1,
       "slug": "nba-nop-tor-2026-12-28"
     },
     {
       "title": "FC Porto vs. CD Nacional - More Markets",
-      "vol24h": 1758922,
+      "vol24h": 1751117,
       "days_left": -1,
       "slug": "por-por-nac-2026-12-28-more-markets"
     },
     {
       "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 928365,
+      "vol24h": 758279,
       "days_left": 2,
       "slug": "what-price-will-bitcoin-hit-before-2027"
     },
     {
       "title": "What price will Bitcoin hit in December?",
-      "vol24h": 586527,
+      "vol24h": 586314,
       "days_left": 2,
       "slug": "what-price-will-bitcoin-hit-in-december-2026"
     },
     {
       "title": "Vegas Golden Knights vs. Minnesota Wild",
-      "vol24h": 570912,
+      "vol24h": 579779,
       "days_left": -1,
       "slug": "nhl-las-min-2026-12-28"
     },
     {
       "title": "Elon Musk # tweets December 22 - December 29, 2026?",
-      "vol24h": 548914,
+      "vol24h": 578374,
       "days_left": 0,
       "slug": "elon-musk-of-tweets-december-22-december-29-2026"
+    },
+    {
+      "title": "Hull City AFC vs. Leeds United FC",
+      "vol24h": 412808,
+      "days_left": 0,
+      "slug": "epl-hul-lee-2026-12-29"
     }
   ],
   "llm_channels": {
-    "gemini/gemini-flash-lite-latest": 2,
-    "groq/qwen3.8-27b": 3
+    "groq/qwen3.8-27b": 4
   },
   "genuine_new": [],
   "stats": {
     "poly_ge_threshold": 15,
-    "after_whitelist": 9,
-    "after_cf": 8,
+    "after_whitelist": 8,
+    "after_cf": 6,
     "distant_flagged": 4,
-    "llm_keep": 5,
-    "existing_skipped": 6,
+    "llm_keep": 4,
+    "existing_skipped": 4,
     "genuine_new": 0
   }
 }
