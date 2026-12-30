@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-30 20:54:28",
+  "generated": "2026-12-31 07:39:39",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2159,
-    "generated": "2026-12-30 12:50:51"
+    "n_48h": 2150,
+    "generated": "2026-12-30 23:35:44"
   },
   "llm_fallback": {
-    "targets": 2,
-    "cache_hits": 2,
+    "targets": 1,
+    "cache_hits": 1,
     "missing": 0,
     "llm_batch_calls": 0,
     "llm_hits": 0,
     "failed": false,
-    "applied": 2
+    "applied": 1
   },
   "candidates": [
     {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1141435,
+      "vol24h": 2007155,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 28,
       "distant": false,
@@ -28,7 +28,7 @@
       "category": "macro_central",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中6条(需>=2)",
+        "reason": "CF48h具体实体命中13条(需>=2)",
         "entities": [
           "January",
           "fed"
@@ -36,40 +36,40 @@
         "hits": [
           {
             "level": "B",
-            "title": "美联储会议纪要公布前夕 现货黄金跌逾1%",
-            "ts": 1798566727327,
+            "title": "美国两年期国债收益率跌约2.1个基点，在美联储会议纪要发布后扩大跌幅",
+            "ts": 1798661781000,
             "matched": [
               "fed"
             ]
           },
           {
             "level": "B",
-            "title": "格隆汇12月29日｜美联储数据显示，12月28日，美国有效联邦基金利率为4.14%，涉及交易额980亿美元；12月24日，有效联邦基金利率为4.14%，涉及交易",
-            "ts": 1798552875350,
+            "title": "美联储会议纪要释放鹰派信号！几乎所有官员均预计2027年将继续加息",
+            "ts": 1798661026000,
             "matched": [
               "fed"
             ]
           },
           {
             "level": "B",
-            "title": "高盛：预计美联储明年将加息两次 明年底前释出即将降息的讯号",
-            "ts": 1798526366000,
+            "title": "美联储从一家交易对手那里接受了6亿美元。",
+            "ts": 1798654943000,
             "matched": [
               "fed"
             ]
           },
           {
             "level": "B",
-            "title": "特朗普炮轰美国联储会才是“头号敌人” 联储会理事：我看完就删了",
-            "ts": 1798513740000,
+            "title": "鹰派美联储将为新年债券市场定下看跌基调",
+            "ts": 1798650780000,
             "matched": [
               "fed"
             ]
           },
           {
             "level": "B",
-            "title": "美联储：12月23日当周，美国未经季节调整的外国金融商业票据未偿余额减少86亿美元",
-            "ts": 1798480862000,
+            "title": "美国股市早盘走势平稳 投资者等待美联储会议纪要",
+            "ts": 1798644068814,
             "matched": [
               "fed"
             ]
@@ -80,50 +80,153 @@
       "matched_card": "fed:fed",
       "llm": {
         "keep": true,
-        "reason": "FDO决议属核心宏观事件",
+        "reason": "央行议息会议，重大宏观事件",
         "channel": "groq/qwen3.8-27b"
       }
     },
     {
-      "id": "31875",
-      "title": "Republican Presidential Nominee 2028",
-      "slug": "republican-presidential-nominee-2028",
-      "vol24h": 859793,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 678,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
+      "id": "143691",
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "slug": "will-the-us-invade-cuba-in-2026",
+      "vol24h": 814144,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 1,
+      "distant": false,
+      "n_markets": 1,
+      "category": "geo_energy",
       "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中1条(需>=2)",
+        "pass": true,
+        "reason": "CF48h具体实体命中89条(需>=2)",
         "entities": [
-          "Republican"
+          "invade",
+          "Cuba",
+          "u.s."
         ],
         "hits": [
           {
             "level": "B",
-            "title": "特朗普空袭古巴，鲁比奥的2028年总统梦也押上了赌桌？",
-            "ts": 1798607985000,
+            "title": "格隆汇12月31日｜据Axios：两位美国官员表示，预计特朗普将于周三晚间与其国家安全团队就伊朗问题举行会议。副总统万斯、国务卿鲁比奥、国防部长赫格斯思、参谋长",
+            "ts": 1798664661554,
             "matched": [
-              "2028"
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "U.S. stocks close lower; NVIDIA falls more than 2%",
+            "ts": 1798664489000,
+            "matched": [
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "两名美国官员称，特朗普预计于周三晚间召开伊朗议题会议",
+            "ts": 1798664403000,
+            "matched": [
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "据Axios：美国官员证实特朗普政府的内阁级会议正在进行",
+            "ts": 1798662922000,
+            "matched": [
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美国两年期国债收益率跌约2.1个基点，在美联储会议纪要发布后扩大跌幅",
+            "ts": 1798661781000,
+            "matched": [
+              "u.s."
             ]
           }
-        ],
-        "llm_kw": [
-          "共和党",
-          "2028"
-        ],
-        "llm_fallback": true
+        ]
       },
-      "existing": false,
-      "matched_card": null
+      "existing": true,
+      "matched_card": "cuba:cuba",
+      "llm": {
+        "keep": false,
+        "reason": "近期新闻无入侵古巴催化",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "72347",
+      "title": "Will the Iranian regime fall before 2027?",
+      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+      "vol24h": 712439,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 1,
+      "distant": false,
+      "n_markets": 1,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中65条(需>=2)",
+        "entities": [
+          "Iranian",
+          "regime",
+          "fall"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "据伊朗媒体Fars News：伊朗革命卫队总司令顾问纳格迪表示，敌方既无力发动地面进攻，也无法在海上有效部署，军舰自战争",
+            "ts": 1798665311000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "特朗普召集伊朗议题会议，评估是否发动新一轮打击",
+            "ts": 1798664735000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "格隆汇12月31日｜据Axios：消息人士称，特朗普正在权衡未来几天是否恢复在伊朗的重大作战行动。",
+            "ts": 1798664721553,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "格隆汇12月31日｜据Axios：两位美国官员表示，预计特朗普将于周三晚间与其国家安全团队就伊朗问题举行会议。副总统万斯、国务卿鲁比奥、国防部长赫格斯思、参谋长",
+            "ts": 1798664661554,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "U.S. stocks close lower; NVIDIA falls more than 2%",
+            "ts": 1798664489000,
+            "matched": [
+              "fall"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "iran:iran",
+      "llm": {
+        "keep": true,
+        "reason": "地缘冲突持续发酵",
+        "channel": "groq/qwen3.8-27b"
+      }
     },
     {
       "id": "1633543",
       "title": "US-Cuba effective ceasefire continues through...?",
       "slug": "us-cuba-effective-ceasefire-continues-through",
-      "vol24h": 811433,
+      "vol24h": 705343,
       "endDate": "2027-03-01T04:59:00Z",
       "days_left": 60,
       "distant": false,
@@ -131,7 +234,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中117条(需>=2)",
+        "reason": "CF48h具体实体命中47条(需>=2)",
         "entities": [
           "Cuba",
           "effective",
@@ -141,44 +244,43 @@
         "hits": [
           {
             "level": "B",
-            "title": "古巴副外长：沃尔茨大使可能甚至不明白自己在联合国安理会上就古巴和胡塞武装发表了什么言论，就像一个抓住任何荒谬说辞不放的孩",
-            "ts": 1798627973000,
+            "title": "俄国防部宣布第二阶段临时停火开始",
+            "ts": 1798664961553,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "格隆汇12月31日｜乌克兰与俄罗斯之间的新年停火开始生效。",
+            "ts": 1798664541554,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+            "ts": 1798653980000,
             "matched": [
               "Cuba"
             ]
           },
           {
             "level": "B",
-            "title": "伊朗议会议长卡利巴夫：近期美国军方侵入古巴，再次公然表明美国政府无视国际法原则",
-            "ts": 1798627400000,
+            "title": "普京与特朗普在电话中讨论乌克兰和古巴",
+            "ts": 1798653753000,
+            "matched": [
+              "Cuba"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+            "ts": 1798651818000,
             "matched": [
               "Cuba",
               "us"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "两名消息人士透露，美国总统特朗普曾看到以色列情报显示古巴构成威胁",
-            "ts": 1798618389000,
-            "matched": [
-              "Cuba",
-              "us"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "特朗普空袭古巴，鲁比奥的2028年总统梦也押上了赌桌？",
-            "ts": 1798607985000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "外媒曝特朗普去年就已听取古巴无人机威胁简报，以方称海湖庄园或成袭击目标",
-            "ts": 1798598419000,
-            "matched": [
-              "Cuba"
             ]
           }
         ]
@@ -187,15 +289,153 @@
       "matched_card": "iran:ceasefire",
       "llm": {
         "keep": true,
-        "reason": "美古局势升级，地缘冲突风险",
+        "reason": "地缘冲突停火，有高层外交催化",
         "channel": "groq/qwen3.8-27b"
       }
     },
     {
-      "id": "143691",
-      "title": "Will the U.S. invade Cuba in 2026?",
-      "slug": "will-the-us-invade-cuba-in-2026",
-      "vol24h": 674149,
+      "id": "51456",
+      "title": "How many Fed rate cuts in 2026?",
+      "slug": "how-many-fed-rate-cuts-in-2026",
+      "vol24h": 598577,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 1,
+      "distant": false,
+      "n_markets": 13,
+      "category": "macro_central",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中13条(需>=2)",
+        "entities": [
+          "many",
+          "cuts",
+          "fed"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "美国两年期国债收益率跌约2.1个基点，在美联储会议纪要发布后扩大跌幅",
+            "ts": 1798661781000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美联储会议纪要释放鹰派信号！几乎所有官员均预计2027年将继续加息",
+            "ts": 1798661026000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美联储从一家交易对手那里接受了6亿美元。",
+            "ts": 1798654943000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "鹰派美联储将为新年债券市场定下看跌基调",
+            "ts": 1798650780000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美国股市早盘走势平稳 投资者等待美联储会议纪要",
+            "ts": 1798644068814,
+            "matched": [
+              "fed"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "fed:fed",
+      "llm": {
+        "keep": true,
+        "reason": "核心央行决策，当前强催化",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "1525658",
+      "title": "Israel x Iran ceasefire continues through...?",
+      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+      "vol24h": 488573,
+      "endDate": "2028-01-01T04:59:00Z",
+      "days_left": 366,
+      "distant": true,
+      "n_markets": 16,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中6条(需>=2)",
+        "entities": [
+          "Israel",
+          "Iran",
+          "ceasefire"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "俄国防部宣布第二阶段临时停火开始",
+            "ts": 1798664961553,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "格隆汇12月31日｜乌克兰与俄罗斯之间的新年停火开始生效。",
+            "ts": 1798664541554,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "克里姆林宫称俄方寻求全面解决方案而非短期停火",
+            "ts": 1798643424000,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "特朗普称俄乌将在白俄罗斯交换最后 1400 名战俘，新年停火将于莫斯科时间 12 月 31 日 0 时 01 分生效",
+            "ts": 1798554317360,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美国总统特朗普：俄乌圣诞节停火是又一个非常积极的进展",
+            "ts": 1798554165000,
+            "matched": [
+              "ceasefire"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "iran:iran",
+      "llm": {
+        "keep": false,
+        "reason": "纯远期无具体新催化",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "73130",
+      "title": "Will the U.S. invade Iran before 2027?",
+      "slug": "will-the-us-invade-iran-before-2027",
+      "vol24h": 485615,
       "endDate": "2027-01-01T04:59:00Z",
       "days_left": 1,
       "distant": false,
@@ -203,50 +443,51 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中165条(需>=2)",
+        "reason": "CF48h具体实体命中68条(需>=2)",
         "entities": [
           "invade",
-          "Cuba",
+          "Iran",
           "u.s."
         ],
         "hits": [
           {
             "level": "B",
-            "title": "古巴副外长：沃尔茨大使可能甚至不明白自己在联合国安理会上就古巴和胡塞武装发表了什么言论，就像一个抓住任何荒谬说辞不放的孩",
-            "ts": 1798627973000,
+            "title": "格隆汇12月31日｜据Axios：两位美国官员表示，预计特朗普将于周三晚间与其国家安全团队就伊朗问题举行会议。副总统万斯、国务卿鲁比奥、国防部长赫格斯思、参谋长",
+            "ts": 1798664661554,
             "matched": [
-              "Cuba"
+              "Iran",
+              "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "伊朗伊斯兰革命卫队指挥官表示，美国别无选择，只能接受失败。",
-            "ts": 1798627951000,
+            "title": "U.S. stocks close lower; NVIDIA falls more than 2%",
+            "ts": 1798664489000,
             "matched": [
               "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "伊朗革命卫队总司令瓦希迪：目前美国别无选择，只能接受失败",
-            "ts": 1798627946000,
+            "title": "两名美国官员称，特朗普预计于周三晚间召开伊朗议题会议",
+            "ts": 1798664403000,
+            "matched": [
+              "Iran",
+              "u.s."
+            ]
+          },
+          {
+            "level": "B",
+            "title": "据Axios：美国官员证实特朗普政府的内阁级会议正在进行",
+            "ts": 1798662922000,
             "matched": [
               "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "伊朗议会议长卡利巴夫：近期美国军方侵入古巴，再次公然表明美国政府无视国际法原则",
-            "ts": 1798627400000,
-            "matched": [
-              "Cuba",
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "格隆汇12月30日｜克里姆林宫：俄罗斯总统普京向美国总统特朗普致新年祝贺。",
-            "ts": 1798621496161,
+            "title": "美国两年期国债收益率跌约2.1个基点，在美联储会议纪要发布后扩大跌幅",
+            "ts": 1798661781000,
             "matched": [
               "u.s."
             ]
@@ -254,10 +495,10 @@
         ]
       },
       "existing": true,
-      "matched_card": "cuba:cuba",
+      "matched_card": "iran:iran",
       "llm": {
-        "keep": false,
-        "reason": "纯地缘猜测，无实质催化",
+        "keep": true,
+        "reason": "地缘冲突且近期有高层会议催化",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -265,7 +506,7 @@
       "id": "259355",
       "title": "Cuban regime falls by...?",
       "slug": "cuban-regime-falls-in-2026",
-      "vol24h": 577170,
+      "vol24h": 485265,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 366,
       "distant": true,
@@ -273,7 +514,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中114条(需>=2)",
+        "reason": "CF48h具体实体命中42条(需>=2)",
         "entities": [
           "Cuban",
           "regime",
@@ -282,40 +523,40 @@
         "hits": [
           {
             "level": "B",
-            "title": "古巴副外长：沃尔茨大使可能甚至不明白自己在联合国安理会上就古巴和胡塞武装发表了什么言论，就像一个抓住任何荒谬说辞不放的孩",
-            "ts": 1798627973000,
+            "title": "U.S. stocks close lower; NVIDIA falls more than 2%",
+            "ts": 1798664489000,
+            "matched": [
+              "falls"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+            "ts": 1798653980000,
             "matched": [
               "Cuban"
             ]
           },
           {
             "level": "B",
-            "title": "伊朗议会议长卡利巴夫：近期美国军方侵入古巴，再次公然表明美国政府无视国际法原则",
-            "ts": 1798627400000,
+            "title": "普京与特朗普在电话中讨论乌克兰和古巴",
+            "ts": 1798653753000,
             "matched": [
               "Cuban"
             ]
           },
           {
             "level": "B",
-            "title": "两名消息人士透露，美国总统特朗普曾看到以色列情报显示古巴构成威胁",
-            "ts": 1798618389000,
+            "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+            "ts": 1798651818000,
             "matched": [
               "Cuban"
             ]
           },
           {
             "level": "B",
-            "title": "特朗普空袭古巴，鲁比奥的2028年总统梦也押上了赌桌？",
-            "ts": 1798607985000,
-            "matched": [
-              "Cuban"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "外媒曝特朗普去年就已听取古巴无人机威胁简报，以方称海湖庄园或成袭击目标",
-            "ts": 1798598419000,
+            "title": "伊朗议会国家安全委员会成员Alaeddin Boroujerdi在会见古巴驻伊朗大使时表示，伊朗拥有数十年应对美国政策及",
+            "ts": 1798645921000,
             "matched": [
               "Cuban"
             ]
@@ -326,94 +567,25 @@
       "matched_card": "cuba:cuba",
       "llm": {
         "keep": true,
-        "reason": "近期空袭及地缘冲突催化",
+        "reason": "地缘局势有近期高层外交催化",
         "channel": "groq/qwen3.8-27b"
       }
     },
     {
-      "id": "72347",
-      "title": "Will the Iranian regime fall before 2027?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "vol24h": 521795,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 1,
-      "distant": false,
-      "n_markets": 1,
-      "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中54条(需>=2)",
-        "entities": [
-          "Iranian",
-          "regime",
-          "fall"
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "伊朗人士证实伊朗前副总统与威特科夫会晤",
-            "ts": 1798628411000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗伊斯兰革命卫队指挥官表示，美国别无选择，只能接受失败。",
-            "ts": 1798627951000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗革命卫队总司令瓦希迪：目前美国别无选择，只能接受失败",
-            "ts": 1798627946000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗格什姆岛附近海域发生爆炸",
-            "ts": 1798627673000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗议会议长卡利巴夫：近期美国军方侵入古巴，再次公然表明美国政府无视国际法原则",
-            "ts": 1798627400000,
-            "matched": [
-              "Iranian"
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "iran:iran",
-      "llm": {
-        "keep": false,
-        "reason": "远期地缘且无近期实质变动",
-        "channel": "groq/qwen3.8-27b"
-      }
-    },
-    {
-      "id": "31552",
-      "title": "Presidential Election Winner 2028",
-      "slug": "presidential-election-winner-2028",
-      "vol24h": 440268,
+      "id": "30829",
+      "title": "Democratic Presidential Nominee 2028",
+      "slug": "democratic-presidential-nominee-2028",
+      "vol24h": 412048,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 678,
       "distant": true,
       "n_markets": 128,
       "category": "policy",
       "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中1条(需>=2)",
+        "pass": true,
+        "reason": "CF48h具体实体命中5条(需>=2)",
         "entities": [
-          "Winner"
+          "Democratic"
         ],
         "hits": [
           {
@@ -423,87 +595,48 @@
             "matched": [
               "2028"
             ]
+          },
+          {
+            "level": "B",
+            "title": "财联社12月29日电，美国民主党参议员Hickenlooper致信总统特朗普，要求其就古巴相关问题作出回应",
+            "ts": 1798559520000,
+            "matched": [
+              "民主党"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美国民主党参议员Hickenlooper致信总统特朗普，要求其就古巴相关问题作出回应",
+            "ts": 1798558973000,
+            "matched": [
+              "民主党"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美民主党议员：特朗普打击古巴未获国会授权 违反国际法和宪法",
+            "ts": 1798526972000,
+            "matched": [
+              "民主党"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "特朗普赶在民主党接管国会前突击审批四大工程",
+            "ts": 1798515035000,
+            "matched": [
+              "民主党"
+            ]
           }
         ],
         "llm_kw": [
+          "民主党",
           "2028"
         ],
         "llm_fallback": true
       },
       "existing": false,
       "matched_card": null
-    },
-    {
-      "id": "73130",
-      "title": "Will the U.S. invade Iran before 2027?",
-      "slug": "will-the-us-invade-iran-before-2027",
-      "vol24h": 400523,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 1,
-      "distant": false,
-      "n_markets": 1,
-      "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中114条(需>=2)",
-        "entities": [
-          "invade",
-          "Iran",
-          "u.s."
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "伊朗伊斯兰革命卫队指挥官表示，美国别无选择，只能接受失败。",
-            "ts": 1798627951000,
-            "matched": [
-              "Iran",
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗革命卫队总司令瓦希迪：目前美国别无选择，只能接受失败",
-            "ts": 1798627946000,
-            "matched": [
-              "Iran",
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "伊朗议会议长卡利巴夫：近期美国军方侵入古巴，再次公然表明美国政府无视国际法原则",
-            "ts": 1798627400000,
-            "matched": [
-              "Iran",
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "格隆汇12月30日｜克里姆林宫：俄罗斯总统普京向美国总统特朗普致新年祝贺。",
-            "ts": 1798621496161,
-            "matched": [
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "两名消息人士透露，美国总统特朗普曾看到以色列情报显示古巴构成威胁",
-            "ts": 1798618389000,
-            "matched": [
-              "u.s."
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "iran:iran",
-      "llm": {
-        "keep": true,
-        "reason": "美伊地缘冲突高敏话题",
-        "channel": "groq/qwen3.8-27b"
-      }
     }
   ],
   "existing_cards": [
@@ -538,119 +671,149 @@
   ],
   "below_threshold": [
     {
-      "title": "NBA: 2027 Champion",
-      "slug": "nba-2027-champion",
-      "vol24h": 392834,
-      "endDate": "2027-07-01T03:59:00Z",
-      "gap_usd": 7166
-    },
-    {
-      "title": "Bitcoin above ___ on December 30?",
-      "slug": "bitcoin-above-on-december-30-2026",
-      "vol24h": 379886,
-      "endDate": "2026-12-30T17:00:00Z",
-      "gap_usd": 20114
+      "title": "Republican Presidential Nominee 2028",
+      "slug": "republican-presidential-nominee-2028",
+      "vol24h": 383977,
+      "endDate": "2028-11-08T04:59:00Z",
+      "gap_usd": 16023
     },
     {
       "title": "What price will Bitcoin hit in 2026?",
       "slug": "what-price-will-bitcoin-hit-before-2027",
-      "vol24h": 361027,
+      "vol24h": 378361,
       "endDate": "2027-01-01T05:00:00Z",
-      "gap_usd": 38973
+      "gap_usd": 21639
     },
     {
-      "title": "Democratic Presidential Nominee 2028",
-      "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 313706,
+      "title": "Wizards vs. Raptors",
+      "slug": "nba-was-tor-2026-12-30",
+      "vol24h": 376270,
+      "endDate": "2026-12-31T00:30:00Z",
+      "gap_usd": 23730
+    },
+    {
+      "title": "Celtics vs. Bulls",
+      "slug": "nba-bos-chi-2026-12-30",
+      "vol24h": 365239,
+      "endDate": "2026-12-31T01:00:00Z",
+      "gap_usd": 34761
+    },
+    {
+      "title": "Washington Capitals vs. New York Islanders",
+      "slug": "nhl-wsh-nyi-2026-12-30",
+      "vol24h": 345000,
+      "endDate": "2026-12-30T21:00:00Z",
+      "gap_usd": 55000
+    },
+    {
+      "title": "Which company has best AI model end of 2026?",
+      "slug": "which-company-has-best-ai-model-end-of-2026",
+      "vol24h": 336488,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 63512
+    },
+    {
+      "title": "Presidential Election Winner 2028",
+      "slug": "presidential-election-winner-2028",
+      "vol24h": 326495,
       "endDate": "2028-11-08T04:59:00Z",
-      "gap_usd": 86294
-    },
-    {
-      "title": "Elon Musk # tweets December 25 - January 1, 2027?",
-      "slug": "elon-musk-of-tweets-december-25-january-1-2027",
-      "vol24h": 307834,
-      "endDate": "2027-01-01T17:00:00Z",
-      "gap_usd": 92166
+      "gap_usd": 73505
     },
     {
       "title": "French Presidential Election Winner",
       "slug": "next-french-presidential-election",
-      "vol24h": 288064,
+      "vol24h": 306854,
       "endDate": "2027-04-19T03:59:00Z",
-      "gap_usd": 111936
-    },
-    {
-      "title": "Will China invade Taiwan by end of 2026?",
-      "slug": "will-china-invade-taiwan-before-2027",
-      "vol24h": 285483,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 114517
+      "gap_usd": 93146
     },
     {
       "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
       "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
-      "vol24h": 271351,
+      "vol24h": 266657,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 128649
+      "gap_usd": 133343
     },
     {
-      "title": "Buriram United vs. BG Pathum United - More Markets",
-      "slug": "tha1-bur-pau-2026-12-30-more-markets",
-      "vol24h": 241669,
-      "endDate": "2026-12-30T11:00:00Z",
-      "gap_usd": 158331
-    },
-    {
-      "title": "Elon Musk # tweets December 28 - December 30, 2026?",
-      "slug": "elon-musk-of-tweets-december-28-december-30-2026",
-      "vol24h": 208207,
-      "endDate": "2026-12-30T17:00:00Z",
-      "gap_usd": 191793
+      "title": "Will China invade Taiwan by December 31, 2027?",
+      "slug": "will-china-invade-taiwan-by-december-31-2027",
+      "vol24h": 251321,
+      "endDate": "2028-01-01T04:59:00Z",
+      "gap_usd": 148679
     }
   ],
   "whitelist_rejected": [
     {
-      "title": "Rockets vs. Lakers",
-      "vol24h": 4106571,
+      "title": "Penn State vs. Kentucky",
+      "vol24h": 2992577,
       "days_left": -1,
-      "slug": "nba-hou-lal-2026-12-29"
+      "slug": "cfb-pennst-uk-2026-12-30"
     },
     {
-      "title": "Houston vs. Oregon",
-      "vol24h": 2401789,
-      "days_left": -1,
-      "slug": "cfb-hou-ore-2026-12-29"
-    },
-    {
-      "title": "Big Bash League: Perth Scorchers vs Sydney Thunder",
-      "vol24h": 527845,
-      "days_left": 6,
-      "slug": "cricbbl-psc-sth-2026-12-30"
+      "title": "Rockets vs. Warriors",
+      "vol24h": 872702,
+      "days_left": 0,
+      "slug": "nba-hou-gsw-2026-12-30"
     },
     {
       "title": "What price will Bitcoin hit in December?",
-      "vol24h": 486661,
+      "vol24h": 692666,
       "days_left": 1,
       "slug": "what-price-will-bitcoin-hit-in-december-2026"
     },
     {
-      "title": "Which company has best AI model end of 2026?",
-      "vol24h": 410061,
+      "title": "Xi Jinping out before 2027?",
+      "vol24h": 625636,
       "days_left": 1,
-      "slug": "which-company-has-best-ai-model-end-of-2026"
+      "slug": "xi-jinping-out-before-2027"
+    },
+    {
+      "title": "NBA: 2027 Champion",
+      "vol24h": 625606,
+      "days_left": 182,
+      "slug": "nba-2027-champion"
+    },
+    {
+      "title": "76ers vs. Suns",
+      "vol24h": 559514,
+      "days_left": 0,
+      "slug": "nba-phi-phx-2026-12-30"
+    },
+    {
+      "title": "Miami (FL) vs. Utah",
+      "vol24h": 539809,
+      "days_left": 0,
+      "slug": "cfb-mia-utah-2026-12-30"
+    },
+    {
+      "title": "Pelicans vs. Pistons",
+      "vol24h": 515861,
+      "days_left": 0,
+      "slug": "nba-nop-det-2026-12-30"
+    },
+    {
+      "title": "Elon Musk # tweets December 25 - January 1, 2027?",
+      "vol24h": 448534,
+      "days_left": 1,
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027"
+    },
+    {
+      "title": "What price will Bitcoin hit on December 30?",
+      "vol24h": 402043,
+      "days_left": 0,
+      "slug": "what-price-will-bitcoin-hit-on-december-30-2026"
     }
   ],
   "llm_channels": {
-    "groq/qwen3.8-27b": 6
+    "groq/qwen3.8-27b": 8
   },
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 13,
-    "after_whitelist": 8,
-    "after_cf": 6,
+    "poly_ge_threshold": 19,
+    "after_whitelist": 9,
+    "after_cf": 9,
     "distant_flagged": 3,
-    "llm_keep": 4,
-    "existing_skipped": 6,
+    "llm_keep": 6,
+    "existing_skipped": 8,
     "genuine_new": 0
   }
 }
