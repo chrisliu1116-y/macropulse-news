@@ -72,6 +72,8 @@ def normalize(ev, q):
                             # v667 稳定身份：前端优先按 id/slug 认盘口（标题含 ? 等元字符）
                             'id': m.get('id') or '',
                             'slug': m.get('slug') or '',
+                            # v136 子市场级到期（event 级 endDate 是系列最远档，挡不住过期子市场）
+                            'end_date': str(m.get('endDate') or ''),
                             'outcomes': outs})
     days = None
     ed = ev.get('endDate') or ''

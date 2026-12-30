@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 15:35",
+  "generated": "2026-12-30 17:42",
   "cards": {
     "iran": {
       "status": "冲突升级",
@@ -586,8 +586,8 @@
       "_summary_len": 136,
       "_first_sent_len": 42,
       "metrics_plan": {
-        "plan_at": "2026-12-29 15:35",
-        "plan_status": "军事打击持续",
+        "plan_at": "2026-12-30 17:42",
+        "plan_status": "谈判博弈",
         "items": [
           {
             "type": "asset",
@@ -608,34 +608,6 @@
             "asset": "DXY"
           },
           {
-            "type": "pred",
-            "name": "12月29日前美古持续停火概率",
-            "note": "Polymarket 实时预测",
-            "pred": {
-              "q": "us-cuba effective ceasefire continues th",
-              "event": "US-Cuba effective ceasefire continues through...?",
-              "market": "US x Cuba effective ceasefire continues through December 29, 2026?",
-              "outcome": "Yes",
-              "slug": "us-cuba-effective-ceasefire-continues-through",
-              "market_id": "8102652",
-              "market_slug": "us-x-cuba-effective-ceasefire-continues-through-december-29-2026"
-            }
-          },
-          {
-            "type": "pred",
-            "name": "12月30日前美古持续停火概率",
-            "note": "Polymarket 实时预测",
-            "pred": {
-              "q": "us-cuba effective ceasefire continues th",
-              "event": "US-Cuba effective ceasefire continues through...?",
-              "market": "US x Cuba effective ceasefire continues through December 30, 2026?",
-              "outcome": "Yes",
-              "slug": "us-cuba-effective-ceasefire-continues-through",
-              "market_id": "8102653",
-              "market_slug": "us-x-cuba-effective-ceasefire-continues-through-december-30-2026"
-            }
-          },
-          {
             "type": "since",
             "name": "美古军事打击持续天数",
             "date": "2026-12-28",
@@ -643,7 +615,7 @@
             "note": "自特朗普宣布对古巴精准打击起算"
           }
         ],
-        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)+prune"
       }
     }
   },

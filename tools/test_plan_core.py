@@ -149,11 +149,15 @@ evs = [{'event': 'Fed Decision in December', 'slug': 's1', 'q': 'fed decision', 
             {'question': 'increase 25bp', 'closed': False,
              'outcomes': [{'name': 'Yes', 'price': 0.55}, {'name': 'No', 'price': 0.45}]}]},
        {'event': 'Fed Decision soon', 'slug': 's3', 'q': 'fed decision', 'end_date': '2026-12-06',
-        'days_left': 1, 'vol24h': 9999, 'closed': False, 'markets': [
+        'days_left': 0, 'vol24h': 9999, 'closed': False, 'markets': [
             {'question': 'increase', 'closed': False,
              'outcomes': [{'name': 'Yes', 'price': 0.9}]}]}]
 cs = pc.filter_candidates(evs, ['fed decision'])
-ok(all(c['days_left'] >= 2 for c in cs), '即将结算(days_left=1)的整个事件被剔除')
+ok(all(c['days_left'] >= 2 for c in cs), '即将结算(days_left=0，剩不足1天)的整个事件被剔除')
+# v674 用户口径：剩恰好 1 天保留（临近决策反而有变数）
+evs1d = [dict(evs[0]), dict(evs[1]), dict(evs[2], days_left=1)]
+cs1d = pc.filter_candidates(evs1d, ['fed decision'])
+ok(any(c['slug'] == 's3' for c in cs1d), 'days_left=1 的事件保留（v674 口径）')
 ok(all(c['p'] >= 0.05 for c in cs), '<5% 的边缘选项被剔除')
 per_ev = {}
 for c in cs:
@@ -262,6 +266,125 @@ ok(len(_del) == 1 and _del[0]['name'] == '美元指数', '本次未出现的项 
 print('【九】日期格式展开')
 ok(all(f in pc.date_forms('2026-12-09') for f in ('2026-12-09', '12月9日', '12-09')), 'date_forms 覆盖 ISO/中文/短横线')
 ok(pc.date_forms('bad') == [], '非法日期返回空')
+
+print('【十】v136 子市场级到期（2026-12-30 cuba 停火连续日期事故）')
+# ── parse_market_expiry：问句文本 → 到期日 ──
+ok(pc.parse_market_expiry('US x Cuba effective ceasefire continues through December 29, 2026?') == '2026-12-29',
+   'through December 29, 2026 → 2026-12-29')
+ok(pc.parse_market_expiry('Cuban regime falls by June 30, 2027?') == '2027-06-30', 'by June 30, 2027 → 2027-06-30')
+ok(pc.parse_market_expiry('Will the U.S. invade Cuba in 2026?') == '', '无到期日期问句 → 空')
+ok(pc.parse_market_expiry('US x Cuba ceasefire continues through December 31?') == '2026-12-31'
+   or pc.parse_market_expiry('US x Cuba ceasefire continues through January 15?') == '2027-01-15',
+   '无年份 → 未来最近该月日（12-31=今年 / 1月=明年）')
+
+# ── filter_candidates：子市场级临期闸 + 相邻到期去重 ──
+NOW = '2026-12-30T08:00:00Z'
+import time as _t
+_now_ms = int(_t.mktime(_t.strptime(NOW, '%Y-%m-%dT%H:%M:%Z'))) if False else None
+SERIES = [{
+    'event': 'US-Cuba effective ceasefire continues through...?', 'slug': 'cf', 'q': 'cuba ceasefire',
+    'end_date': '2027-03-01T04:59:00Z', 'days_left': 60, 'vol24h': 700000, 'closed': False,
+    'markets': [
+        {'question': 'US x Cuba effective ceasefire continues through December 29, 2026?', 'closed': False,
+         'volume': 900000, 'liquidity': 50000, 'end_date': '2026-12-30T04:59:00Z',
+         'outcomes': [{'name': 'Yes', 'price': 0.9935}]},          # 已过期 3 小时
+        {'question': 'US x Cuba effective ceasefire continues through December 30, 2026?', 'closed': False,
+         'volume': 900000, 'liquidity': 50000, 'end_date': '2026-12-31T04:59:00Z',
+         'outcomes': [{'name': 'Yes', 'price': 0.9715}]},          # 剩 ~0.87 天
+        {'question': 'US x Cuba effective ceasefire continues through December 31, 2026?', 'closed': False,
+         'volume': 900000, 'liquidity': 50000, 'end_date': '2027-01-01T04:59:00Z',
+         'outcomes': [{'name': 'Yes', 'price': 0.925}]},           # 剩 ~1.87 天
+        {'question': 'US x Cuba effective ceasefire continues through January 31, 2027?', 'closed': False,
+         'volume': 900000, 'liquidity': 50000, 'end_date': '2027-02-01T04:59:00Z',
+         'outcomes': [{'name': 'Yes', 'price': 0.71}]},            # 远期档
+    ]}]
+cs136 = pc.filter_candidates(SERIES, ['cuba', 'us cuba', 'ceasefire'], now_ms=None)
+ok(not any('December 29' in c['market'] for c in cs136),
+   '已过期子市场（event 级 days_left=60 挡不住）被子市场闸剔除')
+ok(not any('December 30' in c['market'] for c in cs136),
+   '剩不足 1 天的子市场被剔除（v674 口径 <1 天）')
+# 12-31 子市场剩 ~1.8 天 > min_days=1，且与 1-31 相差 31 天不去重 → 正确保留
+mdl31 = [c for c in cs136 if 'December 31' in c['market']]
+ok(len(mdl31) == 1 and mdl31[0]['m_days_left'] > 1, '12-31 子市场剩 1.8 天正常保留且带子市场剩余天数')
+far = [c for c in cs136 if 'January 31' in c['market']]
+ok(len(far) == 1 and far[0]['m_days_left'] > 2, '远期档（1-31）正常保留')
+# 相邻日期去重：12-31 与 1-2 相差 2 天 → 只保留最晚的 1-02 档
+# （关键词须与 event/market 文本真实相交，否则被 score>0 相关性闸剔除）
+NEAR = [{
+    'event': 'X continues through...?', 'slug': 'nx', 'q': 'continues through',
+    'end_date': '2027-03-01T04:59:00Z', 'days_left': 60, 'vol24h': 700000, 'closed': False,
+    'markets': [
+        {'question': 'X continues through December 31, 2026?', 'closed': False,
+         'volume': 900000, 'liquidity': 50000, 'end_date': '2027-01-01T04:59:00Z',
+         'outcomes': [{'name': 'Yes', 'price': 0.93}]},
+        {'question': 'X continues through January 2, 2027?', 'closed': False,
+         'volume': 900000, 'liquidity': 50000, 'end_date': '2027-01-03T04:59:00Z',
+         'outcomes': [{'name': 'Yes', 'price': 0.88}]},
+    ]}]
+csn = pc.filter_candidates(NEAR, ['continues through'])
+ok(sum(1 for c in csn if c['event'] == 'X continues through...?') == 1
+   and all('January 2' in c['market'] for c in csn if c['event'] == 'X continues through...?'),
+   '相邻到期（差 2 天）只保留最晚的 1-02 档')
+
+# ── validate_items：子市场级 m_days_left<2 硬拦截 ──
+C136 = [{'cand_id': 'c1', 'event': 'US-Cuba ceasefire', 'market': 'through December 29, 2026?',
+         'outcome': 'Yes', 'slug': 'cf', 'q': 'cuba', 'p': 0.99, 'days_left': 60,
+         'm_days_left': -0.13, 'vol24h': 900}]
+ok(pc.validate_items([{'type': 'pred', 'name': '12月29日前停火概率', 'cand_id': 'c1'}],
+                     C136, [], 'corpus', '2026-12-30') == [],
+   'event 级 days_left=60 但子市场已过期 → 硬拦截')
+ok(len(pc.validate_items([{'type': 'pred', 'name': '1月停火概率', 'cand_id': 'c1'}],
+                         [dict(C136[0], m_days_left=5)], [], 'corpus', '2026-12-30')) == 1,
+   '子市场剩 5 天 → 正常通过')
+
+# ── plan_needed：子市场级触发 contract-gone ──
+card136 = {'metrics_plan': {'plan_at': '2026-12-29 15:35', 'items': [
+    {'type': 'pred', 'name': '12月29日前停火概率',
+     'pred': {'q': 'cuba', 'event': 'US-Cuba ceasefire', 'market': 'through December 29, 2026?',
+              'outcome': 'Yes', 'slug': 'cf', 'market_slug': 'cf-dec-29'}}]}}
+ok(pc.plan_needed(card136, [{'slug': 'cf', 'market_slug': 'cf-dec-29', 'days_left': 60,
+                             'm_days_left': 0.5}], '2026-12-30') == 'contract-gone',
+   '子市场剩 0.5 天 → 触发重规划')
+ok(pc.plan_needed(card136, [], '2026-12-30') == 'contract-gone',
+   '候选缺席 + 问句文本已过期 → 触发重规划')
+ok(pc.plan_needed(card136, [{'slug': 'cf', 'market_slug': 'cf-dec-29', 'days_left': 60,
+                             'm_days_left': 5}], '2026-12-30') == '',
+   '子市场剩 5 天 → 不触发')
+
+# ── prune_expired_preds：零 LLM 清理 ──
+mp136 = {'plan_at': '2026-12-29 15:35', 'items': [
+    {'type': 'pred', 'name': '12月29日前停火概率',
+     'pred': {'market': 'through December 29, 2026?', 'slug': 'cf', 'market_slug': 'cf-dec-29'}},
+    {'type': 'pred', 'name': '12月30日前停火概率',
+     'pred': {'market': 'through December 30, 2026?', 'slug': 'cf', 'market_slug': 'cf-dec-30'}},
+    {'type': 'pred', 'name': '1月31日前停火概率',
+     'pred': {'market': 'through January 31, 2027?', 'slug': 'cf', 'market_slug': 'cf-jan-31'}},
+    {'type': 'fact', 'name': '打击天数', 'value': 3, 'unit': '天', 'src_quote': '持续打击3天',
+     'asof': '2026-12-28', 'ttl_days': 14},
+]}
+n, kept = pc.prune_expired_preds(mp136, [
+    {'slug': 'cf', 'market_slug': 'cf-dec-29', 'm_days_left': -0.13},
+    {'slug': 'cf', 'market_slug': 'cf-dec-30', 'm_days_left': 0.87},
+    {'slug': 'cf', 'market_slug': 'cf-jan-31', 'm_days_left': 32.8},
+], '2026-12-30')
+ok(n == 2 and [it['name'] for it in kept] == ['1月31日前停火概率', '打击天数'],
+   '过期(-0.13d)+临期(0.87d) pred 被清、远期 pred 与 fact 保留')
+n2, kept2 = pc.prune_expired_preds(mp136, [], '2026-12-30')
+ok(n2 == 1 and [it['name'] for it in kept2] == ['12月30日前停火概率', '1月31日前停火概率', '打击天数'],
+   '无候选时回退问句文本解析：仅过期日 < 今天 的被清（当天未结束不误删）')
+# v136b：当天到期 + 子市场已被候选临期闸剔（候选只剩同 event 远期档）→ 剩<1天 清掉
+n3, kept3 = pc.prune_expired_preds(mp136, [
+    {'slug': 'cf', 'market_slug': 'cf-dec-31', 'm_days_left': 1.81},   # 同 event 存活（12-31 档）
+], '2026-12-30')
+ok(n3 == 2 and [it['name'] for it in kept3] == ['1月31日前停火概率', '打击天数'],
+   '过期(-13h)+当天到期且候选缺席(event存活) 两条都清，远期与 fact 保留')
+n4, kept4 = pc.prune_expired_preds(mp136, [
+    {'slug': 'other-ev', 'market_slug': 'other-1', 'm_days_left': 5},  # event 不在候选（整体下架）
+], '2026-12-30')
+ok(n4 == 1 and [it['name'] for it in kept4] == ['12月30日前停火概率', '1月31日前停火概率', '打击天数'],
+   'event 整体不在候选时当天到期盘口不借信号误删（交给 contract-gone 触发器）')
+ok(pc.prune_expired_preds(None) == (0, []) and pc.prune_expired_preds({}) == (0, []),
+   '空方案 → (0, [])')
 
 print('')
 print(('全部通过：%d/%d' % (P, P + F)) if F == 0 else ('失败 %d 项，通过 %d 项' % (F, P)))

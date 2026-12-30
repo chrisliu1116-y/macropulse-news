@@ -43,16 +43,148 @@ def date_forms(iso):
             '%d-%d' % (mo, d), '%02d-%02d' % (mo, d), '%d/%d' % (mo, d)]
 
 
+# ---- v136【子市场级到期】2026-12-30 截图事故：cuba 卡同时挂着
+# 「12月29日前停火概率」（已过期）与「12月30日前」（剩不足 1 天）两条 Polymarket。
+# 根因：days_left 只在 **event 级**计算 —— 「...continues through...?」系列 event
+# 的 endDate 是最远子市场（2027-03-01，days_left=60），三道闸（候选 min_days /
+# 校验 <2 / 触发器 ≤1）对**子市场**的到期完全不设防；Gamma 子市场结算有延迟
+# （过期 4 小时仍 closed=false、价格照报），前端只会照显示。
+# 修法：给子市场补到期维度（Gamma market 自带 endDate，问句文本解析兜底），
+# 四处闸全部升级到子市场级；另加每班零 LLM 清理兜底。全部通用语义，无个案词。 ----
+
+_MONTH_DAYS = {
+    'january': 1, 'february': 2, 'march': 3, 'april': 4, 'may': 5, 'june': 6,
+    'july': 7, 'august': 8, 'september': 9, 'october': 10, 'november': 11, 'december': 12,
+}
+_EXPIRY_RE = re.compile(
+    r'\b(?:through|before|by|until|on)\s+'
+    r'((january|february|march|april|may|june|july|august|september|october|november|december)'
+    r'\s+(\d{1,2})(?:,?\s*(\d{4}))?|(\d{1,2})\s+'
+    r'(january|february|march|april|may|june|july|august|september|october|november|december)'
+    r'(?:,?\s*(\d{4}))?)',
+    re.IGNORECASE)
+
+
+def parse_market_expiry(text):
+    """从 Polymarket 子市场问句解析到期日 → 'YYYY-MM-DD'；解析不出返回 ''。
+
+    语义口径：through/before/by/until/on + 日期 =「该日期全天结束前」，
+    过期判定 = 到期日 < 今天（当天仍算未过期）。年份缺省时按「未来最近的
+    该月日」推断（避免 12 月规划 1 月盘口被误判成同年 1 月已过期）。
+    """
+    m = _EXPIRY_RE.search(str(text or ''))
+    if not m:
+        return ''
+    import datetime as _dt
+    today = _dt.date.today()
+    if m.group(2):                       # December 29, 2026
+        mo = _MONTH_DAYS[m.group(2).lower()]
+        d = int(m.group(3))
+        y = int(m.group(4)) if m.group(4) else None
+    else:                                # 29 December 2026
+        d = int(m.group(5))
+        mo = _MONTH_DAYS[m.group(6).lower()]
+        y = int(m.group(7)) if m.group(7) else None
+    if y is None:
+        y = today.year
+        try:
+            if _dt.date(y, mo, d) < today:
+                y += 1                   # 无年份且已过 → 视为明年
+        except ValueError:
+            return ''
+    try:
+        return _dt.date(y, mo, d).isoformat()
+    except ValueError:
+        return ''
+
+
+def days_left_from_iso(iso, now_ms=None):
+    """ISO endDate（UTC）→ 剩余天数（float，可为负）；解析失败返回 None。"""
+    s = _s(iso)
+    if not s:
+        return None
+    import datetime as _dt
+    try:
+        edt = _dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+        if edt.tzinfo is None:
+            edt = edt.replace(tzinfo=_dt.timezone.utc)
+        now = _dt.datetime.fromtimestamp((now_ms / 1000.0) if now_ms else 0,
+                                         _dt.timezone.utc) if now_ms else _dt.datetime.now(_dt.timezone.utc)
+        return (edt - now).total_seconds() / 86400.0
+    except Exception:
+        return None
+
+
+def prune_expired_preds(mp, cands=None, today='', now_ms=None):
+    """v136 零 LLM 过期清理：对存量 metrics_plan.items 直接剔除
+    「子市场到期已过 / 剩余不足 1 天」的 pred，返回 (删除数, 新 items)。
+
+    判定优先级：候选清单里按 market_slug 精确匹配的 m_days_left（精确到小时）
+    → 问句文本 parse_market_expiry（日粒度，仅判已过期）。cands / 文本都拿不到
+    到期维度的 pred 不动（宁缺勿误删）。
+    """
+    items = ((mp or {}).get('items') or [])
+    if not items:
+        return 0, items
+    cmap_m = {}
+    slugs_alive = set()
+    for c in (cands or []):
+        if isinstance(c, dict) and c.get('market_slug'):
+            cmap_m[_s(c['market_slug'])] = c
+        if isinstance(c, dict) and c.get('slug'):
+            slugs_alive.add(_s(c['slug']))
+    kept, dropped = [], 0
+    for it in items:
+        if not isinstance(it, dict) or it.get('type') != 'pred':
+            kept.append(it)
+            continue
+        pd = it.get('pred') or {}
+        mdl = None
+        c = cmap_m.get(_s(pd.get('market_slug')))
+        if c is not None:
+            mdl = c.get('m_days_left')
+        if mdl is None:
+            exp = parse_market_expiry(pd.get('market'))
+            today_s = _s(today)
+            if exp and today_s:
+                # _days_between(d1=exp, d2=today) 返回 today−exp：>0 = 到期日已过
+                if _days_between(exp, today_s) > 0:
+                    dropped += 1             # 文本口径：到期日 < 今天 = 全天已结束
+                    continue
+                # v136b 当天到期 + 子市场缺席于候选 + 所在 event 仍存活
+                # = 已被子市场临期闸（<1 天）剔出候选 → 用户口径「小于一天拿掉」。
+                # 纯文本无小时粒度，借候选缺席信号补当天到期盘口的判定。
+                if (_days_between(exp, today_s) == 0
+                        and _s(pd.get('slug')) in slugs_alive
+                        and _s(pd.get('market_slug')) not in cmap_m):
+                    dropped += 1
+                    continue
+            kept.append(it)
+            continue
+        try:
+            if float(mdl) < 1.0:         # 剩不足 1 天（含已过期负值）
+                dropped += 1
+                continue
+        except (TypeError, ValueError):
+            kept.append(it)
+            continue
+        kept.append(it)
+    return dropped, kept
+
+
+
 def date_in_corpus(iso, corpus):
     return any(f and f in (corpus or '') for f in date_forms(iso))
 
 
 def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
-                      max_per_card=12, min_days=1, min_market_vol=500):
+                      max_per_card=12, min_days=1, min_market_vol=500, now_ms=None):
     # 【v674 · 2026-12-09 用户口径】min_days 2→1：原先剩 <2 天的合约就剔除，
     # 导致 FOMC 当天（剩 0.7 天）的 12 月加息合约消失。用户明确「临近决策反而
     # 有变数，小于一天的时候再拿掉，除非合约本身不存在」——改为剩 >=1 天保留，
     # <1 天才剔除；closed=true（合约不存在/已结算）仍由下方第一道闸剔除。
+    # 【v136】min_days 闸升级到**子市场级**：event 级 days_left 对「through/by
+    # 系列」恒为最远子市场的剩余天数（几十天），过期子市场挡不住。
     """Gamma 事件 → 候选清单（cand_id 就是给 LLM 选的编号）。
 
     选法（关键）：每个子市场优先取**肯定面（Yes）**的概率，代表「该事件发生」；
@@ -71,6 +203,11 @@ def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
         rows = []
         for m in (ev.get('markets') or []):
             if m.get('closed'):
+                continue
+            # v136 子市场级临期闸：Gamma market 自带 endDate；无该字段（旧构造/
+            # 单测）不拦，回退 event 级判断
+            _mdl = days_left_from_iso(m.get('end_date'), now_ms=now_ms) if isinstance(m, dict) else None
+            if _mdl is not None and _mdl < min_days:
                 continue
             outs = []
             for o in (m.get('outcomes') or []):
@@ -106,6 +243,8 @@ def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
                              # 前端优先按 market_id → market_slug 认盘口，从根上避免
                              # 「2027? 的 ? 让 7 可选 → 选到 2026」这类年份错配。
                              'market_id': m.get('id'), 'market_slug': m.get('slug'),
+                             # v136 子市场到期维度（NULL=问句无日期，回退 event 级）
+                             'm_days_left': _mdl, 'm_end': _s(m.get('end_date')),
                              'p': round(p, 4), 'end_date': ev.get('end_date'),
                              'days_left': days, 'vol24h': ev.get('vol24h') or 0})
         rows.sort(key=lambda r: -r['p'])
@@ -118,6 +257,27 @@ def filter_candidates(events, keywords, min_p=0.05, max_p=0.99, max_per_event=2,
 
     # 只保留与该卡关键词真正相关的行：否则高成交池里的比特币/大选等会白占位置
     picked = [r for r in picked if score(r) > 0]
+
+    # v136【相邻到期去重】同一 event 的连续日期子市场（如 through Dec 29 / Dec 30）
+    # 只保留到期最晚的一个 —— 用户 2026-12-30 口径：「两个连续日期的合约完全没
+    # 必要都列出来，又不是什么特殊节点」。相邻=到期差 ≤2 天（跨年/周末相邻日
+    # 也覆盖）；远期多档（1月/3月/6月…）不受影响。仅对能解析出子市场到期的行生效。
+    _by_ev = {}
+    for r in picked:
+        _by_ev.setdefault(_s(r.get('event')), []).append(r)
+    _drop = set()
+    for _ev, _rows in _by_ev.items():
+        _dl = [(r.get('m_days_left'), i) for i, r in enumerate(_rows)
+               if isinstance(r.get('m_days_left'), (int, float))]
+        if len(_dl) < 2:
+            continue
+        _dl.sort(key=lambda x: -x[0])
+        _best = _dl[0][1]
+        for _v, _i in _dl[1:]:
+            if _dl[0][0] - _v <= 2:
+                _drop.add(id(_rows[_i]))
+    picked = [r for r in picked if id(r) not in _drop]
+
     picked.sort(key=lambda r: (-score(r), -(r.get('vol24h') or 0), -r['p']))
     out = []
     for i, r in enumerate(picked[:max_per_card], 1):
@@ -181,6 +341,10 @@ def validate_items(items, cands, asset_wl, corpus, today, prev_plan=None):
                 continue                                  # 编造的编号 → 丢
             if c.get('days_left') is not None and c['days_left'] < 2:
                 continue                                  # 用户意见 4：即将结算硬拦截
+            # v136 子市场级即将结算硬拦截：event 级 days_left 对「through/by 系列」
+            # 恒为几十天，挡不住「12月29日前」这种已过期/临期子市场
+            if c.get('m_days_left') is not None and c['m_days_left'] < 2:
+                continue
             _pred = {'q': c.get('q'), 'event': c.get('event'),
                      'market': c.get('market'), 'outcome': c.get('outcome'),
                      'slug': c.get('slug')}
@@ -326,12 +490,16 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
 
     # ② 合约下架 或 剩余 <=1 天
     cmap = {}
+    cmap_m = {}                            # v136：market_slug → 候选（子市场级判定）
     for c in (cands or []):
         if isinstance(c, dict) and c.get('slug'):
             cmap[c['slug']] = c
+        if isinstance(c, dict) and c.get('market_slug'):
+            cmap_m[c['market_slug']] = c
     for it in items:
         if isinstance(it, dict) and it.get('type') == 'pred':
-            sl = ((it.get('pred') or {}).get('slug'))
+            pd = it.get('pred') or {}
+            sl = pd.get('slug')
             if not sl:
                 continue
             c = cmap.get(sl)
@@ -344,6 +512,27 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
                         return 'contract-gone'
                 except (TypeError, ValueError):
                     pass
+            # v136 子市场级触发：候选里按 market_slug 精确匹配的 m_days_left；
+            # 候选缺席（被子市场闸剔除）时回退问句文本解析——已过期即触发重规划
+            _c = cmap_m.get(_s(pd.get('market_slug')))
+            if _c is not None:
+                _mdl = _c.get('m_days_left')
+                if _mdl is not None:
+                    try:
+                        if float(_mdl) <= 1:
+                            return 'contract-gone'
+                    except (TypeError, ValueError):
+                        pass
+            else:
+                _exp = parse_market_expiry(pd.get('market'))
+                # _days_between(d1=exp, d2=today) 返回 today−exp：>0 = 已过期
+                if _exp and _days_between(_exp, _s(today)) > 0:
+                    return 'contract-gone'
+                # v136b 当天到期 + 子市场缺席于候选 + event 存活 → 已被临期闸剔
+                if (_exp and _days_between(_exp, _s(today)) == 0
+                        and _s(pd.get('market_slug')) not in cmap_m
+                        and any(_s(_c.get('slug')) == _s(pd.get('slug')) for _c in (cands or []))):
+                    return 'contract-gone'
 
     # ③ 静态事实过期
     for it in items:

@@ -209,6 +209,8 @@ def main():
     ap.add_argument('--from-json', default='', help='离线：{card_id:{"items":[...]}}，替代 LLM')
     ap.add_argument('--allow-stale', action='store_true',
                     help='允许基于过期数据写盘（默认拒绝，防把旧档整文件覆盖推上云）')
+    ap.add_argument('--prune-only', action='store_true',
+                    help='v136：只跑零 LLM 过期 pred 清理并写盘，不调 LLM')
     a = ap.parse_args()
 
     today = a.today or bj_now().strftime('%Y-%m-%d')
@@ -254,10 +256,34 @@ def main():
         if card.get('archived') or card.get('dormant'):
             print('[%s] SKIP archived/dormant' % cid)
             continue
+        # v136【零 LLM 过期清理 · 2026-12-30 用户拍板】先删已过期/剩不足 1 天的
+        # pred 子市场（29 号停火盘口过期 4 小时还挂在卡上），再判是否需要重规划。
+        # 纯规则、确定性、不烧 LLM；删完 items 空了自然触发 no-plan 重规划。
+        _mp = card.get('metrics_plan') or {}
+        _np, _kept = plan_core.prune_expired_preds(_mp, cands_all.get(cid) or [], today)
+        _pred_gone = False
+        if _np:
+            _pred_gone = _np > 0 and not any(
+                isinstance(it, dict) and it.get('type') == 'pred' for it in _kept)
+            # v677 同款纪律：items 变了也必须刷新检查戳，否则前端角标停在旧通道
+            card['metrics_plan'] = dict(_mp, items=_kept,
+                                        plan_at=bj_now().strftime('%Y-%m-%d %H:%M'),
+                                        plan_status=str(card.get('status') or ''),
+                                        model_channel=str(_mp.get('model_channel') or '') + '+prune')
+            print('[%s] 零LLM清理过期/临期 pred %d 条（剩 %d 项）' % (cid, _np, len(_kept)))
+            touched += 1
         cands = cands_all.get(cid) or []
-        why = plan_core.plan_needed(card, cands, today, is_weekly=is_weekly, force=a.force)
+        # pred 被清空后 plan_needed 对 asset/fact 不做候选校验、不会因「无 pred」
+        # 触发 —— 这里显式补触发，让下一班 LLM 重新规划补上未过期的盘口
+        why = plan_core.plan_needed(card, cands, today, is_weekly=is_weekly,
+                                    force=a.force or _pred_gone)
+        if _pred_gone and not why:
+            why = 'contract-gone'
         if not why:
             print('[%s] 不触发（方案完整）' % cid)
+            continue
+        if a.prune_only:
+            # v136：只做过期清理并写盘，不调 LLM（本地应急 / 单卡验证）
             continue
         corpus_text, plain = build_corpus(cid, news_map, pool, card, today, now_ms)
         prompt = build_user_prompt(tpl, today, cfg.get('title') or card.get('title') or cid,
