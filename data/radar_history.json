@@ -13785,5 +13785,188 @@
    }
   ],
   "llm_reject": []
+ },
+ {
+  "at": "2026-12-30 20:54:28",
+  "week": "2026-W53",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 13,
+   "after_whitelist": 8,
+   "after_cf": 6,
+   "distant_flagged": 3,
+   "llm_keep": 4,
+   "existing_skipped": 6,
+   "genuine_new": 0
+  },
+  "llm_channels": {
+   "groq/qwen3.8-27b": 6
+  },
+  "cf_n_48h": 2159,
+  "existing_cards": 7,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 392834,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 7166
+   },
+   {
+    "title": "Bitcoin above ___ on December 30?",
+    "slug": "bitcoin-above-on-december-30-2026",
+    "vol24h": 379886,
+    "endDate": "2026-12-30T17:00:00Z",
+    "gap_usd": 20114
+   },
+   {
+    "title": "What price will Bitcoin hit in 2026?",
+    "slug": "what-price-will-bitcoin-hit-before-2027",
+    "vol24h": 361027,
+    "endDate": "2027-01-01T05:00:00Z",
+    "gap_usd": 38973
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 313706,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 86294
+   },
+   {
+    "title": "Elon Musk # tweets December 25 - January 1, 2027?",
+    "slug": "elon-musk-of-tweets-december-25-january-1-2027",
+    "vol24h": 307834,
+    "endDate": "2027-01-01T17:00:00Z",
+    "gap_usd": 92166
+   },
+   {
+    "title": "French Presidential Election Winner",
+    "slug": "next-french-presidential-election",
+    "vol24h": 288064,
+    "endDate": "2027-04-19T03:59:00Z",
+    "gap_usd": 111936
+   },
+   {
+    "title": "Will China invade Taiwan by end of 2026?",
+    "slug": "will-china-invade-taiwan-before-2027",
+    "vol24h": 285483,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 114517
+   },
+   {
+    "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
+    "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+    "vol24h": 271351,
+    "endDate": "2027-01-01T04:59:00Z",
+    "gap_usd": 128649
+   },
+   {
+    "title": "Buriram United vs. BG Pathum United - More Markets",
+    "slug": "tha1-bur-pau-2026-12-30-more-markets",
+    "vol24h": 241669,
+    "endDate": "2026-12-30T11:00:00Z",
+    "gap_usd": 158331
+   },
+   {
+    "title": "Elon Musk # tweets December 28 - December 30, 2026?",
+    "slug": "elon-musk-of-tweets-december-28-december-30-2026",
+    "vol24h": 208207,
+    "endDate": "2026-12-30T17:00:00Z",
+    "gap_usd": 191793
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Rockets vs. Lakers",
+    "vol24h": 4106571,
+    "days_left": -1,
+    "slug": "nba-hou-lal-2026-12-29"
+   },
+   {
+    "title": "Houston vs. Oregon",
+    "vol24h": 2401789,
+    "days_left": -1,
+    "slug": "cfb-hou-ore-2026-12-29"
+   },
+   {
+    "title": "Big Bash League: Perth Scorchers vs Sydney Thunder",
+    "vol24h": 527845,
+    "days_left": 6,
+    "slug": "cricbbl-psc-sth-2026-12-30"
+   },
+   {
+    "title": "What price will Bitcoin hit in December?",
+    "vol24h": 486661,
+    "days_left": 1,
+    "slug": "what-price-will-bitcoin-hit-in-december-2026"
+   },
+   {
+    "title": "Which company has best AI model end of 2026?",
+    "vol24h": 410061,
+    "days_left": 1,
+    "slug": "which-company-has-best-ai-model-end-of-2026"
+   }
+  ],
+  "cf_failed": [
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "vol24h": 859793,
+    "reason": "CF48h具体实体命中1条(需>=2)"
+   },
+   {
+    "title": "Presidential Election Winner 2028",
+    "vol24h": 440268,
+    "reason": "CF48h具体实体命中1条(需>=2)"
+   }
+  ],
+  "dup": [
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1141435,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "US-Cuba effective ceasefire continues through...?",
+    "vol24h": 811433,
+    "matched": "iran:ceasefire"
+   },
+   {
+    "title": "Will the U.S. invade Cuba in 2026?",
+    "vol24h": 674149,
+    "matched": "cuba:cuba"
+   },
+   {
+    "title": "Cuban regime falls by...?",
+    "vol24h": 577170,
+    "matched": "cuba:cuba"
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "vol24h": 521795,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Will the U.S. invade Iran before 2027?",
+    "vol24h": 400523,
+    "matched": "iran:iran"
+   }
+  ],
+  "llm_reject": [
+   {
+    "title": "Will the U.S. invade Cuba in 2026?",
+    "vol24h": 674149,
+    "reason": "纯地缘猜测，无实质催化",
+    "channel": "groq/qwen3.8-27b"
+   },
+   {
+    "title": "Will the Iranian regime fall before 2027?",
+    "vol24h": 521795,
+    "reason": "远期地缘且无近期实质变动",
+    "channel": "groq/qwen3.8-27b"
+   }
+  ]
  }
 ]
