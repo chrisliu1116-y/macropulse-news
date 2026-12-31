@@ -217,6 +217,18 @@ ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': 
     {'type': 'fact', 'asof': '2026-11-01', 'ttl_days': 7}]}}, CANDS, TODAY) == 'fact-expired', '事实过期 → 触发')
 ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
     {'type': 'asset', 'name': 'DXY'}]}}, CANDS, TODAY) == '', '有候选但无 pred → 不触发（v678：不自动补，等周一）')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'asset', 'name': 'DXY'}], 'model_channel': 'gemini/x+prune'}}, CANDS, TODAY) == 'pred-empty',
+   'v137 pred清空 + +prune 通道标记 + 有候选 → 触发 pred-empty 重规划')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'asset', 'name': 'DXY'}], 'pred_pruned': True}}, CANDS, TODAY) == 'pred-empty',
+   'v137 pred_pruned=True + 有候选 → 触发 pred-empty')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'asset', 'name': 'DXY'}], 'pred_pruned': True}}, [], TODAY) == '',
+   'v137 pred_pruned 但无候选 → 不触发（防空转）')
+ok(pc.plan_needed({'status': 'x', 'metrics_plan': {'plan_status': 'x', 'items': [
+    {'type': 'pred', 'pred': {'slug': 'fed-dec-1'}}], 'model_channel': 'x+prune'}}, CANDS, TODAY) == '',
+   'v137 有 pred + prune 标记 → 不因 pred-empty 触发')
 wm = {'status': 'x', 'metrics_plan': {'plan_at': '2026-11-25 07:40', 'plan_status': 'x',
       'items': [{'type': 'asset', 'name': 'DXY'}]}}
 ok(pc.plan_needed(wm, [], '2026-12-01', is_weekly=True) == 'weekly', '跨周 → 周一触发')

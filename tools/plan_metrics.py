@@ -266,10 +266,15 @@ def main():
             _pred_gone = _np > 0 and not any(
                 isinstance(it, dict) and it.get('type') == 'pred' for it in _kept)
             # v677 同款纪律：items 变了也必须刷新检查戳，否则前端角标停在旧通道
-            card['metrics_plan'] = dict(_mp, items=_kept,
-                                        plan_at=bj_now().strftime('%Y-%m-%d %H:%M'),
-                                        plan_status=str(card.get('status') or ''),
-                                        model_channel=str(_mp.get('model_channel') or '') + '+prune')
+            _mp_new = dict(_mp, items=_kept,
+                           plan_at=bj_now().strftime('%Y-%m-%d %H:%M'),
+                           plan_status=str(card.get('status') or ''),
+                           model_channel=str(_mp.get('model_channel') or '') + '+prune')
+            # v137【pred 清空状态标记】pred 全被清空时落持久标记，供后续班次 plan_needed
+            # 在「同轮没东西可删」时仍能识别 pred 空缺并触发 LLM 重规划（不依赖当轮事件）
+            if _pred_gone:
+                _mp_new['pred_pruned'] = True
+            card['metrics_plan'] = _mp_new
             print('[%s] 零LLM清理过期/临期 pred %d 条（剩 %d 项）' % (cid, _np, len(_kept)))
             touched += 1
         cands = cands_all.get(cid) or []

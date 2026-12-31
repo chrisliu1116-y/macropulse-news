@@ -488,6 +488,16 @@ def plan_needed(card, cands, today, is_weekly=False, force=False):
     if not items:
         return 'no-plan'
 
+    # ④b v137【pred 清空自愈】零 LLM 清理把 pred 全删空后（metrics_plan 带 pred_pruned=True
+    # 或历史 +prune 通道标记），若候选池有可用盘口 → 触发重规划补新 pred。
+    # 不能只依赖「本班刚删了 pred」的同轮 _pred_gone 事件：--prune-only / 人工推清理档 /
+    # 本班 LLM 失败后，下一班看到的已是零 pred 状态，v678 的「pred-missing 不触发」会让
+    # 卡永久空缺直到下周一。仅「零 pred + 清理标记 + 有候选」才触发，避免空转。
+    _has_pred = any(isinstance(it, dict) and it.get('type') == 'pred' for it in items)
+    if (not _has_pred and cands
+            and (mp.get('pred_pruned') is True or '+prune' in _s(mp.get('model_channel')))):
+        return 'pred-empty'
+
     # ② 合约下架 或 剩余 <=1 天
     cmap = {}
     cmap_m = {}                            # v136：market_slug → 候选（子市场级判定）
