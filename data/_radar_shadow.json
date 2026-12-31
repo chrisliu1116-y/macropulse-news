@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-31 15:34:51",
+  "generated": "2026-12-31 20:54:25",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 2389,
-    "generated": "2026-12-31 07:31:08"
+    "n_48h": 2412,
+    "generated": "2026-12-31 12:50:47"
   },
   "llm_fallback": {
-    "targets": 3,
-    "cache_hits": 3,
-    "missing": 0,
-    "llm_batch_calls": 0,
-    "llm_hits": 0,
+    "targets": 5,
+    "cache_hits": 4,
+    "missing": 1,
+    "llm_batch_calls": 1,
+    "llm_hits": 1,
     "failed": false,
-    "applied": 3
+    "applied": 5
   },
   "candidates": [
     {
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1850528,
+      "vol24h": 2105413,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 27,
       "distant": false,
@@ -80,7 +80,7 @@
       "matched_card": "fed:fed",
       "llm": {
         "keep": true,
-        "reason": "央行决策且临近27天",
+        "reason": "属央行宏观决策，有近期新闻佐证",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -88,7 +88,7 @@
       "id": "1486517",
       "title": "US-Iran effective ceasefire continues through...?",
       "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-      "vol24h": 1643054,
+      "vol24h": 1890869,
       "endDate": "2027-04-01T03:59:00Z",
       "days_left": 90,
       "distant": false,
@@ -96,7 +96,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中6条(需>=2)",
+        "reason": "CF48h具体实体命中7条(需>=2)",
         "entities": [
           "Iran",
           "effective",
@@ -104,6 +104,14 @@
           "us"
         ],
         "hits": [
+          {
+            "level": "B",
+            "title": "据国际文传电讯社：俄罗斯国防部表示，俄方正严格遵守在乌克兰的停火协议，并称乌方已违反停火协议420次",
+            "ts": 1798708488000,
+            "matched": [
+              "ceasefire"
+            ]
+          },
           {
             "level": "B",
             "title": "俄乌第二轮临时停火开始生效",
@@ -135,14 +143,6 @@
             "matched": [
               "ceasefire"
             ]
-          },
-          {
-            "level": "B",
-            "title": "特朗普称俄乌将在白俄罗斯交换最后 1400 名战俘，新年停火将于莫斯科时间 12 月 31 日 0 时 01 分生效",
-            "ts": 1798554317360,
-            "matched": [
-              "ceasefire"
-            ]
           }
         ]
       },
@@ -150,147 +150,7 @@
       "matched_card": "iran:iran",
       "llm": {
         "keep": true,
-        "reason": "地缘停火属重大宏观议题",
-        "channel": "groq/qwen3.8-27b"
-      }
-    },
-    {
-      "id": "1633543",
-      "title": "US-Cuba effective ceasefire continues through...?",
-      "slug": "us-cuba-effective-ceasefire-continues-through",
-      "vol24h": 930246,
-      "endDate": "2027-03-01T04:59:00Z",
-      "days_left": 59,
-      "distant": false,
-      "n_markets": 9,
-      "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中36条(需>=2)",
-        "entities": [
-          "Cuba",
-          "effective",
-          "ceasefire",
-          "us"
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "古巴空袭考验特朗普接班人！万斯保持距离，鲁比奥选择与总统紧密绑定",
-            "ts": 1798686389000,
-            "matched": [
-              "Cuba"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "俄乌第二轮临时停火开始生效",
-            "ts": 1798679855000,
-            "matched": [
-              "ceasefire"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "报道：美国中情局近期评估认为古巴无人机无法抵达美国本土",
-            "ts": 1798669731000,
-            "matched": [
-              "Cuba",
-              "us"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "俄国防部宣布第二阶段临时停火开始",
-            "ts": 1798664961553,
-            "matched": [
-              "ceasefire"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "格隆汇12月31日｜乌克兰与俄罗斯之间的新年停火开始生效。",
-            "ts": 1798664541554,
-            "matched": [
-              "ceasefire"
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "iran:ceasefire",
-      "llm": {
-        "keep": true,
-        "reason": "地缘冲突停火，有新闻佐证",
-        "channel": "groq/qwen3.8-27b"
-      }
-    },
-    {
-      "id": "143691",
-      "title": "Will the U.S. invade Cuba in 2026?",
-      "slug": "will-the-us-invade-cuba-in-2026",
-      "vol24h": 849157,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 0,
-      "distant": false,
-      "n_markets": 1,
-      "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中89条(需>=2)",
-        "entities": [
-          "invade",
-          "Cuba",
-          "u.s."
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "又退群了！美国正式退出联合国教科文组织！特朗普已宣布“退群”数十个",
-            "ts": 1798697635000,
-            "matched": [
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "美国白宫：美国总统特朗普决定终止卢旺达、南非作为《贸易法》第506A条所规定的撒哈拉以南非洲受益国资格，自2027年1月",
-            "ts": 1798688430000,
-            "matched": [
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "格隆汇12月31日｜特朗普将美国和以色列农产品关税协定延长至2027年12月31日。",
-            "ts": 1798687341097,
-            "matched": [
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "特朗普将美国和以色列农产品关税协定延长至2027年12月31日",
-            "ts": 1798687187000,
-            "matched": [
-              "u.s."
-            ]
-          },
-          {
-            "level": "B",
-            "title": "从肯尼迪到特朗普，美古之间的“90英里”成了美国总统的万能政治话术",
-            "ts": 1798686611000,
-            "matched": [
-              "u.s."
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "cuba:cuba",
-      "llm": {
-        "keep": false,
-        "reason": "远期无催化，属纯地缘押注",
+        "reason": "地缘冲突停火进展",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -298,7 +158,7 @@
       "id": "31552",
       "title": "Presidential Election Winner 2028",
       "slug": "presidential-election-winner-2028",
-      "vol24h": 746917,
+      "vol24h": 870592,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 677,
       "distant": true,
@@ -345,10 +205,10 @@
       "matched_card": null
     },
     {
-      "id": "72347",
-      "title": "Will the Iranian regime fall before 2027?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-      "vol24h": 731272,
+      "id": "143691",
+      "title": "Will the U.S. invade Cuba in 2026?",
+      "slug": "will-the-us-invade-cuba-in-2026",
+      "vol24h": 862484,
       "endDate": "2027-01-01T04:59:00Z",
       "days_left": 0,
       "distant": false,
@@ -356,60 +216,132 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中67条(需>=2)",
+        "reason": "CF48h具体实体命中96条(需>=2)",
         "entities": [
-          "Iranian",
-          "regime",
-          "fall"
+          "invade",
+          "Cuba",
+          "u.s."
         ],
         "hits": [
           {
             "level": "B",
-            "title": "以色列安全内阁周四将开会讨论伊朗问题",
-            "ts": 1798697897000,
+            "title": "伊朗高级安全来源警告，另一次美国攻击将引发更大规模的战争",
+            "ts": 1798715804000,
             "matched": [
-              "Iranian"
+              "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "伊朗战前秘密部署曝光：二十多套战争预案，“110号计划”直指霍尔木兹海峡",
-            "ts": 1798697574000,
+            "title": "伊朗高级安全消息人士：美国若再次发动袭击 将陷入超地区全面战争",
+            "ts": 1798715800000,
             "matched": [
-              "Iranian"
+              "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "据以色列媒体《瓦拉新闻》：特朗普与其政府高级官员关于重启对伊朗军事行动的讨论已结束，尚未作出决定",
-            "ts": 1798694721000,
+            "title": "伊朗总统：我们此前已三次与他们（美国）坐在谈判桌前，并且一直在进行对话",
+            "ts": 1798714663000,
             "matched": [
-              "Iranian"
+              "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "布油一度涨3.5%，此前报道称特朗普考虑再度大规模打击伊朗",
-            "ts": 1798689164075,
+            "title": "伊朗总统：美国经济封锁实质上是针对伊朗民众的战争",
+            "ts": 1798713412000,
             "matched": [
-              "Iranian"
+              "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "特朗普考虑对伊朗进行新一轮攻击、美联储纪要释放加息倾向……国际黄金日线、小时线均呈净多单，美油则呈净空单，后市多空强弱如",
-            "ts": 1798684361000,
+            "title": "伊朗外长：若美国抱有诚意 结束冲突存在方案",
+            "ts": 1798713224000,
             "matched": [
-              "Iranian"
+              "u.s."
             ]
           }
         ]
       },
       "existing": true,
-      "matched_card": "iran:iran",
+      "matched_card": "cuba:cuba",
       "llm": {
         "keep": true,
-        "reason": "地缘冲突能源催化",
+        "reason": "地缘冲突风险提示",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "1633543",
+      "title": "US-Cuba effective ceasefire continues through...?",
+      "slug": "us-cuba-effective-ceasefire-continues-through",
+      "vol24h": 851598,
+      "endDate": "2027-03-01T04:59:00Z",
+      "days_left": 59,
+      "distant": false,
+      "n_markets": 9,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中37条(需>=2)",
+        "entities": [
+          "Cuba",
+          "effective",
+          "ceasefire",
+          "us"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "据国际文传电讯社：俄罗斯国防部表示，俄方正严格遵守在乌克兰的停火协议，并称乌方已违反停火协议420次",
+            "ts": 1798708488000,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗外长阿拉格齐：新年前夕美国对古巴发动的袭击，是其通过武力强加意志、无视各国人民主权政策的又一体现",
+            "ts": 1798704306000,
+            "matched": [
+              "Cuba",
+              "us"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "古巴空袭考验特朗普接班人！万斯保持距离，鲁比奥选择与总统紧密绑定",
+            "ts": 1798686389000,
+            "matched": [
+              "Cuba"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "俄乌第二轮临时停火开始生效",
+            "ts": 1798679855000,
+            "matched": [
+              "ceasefire"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "报道：美国中情局近期评估认为古巴无人机无法抵达美国本土",
+            "ts": 1798669731000,
+            "matched": [
+              "Cuba",
+              "us"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "iran:ceasefire",
+      "llm": {
+        "keep": true,
+        "reason": "美古地缘冲突重大变局",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -417,7 +349,7 @@
       "id": "1525658",
       "title": "Israel x Iran ceasefire continues through...?",
       "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-      "vol24h": 605212,
+      "vol24h": 791664,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 365,
       "distant": true,
@@ -425,13 +357,21 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中6条(需>=2)",
+        "reason": "CF48h具体实体命中7条(需>=2)",
         "entities": [
           "Israel",
           "Iran",
           "ceasefire"
         ],
         "hits": [
+          {
+            "level": "B",
+            "title": "据国际文传电讯社：俄罗斯国防部表示，俄方正严格遵守在乌克兰的停火协议，并称乌方已违反停火协议420次",
+            "ts": 1798708488000,
+            "matched": [
+              "ceasefire"
+            ]
+          },
           {
             "level": "B",
             "title": "俄乌第二轮临时停火开始生效",
@@ -463,13 +403,74 @@
             "matched": [
               "ceasefire"
             ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "iran:iran",
+      "llm": {
+        "keep": true,
+        "reason": "地缘冲突持续，停火动态关键",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "72347",
+      "title": "Will the Iranian regime fall before 2027?",
+      "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+      "vol24h": 749191,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 0,
+      "distant": false,
+      "n_markets": 1,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中89条(需>=2)",
+        "entities": [
+          "Iranian",
+          "regime",
+          "fall"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "近百名伊朗旅客滞留泰国引发美伊相互指责",
+            "ts": 1798718626000,
+            "matched": [
+              "Iranian"
+            ]
           },
           {
             "level": "B",
-            "title": "特朗普称俄乌将在白俄罗斯交换最后 1400 名战俘，新年停火将于莫斯科时间 12 月 31 日 0 时 01 分生效",
-            "ts": 1798554317360,
+            "title": "伊朗高级安全来源警告，另一次美国攻击将引发更大规模的战争",
+            "ts": 1798715804000,
             "matched": [
-              "ceasefire"
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗高级安全消息人士：美国若再次发动袭击 将陷入超地区全面战争",
+            "ts": 1798715800000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗总统：我们此前已三次与他们（美国）坐在谈判桌前，并且一直在进行对话",
+            "ts": 1798714663000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗总统周四表示，伊朗已无法再出售每天175万桶石油，而政府此前一直依赖这笔收入来资助公共支出",
+            "ts": 1798714506000,
+            "matched": [
+              "Iranian"
             ]
           }
         ]
@@ -477,77 +478,8 @@
       "existing": true,
       "matched_card": "iran:iran",
       "llm": {
-        "keep": false,
-        "reason": "远期议题且无近期具体催化",
-        "channel": "groq/qwen3.8-27b"
-      }
-    },
-    {
-      "id": "51456",
-      "title": "How many Fed rate cuts in 2026?",
-      "slug": "how-many-fed-rate-cuts-in-2026",
-      "vol24h": 579211,
-      "endDate": "2027-01-01T04:59:00Z",
-      "days_left": 0,
-      "distant": false,
-      "n_markets": 13,
-      "category": "macro_central",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中20条(需>=2)",
-        "entities": [
-          "many",
-          "cuts",
-          "fed"
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "大摩：美联储将于明年1月、3月和4月连续加息25个基点",
-            "ts": 1798698633000,
-            "matched": [
-              "fed"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "会议纪要确认美联储仍由鹰派主导，但过度紧缩风险已在上升",
-            "ts": 1798685300000,
-            "matched": [
-              "fed"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "特朗普考虑对伊朗进行新一轮攻击、美联储纪要释放加息倾向……国际黄金日线、小时线均呈净多单，美油则呈净空单，后市多空强弱如",
-            "ts": 1798684361000,
-            "matched": [
-              "fed"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "深观察｜美联储对通胀的担忧“正在加深”",
-            "ts": 1798683598000,
-            "matched": [
-              "fed"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "美联储会议纪要释放加息信号 潼关黄金盘中一度跌超3%",
-            "ts": 1798683330000,
-            "matched": [
-              "fed"
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "fed:fed",
-      "llm": {
         "keep": true,
-        "reason": "宏观央行决策，近期有纪要催化",
+        "reason": "地缘政治重大冲突风险",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -555,7 +487,7 @@
       "id": "30829",
       "title": "Democratic Presidential Nominee 2028",
       "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 578362,
+      "vol24h": 669587,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 677,
       "distant": true,
@@ -619,10 +551,123 @@
       "matched_card": null
     },
     {
+      "id": "31195",
+      "title": "Putin out as President of Russia by...?",
+      "slug": "putin-out-before-2027",
+      "vol24h": 607984,
+      "endDate": "2027-07-01T03:59:00Z",
+      "days_left": 181,
+      "distant": true,
+      "n_markets": 6,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中13条(需>=2)",
+        "entities": [
+          "Putin",
+          "Russia"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
+            "ts": 1798681996000,
+            "matched": [
+              "Putin",
+              "Russia"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "普京与特朗普进行年内第8次通话：俄美乌拟明年1月在阿布扎比再谈！",
+            "ts": 1798680709000,
+            "matched": [
+              "Putin"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+            "ts": 1798653980000,
+            "matched": [
+              "Putin"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "普京与特朗普在电话中讨论乌克兰和古巴",
+            "ts": 1798653753000,
+            "matched": [
+              "Putin"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "普京：俄罗斯寻求对乌克兰冲突的持久、全面和和平解决",
+            "ts": 1798646104000,
+            "matched": [
+              "Putin",
+              "Russia"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "ukraine:russia",
+      "llm": {
+        "keep": true,
+        "reason": "地缘核心议题，近期新闻佐证充分",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
+      "id": "79987",
+      "title": "French Presidential Election Winner",
+      "slug": "next-french-presidential-election",
+      "vol24h": 506076,
+      "endDate": "2027-04-19T03:59:00Z",
+      "days_left": 108,
+      "distant": false,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中2条(需>=2)",
+        "entities": [
+          "French",
+          "Winner"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "法媒：法国正考虑在乌克兰领空拦截俄罗斯导弹",
+            "ts": 1798643709000,
+            "matched": [
+              "法国"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "克里姆林宫发言人佩斯科夫：法国关于可能在乌克兰上空拦截俄罗斯导弹的表态是一种升级举动",
+            "ts": 1798627823000,
+            "matched": [
+              "法国"
+            ]
+          }
+        ],
+        "llm_kw": [
+          "法国"
+        ],
+        "llm_fallback": true
+      },
+      "existing": false,
+      "matched_card": null
+    },
+    {
       "id": "73130",
       "title": "Will the U.S. invade Iran before 2027?",
       "slug": "will-the-us-invade-iran-before-2027",
-      "vol24h": 483060,
+      "vol24h": 478689,
       "endDate": "2027-01-01T04:59:00Z",
       "days_left": 0,
       "distant": false,
@@ -630,7 +675,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中75条(需>=2)",
+        "reason": "CF48h具体实体命中82条(需>=2)",
         "entities": [
           "invade",
           "Iran",
@@ -639,41 +684,46 @@
         "hits": [
           {
             "level": "B",
-            "title": "又退群了！美国正式退出联合国教科文组织！特朗普已宣布“退群”数十个",
-            "ts": 1798697635000,
+            "title": "伊朗高级安全来源警告，另一次美国攻击将引发更大规模的战争",
+            "ts": 1798715804000,
             "matched": [
+              "Iran",
               "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "美国白宫：美国总统特朗普决定终止卢旺达、南非作为《贸易法》第506A条所规定的撒哈拉以南非洲受益国资格，自2027年1月",
-            "ts": 1798688430000,
+            "title": "伊朗高级安全消息人士：美国若再次发动袭击 将陷入超地区全面战争",
+            "ts": 1798715800000,
             "matched": [
+              "Iran",
               "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "格隆汇12月31日｜特朗普将美国和以色列农产品关税协定延长至2027年12月31日。",
-            "ts": 1798687341097,
+            "title": "伊朗总统：我们此前已三次与他们（美国）坐在谈判桌前，并且一直在进行对话",
+            "ts": 1798714663000,
             "matched": [
+              "Iran",
               "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "特朗普将美国和以色列农产品关税协定延长至2027年12月31日",
-            "ts": 1798687187000,
+            "title": "伊朗总统：美国经济封锁实质上是针对伊朗民众的战争",
+            "ts": 1798713412000,
             "matched": [
+              "Iran",
               "u.s."
             ]
           },
           {
             "level": "B",
-            "title": "从肯尼迪到特朗普，美古之间的“90英里”成了美国总统的万能政治话术",
-            "ts": 1798686611000,
+            "title": "伊朗外长：若美国抱有诚意 结束冲突存在方案",
+            "ts": 1798713224000,
             "matched": [
+              "Iran",
               "u.s."
             ]
           }
@@ -683,7 +733,7 @@
       "matched_card": "iran:iran",
       "llm": {
         "keep": true,
-        "reason": "重大地缘政治冲突风险属于核心宏观追踪议题",
+        "reason": "地缘政治冲突风险高，持续有实体新闻佐证",
         "channel": "gemini/gemini-flash-lite-latest"
       }
     },
@@ -691,7 +741,7 @@
       "id": "31875",
       "title": "Republican Presidential Nominee 2028",
       "slug": "republican-presidential-nominee-2028",
-      "vol24h": 418331,
+      "vol24h": 431934,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 677,
       "distant": true,
@@ -737,6 +787,136 @@
       },
       "existing": false,
       "matched_card": null
+    },
+    {
+      "id": "51456",
+      "title": "How many Fed rate cuts in 2026?",
+      "slug": "how-many-fed-rate-cuts-in-2026",
+      "vol24h": 430133,
+      "endDate": "2027-01-01T04:59:00Z",
+      "days_left": 0,
+      "distant": false,
+      "n_markets": 13,
+      "category": "macro_central",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中20条(需>=2)",
+        "entities": [
+          "many",
+          "cuts",
+          "fed"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "大摩：美联储将于明年1月、3月和4月连续加息25个基点",
+            "ts": 1798698633000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "会议纪要确认美联储仍由鹰派主导，但过度紧缩风险已在上升",
+            "ts": 1798685300000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "特朗普考虑对伊朗进行新一轮攻击、美联储纪要释放加息倾向……国际黄金日线、小时线均呈净多单，美油则呈净空单，后市多空强弱如",
+            "ts": 1798684361000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "深观察｜美联储对通胀的担忧“正在加深”",
+            "ts": 1798683598000,
+            "matched": [
+              "fed"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "美联储会议纪要释放加息信号 潼关黄金盘中一度跌超3%",
+            "ts": 1798683330000,
+            "matched": [
+              "fed"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "fed:fed",
+      "llm": {
+        "keep": false,
+        "reason": "属于远期无催化的纯宏观利率预测事件",
+        "channel": "gemini/gemini-flash-lite-latest"
+      }
+    },
+    {
+      "id": "281145",
+      "title": "Will China invade Taiwan by December 31, 2027?",
+      "slug": "will-china-invade-taiwan-by-december-31-2027",
+      "vol24h": 422667,
+      "endDate": "2028-01-01T04:59:00Z",
+      "days_left": 365,
+      "distant": true,
+      "n_markets": 1,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中4条(需>=2)",
+        "entities": [
+          "China",
+          "invade",
+          "Taiwan"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "【特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对】外交部发言人毛宁主持例行记者会，据彭博社援引知情人士",
+            "ts": 1798701514000,
+            "matched": [
+              "中国"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "驻乌克兰使馆提醒在乌中国公民元旦、春节假期加强安全防范",
+            "ts": 1798634686000,
+            "matched": [
+              "中国"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "中国政府中东问题特使翟隽会见也门驻华大使梅塔米",
+            "ts": 1798628180000,
+            "matched": [
+              "中国"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "中国代表当场驳斥美方涉古巴无端指控",
+            "ts": 1798591559000,
+            "matched": [
+              "中国"
+            ]
+          }
+        ],
+        "llm_kw": [
+          "中国",
+          "台湾"
+        ],
+        "llm_fallback": true
+      },
+      "existing": false,
+      "matched_card": null
     }
   ],
   "existing_cards": [
@@ -771,144 +951,123 @@
   ],
   "below_threshold": [
     {
-      "title": "French Presidential Election Winner",
-      "slug": "next-french-presidential-election",
-      "vol24h": 346551,
-      "endDate": "2027-04-19T03:59:00Z",
-      "gap_usd": 53449
-    },
-    {
-      "title": "Cuban regime falls by...?",
-      "slug": "cuban-regime-falls-in-2026",
-      "vol24h": 337922,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 62078
-    },
-    {
-      "title": "Putin out as President of Russia by...?",
-      "slug": "putin-out-before-2027",
-      "vol24h": 337840,
+      "title": "NBA: 2027 Champion",
+      "slug": "nba-2027-champion",
+      "vol24h": 393437,
       "endDate": "2027-07-01T03:59:00Z",
-      "gap_usd": 62160
+      "gap_usd": 6563
+    },
+    {
+      "title": "FC Felgueiras vs. CF Estrela da Amadora - More Markets",
+      "slug": "ptc-fel-eda-2026-12-31-more-markets",
+      "vol24h": 364813,
+      "endDate": "2026-12-31T11:00:00Z",
+      "gap_usd": 35187
+    },
+    {
+      "title": "How many Jensen Huang affairs will be reported by December 31?",
+      "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+      "vol24h": 322289,
+      "endDate": "2027-01-01T04:59:00Z",
+      "gap_usd": 77711
     },
     {
       "title": "What price will Bitcoin hit December 28-January 3?",
       "slug": "what-price-will-bitcoin-hit-december-28-january-3-2027",
-      "vol24h": 309856,
+      "vol24h": 310564,
       "endDate": "2027-01-04T05:00:00Z",
-      "gap_usd": 90144
+      "gap_usd": 89436
     },
     {
-      "title": "Israel x Iran ceasefire continues through...?",
-      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-      "vol24h": 295317,
-      "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 104683
-    },
-    {
-      "title": "Will China invade Taiwan by December 31, 2027?",
-      "slug": "will-china-invade-taiwan-by-december-31-2027",
-      "vol24h": 272584,
+      "title": "Cuban regime falls by...?",
+      "slug": "cuban-regime-falls-in-2026",
+      "vol24h": 309286,
       "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 127416
-    },
-    {
-      "title": "What price will Ethereum hit in December?",
-      "slug": "what-price-will-ethereum-hit-in-december-2026",
-      "vol24h": 269568,
-      "endDate": "2027-01-01T05:00:00Z",
-      "gap_usd": 130432
+      "gap_usd": 90714
     },
     {
       "title": "Will Satoshi move any Bitcoin by...?",
       "slug": "will-satoshi-move-any-bitcoin-in-2026",
-      "vol24h": 248736,
+      "vol24h": 306406,
       "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 151264
+      "gap_usd": 93594
     },
     {
-      "title": "Miguel Díaz-Canel out as leader of Cuba by...?",
-      "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
-      "vol24h": 233434,
+      "title": "Israel x Iran ceasefire continues through...?",
+      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+      "vol24h": 288785,
       "endDate": "2027-01-01T04:59:00Z",
-      "gap_usd": 166566
-    },
-    {
-      "title": "Iran leadership change by...?",
-      "slug": "iran-leadership-change-by",
-      "vol24h": 216035,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 183965
+      "gap_usd": 111215
     }
   ],
   "whitelist_rejected": [
     {
       "title": "Miami (FL) vs. Utah",
-      "vol24h": 4252468,
+      "vol24h": 4245900,
       "days_left": -1,
       "slug": "cfb-mia-utah-2026-12-30"
     },
     {
       "title": "76ers vs. Suns",
-      "vol24h": 2807858,
+      "vol24h": 2746174,
       "days_left": -1,
       "slug": "nba-phi-phx-2026-12-30"
     },
     {
       "title": "What price will Bitcoin hit in December?",
-      "vol24h": 1109870,
+      "vol24h": 1217306,
       "days_left": 0,
       "slug": "what-price-will-bitcoin-hit-in-december-2026"
     },
     {
       "title": "Xi Jinping out before 2027?",
-      "vol24h": 631488,
+      "vol24h": 855017,
       "days_left": 0,
       "slug": "xi-jinping-out-before-2027"
     },
     {
-      "title": "NBA: 2027 Champion",
-      "vol24h": 528571,
-      "days_left": 181,
-      "slug": "nba-2027-champion"
+      "title": "Big Bash League: Adelaide Strikers vs Melbourne Stars",
+      "vol24h": 668073,
+      "days_left": 6,
+      "slug": "cricbbl-ads-mst-2026-12-31"
     },
     {
-      "title": "Elon Musk # tweets December 25 - January 1, 2027?",
-      "vol24h": 466597,
-      "days_left": 1,
-      "slug": "elon-musk-of-tweets-december-25-january-1-2027"
-    },
-    {
-      "title": "What price will Bitcoin hit in 2026?",
-      "vol24h": 463772,
+      "title": "Bitcoin above ___ on December 31?",
+      "vol24h": 556487,
       "days_left": 0,
-      "slug": "what-price-will-bitcoin-hit-before-2027"
+      "slug": "bitcoin-above-on-december-31-2026"
     },
     {
       "title": "Which company has best AI model end of 2026?",
-      "vol24h": 441454,
+      "vol24h": 492937,
       "days_left": 0,
       "slug": "which-company-has-best-ai-model-end-of-2026"
     },
     {
-      "title": "Bitcoin above ___ on December 31?",
-      "vol24h": 404722,
+      "title": "What price will Bitcoin hit in 2026?",
+      "vol24h": 483283,
       "days_left": 0,
-      "slug": "bitcoin-above-on-december-31-2026"
+      "slug": "what-price-will-bitcoin-hit-before-2027"
+    },
+    {
+      "title": "Elon Musk # tweets December 25 - January 1, 2027?",
+      "vol24h": 428995,
+      "days_left": 1,
+      "slug": "elon-musk-of-tweets-december-25-january-1-2027"
     }
   ],
   "llm_channels": {
     "groq/qwen3.8-27b": 7,
-    "gemini/gemini-flash-lite-latest": 1
+    "gemini/gemini-flash-lite-latest": 2
   },
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 20,
-    "after_whitelist": 11,
-    "after_cf": 11,
-    "distant_flagged": 4,
-    "llm_keep": 6,
-    "existing_skipped": 8,
+    "poly_ge_threshold": 23,
+    "after_whitelist": 14,
+    "after_cf": 14,
+    "distant_flagged": 6,
+    "llm_keep": 8,
+    "existing_skipped": 9,
     "genuine_new": 0
   }
 }
