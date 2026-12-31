@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 10:35",
+  "generated": "2026-12-31 10:41",
   "cards": {
     "iran": {
       "status": "冲突升级",
@@ -574,17 +574,14 @@
       "created_at": "2026-12-28 16:39",
       "archived": false,
       "dormant": false,
-      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
-      "noisy_dropped": [
-        "南非民众举行集会抗议美国军事打击古巴",
-        "多轮民调显示：超半数美国人反对袭击古巴"
-      ],
+      "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)(parse-failed)",
+      "noisy_dropped": [],
       "updated": "2026-12-31 10:34",
       "_lead_truncated": false,
       "_summary_len": 174,
       "_first_sent_len": 37,
       "metrics_plan": {
-        "plan_at": "2026-12-31 10:35",
+        "plan_at": "2026-12-31 10:41",
         "plan_status": "僵持对峙",
         "items": [
           {
@@ -627,7 +624,8 @@
             "note": "自特朗普宣布对古巴精准打击起算"
           }
         ],
-        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
+        "items_unchanged": true
       }
     }
   },
