@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 07:39",
+  "generated": "2026-12-31 10:35",
   "cards": {
     "iran": {
       "status": "冲突升级",
@@ -511,7 +511,7 @@
       "icon": "⚔️",
       "title": "美古冲突",
       "cat": "事件跟踪",
-      "status": "外交僵持",
+      "status": "僵持对峙",
       "status_cls": "warn",
       "hot": 3,
       "scope": {
@@ -559,16 +559,15 @@
         "url": "https://polymarket.com/event/us-strike-on-cuba-by",
         "matched_at": "2026-12-28 16:39"
       },
-      "summary": "美古局势陷入外交僵持，古方否认存在任何对话，同时美方动武的情报依据遭到CIA及内部质疑。联合国安理会四常任理事国一致反对美方行动。古巴国家主席强调其无人机未对美构成威胁，而美媒披露动武情报或源自古巴内部人员。尽管美方延长了部分空域限制，但巴拿马航空已恢复赴古航线，国际社会及美议会对军事行动的施压持续升级。",
-      "lead": "美古局势陷入外交僵持，古方否认存在任何对话，同时美方动武的情报依据遭到CIA及内部质疑。",
-      "rest": "联合国安理会四常任理事国一致反对美方行动。古巴国家主席强调其无人机未对美构成威胁，而美媒披露动武情报或源自古巴内部人员。尽管美方延长了部分空域限制，但巴拿马航空已恢复赴古航线，国际社会及美议会对军事行动的施压持续升级。",
+      "summary": "美古局势陷入外交僵持，中情局情报质疑动武依据，美方持续延长古巴东部空域限制。古巴副外长明确否认当前存在任何谈判，指责美方意在逼迫妥协。尽管美洲国家组织与加拿大试图斡旋，但古巴国家主席对支持美方的拉美国家表示批评。目前，美内部对无人机威胁的评估存在严重分歧，中情局认为古方无人机无法抵达美国本土，多名国会议员对动武表示不满，国际社会反对声音持续高涨。",
+      "lead": "美古局势陷入外交僵持，中情局情报质疑动武依据，美方持续延长古巴东部空域限制。",
+      "rest": "古巴副外长明确否认当前存在任何谈判，指责美方意在逼迫妥协。尽管美洲国家组织与加拿大试图斡旋，但古巴国家主席对支持美方的拉美国家表示批评。目前，美内部对无人机威胁的评估存在严重分歧，中情局认为古方无人机无法抵达美国本土，多名国会议员对动武表示不满，国际社会反对声音持续高涨。",
       "facts": [
-        "古巴官方及常驻联合国代表多次否认与美国存在任何形式的谈判或对话",
-        "美媒披露CIA情报并不支持特朗普关于古巴无人机威胁的判断，动武依据真实性受质疑",
-        "联合国安理会四个常任理事国表态反对美国动武，南非等地爆发抗议集会",
-        "美国政府再次延长古巴东部部分空域的飞行限制"
+        "中情局最新评估认为古巴无人机无法抵达美国本土，动武的情报依据遭到美内部严重质疑",
+        "美国政府再次延长古巴东部部分空域的飞行限制，军事封锁态势仍在持续",
+        "古巴副外长公开否认与美方进行谈判，并批评阿根廷和哥伦比亚政府支持美方动武"
       ],
-      "progress_line": "当前态势：外交僵持，古方否认对话且美方动武情报依据遭内部质疑",
+      "progress_line": "当前态势：外交僵持且情报依据遭疑，美方持续延长空域限制",
       "auto_created": true,
       "_radar_pending": false,
       "confirmed_at": "2026-12-28 16:39",
@@ -577,24 +576,17 @@
       "dormant": false,
       "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)",
       "noisy_dropped": [
-        "两架美国航空公司飞机穿越古巴领空",
-        "巴拿马航空恢复古巴航线 首架航班抵达哈瓦那",
-        "南非民众举行集会抗议美国军事打击古巴"
+        "南非民众举行集会抗议美国军事打击古巴",
+        "多轮民调显示：超半数美国人反对袭击古巴"
       ],
-      "updated": "2026-12-31 07:39",
+      "updated": "2026-12-31 10:34",
       "_lead_truncated": false,
-      "_summary_len": 153,
-      "_first_sent_len": 43,
+      "_summary_len": 174,
+      "_first_sent_len": 37,
       "metrics_plan": {
-        "plan_at": "2026-12-30 17:42",
-        "plan_status": "谈判博弈",
+        "plan_at": "2026-12-31 10:35",
+        "plan_status": "僵持对峙",
         "items": [
-          {
-            "type": "asset",
-            "name": "布伦特原油连续",
-            "note": "地缘冲突溢价监测",
-            "asset": "BRENT"
-          },
           {
             "type": "asset",
             "name": "现货黄金",
@@ -603,9 +595,29 @@
           },
           {
             "type": "asset",
+            "name": "布伦特原油连续",
+            "note": "地缘冲突溢价监测",
+            "asset": "BRENT"
+          },
+          {
+            "type": "asset",
             "name": "美元指数",
             "note": "避险与美元流动性风向标",
             "asset": "DXY"
+          },
+          {
+            "type": "pred",
+            "name": "2027年1月初美古维持停火概率",
+            "note": "下一次关键节点预测",
+            "pred": {
+              "q": "us-cuba effective ceasefire continues th",
+              "event": "US-Cuba effective ceasefire continues through...?",
+              "market": "US x Cuba effective ceasefire continues through January 5, 2027?",
+              "outcome": "Yes",
+              "slug": "us-cuba-effective-ceasefire-continues-through",
+              "market_id": "8123291",
+              "market_slug": "us-x-cuba-effective-ceasefire-continues-through-january-5-2027"
+            }
           },
           {
             "type": "since",
@@ -615,7 +627,7 @@
             "note": "自特朗普宣布对古巴精准打击起算"
           }
         ],
-        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)+prune"
+        "model_channel": "gemini/gemini-3-flash-preview(deep)(deep-primary)"
       }
     }
   },
