@@ -14723,5 +14723,203 @@
     "channel": "groq/qwen3.8-27b"
    }
   ]
+ },
+ {
+  "at": "2027-01-01 15:34:47",
+  "week": "2026-W53",
+  "vol_threshold": 400000,
+  "error": "",
+  "stats": {
+   "poly_ge_threshold": 18,
+   "after_whitelist": 6,
+   "after_cf": 6,
+   "distant_flagged": 2,
+   "llm_keep": 3,
+   "existing_skipped": 4,
+   "genuine_new": 0
+  },
+  "llm_channels": {
+   "groq/qwen3.8-27b": 4
+  },
+  "cf_n_48h": 2308,
+  "existing_cards": 7,
+  "genuine_new": [],
+  "below_threshold": [
+   {
+    "title": "US-Cuba effective ceasefire continues through...?",
+    "slug": "us-cuba-effective-ceasefire-continues-through",
+    "vol24h": 379379,
+    "endDate": "2027-03-01T04:59:00Z",
+    "gap_usd": 20621
+   },
+   {
+    "title": "Russia military action against EU country by...?",
+    "slug": "russia-military-action-against-eu-country-byptptpt",
+    "vol24h": 305938,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 94062
+   },
+   {
+    "title": "NBA: 2027 Champion",
+    "slug": "nba-2027-champion",
+    "vol24h": 284870,
+    "endDate": "2027-07-01T03:59:00Z",
+    "gap_usd": 115130
+   },
+   {
+    "title": "Elon Musk # tweets December 29 - January 5, 2027?",
+    "slug": "elon-musk-of-tweets-december-29-january-5-2027",
+    "vol24h": 282446,
+    "endDate": "2027-01-05T17:00:00Z",
+    "gap_usd": 117554
+   },
+   {
+    "title": "Cuban regime falls by...?",
+    "slug": "cuban-regime-falls-in-2026",
+    "vol24h": 272693,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 127307
+   },
+   {
+    "title": "Will China invade Taiwan by December 31, 2027?",
+    "slug": "will-china-invade-taiwan-by-december-31-2027",
+    "vol24h": 270955,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 129045
+   },
+   {
+    "title": "UEFA Champions League: League Phase Last Place",
+    "slug": "uefa-champions-league-league-phase-last-place",
+    "vol24h": 269596,
+    "endDate": "2027-02-28T23:59:00Z",
+    "gap_usd": 130404
+   },
+   {
+    "title": "Republican Presidential Nominee 2028",
+    "slug": "republican-presidential-nominee-2028",
+    "vol24h": 264327,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 135673
+   },
+   {
+    "title": "Democratic Presidential Nominee 2028",
+    "slug": "democratic-presidential-nominee-2028",
+    "vol24h": 263858,
+    "endDate": "2028-11-08T04:59:00Z",
+    "gap_usd": 136142
+   },
+   {
+    "title": "Jensen Huang out as NVIDIA CEO again by...?",
+    "slug": "jensen-huang-out-as-nvidia-ceo-again-byptptpt",
+    "vol24h": 221371,
+    "endDate": "2028-01-01T04:59:00Z",
+    "gap_usd": 178629
+   }
+  ],
+  "whitelist_rejected": [
+   {
+    "title": "Ravens vs. Bengals",
+    "vol24h": 4797894,
+    "days_left": -1,
+    "slug": "nfl-bal-cin-2027-01-01"
+   },
+   {
+    "title": "Heat vs. Thunder",
+    "vol24h": 3547295,
+    "days_left": -1,
+    "slug": "nba-mia-okc-2026-12-31"
+   },
+   {
+    "title": "Nuggets vs. Timberwolves",
+    "vol24h": 3345422,
+    "days_left": -1,
+    "slug": "nba-den-min-2026-12-31"
+   },
+   {
+    "title": "Knicks vs. Suns",
+    "vol24h": 3313898,
+    "days_left": -1,
+    "slug": "nba-nyk-phx-2026-12-31"
+   },
+   {
+    "title": "Spurs vs. Hornets",
+    "vol24h": 3282929,
+    "days_left": -1,
+    "slug": "nba-sas-cha-2026-12-31"
+   },
+   {
+    "title": "Lakers vs. Pelicans",
+    "vol24h": 2127222,
+    "days_left": -1,
+    "slug": "nba-lal-nop-2026-12-31"
+   },
+   {
+    "title": "Bucks vs. Hawks",
+    "vol24h": 1875636,
+    "days_left": -1,
+    "slug": "nba-mil-atl-2026-12-31"
+   },
+   {
+    "title": "Nets vs. Kings",
+    "vol24h": 1568055,
+    "days_left": -1,
+    "slug": "nba-bkn-sac-2026-12-31"
+   },
+   {
+    "title": "Elon Musk # tweets December 25 - January 1, 2027?",
+    "vol24h": 1023830,
+    "days_left": 0,
+    "slug": "elon-musk-of-tweets-december-25-january-1-2027"
+   },
+   {
+    "title": "Baylor vs. Missouri",
+    "vol24h": 873563,
+    "days_left": -1,
+    "slug": "cfb-bayl-missr-2026-12-31"
+   },
+   {
+    "title": "Will Satoshi move any Bitcoin by...?",
+    "vol24h": 722750,
+    "days_left": 364,
+    "slug": "will-satoshi-move-any-bitcoin-in-2026"
+   },
+   {
+    "title": "Bitcoin above ___ on January 1?",
+    "vol24h": 416851,
+    "days_left": 0,
+    "slug": "bitcoin-above-on-january-1-2027"
+   }
+  ],
+  "cf_failed": [],
+  "dup": [
+   {
+    "title": "US-Iran effective ceasefire continues through...?",
+    "vol24h": 2799047,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Fed Decision in January?",
+    "vol24h": 1823339,
+    "matched": "fed:fed"
+   },
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 1408714,
+    "matched": "iran:iran"
+   },
+   {
+    "title": "Putin out as President of Russia by...?",
+    "vol24h": 530909,
+    "matched": "ukraine:russia"
+   }
+  ],
+  "llm_reject": [
+   {
+    "title": "Israel x Iran ceasefire continues through...?",
+    "vol24h": 1408714,
+    "reason": "佐证新闻与伊朗事件无关",
+    "channel": "groq/qwen3.8-27b"
+   }
+  ]
  }
 ]
