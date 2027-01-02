@@ -1,10 +1,10 @@
 {
-  "generated": "2027-01-02 15:34:31",
+  "generated": "2027-01-02 20:54:14",
   "mode": "SHADOW(不写生产)",
   "vol_threshold": 400000,
   "cf": {
-    "n_48h": 1600,
-    "generated": "2027-01-02 07:30:52"
+    "n_48h": 1408,
+    "generated": "2027-01-02 12:50:42"
   },
   "llm_fallback": {
     "targets": 6,
@@ -20,7 +20,7 @@
       "id": "1525658",
       "title": "Israel x Iran ceasefire continues through...?",
       "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-      "vol24h": 13036880,
+      "vol24h": 12439161,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 363,
       "distant": true,
@@ -28,7 +28,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中7条(需>=2)",
+        "reason": "CF48h具体实体命中6条(需>=2)",
         "entities": [
           "Israel",
           "Iran",
@@ -80,8 +80,8 @@
       "existing": true,
       "matched_card": "iran:iran",
       "llm": {
-        "keep": false,
-        "reason": "远期无催化，佐证少",
+        "keep": true,
+        "reason": "地缘停火动态持续，需跟踪",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -89,7 +89,7 @@
       "id": "1486517",
       "title": "US-Iran effective ceasefire continues through...?",
       "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-      "vol24h": 5051923,
+      "vol24h": 5498800,
       "endDate": "2027-04-01T03:59:00Z",
       "days_left": 88,
       "distant": false,
@@ -97,7 +97,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中7条(需>=2)",
+        "reason": "CF48h具体实体命中6条(需>=2)",
         "entities": [
           "Iran",
           "effective",
@@ -152,7 +152,7 @@
       "matched_card": "iran:iran",
       "llm": {
         "keep": true,
-        "reason": "地缘冲突核心议题",
+        "reason": "美伊停火属地缘冲突核心",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -160,7 +160,7 @@
       "id": "255195",
       "title": "Iran leadership change by...?",
       "slug": "iran-leadership-change-by",
-      "vol24h": 3018265,
+      "vol24h": 4436601,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 363,
       "distant": true,
@@ -168,7 +168,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中162条(需>=2)",
+        "reason": "CF48h具体实体命中183条(需>=2)",
         "entities": [
           "Iran",
           "leadership",
@@ -177,40 +177,40 @@
         "hits": [
           {
             "level": "B",
-            "title": "美国：伊朗暗杀计划范围不断扩大",
-            "ts": 1798870028967,
+            "title": "伊朗伊斯兰革命卫队称美国“为针对炼油厂和石化基础设施的袭击打开了大门”，回应即将到来",
+            "ts": 1798890782000,
             "matched": [
               "伊朗"
             ]
           },
           {
             "level": "B",
-            "title": "国际原子能机构：注意到伊朗原子能组织关于福尔多核设施遭袭的公开声明",
-            "ts": 1798870008000,
+            "title": "伊朗总参谋长阿卜杜拉希表示，伊朗军队正在最高领袖阿亚图拉·穆杰塔巴·哈梅内伊的领导下袭击敌人",
+            "ts": 1798890679000,
             "matched": [
               "伊朗"
             ]
           },
           {
             "level": "B",
-            "title": "国际原子能机构：正就核安全与核安保问题向伊朗核监管机构寻求信息",
-            "ts": 1798869997000,
+            "title": "据伊朗媒体2日报道，美国和以色列对伊朗霍梅因地区发动的袭击已造成4名伊朗伊斯兰革命卫队成员死亡",
+            "ts": 1798890454000,
             "matched": [
               "伊朗"
             ]
           },
           {
             "level": "B",
-            "title": "据美国有线电视新闻网2日报道，该台分析人士过去数周与美国总统特朗普进行交流后认为，特朗普视重启伊朗战事为“最后一击”，之",
-            "ts": 1798869980000,
+            "title": "伊朗少将：我们将对敌人实施致命打击",
+            "ts": 1798890430000,
             "matched": [
               "伊朗"
             ]
           },
           {
             "level": "B",
-            "title": "国际原子能机构：正寻求从伊朗核监管机构获取信息",
-            "ts": 1798869964000,
+            "title": "以色列国防军表示，已识别到从伊朗向以色列发射的导弹",
+            "ts": 1798890398000,
             "matched": [
               "伊朗"
             ]
@@ -229,7 +229,7 @@
       "id": "770451",
       "title": "Fed Decision in January?",
       "slug": "fed-decision-in-january-20260729233815502",
-      "vol24h": 1661384,
+      "vol24h": 1527277,
       "endDate": "2027-01-28T04:59:00Z",
       "days_left": 25,
       "distant": false,
@@ -237,7 +237,7 @@
       "category": "macro_central",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中9条(需>=2)",
+        "reason": "CF48h具体实体命中8条(需>=2)",
         "entities": [
           "January",
           "fed"
@@ -289,7 +289,7 @@
       "matched_card": "fed:fed",
       "llm": {
         "keep": true,
-        "reason": "央行近期决策，高关注度",
+        "reason": "美联储核心决策，近期高概率落地",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -297,7 +297,7 @@
       "id": "30829",
       "title": "Democratic Presidential Nominee 2028",
       "slug": "democratic-presidential-nominee-2028",
-      "vol24h": 1126158,
+      "vol24h": 1107224,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 675,
       "distant": true,
@@ -345,10 +345,80 @@
       "matched_card": null
     },
     {
+      "id": "1427657",
+      "title": "Will the Iranian regime fall by March 31, 2027?",
+      "slug": "will-the-iranian-regime-fall-by-march-31-2027",
+      "vol24h": 776225,
+      "endDate": "2027-04-01T03:59:00Z",
+      "days_left": 88,
+      "distant": false,
+      "n_markets": 1,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中183条(需>=2)",
+        "entities": [
+          "Iranian",
+          "regime",
+          "fall",
+          "March"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "伊朗伊斯兰革命卫队称美国“为针对炼油厂和石化基础设施的袭击打开了大门”，回应即将到来",
+            "ts": 1798890782000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗总参谋长阿卜杜拉希表示，伊朗军队正在最高领袖阿亚图拉·穆杰塔巴·哈梅内伊的领导下袭击敌人",
+            "ts": 1798890679000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "据伊朗媒体2日报道，美国和以色列对伊朗霍梅因地区发动的袭击已造成4名伊朗伊斯兰革命卫队成员死亡",
+            "ts": 1798890454000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗少将：我们将对敌人实施致命打击",
+            "ts": 1798890430000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "以色列国防军表示，已识别到从伊朗向以色列发射的导弹",
+            "ts": 1798890398000,
+            "matched": [
+              "Iranian"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "iran:iran",
+      "llm": {
+        "keep": true,
+        "reason": "伊美以冲突升级，地缘风险剧增",
+        "channel": "groq/qwen3.8-27b"
+      }
+    },
+    {
       "id": "281145",
       "title": "Will China invade Taiwan by December 31, 2027?",
       "slug": "will-china-invade-taiwan-by-december-31-2027",
-      "vol24h": 1014238,
+      "vol24h": 740421,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 363,
       "distant": true,
@@ -382,10 +452,35 @@
       "matched_card": null
     },
     {
+      "id": "31552",
+      "title": "Presidential Election Winner 2028",
+      "slug": "presidential-election-winner-2028",
+      "vol24h": 685155,
+      "endDate": "2028-11-08T04:59:00Z",
+      "days_left": 675,
+      "distant": true,
+      "n_markets": 128,
+      "category": "policy",
+      "cf": {
+        "pass": false,
+        "reason": "CF48h具体实体命中0条(需>=2)",
+        "entities": [
+          "Winner"
+        ],
+        "hits": [],
+        "llm_kw": [
+          "2028"
+        ],
+        "llm_fallback": true
+      },
+      "existing": false,
+      "matched_card": null
+    },
+    {
       "id": "259355",
       "title": "Cuban regime falls by...?",
       "slug": "cuban-regime-falls-in-2026",
-      "vol24h": 827709,
+      "vol24h": 673018,
       "endDate": "2028-01-01T04:59:00Z",
       "days_left": 363,
       "distant": true,
@@ -393,7 +488,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中17条(需>=2)",
+        "reason": "CF48h具体实体命中16条(需>=2)",
         "entities": [
           "Cuban",
           "regime",
@@ -446,102 +541,7 @@
       "matched_card": "cuba:cuba",
       "llm": {
         "keep": true,
-        "reason": "地缘冲突有近期重磅催化",
-        "channel": "groq/qwen3.8-27b"
-      }
-    },
-    {
-      "id": "31552",
-      "title": "Presidential Election Winner 2028",
-      "slug": "presidential-election-winner-2028",
-      "vol24h": 663611,
-      "endDate": "2028-11-08T04:59:00Z",
-      "days_left": 675,
-      "distant": true,
-      "n_markets": 128,
-      "category": "policy",
-      "cf": {
-        "pass": false,
-        "reason": "CF48h具体实体命中0条(需>=2)",
-        "entities": [
-          "Winner"
-        ],
-        "hits": [],
-        "llm_kw": [
-          "2028"
-        ],
-        "llm_fallback": true
-      },
-      "existing": false,
-      "matched_card": null
-    },
-    {
-      "id": "1427657",
-      "title": "Will the Iranian regime fall by March 31, 2027?",
-      "slug": "will-the-iranian-regime-fall-by-march-31-2027",
-      "vol24h": 583979,
-      "endDate": "2027-04-01T03:59:00Z",
-      "days_left": 88,
-      "distant": false,
-      "n_markets": 1,
-      "category": "geo_energy",
-      "cf": {
-        "pass": true,
-        "reason": "CF48h具体实体命中162条(需>=2)",
-        "entities": [
-          "Iranian",
-          "regime",
-          "fall",
-          "March"
-        ],
-        "hits": [
-          {
-            "level": "B",
-            "title": "美国：伊朗暗杀计划范围不断扩大",
-            "ts": 1798870028967,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "国际原子能机构：注意到伊朗原子能组织关于福尔多核设施遭袭的公开声明",
-            "ts": 1798870008000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "国际原子能机构：正就核安全与核安保问题向伊朗核监管机构寻求信息",
-            "ts": 1798869997000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "据美国有线电视新闻网2日报道，该台分析人士过去数周与美国总统特朗普进行交流后认为，特朗普视重启伊朗战事为“最后一击”，之",
-            "ts": 1798869980000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "国际原子能机构：正寻求从伊朗核监管机构获取信息",
-            "ts": 1798869964000,
-            "matched": [
-              "Iranian"
-            ]
-          }
-        ]
-      },
-      "existing": true,
-      "matched_card": "iran:iran",
-      "llm": {
-        "keep": true,
-        "reason": "地缘冲突持续，当前有重大催化",
+        "reason": "地缘重大冲突，近期美古紧张催化明显",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -549,7 +549,7 @@
       "id": "1633543",
       "title": "US-Cuba effective ceasefire continues through...?",
       "slug": "us-cuba-effective-ceasefire-continues-through",
-      "vol24h": 547057,
+      "vol24h": 547830,
       "endDate": "2027-03-01T04:59:00Z",
       "days_left": 57,
       "distant": false,
@@ -557,7 +557,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中24条(需>=2)",
+        "reason": "CF48h具体实体命中22条(需>=2)",
         "entities": [
           "Cuba",
           "effective",
@@ -612,7 +612,7 @@
       "matched_card": "iran:ceasefire",
       "llm": {
         "keep": true,
-        "reason": "地缘冲突持续，有近期新闻佐证",
+        "reason": "地缘冲突持续，有近期新闻催化",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -620,7 +620,7 @@
       "id": "699735",
       "title": "US announces end of Iranian blockade by...?",
       "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-      "vol24h": 538925,
+      "vol24h": 524730,
       "endDate": "2027-04-01T03:59:00Z",
       "days_left": 88,
       "distant": false,
@@ -628,7 +628,7 @@
       "category": "geo_energy",
       "cf": {
         "pass": true,
-        "reason": "CF48h具体实体命中162条(需>=2)",
+        "reason": "CF48h具体实体命中183条(需>=2)",
         "entities": [
           "announces",
           "Iranian",
@@ -638,8 +638,8 @@
         "hits": [
           {
             "level": "B",
-            "title": "美国：伊朗暗杀计划范围不断扩大",
-            "ts": 1798870028967,
+            "title": "伊朗伊斯兰革命卫队称美国“为针对炼油厂和石化基础设施的袭击打开了大门”，回应即将到来",
+            "ts": 1798890782000,
             "matched": [
               "Iranian",
               "us"
@@ -647,24 +647,16 @@
           },
           {
             "level": "B",
-            "title": "国际原子能机构：注意到伊朗原子能组织关于福尔多核设施遭袭的公开声明",
-            "ts": 1798870008000,
+            "title": "伊朗总参谋长阿卜杜拉希表示，伊朗军队正在最高领袖阿亚图拉·穆杰塔巴·哈梅内伊的领导下袭击敌人",
+            "ts": 1798890679000,
             "matched": [
               "Iranian"
             ]
           },
           {
             "level": "B",
-            "title": "国际原子能机构：正就核安全与核安保问题向伊朗核监管机构寻求信息",
-            "ts": 1798869997000,
-            "matched": [
-              "Iranian"
-            ]
-          },
-          {
-            "level": "B",
-            "title": "据美国有线电视新闻网2日报道，该台分析人士过去数周与美国总统特朗普进行交流后认为，特朗普视重启伊朗战事为“最后一击”，之",
-            "ts": 1798869980000,
+            "title": "据伊朗媒体2日报道，美国和以色列对伊朗霍梅因地区发动的袭击已造成4名伊朗伊斯兰革命卫队成员死亡",
+            "ts": 1798890454000,
             "matched": [
               "Iranian",
               "us"
@@ -672,8 +664,16 @@
           },
           {
             "level": "B",
-            "title": "国际原子能机构：正寻求从伊朗核监管机构获取信息",
-            "ts": 1798869964000,
+            "title": "伊朗少将：我们将对敌人实施致命打击",
+            "ts": 1798890430000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "以色列国防军表示，已识别到从伊朗向以色列发射的导弹",
+            "ts": 1798890398000,
             "matched": [
               "Iranian"
             ]
@@ -684,7 +684,7 @@
       "matched_card": "iran:iran",
       "llm": {
         "keep": true,
-        "reason": "地缘能源冲突，近期催化密集",
+        "reason": "地缘冲突升级，持续有实体新闻",
         "channel": "groq/qwen3.8-27b"
       }
     },
@@ -692,7 +692,7 @@
       "id": "31875",
       "title": "Republican Presidential Nominee 2028",
       "slug": "republican-presidential-nominee-2028",
-      "vol24h": 515825,
+      "vol24h": 512465,
       "endDate": "2028-11-08T04:59:00Z",
       "days_left": 675,
       "distant": true,
@@ -727,7 +727,7 @@
       "id": "79987",
       "title": "French Presidential Election Winner",
       "slug": "next-french-presidential-election",
-      "vol24h": 424376,
+      "vol24h": 504872,
       "endDate": "2027-04-19T03:59:00Z",
       "days_left": 106,
       "distant": false,
@@ -757,6 +757,75 @@
       },
       "existing": false,
       "matched_card": null
+    },
+    {
+      "id": "1116384",
+      "title": "Will the Iranian regime fall before 2028?",
+      "slug": "will-the-iranian-regime-fall-by-the-end-of-2027",
+      "vol24h": 492549,
+      "endDate": "2028-01-01T04:59:00Z",
+      "days_left": 363,
+      "distant": true,
+      "n_markets": 1,
+      "category": "geo_energy",
+      "cf": {
+        "pass": true,
+        "reason": "CF48h具体实体命中183条(需>=2)",
+        "entities": [
+          "Iranian",
+          "regime",
+          "fall"
+        ],
+        "hits": [
+          {
+            "level": "B",
+            "title": "伊朗伊斯兰革命卫队称美国“为针对炼油厂和石化基础设施的袭击打开了大门”，回应即将到来",
+            "ts": 1798890782000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗总参谋长阿卜杜拉希表示，伊朗军队正在最高领袖阿亚图拉·穆杰塔巴·哈梅内伊的领导下袭击敌人",
+            "ts": 1798890679000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "据伊朗媒体2日报道，美国和以色列对伊朗霍梅因地区发动的袭击已造成4名伊朗伊斯兰革命卫队成员死亡",
+            "ts": 1798890454000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "伊朗少将：我们将对敌人实施致命打击",
+            "ts": 1798890430000,
+            "matched": [
+              "Iranian"
+            ]
+          },
+          {
+            "level": "B",
+            "title": "以色列国防军表示，已识别到从伊朗向以色列发射的导弹",
+            "ts": 1798890398000,
+            "matched": [
+              "Iranian"
+            ]
+          }
+        ]
+      },
+      "existing": true,
+      "matched_card": "iran:iran",
+      "llm": {
+        "keep": true,
+        "reason": "中东冲突升级，地缘风险持续催化",
+        "channel": "groq/qwen3.8-27b"
+      }
     }
   ],
   "existing_cards": [
@@ -795,126 +864,112 @@
   ],
   "below_threshold": [
     {
+      "title": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+      "slug": "wta-mikulsk-arango-2027-01-01",
+      "vol24h": 371017,
+      "endDate": "2027-01-09T02:30:00Z",
+      "gap_usd": 28983
+    },
+    {
+      "title": "Big Bash League: Sydney Thunder vs Perth Scorchers",
+      "slug": "cricbbl-sth-psc-2027-01-02",
+      "vol24h": 363883,
+      "endDate": "2027-01-09T08:15:00Z",
+      "gap_usd": 36117
+    },
+    {
       "title": "Will CMI declare a Millennium Prize Problem solved by ___?",
       "slug": "will-cmi-declare-a-millennium-prize-problem-solved-by-20260723160122979",
-      "vol24h": 355723,
+      "vol24h": 359035,
       "endDate": "2029-01-01T04:59:00Z",
-      "gap_usd": 44277
-    },
-    {
-      "title": "Will the Iranian regime fall before 2028?",
-      "slug": "will-the-iranian-regime-fall-by-the-end-of-2027",
-      "vol24h": 302244,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 97756
-    },
-    {
-      "title": "Texas vs. Wake Forest",
-      "slug": "cfb-tx-wake-2027-01-01",
-      "vol24h": 288182,
-      "endDate": "2027-01-02T21:00:00Z",
-      "gap_usd": 111818
-    },
-    {
-      "title": "Which countries will join the Mecca Agreement by December 31, 2027?",
-      "slug": "which-countries-will-join-the-mecca-agreement-by-december-31-2027",
-      "vol24h": 275322,
-      "endDate": "2028-01-01T04:59:00Z",
-      "gap_usd": 124678
-    },
-    {
-      "title": "H100 average rental price in January 2027?",
-      "slug": "h100-average-rental-price-in-january-2027",
-      "vol24h": 262898,
-      "endDate": "2027-02-01T04:59:00Z",
-      "gap_usd": 137102
+      "gap_usd": 40965
     }
   ],
   "whitelist_rejected": [
     {
       "title": "Spurs vs. Wizards",
-      "vol24h": 3953939,
+      "vol24h": 3915505,
       "days_left": -1,
       "slug": "nba-sas-was-2027-01-01"
     },
     {
       "title": "Iowa vs. Notre Dame",
-      "vol24h": 3703930,
+      "vol24h": 3670485,
       "days_left": -1,
       "slug": "cfb-iowa-nd-2027-01-01"
     },
     {
       "title": "Clippers vs. Raptors",
-      "vol24h": 1954247,
+      "vol24h": 1945088,
       "days_left": -1,
       "slug": "nba-lac-tor-2027-01-01"
     },
     {
+      "title": "Brighton & Hove Albion FC vs. Manchester United FC - More Markets",
+      "vol24h": 1495002,
+      "days_left": -1,
+      "slug": "epl-bri-mun-2027-01-02-more-markets"
+    },
+    {
       "title": "Will the US confirm that aliens exist by...?",
-      "vol24h": 1088347,
+      "vol24h": 1050492,
       "days_left": 363,
       "slug": "will-the-us-confirm-that-aliens-exist-before-2027"
     },
     {
-      "title": "Brisbane International, Qualification: Maria Timofeeva vs Jil Teichmann",
-      "vol24h": 806212,
-      "days_left": 6,
-      "slug": "wta-timofee-teichma-2027-01-01"
-    },
-    {
-      "title": "What price will Bitcoin hit in January?",
-      "vol24h": 793415,
-      "days_left": 29,
-      "slug": "what-price-will-bitcoin-hit-in-january-2027"
-    },
-    {
-      "title": "What price will Bitcoin hit December 28-January 3?",
-      "vol24h": 538359,
-      "days_left": 1,
-      "slug": "what-price-will-bitcoin-hit-december-28-january-3-2027"
-    },
-    {
-      "title": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions League Challenger Playoffs",
-      "vol24h": 515633,
-      "days_left": 0,
-      "slug": "cs2-cw-avg1-2027-01-02"
+      "title": "Brighton & Hove Albion FC vs. Manchester United FC",
+      "vol24h": 858374,
+      "days_left": -1,
+      "slug": "epl-bri-mun-2027-01-02"
     },
     {
       "title": "Elon Musk # tweets December 31 - January 2, 2027?",
-      "vol24h": 512107,
+      "vol24h": 809460,
       "days_left": 0,
       "slug": "elon-musk-of-tweets-december-31-january-2-2027"
     },
     {
+      "title": "What price will Bitcoin hit in January?",
+      "vol24h": 756642,
+      "days_left": 29,
+      "slug": "what-price-will-bitcoin-hit-in-january-2027"
+    },
+    {
+      "title": "Elon Musk # tweets December 29 - January 5, 2027?",
+      "vol24h": 684718,
+      "days_left": 3,
+      "slug": "elon-musk-of-tweets-december-29-january-5-2027"
+    },
+    {
       "title": "Bitcoin above ___ on January 2?",
-      "vol24h": 481957,
+      "vol24h": 581436,
       "days_left": 0,
       "slug": "bitcoin-above-on-january-2-2027"
     },
     {
-      "title": "Will Trump be impeached by...?",
-      "vol24h": 434293,
-      "days_left": 363,
-      "slug": "will-trump-be-impeached-by-december-31-2026"
+      "title": "Cagliari Calcio vs. Genoa CFC - More Markets",
+      "vol24h": 516368,
+      "days_left": -1,
+      "slug": "sea-cag-gen-2027-01-02-more-markets"
     },
     {
-      "title": "Elon Musk # tweets December 29 - January 5, 2027?",
-      "vol24h": 432244,
-      "days_left": 3,
-      "slug": "elon-musk-of-tweets-december-29-january-5-2027"
+      "title": "What price will Bitcoin hit December 28-January 3?",
+      "vol24h": 504252,
+      "days_left": 1,
+      "slug": "what-price-will-bitcoin-hit-december-28-january-3-2027"
     }
   ],
   "llm_channels": {
-    "groq/qwen3.8-27b": 7
+    "groq/qwen3.8-27b": 8
   },
   "genuine_new": [],
   "stats": {
-    "poly_ge_threshold": 25,
-    "after_whitelist": 13,
-    "after_cf": 9,
-    "distant_flagged": 7,
-    "llm_keep": 6,
-    "existing_skipped": 8,
+    "poly_ge_threshold": 27,
+    "after_whitelist": 14,
+    "after_cf": 10,
+    "distant_flagged": 8,
+    "llm_keep": 8,
+    "existing_skipped": 9,
     "genuine_new": 0
   }
 }
